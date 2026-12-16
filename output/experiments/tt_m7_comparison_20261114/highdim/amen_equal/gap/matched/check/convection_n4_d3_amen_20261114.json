@@ -1,0 +1,173 @@
+{
+ "method": "amen",
+ "trace": [
+  {
+   "step": 0,
+   "seconds": 0.005858400000000152,
+   "rank": 2,
+   "ranks": [
+    2,
+    2
+   ],
+   "solution_rel": 0.7469187431642096,
+   "monitored_s": 0.00668869999999977
+  },
+  {
+   "step": 1,
+   "seconds": 0.02409640000000035,
+   "rank": 6,
+   "ranks": [
+    4,
+    6
+   ],
+   "local_residual": 1.9504411433980573,
+   "max_change": 1.4178944551429793,
+   "native_last": false,
+   "solution_rel": 0.018455937528301863,
+   "monitored_s": 0.025810700000000075
+  },
+  {
+   "step": 2,
+   "seconds": 0.041747700000000165,
+   "rank": 8,
+   "ranks": [
+    4,
+    8
+   ],
+   "local_residual": 0.019142156075615438,
+   "max_change": 0.016539705850669925,
+   "native_last": false,
+   "solution_rel": 1.4910261541186062e-14,
+   "monitored_s": 0.04432780000000047
+  }
+ ],
+ "seconds": 0.042151999999999745,
+ "peak_rank": 9,
+ "status": "converged",
+ "converged": true,
+ "steps": 2,
+ "solution_rank": 8,
+ "gamma": 1.8058874503045717,
+ "seed": 20261114,
+ "setup_s": 0.004271800000000603,
+ "local_tol": 1e-07,
+ "initial_guess": "normalized_centered",
+ "iteration_unit": "sweep",
+ "gauge": "A + gamma e e^T, e = ones / sqrt(N)",
+ "monitored_s": 0.04473210000000005,
+ "check_s": 0.002580100000000307,
+ "extra_reconstruction_s": 0.0,
+ "pre_error": 1.4910261541186062e-14,
+ "projection_count": 1,
+ "projection_s": 0.00035540000000011673,
+ "solution_rel": 1.490427695484411e-14,
+ "rank": 9,
+ "ranks": [
+  5,
+  9
+ ],
+ "success": true,
+ "eta": 1.3473918269912288e-15,
+ "null_rel": 3.17621812524996e-17,
+ "check_only_s": 0.002096100000000156,
+ "reference_monitor_s": 0.002580100000000307,
+ "dense_error": 1.4897993167480298e-14,
+ "n": 4,
+ "d": 3,
+ "size": "64",
+ "case": "convection",
+ "ref_checks": {
+  "method": "separable_heat_gauss",
+  "coarse": {
+   "order": 10,
+   "ratio": 2.0,
+   "panels": 11,
+   "nodes": 110,
+   "t_max": 17.71981969009367,
+   "tt_tolerance": 5e-14,
+   "max_rank": 4,
+   "centered_rel": 5.6396898689683187e-14,
+   "null_rel": 1.2395734852256821e-14
+  },
+  "fine": {
+   "order": 14,
+   "ratio": 1.8,
+   "panels": 13,
+   "nodes": 182,
+   "t_max": 22.149774612617087,
+   "tt_tolerance": 8e-15,
+   "max_rank": 4,
+   "centered_rel": 6.510766795201508e-14,
+   "null_rel": 1.031854356180517e-14
+  },
+  "refinement_rel": 9.081509050030055e-15,
+  "centered_rel": 6.510766795201508e-14,
+  "null_rel": 1.031854356180517e-14,
+  "pi_check_rel": 6.9404245963653745e-16,
+  "dense_ref_error": 1.475365387896255e-14,
+  "elapsed": 0.048016300000000456
+ },
+ "tol": 1e-06,
+ "rank_cap": 600,
+ "cpu": "AMD Ryzen 5 6600H",
+ "threads": 1,
+ "config": {
+  "device": "cpu",
+  "smoke": true,
+  "d": 3,
+  "n": 4,
+  "cases": [
+   "convection"
+  ],
+  "strategy": "hist",
+  "sample_seed": 20261214,
+  "variants": [
+   "select_history",
+   "recent_history",
+   "select_fixed",
+   "recent_fixed"
+  ],
+  "seeds": [
+   20261114
+  ],
+  "maxit": 80,
+  "period": 10,
+  "seconds": 1000.0,
+  "tol": 1e-06,
+  "round_eps": 1e-10,
+  "solution_eps": 1e-10,
+  "rank_cap": 600,
+  "restart": null,
+  "full_span_qr": true,
+  "history": true,
+  "nswp": 40,
+  "case": "convection",
+  "methods": [
+   "amen",
+   "tt_sdgmres"
+  ],
+  "heat_pc": true,
+  "heat_rule": "exp(-tau*gap)=tol^(2/3)",
+  "heat_panels": 10,
+  "heat_order": 11,
+  "heat_round_eps": 1e-12,
+  "heat_center_rhs": true,
+  "sizes": [
+   [
+    4,
+    3
+   ],
+   [
+    5,
+    4
+   ]
+  ],
+  "amen_eps": 1e-07,
+  "replay": false,
+  "hardware": "AMD Ryzen 5 6600H",
+  "precision": "FP64",
+  "source_sha256": "3bfeea899d13a4135d6d0fe8fea640dc3785b107647b55e596361617ae04611c"
+ },
+ "source_sha256": "3bfeea899d13a4135d6d0fe8fea640dc3785b107647b55e596361617ae04611c",
+ "torch_version": "2.7.0+cpu"
+}

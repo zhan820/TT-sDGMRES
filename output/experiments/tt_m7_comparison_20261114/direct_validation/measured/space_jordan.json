@@ -1,0 +1,1 @@
+{"case": "jordan", "n": 12, "d": 7, "N": 35831808, "index": 3, "dim": 12, "q": 12, "k": 11, "operator_hash": "5d0961df9beda4a02ceddef33028e3730c75e4839f77d0e94ef5a53460699dc5", "rhs_hash": "afd80fae3a501389d1dd4db5771b3b4a1cfaaa4133aa70d189d73c8423beaf8e", "round_eps": 1e-13, "orth_V": 7.150334534101243e-15, "orth_Q": 8.95799920453649e-15, "max_rank": 19}

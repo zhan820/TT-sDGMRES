@@ -1,0 +1,1 @@
+{"case": "poisson", "n": 12, "d": 7, "N": 35831808, "index": 1, "dim": 12, "q": 12, "k": 11, "operator_hash": "dd31e91f020ababbd82ecc38b3671e36873e3f8dced820bf657e97c182ee9e12", "rhs_hash": "20ff03e7bcdf80cbe7c0e48efd66d7968e76c920e2d809230618b9712700355a", "round_eps": 1e-13, "orth_V": 5.893334932963679e-15, "orth_Q": 6.2858293705672e-15, "max_rank": 14}

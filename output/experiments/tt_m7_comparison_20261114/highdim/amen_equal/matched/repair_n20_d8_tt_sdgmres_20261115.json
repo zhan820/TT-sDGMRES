@@ -1,0 +1,292 @@
+{
+ "trace": [
+  {
+   "step": 0,
+   "seconds": 0.0,
+   "solution_rel": 1.0,
+   "rank": 0
+  },
+  {
+   "step": 1,
+   "solution_rel": 0.41008396714027723,
+   "sketch_residual": 0.14190677535196233,
+   "rank": 3,
+   "basis_rank": 6,
+   "seconds": 0.045941600000000804,
+   "monitored_s": 0.04699640000000116,
+   "scheduled": false
+  },
+  {
+   "step": 2,
+   "solution_rel": 0.13029727310189293,
+   "sketch_residual": 0.036455275127667025,
+   "rank": 3,
+   "basis_rank": 3,
+   "seconds": 0.05816369999999971,
+   "monitored_s": 0.06346930000000128,
+   "scheduled": false
+  },
+  {
+   "step": 3,
+   "solution_rel": 0.03425518347254769,
+   "sketch_residual": 0.008968382712650358,
+   "rank": 3,
+   "basis_rank": 3,
+   "seconds": 0.07070850000000029,
+   "monitored_s": 0.08053680000000085,
+   "scheduled": false
+  },
+  {
+   "step": 4,
+   "solution_rel": 0.017062061841217186,
+   "sketch_residual": 0.005901660566709693,
+   "rank": 3,
+   "basis_rank": 3,
+   "seconds": 0.08286659999999912,
+   "monitored_s": 0.09741840000000046,
+   "scheduled": false
+  },
+  {
+   "step": 5,
+   "solution_rel": 0.002816493052898799,
+   "sketch_residual": 0.001703137274851252,
+   "rank": 3,
+   "basis_rank": 3,
+   "seconds": 0.0949750999999992,
+   "monitored_s": 0.1145927000000011,
+   "scheduled": false
+  },
+  {
+   "step": 6,
+   "solution_rel": 0.0011695512298872466,
+   "sketch_residual": 0.00043799987914174335,
+   "rank": 3,
+   "basis_rank": 3,
+   "seconds": 0.1217195999999987,
+   "monitored_s": 0.1472874000000015,
+   "scheduled": false
+  },
+  {
+   "step": 7,
+   "solution_rel": 0.00019018349230967108,
+   "sketch_residual": 9.415678044749344e-05,
+   "rank": 3,
+   "basis_rank": 3,
+   "seconds": 0.1325971999999993,
+   "monitored_s": 0.16477820000000065,
+   "scheduled": false
+  },
+  {
+   "step": 8,
+   "solution_rel": 8.205599463722383e-05,
+   "sketch_residual": 2.7443728293565715e-05,
+   "rank": 3,
+   "basis_rank": 3,
+   "seconds": 0.14473269999999872,
+   "monitored_s": 0.18278830000000035,
+   "scheduled": false
+  },
+  {
+   "step": 9,
+   "solution_rel": 1.4393541844069083e-05,
+   "sketch_residual": 8.225579535734492e-06,
+   "rank": 3,
+   "basis_rank": 3,
+   "seconds": 0.15798629999999925,
+   "monitored_s": 0.20239960000000146,
+   "scheduled": false
+  },
+  {
+   "step": 10,
+   "solution_rel": 4.095576800774732e-06,
+   "sketch_residual": 1.9031464080755245e-06,
+   "rank": 3,
+   "basis_rank": 3,
+   "seconds": 0.16939639999999834,
+   "monitored_s": 0.22079690000000163,
+   "scheduled": true
+  },
+  {
+   "step": 11,
+   "solution_rel": 5.352902333627889e-07,
+   "sketch_residual": 3.395059579763207e-07,
+   "rank": 3,
+   "basis_rank": 3,
+   "seconds": 0.18846089999999727,
+   "monitored_s": 0.24096160000000033,
+   "scheduled": true
+  }
+ ],
+ "steps": 11,
+ "status": "converged",
+ "peak_rank": 6,
+ "peak_basis_rank": 6,
+ "peak_solution_rank": 3,
+ "main_rows": 480,
+ "check_s": 0.011877200000002475,
+ "extra_reconstruction_s": 0.04062350000000059,
+ "all_reconstruction_s": 0.05364309999999861,
+ "seconds": 0.18903449999999822,
+ "monitored_s": 0.24153520000000128,
+ "pre_error": 5.352902333627889e-07,
+ "sketch_residual": 3.395059579763207e-07,
+ "peak_basis_bytes": 132480,
+ "setup_s": 0.03268340000000158,
+ "round_stats": {
+  "calls": 10,
+  "single_calls": 0,
+  "sum_calls": 10,
+  "summands": 20,
+  "gaussian_columns": 16814,
+  "validation_tests": 70,
+  "failed_validation_tests": 0,
+  "basis_expansions": 0,
+  "failures": 0,
+  "zero_returns": 0,
+  "max_output_rank": 3,
+  "max_summands": 2,
+  "max_sample_entries": 1080,
+  "seconds": 0.03415570000000123,
+  "norm_policy": "shared_KRP_estimate",
+  "validation_policy": "disjoint_pilot_and_fresh_KRP_validation",
+  "safety_factor": 0.5,
+  "deterministic_rounding_fallbacks": 0,
+  "initial_block": 32,
+  "increment": 32,
+  "probe_columns": 16,
+  "predicted_splits": 63,
+  "factor_batches": 10,
+  "qr_calls": 70,
+  "rank_transfers": 70,
+  "at_limit_calls": 0,
+  "at_limit_splits": 0,
+  "forced_splits": 0,
+  "forced_calls": 0,
+  "max_forced_ratio": 0.0,
+  "forced_by_split": {},
+  "first_forced_call": null,
+  "cap_policy": "retain_full_prefix_at_user_limit",
+  "generator_device": "cpu"
+ },
+ "pc_apply_s": 0.0,
+ "projection_count": 1,
+ "projection_s": 0.0005570999999999771,
+ "solution_rel": 5.352902333353693e-07,
+ "rank": 4,
+ "ranks": [
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4
+ ],
+ "success": true,
+ "eta": 3.227649784922693e-07,
+ "null_rel": 1.5726729066239805e-26,
+ "check_only_s": 0.004154999999999021,
+ "reference_monitor_s": 0.011763699999999488,
+ "n": 20,
+ "d": 8,
+ "size": "25600000000",
+ "case": "repair",
+ "method": "tt_sdgmres",
+ "seed": 20261115,
+ "ref_checks": {
+  "method": "analytic_repair",
+  "centered_rel": 3.92454638323771e-15,
+  "null_rel": 1.9521542407484138e-17,
+  "elapsed": 0.0028792999999982527
+ },
+ "tol": 1e-06,
+ "rank_cap": 600,
+ "cpu": "AMD Ryzen 5 6600H",
+ "threads": 1,
+ "config": {
+  "device": "cpu",
+  "smoke": false,
+  "d": 20,
+  "n": 20,
+  "cases": [
+   "repair"
+  ],
+  "strategy": "hist",
+  "sample_seed": 20261214,
+  "variants": [
+   "select_history",
+   "recent_history",
+   "select_fixed",
+   "recent_fixed"
+  ],
+  "seeds": [
+   20261114,
+   20261115,
+   20261116
+  ],
+  "maxit": 300,
+  "period": 10,
+  "seconds": 1000.0,
+  "tol": 1e-06,
+  "round_eps": 1e-10,
+  "solution_eps": 1e-10,
+  "rank_cap": 600,
+  "restart": null,
+  "invariant_filter": "constant+linear+adjacent",
+  "filter_stage": "after_krp",
+  "full_span_qr": true,
+  "history": true,
+  "nswp": 40,
+  "case": "repair",
+  "methods": [
+   "amen",
+   "tt_sdgmres"
+  ],
+  "heat_pc": false,
+  "sizes": [
+   [
+    20,
+    20
+   ],
+   [
+    20,
+    16
+   ],
+   [
+    20,
+    12
+   ],
+   [
+    20,
+    8
+   ],
+   [
+    20,
+    4
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    8,
+    5
+   ],
+   [
+    16,
+    5
+   ],
+   [
+    32,
+    5
+   ]
+  ],
+  "amen_eps": 1e-07,
+  "replay": false,
+  "hardware": "AMD Ryzen 5 6600H",
+  "precision": "FP64",
+  "source_sha256": "2c50d5a75ad3e50641f88e0e9063e5a01716c8f553fa58d2ef605e5399e1720d"
+ },
+ "source_sha256": "2c50d5a75ad3e50641f88e0e9063e5a01716c8f553fa58d2ef605e5399e1720d",
+ "torch_version": "2.7.0+cpu"
+}

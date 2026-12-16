@@ -1,0 +1,173 @@
+{
+ "method": "amen",
+ "trace": [
+  {
+   "step": 0,
+   "seconds": 0.005780099999999955,
+   "rank": 2,
+   "ranks": [
+    2,
+    2
+   ],
+   "solution_rel": 53.27779057395987,
+   "monitored_s": 0.006659700000000157
+  },
+  {
+   "step": 1,
+   "seconds": 0.02360729999999922,
+   "rank": 6,
+   "ranks": [
+    4,
+    6
+   ],
+   "local_residual": 100.62549935372219,
+   "max_change": 72.14091510702757,
+   "native_last": false,
+   "solution_rel": 0.1571102431262297,
+   "monitored_s": 0.02532629999999969
+  },
+  {
+   "step": 2,
+   "seconds": 0.04787369999999935,
+   "rank": 8,
+   "ranks": [
+    4,
+    8
+   ],
+   "local_residual": 0.05951919164026499,
+   "max_change": 0.1527450798389226,
+   "native_last": false,
+   "solution_rel": 2.5149153611233714e-15,
+   "monitored_s": 0.051258999999999943
+  }
+ ],
+ "seconds": 0.048322999999999006,
+ "peak_rank": 9,
+ "status": "converged",
+ "converged": true,
+ "steps": 2,
+ "solution_rank": 8,
+ "gamma": 9.372583002030478,
+ "seed": 20261114,
+ "setup_s": 0.004093999999999376,
+ "local_tol": 1e-10,
+ "initial_guess": "normalized_centered",
+ "iteration_unit": "sweep",
+ "gauge": "A + gamma e e^T, e = ones / sqrt(N)",
+ "monitored_s": 0.051708299999999596,
+ "check_s": 0.0033853000000005906,
+ "extra_reconstruction_s": 0.0,
+ "pre_error": 2.5149153611233714e-15,
+ "projection_count": 1,
+ "projection_s": 0.0003796999999998718,
+ "solution_rel": 2.5112185130579673e-15,
+ "rank": 9,
+ "ranks": [
+  5,
+  9
+ ],
+ "success": true,
+ "eta": 5.80006122388593e-16,
+ "null_rel": 0.0,
+ "check_only_s": 0.0022453000000002277,
+ "reference_monitor_s": 0.0033853000000005906,
+ "dense_error": 2.693901116368929e-15,
+ "n": 4,
+ "d": 3,
+ "size": "64",
+ "case": "neumann",
+ "ref_checks": {
+  "method": "separable_heat_gauss",
+  "coarse": {
+   "order": 10,
+   "ratio": 2.0,
+   "panels": 11,
+   "nodes": 110,
+   "t_max": 3.4142135623730945,
+   "tt_tolerance": 5e-14,
+   "max_rank": 4,
+   "centered_rel": 3.561424946784255e-15,
+   "null_rel": 1.1174254763982827e-15
+  },
+  "fine": {
+   "order": 14,
+   "ratio": 1.8,
+   "panels": 13,
+   "nodes": 182,
+   "t_max": 4.267766952966368,
+   "tt_tolerance": 8e-15,
+   "max_rank": 4,
+   "centered_rel": 2.340289546975214e-15,
+   "null_rel": 1.2340459834772499e-15
+  },
+  "refinement_rel": 1.2377704563242308e-14,
+  "centered_rel": 2.340289546975214e-15,
+  "null_rel": 1.2340459834772499e-15,
+  "pi_check_rel": 0.0,
+  "dense_ref_error": 2.969483512946661e-15,
+  "elapsed": 0.05553100000000022
+ },
+ "tol": 1e-06,
+ "rank_cap": 600,
+ "cpu": "AMD Ryzen 5 6600H",
+ "threads": 1,
+ "config": {
+  "device": "cpu",
+  "smoke": true,
+  "d": 3,
+  "n": 4,
+  "cases": [
+   "neumann"
+  ],
+  "strategy": "hist",
+  "sample_seed": 20261214,
+  "variants": [
+   "select_history",
+   "recent_history",
+   "select_fixed",
+   "recent_fixed"
+  ],
+  "seeds": [
+   20261114
+  ],
+  "maxit": 80,
+  "period": 10,
+  "seconds": 1000.0,
+  "tol": 1e-06,
+  "round_eps": 1e-10,
+  "solution_eps": 1e-10,
+  "rank_cap": 600,
+  "restart": null,
+  "full_span_qr": true,
+  "history": true,
+  "nswp": 40,
+  "case": "neumann",
+  "methods": [
+   "amen",
+   "tt_sdgmres"
+  ],
+  "heat_pc": true,
+  "heat_rule": "exp(-tau*gap)=tol^(2/3)",
+  "heat_panels": 10,
+  "heat_order": 11,
+  "heat_round_eps": 1e-12,
+  "heat_center_rhs": true,
+  "sizes": [
+   [
+    4,
+    3
+   ],
+   [
+    5,
+    4
+   ]
+  ],
+  "amen_eps": 1e-10,
+  "replay": false,
+  "hardware": "AMD Ryzen 5 6600H",
+  "precision": "FP64",
+  "source_sha256": "90e479f1cea48b0abf2b854a9683df3a472afe99eecaa26f62bfaa631f947f24"
+ },
+ "source_sha256": "90e479f1cea48b0abf2b854a9683df3a472afe99eecaa26f62bfaa631f947f24",
+ "torch_version": "2.7.0+cpu"
+}

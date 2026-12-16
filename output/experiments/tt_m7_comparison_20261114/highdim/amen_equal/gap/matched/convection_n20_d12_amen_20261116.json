@@ -1,0 +1,306 @@
+{
+ "method": "amen",
+ "trace": [
+  {
+   "step": 0,
+   "seconds": 0.00588879999997971,
+   "rank": 2,
+   "ranks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "solution_rel": 0.9999856079135987,
+   "monitored_s": 0.010260499999986905
+  },
+  {
+   "step": 1,
+   "seconds": 0.06594549999998378,
+   "rank": 6,
+   "ranks": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "local_residual": 0.9999571699760328,
+   "max_change": 0.9999836834331339,
+   "native_last": false,
+   "solution_rel": 0.3330011532453824,
+   "monitored_s": 0.07573459999998988
+  },
+  {
+   "step": 2,
+   "seconds": 1.1353943999999956,
+   "rank": 10,
+   "ranks": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "local_residual": 0.3905974728352989,
+   "max_change": 0.5809056514983849,
+   "native_last": false,
+   "solution_rel": 0.00889222000701366,
+   "monitored_s": 1.1516807
+  },
+  {
+   "step": 3,
+   "seconds": 2.2471333000000016,
+   "rank": 14,
+   "ranks": [
+    12,
+    12,
+    12,
+    11,
+    13,
+    12,
+    13,
+    14,
+    13,
+    13,
+    14
+   ],
+   "local_residual": 0.010693098109168825,
+   "max_change": 0.009932557725741946,
+   "native_last": false,
+   "solution_rel": 0.0003523983505209645,
+   "monitored_s": 2.270297499999998
+  },
+  {
+   "step": 4,
+   "seconds": 3.3869221000000067,
+   "rank": 16,
+   "ranks": [
+    13,
+    14,
+    14,
+    14,
+    15,
+    15,
+    15,
+    16,
+    15,
+    15,
+    14
+   ],
+   "local_residual": 8.726671727506115e-05,
+   "max_change": 0.00024081019357007308,
+   "native_last": false,
+   "solution_rel": 8.996467240193821e-06,
+   "monitored_s": 3.41789
+  },
+  {
+   "step": 5,
+   "seconds": 4.331930499999999,
+   "rank": 16,
+   "ranks": [
+    14,
+    15,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    14
+   ],
+   "local_residual": 3.0561059238235954e-06,
+   "max_change": 8.068106139375456e-06,
+   "native_last": false,
+   "solution_rel": 1.417617150603336e-07,
+   "monitored_s": 4.371060099999994
+  }
+ ],
+ "seconds": 4.332952500000005,
+ "peak_rank": 17,
+ "status": "converged",
+ "converged": true,
+ "steps": 5,
+ "solution_rank": 16,
+ "gamma": 1.6584691938122638,
+ "seed": 20261116,
+ "setup_s": 0.0025082999999881395,
+ "local_tol": 1e-07,
+ "initial_guess": "normalized_centered",
+ "iteration_unit": "sweep",
+ "gauge": "A + gamma e e^T, e = ones / sqrt(N)",
+ "monitored_s": 4.3720821,
+ "check_s": 0.039129599999995435,
+ "extra_reconstruction_s": 0.0,
+ "pre_error": 1.417617150603336e-07,
+ "projection_count": 1,
+ "projection_s": 0.0009052999999994427,
+ "solution_rel": 1.4176171531365886e-07,
+ "rank": 17,
+ "ranks": [
+  15,
+  16,
+  17,
+  17,
+  17,
+  17,
+  17,
+  17,
+  17,
+  17,
+  15
+ ],
+ "success": true,
+ "eta": 1.691323674067531e-06,
+ "null_rel": 7.925590945973842e-17,
+ "check_only_s": 0.0179027000000076,
+ "reference_monitor_s": 0.039129599999995435,
+ "n": 20,
+ "d": 12,
+ "size": "4096000000000000",
+ "case": "convection",
+ "ref_checks": {
+  "method": "separable_heat_gauss",
+  "coarse": {
+   "order": 10,
+   "ratio": 2.0,
+   "panels": 17,
+   "nodes": 170,
+   "t_max": 19.294901659549488,
+   "tt_tolerance": 5e-14,
+   "max_rank": 20,
+   "centered_rel": 1.7764687439763057e-12,
+   "null_rel": 1.5575648442990997e-13
+  },
+  "fine": {
+   "order": 14,
+   "ratio": 1.8,
+   "panels": 20,
+   "nodes": 280,
+   "t_max": 24.11862707443686,
+   "tt_tolerance": 8e-15,
+   "max_rank": 21,
+   "centered_rel": 4.662316646327522e-13,
+   "null_rel": 1.8159408903628122e-13
+  },
+  "refinement_rel": 5.897170460976201e-14,
+  "centered_rel": 4.662316646327522e-13,
+  "null_rel": 1.8159408903628122e-13,
+  "pi_check_rel": 1.3579160905916286e-15,
+  "elapsed": 0.5772611999999953
+ },
+ "tol": 1e-06,
+ "rank_cap": 600,
+ "cpu": "AMD Ryzen 5 6600H",
+ "threads": 1,
+ "config": {
+  "device": "cpu",
+  "smoke": false,
+  "d": 20,
+  "n": 20,
+  "cases": [
+   "convection"
+  ],
+  "strategy": "hist",
+  "sample_seed": 20261214,
+  "variants": [
+   "select_history",
+   "recent_history",
+   "select_fixed",
+   "recent_fixed"
+  ],
+  "seeds": [
+   20261114,
+   20261115,
+   20261116
+  ],
+  "maxit": 300,
+  "period": 10,
+  "seconds": 1000.0,
+  "tol": 1e-06,
+  "round_eps": 1e-10,
+  "solution_eps": 1e-10,
+  "rank_cap": 600,
+  "restart": null,
+  "full_span_qr": true,
+  "history": true,
+  "nswp": 40,
+  "case": "convection",
+  "methods": [
+   "amen",
+   "tt_sdgmres"
+  ],
+  "heat_pc": true,
+  "heat_rule": "exp(-tau*gap)=tol^(2/3)",
+  "heat_panels": 10,
+  "heat_order": 11,
+  "heat_round_eps": 1e-12,
+  "heat_center_rhs": true,
+  "sizes": [
+   [
+    20,
+    20
+   ],
+   [
+    20,
+    16
+   ],
+   [
+    20,
+    12
+   ],
+   [
+    20,
+    8
+   ],
+   [
+    20,
+    4
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    8,
+    5
+   ],
+   [
+    16,
+    5
+   ],
+   [
+    32,
+    5
+   ]
+  ],
+  "amen_eps": 1e-07,
+  "replay": false,
+  "hardware": "AMD Ryzen 5 6600H",
+  "precision": "FP64",
+  "source_sha256": "5fa825e777e077b82d59123be1ce1f54f84d52e94f89952cc6d920c07b9621ef"
+ },
+ "source_sha256": "5fa825e777e077b82d59123be1ce1f54f84d52e94f89952cc6d920c07b9621ef",
+ "torch_version": "2.7.0+cpu"
+}

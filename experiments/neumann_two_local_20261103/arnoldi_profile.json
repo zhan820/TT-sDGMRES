@@ -1,0 +1,126 @@
+{
+  "solver": "experiments.neumann_two_local_20261103.restarted_solver.solve",
+  "setup": {
+    "n": 12,
+    "d": 6,
+    "index": 1,
+    "max_arnoldi_steps": 12,
+    "max_cycles": 1,
+    "x0": "zero",
+    "preconditioner": "none",
+    "problem_seed": 2026,
+    "round_eps": 1e-08,
+    "update_eps": 1e-08,
+    "tol": 1e-08,
+    "rank_cap": 300,
+    "warmup_arnoldi_steps": 2,
+    "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+    "system": "Windows-10-10.0.26200-SP0",
+    "torch": "2.7.0+cpu",
+    "numpy": "1.21.5",
+    "torch_threads": 1,
+    "blas_threads": 1
+  },
+  "timing": "Monotonic wall clock within solve; problem generation and warm-up excluded. Projection round starts at the left QR sweep of the assembled TT difference and ends at its return. Projection other includes inner products, guards and formal subtraction. Matvec round is the complete post-matvec compression call. Arnoldi other is the remaining time in the baseline Arnoldi timer. Solver other includes setup, normalization, small solves, iterate recovery, true residual checks and solver bookkeeping. The timed cycle is a fixed workload.",
+  "runs": [
+    {
+      "repeat": 1,
+      "seconds": {
+        "projection_round": 0.5225742999999974,
+        "projection_other": 0.19929310000000022,
+        "matvec_round": 0.09276259999999947,
+        "arnoldi_other": 0.127441700000003,
+        "solver_other": 0.20809449999999963
+      },
+      "total_seconds": 1.1501661999999997,
+      "steps": 12,
+      "projections": 78,
+      "calls": {
+        "inner": 78,
+        "sub": 78,
+        "qr": 78,
+        "matvec_round": 12
+      },
+      "correction_dimension": 11,
+      "cycles": 1,
+      "peak_basis_rank": 42,
+      "final_metrics": {
+        "backward_error": 0.00025733623372652776,
+        "transformed_relative_residual": 0.002614935401191374,
+        "transformed_residual_norm": 0.0002724734280639902,
+        "solution_norm": 0.9880022995558466,
+        "generalized_nullspace_component": 3.2311742677852644e-26,
+        "relative_generalized_nullspace_component": 3.270411687541445e-26,
+        "diagnostic_vectors_expanded": false,
+        "global_matrix_formed": false
+      },
+      "status": "iteration_limit"
+    },
+    {
+      "repeat": 2,
+      "seconds": {
+        "projection_round": 0.5008753000000037,
+        "projection_other": 0.19401340000000022,
+        "matvec_round": 0.08791400000000049,
+        "arnoldi_other": 0.06408549999999424,
+        "solver_other": 0.19636450000000139
+      },
+      "total_seconds": 1.0432527,
+      "steps": 12,
+      "projections": 78,
+      "calls": {
+        "inner": 78,
+        "sub": 78,
+        "qr": 78,
+        "matvec_round": 12
+      },
+      "correction_dimension": 11,
+      "cycles": 1,
+      "peak_basis_rank": 42,
+      "final_metrics": {
+        "backward_error": 0.00025733623372652776,
+        "transformed_relative_residual": 0.002614935401191374,
+        "transformed_residual_norm": 0.0002724734280639902,
+        "solution_norm": 0.9880022995558466,
+        "generalized_nullspace_component": 3.2311742677852644e-26,
+        "relative_generalized_nullspace_component": 3.270411687541445e-26,
+        "diagnostic_vectors_expanded": false,
+        "global_matrix_formed": false
+      },
+      "status": "iteration_limit"
+    },
+    {
+      "repeat": 3,
+      "seconds": {
+        "projection_round": 0.5608200000000005,
+        "projection_other": 0.20644630000000674,
+        "matvec_round": 0.09099489999999921,
+        "arnoldi_other": 0.06717589999999252,
+        "solver_other": 0.24907510000000155
+      },
+      "total_seconds": 1.1745122000000006,
+      "steps": 12,
+      "projections": 78,
+      "calls": {
+        "inner": 78,
+        "sub": 78,
+        "qr": 78,
+        "matvec_round": 12
+      },
+      "correction_dimension": 11,
+      "cycles": 1,
+      "peak_basis_rank": 42,
+      "final_metrics": {
+        "backward_error": 0.00025733623372652776,
+        "transformed_relative_residual": 0.002614935401191374,
+        "transformed_residual_norm": 0.0002724734280639902,
+        "solution_norm": 0.9880022995558466,
+        "generalized_nullspace_component": 3.2311742677852644e-26,
+        "relative_generalized_nullspace_component": 3.270411687541445e-26,
+        "diagnostic_vectors_expanded": false,
+        "global_matrix_formed": false
+      },
+      "status": "iteration_limit"
+    }
+  ]
+}

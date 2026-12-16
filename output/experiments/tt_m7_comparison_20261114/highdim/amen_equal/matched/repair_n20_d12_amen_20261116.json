@@ -1,0 +1,187 @@
+{
+ "method": "amen",
+ "trace": [
+  {
+   "step": 0,
+   "seconds": 0.006270899999998747,
+   "rank": 3,
+   "ranks": [
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2
+   ],
+   "solution_rel": 0.999999999850491,
+   "monitored_s": 0.008308599999999444
+  },
+  {
+   "step": 1,
+   "seconds": 0.12555429999999923,
+   "rank": 7,
+   "ranks": [
+    6,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "local_residual": 0.999999999734669,
+   "max_change": 1.1503133723038073,
+   "native_last": false,
+   "solution_rel": 2.6349283856920688e-08,
+   "monitored_s": 0.12972859999999997
+  }
+ ],
+ "seconds": 0.12645060000000008,
+ "peak_rank": 8,
+ "status": "converged",
+ "converged": true,
+ "steps": 1,
+ "solution_rank": 7,
+ "gamma": 1.0000000000000104,
+ "seed": 20261116,
+ "setup_s": 0.0026137000000012733,
+ "local_tol": 1e-07,
+ "initial_guess": "normalized_centered",
+ "iteration_unit": "sweep",
+ "gauge": "A + gamma e e^T, e = ones / sqrt(N)",
+ "monitored_s": 0.13062490000000082,
+ "check_s": 0.004174300000000741,
+ "extra_reconstruction_s": 0.0,
+ "pre_error": 2.6349283856920688e-08,
+ "projection_count": 1,
+ "projection_s": 0.0007918000000000092,
+ "solution_rel": 2.634928322075207e-08,
+ "rank": 8,
+ "ranks": [
+  7,
+  8,
+  8,
+  8,
+  8,
+  8,
+  8,
+  8,
+  8,
+  8,
+  7
+ ],
+ "success": true,
+ "eta": 2.539642087116015e-07,
+ "null_rel": 6.466633319364979e-15,
+ "check_only_s": 0.007475499999999968,
+ "reference_monitor_s": 0.004174300000000741,
+ "n": 20,
+ "d": 12,
+ "size": "4096000000000000",
+ "case": "repair",
+ "ref_checks": {
+  "method": "analytic_repair",
+  "centered_rel": 4.588644016410659e-15,
+  "null_rel": 1.976367847787273e-17,
+  "elapsed": 0.003973900000000086
+ },
+ "tol": 1e-06,
+ "rank_cap": 600,
+ "cpu": "AMD Ryzen 5 6600H",
+ "threads": 1,
+ "config": {
+  "device": "cpu",
+  "smoke": false,
+  "d": 20,
+  "n": 20,
+  "cases": [
+   "repair"
+  ],
+  "strategy": "hist",
+  "sample_seed": 20261214,
+  "variants": [
+   "select_history",
+   "recent_history",
+   "select_fixed",
+   "recent_fixed"
+  ],
+  "seeds": [
+   20261114,
+   20261115,
+   20261116
+  ],
+  "maxit": 300,
+  "period": 10,
+  "seconds": 1000.0,
+  "tol": 1e-06,
+  "round_eps": 1e-10,
+  "solution_eps": 1e-10,
+  "rank_cap": 600,
+  "restart": null,
+  "invariant_filter": "constant+linear+adjacent",
+  "filter_stage": "after_krp",
+  "full_span_qr": true,
+  "history": true,
+  "nswp": 40,
+  "case": "repair",
+  "methods": [
+   "amen",
+   "tt_sdgmres"
+  ],
+  "heat_pc": false,
+  "sizes": [
+   [
+    20,
+    20
+   ],
+   [
+    20,
+    16
+   ],
+   [
+    20,
+    12
+   ],
+   [
+    20,
+    8
+   ],
+   [
+    20,
+    4
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    8,
+    5
+   ],
+   [
+    16,
+    5
+   ],
+   [
+    32,
+    5
+   ]
+  ],
+  "amen_eps": 1e-07,
+  "replay": false,
+  "hardware": "AMD Ryzen 5 6600H",
+  "precision": "FP64",
+  "source_sha256": "2c50d5a75ad3e50641f88e0e9063e5a01716c8f553fa58d2ef605e5399e1720d"
+ },
+ "source_sha256": "2c50d5a75ad3e50641f88e0e9063e5a01716c8f553fa58d2ef605e5399e1720d",
+ "torch_version": "2.7.0+cpu"
+}

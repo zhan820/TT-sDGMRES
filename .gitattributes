@@ -1,0 +1,7 @@
+# Preserve input hashes across operating systems.
+* -text
+*.pdf binary
+*.zip binary
+*.ipynb linguist-generated
+output/** linguist-generated
+experiments/**/vendor/** linguist-vendored

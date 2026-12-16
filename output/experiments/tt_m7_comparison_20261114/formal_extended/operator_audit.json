@@ -1,0 +1,195 @@
+{
+  "family": "neumann",
+  "n": 12,
+  "d": 7,
+  "N": 35831808,
+  "problem_seed": 102,
+  "index": 1,
+  "reference_max_rank": 3,
+  "operator": "Neumann path-graph Kronecker sum / (4*d)",
+  "rhs": "A*x_star + 0.1*unit_constant",
+  "reference_terms": 3,
+  "local_frequencies": [
+    [
+      [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        5,
+        10
+      ],
+      [
+        0,
+        2,
+        3,
+        5,
+        7,
+        10
+      ],
+      [
+        0,
+        1,
+        3,
+        5,
+        6,
+        10
+      ],
+      [
+        0,
+        2,
+        4,
+        7,
+        8,
+        9
+      ],
+      [
+        0,
+        3,
+        4,
+        6,
+        8,
+        10
+      ],
+      [
+        0,
+        1,
+        3,
+        4,
+        5,
+        9
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        3,
+        4,
+        6,
+        10
+      ],
+      [
+        2,
+        3,
+        4,
+        5,
+        11
+      ],
+      [
+        0,
+        3,
+        4,
+        6,
+        7,
+        9
+      ],
+      [
+        0,
+        2,
+        3,
+        5,
+        6,
+        10
+      ],
+      [
+        0,
+        2,
+        5,
+        7,
+        8,
+        10
+      ],
+      [
+        0,
+        1,
+        2,
+        6,
+        8,
+        9
+      ],
+      [
+        0,
+        3,
+        5,
+        7,
+        9,
+        11
+      ]
+    ],
+    [
+      [
+        0,
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      [
+        0,
+        5,
+        7,
+        8,
+        9,
+        11
+      ],
+      [
+        1,
+        3,
+        9,
+        10,
+        11
+      ],
+      [
+        0,
+        1,
+        3,
+        4,
+        6,
+        11
+      ],
+      [
+        0,
+        5,
+        6,
+        8,
+        9,
+        11
+      ],
+      [
+        0,
+        2,
+        3,
+        7,
+        8,
+        10
+      ],
+      [
+        0,
+        4,
+        5,
+        8,
+        9,
+        10
+      ]
+    ]
+  ],
+  "dense_global_objects": false,
+  "gap": 0.002433869550780835,
+  "spectral_max": 0.9829629131445341,
+  "sigma": 0.0012169347753904175,
+  "zero_multiplicity": 1,
+  "null_action_norm": 0.0,
+  "reference_null_coefficient": 2.3113524779720725e-17,
+  "index_argument": "Each local connected path Laplacian is symmetric PSD with one zero. Its Kronecker sum has exactly one semisimple zero; index=1.",
+  "spectral_split": "0 < sigma=gap/2 < every nonzero eigenvalue",
+  "global_dense_allocations": false
+}

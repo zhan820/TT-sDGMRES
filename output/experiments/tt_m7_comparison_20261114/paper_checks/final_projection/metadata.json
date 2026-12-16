@@ -1,0 +1,9 @@
+{
+  "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "system": "Windows-10-10.0.26300-SP0",
+  "python": "3.9.13 (main, Aug 25 2022, 23:51:50) [MSC v.1916 64 bit (AMD64)]",
+  "numpy": "1.21.5",
+  "scipy": "1.9.1",
+  "precision": "float64",
+  "sha256": "03d52eb54a1420bdf16b8555db34e3aa4f080efdf6b2efc8f5e40f2345095145"
+}

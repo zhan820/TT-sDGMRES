@@ -1,0 +1,56 @@
+--- upstream/torchtt/solvers.py
++++ instrumented_solvers.py
+@@ -1,3 +1,5 @@
++# Instrumented copy of TorchTT solvers.py; MIT license is in upstream/LICENSE.
++# Upstream remains unchanged. See INSTRUMENTATION.diff and SOURCE_MANIFEST.json.
+ """
+ System solvers in the TT format, based on the alternating minimal energy (AMEn) method :cite:p:`dolgov2014alternating`.
+ 
+@@ -250,7 +252,7 @@
+         return _amen_solve_python(A, b, nswp, x0, eps, rmax, max_full, kickrank, kick2, trunc_norm, local_solver, local_iterations, resets, verbose, preconditioner, use_single_precision, band_diagonal)
+ 
+ 
+-def _amen_solve_python(A, b, nswp=22, x0=None, eps=1e-10, rmax=1024, max_full=256, kickrank=4, kick2=0, trunc_norm='res', local_solver=1, local_iterations=40, resets=2, verbose=False, preconditioner=None, use_single_precision=False, band_diagonal=-1):
++def _amen_solve_python(A, b, nswp=22, x0=None, eps=1e-10, rmax=1024, max_full=256, kickrank=4, kick2=0, trunc_norm='res', local_solver=1, local_iterations=40, resets=2, verbose=False, preconditioner=None, use_single_precision=False, band_diagonal=-1, comparison_hook=None, comparison_guard=None):
+     if verbose:
+         time_total = datetime.datetime.now()
+ 
+@@ -314,6 +316,8 @@
+ 
+         tme = datetime.datetime.now()
+         for k in range(d-1, 0, -1):
++            if comparison_guard is not None:
++                comparison_guard(swp, k, 'backward', x_cores, z_cores, Phis, Phis_b, Phiz, Phiz_b)
+ 
+             # update the z part (ALS) update
+             if not last:
+@@ -389,6 +393,8 @@
+         max_dx = 0
+ 
+         for k in range(d):
++            if comparison_guard is not None:
++                comparison_guard(swp, k, 'forward', x_cores, z_cores, Phis, Phis_b, Phiz, Phiz_b)
+             if verbose:
+                 print('\tCore', k)
+             previous_solution = tn.reshape(x_cores[k], [-1, 1])
+@@ -578,6 +584,10 @@
+                     left_b = tn.einsum(
+                         'br,bmB,BR->rmR', Phis_b[k], b.cores[k]*nrmsc, Phiz_b[k+1])
+                     uk = left_b - left_res  # rx_k x N_k x rz_k+1
++                    # Comparison hard cap: limit appended residual directions only.
++                    # The existing solution columns are retained exactly.
++                    available = max(0, int(rmax[k+1]) - int(u.shape[1]))
++                    uk = uk[:, :, :available]
+                     u, Rmat = QR(
+                         tn.cat((u, tn.reshape(uk, [u.shape[0], -1])), 1))
+                     r_add = uk.shape[2]
+@@ -637,6 +647,9 @@
+             tme_sweep = datetime.datetime.now()-tme_sweep
+             print('Time ', tme_sweep)
+ 
++        if comparison_hook is not None:
++            comparison_hook(swp + 1, x_cores, normx, float(max_res), float(max_dx), bool(last))
++
+         if last:
+             break
+ 

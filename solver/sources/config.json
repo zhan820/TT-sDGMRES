@@ -1,0 +1,31 @@
+{
+  "device": "cuda",
+  "n": 12,
+  "d": 7,
+  "N": 35831808,
+  "rank_cap": 200,
+  "rows": 480,
+  "problem_seed": 20261121,
+  "seeds": [
+    20261114
+  ],
+  "maxit": 300,
+  "seconds": 1000.0,
+  "tol": 1e-08,
+  "restart": null,
+  "basis_bytes": null,
+  "initial_guess": "zero",
+  "period": 10,
+  "seed": 20261114,
+  "round_eps": 1e-08,
+  "solution_eps": 1e-08,
+  "cases": [
+    "poisson"
+  ],
+  "arms": [
+    "sdgmres16",
+    "krp16",
+    "two16"
+  ],
+  "sample_seed": 20261214
+}

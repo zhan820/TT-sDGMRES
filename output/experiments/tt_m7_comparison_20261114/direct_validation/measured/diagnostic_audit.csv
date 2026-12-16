@@ -1,0 +1,3 @@
+﻿case,steps,eligible,resolved,max_identity_defect,max_column_defect,max_sketch_defect,applicable_412,violations_412,applicable_421,violations_421,applicable_429,violations_429
+poisson,720,720,62,1.7842781130506855e-14,2.6822048680446745e-15,1.2247704234773375e-14,720,0,720,0,720,0
+jordan,720,720,187,3.8980551785739884e-14,1.7876483467874946e-15,5.707045662021023e-14,720,0,720,0,720,0

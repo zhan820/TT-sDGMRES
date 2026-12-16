@@ -1,0 +1,44 @@
+{
+  "repository": "https://github.com/ion-g-ion/torchTT",
+  "commit": "68db99b55928f6a45e5db84c5dafdb8ad3025deb",
+  "archive": "https://codeload.github.com/ion-g-ion/torchTT/tar.gz/68db99b55928f6a45e5db84c5dafdb8ad3025deb",
+  "commit_date": "2026-10-01T12:21:02Z",
+  "license": "MIT",
+  "backend": "official pure Python / PyTorch float64 CPU",
+  "modifications": [
+    "per-sweep observational callback with original norm restoration",
+    "per-core resource/time guard",
+    "limit residual enrichment columns to the requested hard rank cap; no change to local solves or stopping rule"
+  ],
+  "dependency": {
+    "name": "opt_einsum",
+    "version": "3.4.0",
+    "install": "isolated vendor/amen/dependencies, no dependencies or global installation"
+  },
+  "files_sha256": {
+    "upstream/LICENSE": "f91d006d155cd2c73ee1bb077ef7e37c7fd9da8fd0c7ce59e916cda6d6a5b43b",
+    "upstream/README.md": "d6dd1300d3b041295f679075ea8f897a9af6df831b2e89cc50cebcde07438684",
+    "upstream/torchtt/__init__.py": "2c22ca6c6f4a62aaffb7736860a5feef0b6b4c0dac1f3b8393ee5fb1f6883b32",
+    "upstream/torchtt/_amen.py": "2accb2cbee76f9f5eee5bfab9f73c55038434b0557f8ae65240e0b92992e26bf",
+    "upstream/torchtt/_amen_approx.py": "86662c6b70e8b6816af34b7088f04419d9b38155ab7d68026274e739dc77519d",
+    "upstream/torchtt/_aux_ops.py": "28c97a7ad59639a7ade6a25da9096994626cc3243f6ce0604e2a1dec7e2c26d5",
+    "upstream/torchtt/_custom_timer.py": "3d8ea3ab50286efc391aa9628de584a946d42d76af6e5a7d6526181559699ba4",
+    "upstream/torchtt/_decomposition.py": "148ba0f37bc9eea672268503a0870c8e5c9731b03b783b05cd93b4b8c723f489",
+    "upstream/torchtt/_division.py": "68f7f19ec8892187511ce2929e85c6178bdf91e44e049daaf086cc03d7e957ba",
+    "upstream/torchtt/_dmrg.py": "b4cf93591e91d8eb4776677546f5bbd0a66eb7946dd9203b1975dde881f57a32",
+    "upstream/torchtt/_extras.py": "c576885ea38a368e5a7e76c74f64bb1dda9fb76fb2e8bfadfc35d9b083341fe8",
+    "upstream/torchtt/_fast_mult.py": "d2ad9db2e259f231672c1b4d32ea21a41993014252848b29f6b1148a68dbe1e1",
+    "upstream/torchtt/_iterative_solvers.py": "d4db31429754b4f55ce4c0de58ef32c1a54a3c3a3d1350f26aaced86710b07be",
+    "upstream/torchtt/_products.py": "9d736a80e8db714601284639a995da1ad6db35d5e20a273f00cd2115dc0c4177",
+    "upstream/torchtt/_tt_base.py": "487ab515e9e485a403208de62b1552f8d1514999ab5eb07d61ba97976efbd68d",
+    "upstream/torchtt/cpp.py": "3f839d79e1e4eb89aefeccf583a54a59c82fd5ff829c67cafc081f25dc4ae1c3",
+    "upstream/torchtt/errors.py": "0b7cca4e3c2faffb6a7d07192a2db7eda161ddaf47e7a3cbf2ebd4b46b7899d1",
+    "upstream/torchtt/grad.py": "ff52bc15a9f19acc83242c15eefd16bc6cef4b179f74f4b7f9cdbed7e9b67c9c",
+    "upstream/torchtt/interpolate.py": "a613329659bbca9ddb64365031e8c8e33daa3e5eee1a3fe69596aa5c91be97cc",
+    "upstream/torchtt/manifold.py": "efa72e30c04ea557421e22412aa28791f1c1682c113d4eb52643c98021f46a16",
+    "upstream/torchtt/methods.py": "a0e16ccd2efe62860b52cc7bd692d4734e74e65ca167d72c199d44e881ce50b3",
+    "upstream/torchtt/nn.py": "2691572116eb2217be3fde91299f19f3e275e0ff4b37d9901515b94cf71f8c33",
+    "upstream/torchtt/solvers.py": "b973d4732e77085dde8cf8060c7c1a2a0f9a2c14de0b17b2b7ff6f8410777136"
+  },
+  "instrumented_sha256": "5ba1f2f16cbbcaf7e857e4e6fe8e5736235af72577471292aad10254fde327e9"
+}

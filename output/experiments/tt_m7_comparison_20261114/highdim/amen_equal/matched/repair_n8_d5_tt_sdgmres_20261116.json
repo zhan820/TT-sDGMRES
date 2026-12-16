@@ -1,0 +1,269 @@
+{
+ "trace": [
+  {
+   "step": 0,
+   "seconds": 0.0,
+   "solution_rel": 1.0,
+   "rank": 0
+  },
+  {
+   "step": 1,
+   "solution_rel": 0.4389001392691999,
+   "sketch_residual": 0.21101859598822964,
+   "rank": 3,
+   "basis_rank": 6,
+   "seconds": 0.012472500000001219,
+   "monitored_s": 0.013124300000001199,
+   "scheduled": false
+  },
+  {
+   "step": 2,
+   "solution_rel": 0.12141945496208245,
+   "sketch_residual": 0.05368207963740012,
+   "rank": 3,
+   "basis_rank": 3,
+   "seconds": 0.017078200000000265,
+   "monitored_s": 0.01998490000000075,
+   "scheduled": false
+  },
+  {
+   "step": 3,
+   "solution_rel": 0.04644424292698632,
+   "sketch_residual": 0.017581816259224423,
+   "rank": 3,
+   "basis_rank": 3,
+   "seconds": 0.021997800000001178,
+   "monitored_s": 0.027233000000002505,
+   "scheduled": false
+  },
+  {
+   "step": 4,
+   "solution_rel": 0.015775084113178944,
+   "sketch_residual": 0.008860510812923994,
+   "rank": 3,
+   "basis_rank": 3,
+   "seconds": 0.026240000000001373,
+   "monitored_s": 0.03387999999999991,
+   "scheduled": false
+  },
+  {
+   "step": 5,
+   "solution_rel": 0.0029353653966369382,
+   "sketch_residual": 0.0017824678654289267,
+   "rank": 3,
+   "basis_rank": 3,
+   "seconds": 0.030914700000000295,
+   "monitored_s": 0.040978800000001314,
+   "scheduled": false
+  },
+  {
+   "step": 6,
+   "solution_rel": 0.0007811861092033971,
+   "sketch_residual": 0.0004135864609381359,
+   "rank": 3,
+   "basis_rank": 3,
+   "seconds": 0.03618399999999866,
+   "monitored_s": 0.049064500000000066,
+   "scheduled": false
+  },
+  {
+   "step": 7,
+   "solution_rel": 0.0002044059219060164,
+   "sketch_residual": 0.00010157083945543631,
+   "rank": 3,
+   "basis_rank": 3,
+   "seconds": 0.041065799999998376,
+   "monitored_s": 0.0570877000000003,
+   "scheduled": false
+  },
+  {
+   "step": 8,
+   "solution_rel": 1.7286451020623986e-05,
+   "sketch_residual": 1.220794783549642e-05,
+   "rank": 3,
+   "basis_rank": 3,
+   "seconds": 0.04524019999999851,
+   "monitored_s": 0.06437179999999998,
+   "scheduled": false
+  },
+  {
+   "step": 9,
+   "solution_rel": 1.6285328227713862e-14,
+   "sketch_residual": 4.136342369833842e-14,
+   "rank": 3,
+   "basis_rank": 3,
+   "seconds": 0.049778300000003384,
+   "monitored_s": 0.07182949999999977,
+   "scheduled": true
+  }
+ ],
+ "steps": 9,
+ "status": "converged",
+ "peak_rank": 6,
+ "peak_basis_rank": 6,
+ "peak_solution_rank": 3,
+ "main_rows": 480,
+ "check_s": 0.005898299999998358,
+ "extra_reconstruction_s": 0.016152899999998027,
+ "all_reconstruction_s": 0.018459700000001078,
+ "seconds": 0.05011390000000304,
+ "monitored_s": 0.07216509999999943,
+ "pre_error": 1.6285328227713862e-14,
+ "sketch_residual": 4.136342369833842e-14,
+ "peak_basis_bytes": 24576,
+ "setup_s": 0.008163800000001942,
+ "round_stats": {
+  "calls": 8,
+  "single_calls": 0,
+  "sum_calls": 8,
+  "summands": 16,
+  "gaussian_columns": 4616,
+  "validation_tests": 32,
+  "failed_validation_tests": 0,
+  "basis_expansions": 0,
+  "failures": 0,
+  "zero_returns": 0,
+  "max_output_rank": 3,
+  "max_summands": 2,
+  "max_sample_entries": 432,
+  "seconds": 0.012296299999995597,
+  "norm_policy": "shared_KRP_estimate",
+  "validation_policy": "disjoint_pilot_and_fresh_KRP_validation",
+  "safety_factor": 0.5,
+  "deterministic_rounding_fallbacks": 0,
+  "initial_block": 32,
+  "increment": 32,
+  "probe_columns": 16,
+  "predicted_splits": 28,
+  "factor_batches": 8,
+  "qr_calls": 32,
+  "rank_transfers": 32,
+  "at_limit_calls": 0,
+  "at_limit_splits": 0,
+  "forced_splits": 0,
+  "forced_calls": 0,
+  "max_forced_ratio": 0.0,
+  "forced_by_split": {},
+  "first_forced_call": null,
+  "cap_policy": "retain_full_prefix_at_user_limit",
+  "generator_device": "cpu"
+ },
+ "pc_apply_s": 0.0,
+ "projection_count": 1,
+ "projection_s": 0.0003244000000002245,
+ "solution_rel": 1.6279440735771015e-14,
+ "rank": 4,
+ "ranks": [
+  4,
+  4,
+  4,
+  4
+ ],
+ "success": true,
+ "eta": 1.600516898830779e-14,
+ "null_rel": 1.3586548558577328e-28,
+ "check_only_s": 0.002337900000000559,
+ "reference_monitor_s": 0.005827799999995165,
+ "n": 8,
+ "d": 5,
+ "size": "32768",
+ "case": "repair",
+ "method": "tt_sdgmres",
+ "seed": 20261116,
+ "ref_checks": {
+  "method": "analytic_repair",
+  "centered_rel": 6.783487902410086e-16,
+  "null_rel": 1.2385270109230573e-17,
+  "elapsed": 0.0017614999999970848
+ },
+ "tol": 1e-06,
+ "rank_cap": 600,
+ "cpu": "AMD Ryzen 5 6600H",
+ "threads": 1,
+ "config": {
+  "device": "cpu",
+  "smoke": false,
+  "d": 20,
+  "n": 20,
+  "cases": [
+   "repair"
+  ],
+  "strategy": "hist",
+  "sample_seed": 20261214,
+  "variants": [
+   "select_history",
+   "recent_history",
+   "select_fixed",
+   "recent_fixed"
+  ],
+  "seeds": [
+   20261114,
+   20261115,
+   20261116
+  ],
+  "maxit": 300,
+  "period": 10,
+  "seconds": 1000.0,
+  "tol": 1e-06,
+  "round_eps": 1e-10,
+  "solution_eps": 1e-10,
+  "rank_cap": 600,
+  "restart": null,
+  "invariant_filter": "constant+linear+adjacent",
+  "filter_stage": "after_krp",
+  "full_span_qr": true,
+  "history": true,
+  "nswp": 40,
+  "case": "repair",
+  "methods": [
+   "amen",
+   "tt_sdgmres"
+  ],
+  "heat_pc": false,
+  "sizes": [
+   [
+    20,
+    20
+   ],
+   [
+    20,
+    16
+   ],
+   [
+    20,
+    12
+   ],
+   [
+    20,
+    8
+   ],
+   [
+    20,
+    4
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    8,
+    5
+   ],
+   [
+    16,
+    5
+   ],
+   [
+    32,
+    5
+   ]
+  ],
+  "amen_eps": 1e-07,
+  "replay": false,
+  "hardware": "AMD Ryzen 5 6600H",
+  "precision": "FP64",
+  "source_sha256": "2c50d5a75ad3e50641f88e0e9063e5a01716c8f553fa58d2ef605e5399e1720d"
+ },
+ "source_sha256": "2c50d5a75ad3e50641f88e0e9063e5a01716c8f553fa58d2ef605e5399e1720d",
+ "torch_version": "2.7.0+cpu"
+}

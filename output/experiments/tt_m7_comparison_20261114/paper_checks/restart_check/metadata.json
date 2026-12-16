@@ -1,0 +1,32 @@
+{
+  "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "python": "3.9.13",
+  "numpy": "1.21.5",
+  "precision": "float64",
+  "threads": 1,
+  "m": 4,
+  "cycles": 5,
+  "blocks": [
+    16,
+    60
+  ],
+  "R": 8,
+  "window": 2,
+  "seeds": [
+    20261217,
+    20261218,
+    20261219,
+    20261220,
+    20261221
+  ],
+  "eps": [
+    1e-05,
+    0.01
+  ],
+  "sigma_min": 0.9999999999999971,
+  "count": 100,
+  "hashes": {
+    "restart_check.py": "a1952b1bb450a198731049eb75e29ea927efea83a4eebb67c32ee58218f1e0b2",
+    "final_projection.py": "03d52eb54a1420bdf16b8555db34e3aa4f080efdf6b2efc8f5e40f2345095145"
+  }
+}

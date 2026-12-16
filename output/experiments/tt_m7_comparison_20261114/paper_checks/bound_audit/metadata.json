@@ -1,0 +1,8 @@
+{
+  "diagnostics_sha256": "de20f948b7ffa7e1613b8b7949ab0d2d1064494995db4b5ac5ab09f0b23c9380",
+  "audit_sha256": "d1d7eefdee0ea4da595428c26822db18cd26d2e90ce7150b430a3882fa7b00dc",
+  "points": 1440,
+  "policy": "offline, first cycle only, normalized by ||A^a b||",
+  "all_input_checks_passed": true,
+  "strict_violations": 0
+}

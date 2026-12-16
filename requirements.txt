@@ -1,0 +1,10 @@
+# Solver and analysis dependencies. Install the PyTorch wheel appropriate
+# for the target CPU or GPU first. See README.md for the paper figure stack.
+numpy
+scipy
+torch
+pandas
+matplotlib
+psutil
+threadpoolctl
+opt_einsum==3.4.0
