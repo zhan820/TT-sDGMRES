@@ -4,6 +4,10 @@ Source code, experimental data and figures for *TT-DGMRES with Randomized Sketch
 
 Start with the [experiment index](EXPERIMENTS.md) to find the inputs and scripts for each of the paper’s 16 figures and 13 tables. The numbering follows the English manuscript. [Browse the figures](figures/) or [open the measurements](output/experiments/tt_m7_comparison_20261114/).
 
+## Formal verification
+
+The [Lean 4 project](formal/TTsDGMRES/) contains the proof of Theorem 3.1 for both BTTS embedding conditions (3.7a) and (3.7b). See the [verification instructions](formal/TTsDGMRES/README.md#reproduce-the-verification) and [axiom audit](formal/TTsDGMRES/Audit.lean).
+
 ## Reproduce the figures
 
 Run these commands from the repository root. The integrity check uses only the Python standard library. Figure generation reads the saved measurements and runs on a CPU.
