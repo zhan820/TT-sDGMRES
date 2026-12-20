@@ -1,5 +1,7 @@
 # Solver guide
 
+**For your own system**, [download just TT-sDGMRES](https://github.com/zhan820/TT-sDGMRES/raw/main/solver/tt_sdgmres.zip) or [read the public API](../tt_sdgmres/README.md). Its [main iteration](../tt_sdgmres/_solver.py) accepts TT cores directly. The files below are the archived experiment implementations.
+
 **Start with Figure 5.4.** The [four-method summary](../output/experiments/tt_m7_comparison_20261114/neumann_sketches_12pow7/summary.csv) compares the solvers on the same seven-dimensional Neumann–Poisson problem. The [trace](../output/experiments/tt_m7_comparison_20261114/neumann_sketches_12pow7/trace.csv) gives the residual by step and time. Rows marked `offline` come from extra diagnostic reconstructions outside the solve timer.
 
 ## Which implementation should I read?

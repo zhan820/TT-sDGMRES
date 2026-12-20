@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tt-sdgmres"
+version = "0.1.0"
+description = "Standalone sketched tensor-train DGMRES for real singular linear systems"
+readme = "tt_sdgmres/README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.21", "torch>=2.0"]
+license = {file = "LICENSE"}
+
+[project.urls]
+Repository = "https://github.com/zhan820/TT-sDGMRES"
+
+[tool.setuptools]
+packages = ["tt_sdgmres"]
+include-package-data = false

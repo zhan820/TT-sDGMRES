@@ -30,10 +30,19 @@ def main():
         elif path.suffix == ".zip":
             with ZipFile(path) as archive:
                 require(archive.testzip() is None, f"Damaged archive: {name}")
-    for md in ["README.md", "EXPERIMENTS.md", "DATA_LICENSE.md"]:
+    with ZipFile(ROOT / "solver/tt_sdgmres.zip") as z:
+        members = {"tt-sdgmres/" + p.relative_to(ROOT).as_posix()
+                   for p in (ROOT / "tt_sdgmres").glob("*.py")}
+        members.update("tt-sdgmres/" + f for f in
+                       ("pyproject.toml", "LICENSE", "tt_sdgmres/README.md", "tests/test_tt_sdgmres.py"))
+        require(sorted(z.namelist()) == sorted(members), "Unexpected standalone solver files.")
+        for name in members:
+            require(z.read(name) == (ROOT / name.split("/", 1)[1]).read_bytes(),
+                    f"Outdated {name} in solver ZIP. Run python solver/package_solver.py.")
+    for md in ["README.md", "EXPERIMENTS.md", "DATA_LICENSE.md", "tt_sdgmres/README.md", "solver/README.md"]:
         for link in re.findall(r"\]\(([^)]+)\)", (ROOT / md).read_text("utf8")):
             if ":" not in link:
-                require((ROOT / link.partition("#")[0]).exists(), f"Missing link in {md}: {link}")
+                require(((ROOT / md).parent / link.partition("#")[0]).exists(), f"Missing link in {md}: {link}")
     print(f"Verified {len(files)} file hashes, JSON records, ZIP archives and index links.")
     for pattern, count in [
         ("paper_checks/local_cpu/run_*.json", 97),

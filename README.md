@@ -2,6 +2,21 @@
 
 Code, measurements and Lean proofs for *TT-DGMRES with Randomized Sketching for Singular Linear Systems with Tensor Product Structure*.
 
+**Only need TT-sDGMRES?** [Download the standalone solver](https://github.com/zhan820/TT-sDGMRES/raw/main/solver/tt_sdgmres.zip) · [Inputs and example](tt_sdgmres/README.md) · [Main iteration](tt_sdgmres/_solver.py). The small ZIP includes the solver, an example, tests and the MIT license. It requires NumPy and PyTorch. Install it with
+
+```sh
+python -m pip install https://github.com/zhan820/TT-sDGMRES/raw/main/solver/tt_sdgmres.zip
+```
+
+```python
+from tt_sdgmres import tt_sdgmres
+from tt_sdgmres.example import neumann
+
+A, b = neumann()  # Three TT modes, index 1
+x, info = tt_sdgmres(A, b, tol=1e-8)
+print(info["status"], info["residual"])
+```
+
 **Reproducing the paper?** [Download the paper files (ZIP, 8.8 MiB)](https://github.com/zhan820/TT-sDGMRES/archive/1f6e02b2ef40381dbafd22214f94b09234b55048.zip). This snapshot includes the 16 figures, data for the 13 tables, experiment drivers and proofs. You can redraw every figure on a CPU without the supplementary downloads.
 
 ## Choose a starting point
@@ -11,7 +26,8 @@ Code, measurements and Lean proofs for *TT-DGMRES with Randomized Sketching for 
 | Find a figure by appearance | [Figure gallery](figures/README.md) | Preview or open a PDF in the browser |
 | Check a number in the paper | [Figure and table index](EXPERIMENTS.md) | Choose the paper number to find its data and selection rule |
 | Redraw one or all figures | [Reproduction steps](#reproduce-the-figures) | The paper ZIP and Python 3.9 |
-| Read or run a solver | [Solver guide](solver/README.md) | Method, source function, settings and hardware |
+| Solve my own system | [Standalone TT-sDGMRES](tt_sdgmres/README.md) | Supply the operator, right-hand side and matrix index |
+| Inspect the original comparisons | [Solver guide](solver/README.md) | Method, source function, settings and hardware |
 | Check the BTTS theorem | [Lean verification](formal/TTsDGMRES/README.md) | The proof files and pinned Lean environment |
 | Explore additional tests | [Experiments by question](exploratory/README.md) | Browse the summaries, including runs that stopped early |
 | Recover a saved tensor or iterate | [Array downloads by study](exploratory/ARRAYS.md) | Only the ZIPs listed for the files you need |
