@@ -1,0 +1,40 @@
+{
+  "method": "tt_dgmres",
+  "summary": {
+    "method": "tt_dgmres",
+    "status": "memory_limit",
+    "error": "MemoryError: Unsketched augmented TT-QR exceeds max_basis_bytes",
+    "iterations": 0,
+    "attempted_iterations": 1,
+    "returned_iteration": 0,
+    "algorithm_seconds": 5.3828963000000005,
+    "wall_seconds": 5.382898000000001,
+    "diagnostic_seconds": 0.0,
+    "diagnostic_reconstruction_seconds": 0.0,
+    "actual_update_seconds": 0.0,
+    "setup_seconds": 0.021303100000000796,
+    "power_setup_seconds": 0.0,
+    "power_cache_status": "disabled_for_baseline",
+    "power_cache_core_bytes": 0,
+    "completed_restarts": 0,
+    "whitening_activations": 0,
+    "peak_basis_rank": 0,
+    "peak_basis_bytes": 3140352,
+    "final_rank": 1,
+    "events": [],
+    "seeds": {
+      "sketch": 20261124,
+      "auxiliary": 20261234,
+      "basis_round": 20261330,
+      "update_round": 20261424
+    },
+    "rounder_stats": {
+      "method": "deterministic_TT_SVD",
+      "calls": 0
+    },
+    "least_squares": "augmented_untruncated_TT_QR",
+    "stopping_criterion": "direct_small_transformed_residual",
+    "observer_affects_stopping": false
+  },
+  "history": []
+}

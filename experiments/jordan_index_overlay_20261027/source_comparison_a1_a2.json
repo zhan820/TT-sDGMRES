@@ -1,0 +1,23 @@
+{
+  "identical_python_files": 38,
+  "different_files": [
+    {
+      "path": "experiments\\jordan_index2_comparison_20261027\\problem.py",
+      "status": "changed"
+    },
+    {
+      "path": "experiments\\jordan_index2_comparison_20261027\\runtime.py",
+      "status": "changed"
+    },
+    {
+      "path": "notebook_benchmark_runtime.py",
+      "status": "changed"
+    },
+    {
+      "path": "publication_plot.py",
+      "status": "changed"
+    }
+  ],
+  "note": "Changes permitted for index-one input validation/metadata and plotting only; numerical solver source must be identical.",
+  "numerical_solvers_and_metrics_identical": true
+}

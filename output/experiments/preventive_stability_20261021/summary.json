@@ -1,0 +1,134 @@
+[
+  {
+    "case": "N8x4",
+    "method": "rescue",
+    "success": 3,
+    "seconds": 2.690328800000003,
+    "iterations": 86,
+    "restarts": 2,
+    "peak_condition": 1490113.1566701846,
+    "actual_range": "5.92e-10–8.39e-10",
+    "forward_range": "3.60e-08–7.68e-08"
+  },
+  {
+    "case": "N8x4",
+    "method": "early_omp",
+    "success": 3,
+    "seconds": 2.6205448999999987,
+    "iterations": 72,
+    "restarts": 1,
+    "peak_condition": 1182890.8557707919,
+    "actual_range": "7.01e-10–9.83e-10",
+    "forward_range": "4.42e-08–9.25e-08"
+  },
+  {
+    "case": "N8x4",
+    "method": "select4",
+    "success": 3,
+    "seconds": 1.9607911000000229,
+    "iterations": 61,
+    "restarts": 0,
+    "peak_condition": 4634.500929081165,
+    "actual_range": "9.70e-10–9.84e-10",
+    "forward_range": "4.50e-08–6.76e-08"
+  },
+  {
+    "case": "N8x4",
+    "method": "omp4",
+    "success": 3,
+    "seconds": 2.051238999999981,
+    "iterations": 61,
+    "restarts": 0,
+    "peak_condition": 15915.04200960573,
+    "actual_range": "9.45e-10–9.96e-10",
+    "forward_range": "4.80e-08–5.95e-08"
+  },
+  {
+    "case": "J2_10x4",
+    "method": "rescue",
+    "success": 3,
+    "seconds": 6.302265200000001,
+    "iterations": 163,
+    "restarts": 3,
+    "peak_condition": 2100889.03630661,
+    "actual_range": "7.37e-10–9.73e-10",
+    "forward_range": "9.77e-04–3.72e-03"
+  },
+  {
+    "case": "J2_10x4",
+    "method": "early_omp",
+    "success": 3,
+    "seconds": 6.2891447000000085,
+    "iterations": 149,
+    "restarts": 2,
+    "peak_condition": 1275403.6319153071,
+    "actual_range": "8.41e-10–1.00e-09",
+    "forward_range": "5.03e-03–1.04e-02"
+  },
+  {
+    "case": "J2_10x4",
+    "method": "select4",
+    "success": 3,
+    "seconds": 5.236106700000022,
+    "iterations": 129,
+    "restarts": 1,
+    "peak_condition": 1025944.3996118408,
+    "actual_range": "8.93e-10–1.05e-09",
+    "forward_range": "7.54e-03–1.18e-02"
+  },
+  {
+    "case": "J2_10x4",
+    "method": "omp4",
+    "success": 3,
+    "seconds": 4.915860999999978,
+    "iterations": 118,
+    "restarts": 1,
+    "peak_condition": 1539548.1350445775,
+    "actual_range": "9.61e-10–1.13e-09",
+    "forward_range": "6.04e-03–7.95e-03"
+  },
+  {
+    "case": "J3_8x4",
+    "method": "rescue",
+    "success": 3,
+    "seconds": 12.664138700000024,
+    "iterations": 163,
+    "restarts": 3,
+    "peak_condition": 1787975.545516032,
+    "actual_range": "1.06e-09–1.21e-09",
+    "forward_range": "8.58e-03–7.65e-02"
+  },
+  {
+    "case": "J3_8x4",
+    "method": "early_omp",
+    "success": 3,
+    "seconds": 9.3724943,
+    "iterations": 113,
+    "restarts": 1,
+    "peak_condition": 1112829.0891229408,
+    "actual_range": "1.03e-09–1.09e-09",
+    "forward_range": "7.67e-02–8.51e-02"
+  },
+  {
+    "case": "J3_8x4",
+    "method": "select4",
+    "success": 3,
+    "seconds": 11.464557299999996,
+    "iterations": 142,
+    "restarts": 1,
+    "peak_condition": 1121776.2815671833,
+    "actual_range": "9.75e-10–1.11e-09",
+    "forward_range": "5.33e-03–3.54e-02"
+  },
+  {
+    "case": "J3_8x4",
+    "method": "omp4",
+    "success": 2,
+    "seconds": 8.595717799999989,
+    "iterations": 111,
+    "restarts": 1,
+    "peak_condition": 1125331.291922093,
+    "actual_range": "1.05e-09–1.29e-09",
+    "forward_range": "2.01e-02–6.06e-02"
+  }
+]

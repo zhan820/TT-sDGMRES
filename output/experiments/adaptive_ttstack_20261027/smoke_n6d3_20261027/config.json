@@ -1,0 +1,56 @@
+{
+  "n": 6,
+  "d": 3,
+  "seeds": [
+    0
+  ],
+  "methods": [
+    "kr_fixed",
+    "otts_fixed",
+    "kr_adaptive",
+    "otts_adaptive"
+  ],
+  "maxit": 32,
+  "target": 1e-08,
+  "rank_cap": 16,
+  "round_eps": 1e-12,
+  "update_round_eps": 1e-12,
+  "model_tol": 1e-12,
+  "ell": 1,
+  "rows": 400,
+  "initial_rows": 128,
+  "block_rank": 8,
+  "rank_candidates": [
+    4,
+    8,
+    16
+  ],
+  "oversampling": 2,
+  "quality_check_every": 16,
+  "quality_rse_tol": 0.75,
+  "quality_patience": 2,
+  "stta_seed": 2027,
+  "pilot_repeats": 3,
+  "max_seconds": 30.0,
+  "workspace_mib": 1024.0,
+  "memory_reserve_mib": 256.0,
+  "sketch_workspace_mib": 64.0,
+  "problem_seed": 2026,
+  "reference_terms": 3,
+  "null_component": 0.1,
+  "diffusion": 1.0,
+  "checkpoint_every": 8,
+  "native_monitor_gap": 10,
+  "checkpoints": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    24,
+    32
+  ],
+  "N": 216,
+  "index": 1,
+  "case": "neumann"
+}

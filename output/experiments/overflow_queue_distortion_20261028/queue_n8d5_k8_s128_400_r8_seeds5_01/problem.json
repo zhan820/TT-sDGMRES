@@ -1,0 +1,71 @@
+{
+  "family": "overflow_queue",
+  "case": "classical_cascaded_overflow",
+  "shape": [
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "N": 32768,
+  "n": 8,
+  "d": 5,
+  "capacity": 7,
+  "index": 1,
+  "symmetric": false,
+  "generator_convention": "Q row generator; A=-Q and A*1=0",
+  "cascade": "arrival at a full queue tries later queues until first nonfull; otherwise leaves",
+  "parameters": {
+    "n": 8,
+    "d": 5,
+    "seed": 2026,
+    "reference_terms": 1,
+    "null_component": 0.1,
+    "arrival_rates": [
+      1.2,
+      1.075,
+      0.95,
+      0.825,
+      0.7
+    ],
+    "service_rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "overflow_probabilities": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "problem_seed": 2026,
+  "operator": "negative of classical cascade-overflow row generator",
+  "operator_ranks": [
+    3,
+    3,
+    3,
+    3
+  ],
+  "operator_norm_lower_bound": 9.75,
+  "operator_norm_lower_bound_definition": "max_j |A_jj| = sum_i(lambda_i+mu_i) <= ||A||_2",
+  "rhs": "b=A*x_star+null_component*q; x_star=A*y/||A*y||, q=1/sqrt(N)*1",
+  "reference": "x_star is manufactured only during staging and is omitted from the result",
+  "reference_use": "RHS construction only; no solver or monitor access",
+  "primary_metric": "||A(b-Ax)||_2/||Ab||_2",
+  "backward_error_upper_bound_definition": "||A(b-Ax)||_2/(L_A^2||x||_2+||Ab||_2), L_A<=||A||_2",
+  "zero_initial_guess": true,
+  "transformed_rhs_nonzero": true,
+  "model_reference": "Kressner and Macedo (2014), Low-rank tensor methods for communicating Markov processes, Section 4.1",
+  "model_reference_url": "https://www.epfl.ch/labs/mathicse/wp-content/uploads/2018/10/17.2014_DK-FM.pdf",
+  "source_capacity": 10,
+  "capacity_change_note": "n=12 uses capacity 11; source paper used 10",
+  "global_matrix_formed": false,
+  "global_vector_formed": false,
+  "dense_global_objects": false
+}

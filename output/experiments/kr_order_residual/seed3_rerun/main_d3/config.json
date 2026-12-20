@@ -1,0 +1,33 @@
+{
+  "n": 34,
+  "dimensions": [
+    3,
+    5,
+    7,
+    9
+  ],
+  "seeds": [
+    3
+  ],
+  "representative_seed": 3,
+  "maxit": 5,
+  "rows": 400,
+  "target": 1e-05,
+  "round_eps": 1e-05,
+  "diagnostic_eps": 1e-11,
+  "check_every": 5,
+  "diffusion": 0.05,
+  "convection": 0.1,
+  "problem_seed": 2026,
+  "stta_rank": 50,
+  "stta_oversampling": 20,
+  "rank_cap": null,
+  "incomplete_orthogonalization": 1,
+  "preconditioner": "none",
+  "restart": false,
+  "whitening": false,
+  "max_seconds": 7200,
+  "max_workspace_bytes": 4718592000,
+  "d": 3,
+  "label": "main_d3"
+}

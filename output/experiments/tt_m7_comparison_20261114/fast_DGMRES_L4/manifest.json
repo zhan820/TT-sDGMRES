@@ -1,0 +1,2393 @@
+{
+  "notebook": "Neumann_12pow5_L4.ipynb",
+  "notebook_sha256": "66d108bbb627637449657d0e5aee440196247f576d7c55dda3d22116b9b7b3fb",
+  "cell": "nt-fast-dgmres-l4",
+  "records": [
+    {
+      "method": "fast_dgmres",
+      "status": "converged",
+      "steps": 188,
+      "online": 20.877650571999993,
+      "extra": 0.6254286310000055,
+      "wall": 21.503079203,
+      "peak_rank": 0,
+      "residual": 9.56883190132189e-09,
+      "rel_error": 6.186117225890501e-05,
+      "trace": [
+        {
+          "step": 0,
+          "seconds": 0.008750333999998361,
+          "residual": 1.0,
+          "kind": "initial",
+          "cycle": 0,
+          "correction_dim": 0,
+          "extra_residual_seconds": 0.0,
+          "logging_seconds": 0.0
+        },
+        {
+          "step": 11,
+          "seconds": 0.5250562140000028,
+          "residual": 0.009493803999717856,
+          "kind": "diagnostic",
+          "cycle": 1,
+          "correction_dim": 10,
+          "extra_residual_seconds": 0.033805437999987475,
+          "logging_seconds": 0.0
+        },
+        {
+          "step": 21,
+          "seconds": 1.4577281290000172,
+          "residual": 0.0007803467910575784,
+          "kind": "diagnostic",
+          "cycle": 1,
+          "correction_dim": 20,
+          "extra_residual_seconds": 0.07878223599999501,
+          "logging_seconds": 0.0
+        },
+        {
+          "step": 31,
+          "seconds": 2.8320687050000117,
+          "residual": 0.00017692464133751726,
+          "kind": "diagnostic",
+          "cycle": 1,
+          "correction_dim": 30,
+          "extra_residual_seconds": 0.13549107200000776,
+          "logging_seconds": 0.0
+        },
+        {
+          "step": 41,
+          "seconds": 4.737573757000007,
+          "residual": 3.206748164618417e-05,
+          "kind": "solver_check",
+          "cycle": 1,
+          "correction_dim": 40,
+          "extra_residual_seconds": 0.13549107200000776,
+          "logging_seconds": 0.0
+        },
+        {
+          "step": 52,
+          "seconds": 5.268652177000007,
+          "residual": 2.0189362032612286e-05,
+          "kind": "diagnostic",
+          "cycle": 2,
+          "correction_dim": 10,
+          "extra_residual_seconds": 0.16973803000001908,
+          "logging_seconds": 0.0
+        },
+        {
+          "step": 62,
+          "seconds": 6.200871231999997,
+          "residual": 6.568922851567276e-06,
+          "kind": "diagnostic",
+          "cycle": 2,
+          "correction_dim": 20,
+          "extra_residual_seconds": 0.2150616660000253,
+          "logging_seconds": 0.0
+        },
+        {
+          "step": 72,
+          "seconds": 7.575300770999974,
+          "residual": 1.1496304446988599e-06,
+          "kind": "diagnostic",
+          "cycle": 2,
+          "correction_dim": 30,
+          "extra_residual_seconds": 0.2717884610000283,
+          "logging_seconds": 0.0
+        },
+        {
+          "step": 82,
+          "seconds": 9.481214678999976,
+          "residual": 2.6961874678324613e-07,
+          "kind": "solver_check",
+          "cycle": 2,
+          "correction_dim": 40,
+          "extra_residual_seconds": 0.2717884610000283,
+          "logging_seconds": 0.0
+        },
+        {
+          "step": 93,
+          "seconds": 10.012474370999968,
+          "residual": 2.314238303062367e-07,
+          "kind": "diagnostic",
+          "cycle": 3,
+          "correction_dim": 10,
+          "extra_residual_seconds": 0.30613941400002886,
+          "logging_seconds": 0.0
+        },
+        {
+          "step": 103,
+          "seconds": 10.94540023899998,
+          "residual": 1.7802440659636527e-07,
+          "kind": "diagnostic",
+          "cycle": 3,
+          "correction_dim": 20,
+          "extra_residual_seconds": 0.3517081970000504,
+          "logging_seconds": 0.0
+        },
+        {
+          "step": 113,
+          "seconds": 12.32125702199994,
+          "residual": 1.0508238518384516e-07,
+          "kind": "diagnostic",
+          "cycle": 3,
+          "correction_dim": 30,
+          "extra_residual_seconds": 0.4082591730000331,
+          "logging_seconds": 0.0
+        },
+        {
+          "step": 123,
+          "seconds": 14.227710744999968,
+          "residual": 6.527935457149339e-08,
+          "kind": "solver_check",
+          "cycle": 3,
+          "correction_dim": 40,
+          "extra_residual_seconds": 0.4082591730000331,
+          "logging_seconds": 0.0
+        },
+        {
+          "step": 134,
+          "seconds": 14.760389402999976,
+          "residual": 5.835852521427548e-08,
+          "kind": "diagnostic",
+          "cycle": 4,
+          "correction_dim": 10,
+          "extra_residual_seconds": 0.44282855200003723,
+          "logging_seconds": 0.0
+        },
+        {
+          "step": 144,
+          "seconds": 15.69364956399997,
+          "residual": 4.512171110068107e-08,
+          "kind": "diagnostic",
+          "cycle": 4,
+          "correction_dim": 20,
+          "extra_residual_seconds": 0.4885244350000164,
+          "logging_seconds": 0.0
+        },
+        {
+          "step": 154,
+          "seconds": 17.069499963,
+          "residual": 2.6265161531690157e-08,
+          "kind": "diagnostic",
+          "cycle": 4,
+          "correction_dim": 30,
+          "extra_residual_seconds": 0.5451408650000076,
+          "logging_seconds": 0.0
+        },
+        {
+          "step": 164,
+          "seconds": 18.977203487999986,
+          "residual": 1.6306343397110603e-08,
+          "kind": "solver_check",
+          "cycle": 4,
+          "correction_dim": 40,
+          "extra_residual_seconds": 0.5451408650000076,
+          "logging_seconds": 0.0
+        },
+        {
+          "step": 175,
+          "seconds": 19.509772675999983,
+          "residual": 1.4407790138844916e-08,
+          "kind": "diagnostic",
+          "cycle": 5,
+          "correction_dim": 10,
+          "extra_residual_seconds": 0.5797987400000011,
+          "logging_seconds": 0.0
+        },
+        {
+          "step": 185,
+          "seconds": 20.443359125,
+          "residual": 1.1054300324757976e-08,
+          "kind": "diagnostic",
+          "cycle": 5,
+          "correction_dim": 20,
+          "extra_residual_seconds": 0.6254286310000055,
+          "logging_seconds": 0.0
+        },
+        {
+          "step": 188,
+          "seconds": 20.85877104299999,
+          "residual": 9.56883190132189e-09,
+          "kind": "solver_check",
+          "cycle": 5,
+          "correction_dim": 23,
+          "extra_residual_seconds": 0.6254286310000055,
+          "logging_seconds": 0.0
+        }
+      ],
+      "dense_check": 9.56883190132189e-09,
+      "cycles": 5,
+      "extra_residual_seconds": 0.6254286310000055,
+      "logging_seconds": 0.0,
+      "verification_seconds": 0.3710389750000047,
+      "peak_allocated_bytes": 14059512320,
+      "peak_basis_bytes": 12039487488,
+      "projection_count": 7484,
+      "arnoldi_round_calls": 0,
+      "correction_directions": 183,
+      "settings": {
+        "m": 40,
+        "max_cycles": 20,
+        "tol": 1e-08,
+        "eps_initial": 1e-14,
+        "eps_basis": 1e-12,
+        "eps_solution": 1e-12,
+        "time_limit_seconds": 1200.0,
+        "record_checks": true,
+        "record_true_each_step": true
+      },
+      "probe_interval": 10,
+      "device": "cuda:0",
+      "optimization": {
+        "stencil_rhs_error": 0.0,
+        "stencil_random_error": 0.0,
+        "stencil_setup_seconds": 0.30053338100000815,
+        "orthogonalization": "batched CGS with selective second pass",
+        "second_passes": 184,
+        "first_pass_projections": 3744,
+        "repeated_projections": 3740,
+        "svd_fallbacks": 0,
+        "solver_checks": 5,
+        "matvec": "fused Triton",
+        "ls": "incremental Givens QR",
+        "restart": 40,
+        "arnoldi_matvec_seconds": 1.291648287296295,
+        "projection_and_norm_seconds": 18.656114599227905
+      },
+      "problem": {
+        "family": "neumann",
+        "n": 12,
+        "d": 7,
+        "N": 35831808,
+        "problem_seed": 102,
+        "index": 1,
+        "reference_max_rank": 3,
+        "operator": "Neumann path-graph Kronecker sum / (4*d)",
+        "rhs": "A*x_star + 0.1*unit_constant",
+        "reference_terms": 3,
+        "local_frequencies": [
+          [
+            [
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            [
+              0,
+              1,
+              2,
+              4,
+              5,
+              10
+            ],
+            [
+              0,
+              2,
+              3,
+              5,
+              7,
+              10
+            ],
+            [
+              0,
+              1,
+              3,
+              5,
+              6,
+              10
+            ],
+            [
+              0,
+              2,
+              4,
+              7,
+              8,
+              9
+            ],
+            [
+              0,
+              3,
+              4,
+              6,
+              8,
+              10
+            ],
+            [
+              0,
+              1,
+              3,
+              4,
+              5,
+              9
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              3,
+              4,
+              6,
+              10
+            ],
+            [
+              2,
+              3,
+              4,
+              5,
+              11
+            ],
+            [
+              0,
+              3,
+              4,
+              6,
+              7,
+              9
+            ],
+            [
+              0,
+              2,
+              3,
+              5,
+              6,
+              10
+            ],
+            [
+              0,
+              2,
+              5,
+              7,
+              8,
+              10
+            ],
+            [
+              0,
+              1,
+              2,
+              6,
+              8,
+              9
+            ],
+            [
+              0,
+              3,
+              5,
+              7,
+              9,
+              11
+            ]
+          ],
+          [
+            [
+              0,
+              3,
+              4,
+              5,
+              6,
+              9
+            ],
+            [
+              0,
+              5,
+              7,
+              8,
+              9,
+              11
+            ],
+            [
+              1,
+              3,
+              9,
+              10,
+              11
+            ],
+            [
+              0,
+              1,
+              3,
+              4,
+              6,
+              11
+            ],
+            [
+              0,
+              5,
+              6,
+              8,
+              9,
+              11
+            ],
+            [
+              0,
+              2,
+              3,
+              7,
+              8,
+              10
+            ],
+            [
+              0,
+              4,
+              5,
+              8,
+              9,
+              10
+            ]
+          ]
+        ],
+        "dense_global_objects": false,
+        "gap": 0.002433869550780835,
+        "spectral_max": 0.9829629131445341,
+        "sigma": 0.0012169347753904175,
+        "zero_multiplicity": 1,
+        "null_action_norm": 1.8993162412651573e-17,
+        "reference_null_coefficient": 1.7863478985817363e-17,
+        "index_argument": "Each local connected path Laplacian is symmetric PSD with one zero. Its Kronecker sum has exactly one semisimple zero; index=1.",
+        "spectral_split": "0 < sigma=gap/2 < every nonzero eigenvalue",
+        "global_dense_allocations": false
+      },
+      "rhs_sha256": "1db430afa45aa7a21e70e1e223cd6f6b8f0e59e3e5333187404976bca72fc491",
+      "env": {
+        "gpu": "NVIDIA L4",
+        "cuda": "13.0",
+        "torch": "2.14.1+cu130",
+        "python": "3.13.18",
+        "dtype": "torch.float64",
+        "threads": 1
+      }
+    },
+    {
+      "method": "dgmres",
+      "status": "converged",
+      "steps": 188,
+      "online": 58.51882898200009,
+      "extra": 4.999812112999905,
+      "wall": 63.51864109499999,
+      "peak_rank": 0,
+      "residual": 9.56799906133657e-09,
+      "rel_error": 6.18562193434049e-05,
+      "trace": [
+        {
+          "step": 0,
+          "seconds": 0.1191657649999911,
+          "residual": 1.0,
+          "kind": "initial",
+          "cycle": 0,
+          "correction_dim": 0,
+          "extra_residual_seconds": 0.0,
+          "logging_seconds": 0.0
+        },
+        {
+          "step": 11,
+          "seconds": 2.0211388060000104,
+          "residual": 0.009493803999717854,
+          "kind": "diagnostic",
+          "cycle": 1,
+          "correction_dim": 10,
+          "extra_residual_seconds": 0.3011822519999896,
+          "logging_seconds": 0.00013850599998477264
+        },
+        {
+          "step": 21,
+          "seconds": 4.634395354000048,
+          "residual": 0.0007803467910575787,
+          "kind": "diagnostic",
+          "cycle": 1,
+          "correction_dim": 20,
+          "extra_residual_seconds": 0.6609739759999798,
+          "logging_seconds": 0.00028586299995936315
+        },
+        {
+          "step": 31,
+          "seconds": 8.097593115000052,
+          "residual": 0.00017692464133751748,
+          "kind": "diagnostic",
+          "cycle": 1,
+          "correction_dim": 30,
+          "extra_residual_seconds": 1.0839513869999564,
+          "logging_seconds": 0.00044154599996204524
+        },
+        {
+          "step": 41,
+          "seconds": 12.957514053000097,
+          "residual": 3.2067481646184175e-05,
+          "kind": "solver_check",
+          "cycle": 1,
+          "correction_dim": 40,
+          "extra_residual_seconds": 1.0839513869999564,
+          "logging_seconds": 0.0005855839999355794
+        },
+        {
+          "step": 52,
+          "seconds": 15.104296795000124,
+          "residual": 2.0189362032363438e-05,
+          "kind": "diagnostic",
+          "cycle": 2,
+          "correction_dim": 10,
+          "extra_residual_seconds": 1.385553285999947,
+          "logging_seconds": 0.0007292899999242763
+        },
+        {
+          "step": 62,
+          "seconds": 17.71732421100009,
+          "residual": 6.568922851421253e-06,
+          "kind": "diagnostic",
+          "cycle": 2,
+          "correction_dim": 20,
+          "extra_residual_seconds": 1.747559713999948,
+          "logging_seconds": 0.0008728179999479835
+        },
+        {
+          "step": 72,
+          "seconds": 21.183741988000122,
+          "residual": 1.1496304443360816e-06,
+          "kind": "diagnostic",
+          "cycle": 2,
+          "correction_dim": 30,
+          "extra_residual_seconds": 2.1694649929999343,
+          "logging_seconds": 0.0010425289999318466
+        },
+        {
+          "step": 82,
+          "seconds": 26.037543368000144,
+          "residual": 2.6961862765424295e-07,
+          "kind": "solver_check",
+          "cycle": 2,
+          "correction_dim": 40,
+          "extra_residual_seconds": 2.1694649929999343,
+          "logging_seconds": 0.0011931579999213682
+        },
+        {
+          "step": 93,
+          "seconds": 28.184775849000147,
+          "residual": 2.3140392407693554e-07,
+          "kind": "diagnostic",
+          "cycle": 3,
+          "correction_dim": 10,
+          "extra_residual_seconds": 2.470522670999941,
+          "logging_seconds": 0.0013386889999082996
+        },
+        {
+          "step": 103,
+          "seconds": 30.798154755000155,
+          "residual": 1.780233104041012e-07,
+          "kind": "diagnostic",
+          "cycle": 3,
+          "correction_dim": 20,
+          "extra_residual_seconds": 2.8324184959999457,
+          "logging_seconds": 0.0014880169999003101
+        },
+        {
+          "step": 113,
+          "seconds": 34.26551092800017,
+          "residual": 1.0508193883445094e-07,
+          "kind": "diagnostic",
+          "cycle": 3,
+          "correction_dim": 30,
+          "extra_residual_seconds": 3.2519067019999284,
+          "logging_seconds": 0.00163825199990697
+        },
+        {
+          "step": 123,
+          "seconds": 39.10853079300017,
+          "residual": 6.527952757907563e-08,
+          "kind": "solver_check",
+          "cycle": 3,
+          "correction_dim": 40,
+          "extra_residual_seconds": 3.2519067019999284,
+          "logging_seconds": 0.0017951179999045053
+        },
+        {
+          "step": 134,
+          "seconds": 41.25690917900019,
+          "residual": 5.835901696503068e-08,
+          "kind": "diagnostic",
+          "cycle": 4,
+          "correction_dim": 10,
+          "extra_residual_seconds": 3.553220078999942,
+          "logging_seconds": 0.0019487609999089273
+        },
+        {
+          "step": 144,
+          "seconds": 43.87036030900015,
+          "residual": 4.5123427519182704e-08,
+          "kind": "diagnostic",
+          "cycle": 4,
+          "correction_dim": 20,
+          "extra_residual_seconds": 3.915234658999964,
+          "logging_seconds": 0.0020956109999303862
+        },
+        {
+          "step": 154,
+          "seconds": 47.3378738910001,
+          "residual": 2.6267336131132712e-08,
+          "kind": "diagnostic",
+          "cycle": 4,
+          "correction_dim": 30,
+          "extra_residual_seconds": 4.335143184999964,
+          "logging_seconds": 0.002242553999934671
+        },
+        {
+          "step": 164,
+          "seconds": 52.187249831000116,
+          "residual": 1.630639936733453e-08,
+          "kind": "solver_check",
+          "cycle": 4,
+          "correction_dim": 40,
+          "extra_residual_seconds": 4.335143184999964,
+          "logging_seconds": 0.002390964999932521
+        },
+        {
+          "step": 175,
+          "seconds": 54.334306856000126,
+          "residual": 1.440720179998055e-08,
+          "kind": "diagnostic",
+          "cycle": 5,
+          "correction_dim": 10,
+          "extra_residual_seconds": 4.635094980999952,
+          "logging_seconds": 0.002535468999923296
+        },
+        {
+          "step": 185,
+          "seconds": 56.949423167000106,
+          "residual": 1.1054243852483244e-08,
+          "kind": "diagnostic",
+          "cycle": 5,
+          "correction_dim": 20,
+          "extra_residual_seconds": 4.9970734399999515,
+          "logging_seconds": 0.0026875769999605836
+        },
+        {
+          "step": 188,
+          "seconds": 58.27846282100009,
+          "residual": 9.56799906133657e-09,
+          "kind": "solver_check",
+          "cycle": 5,
+          "correction_dim": 23,
+          "extra_residual_seconds": 4.9970734399999515,
+          "logging_seconds": 0.002738672999953451
+        }
+      ],
+      "dense_check": 9.56799906133657e-09,
+      "cycles": 5,
+      "extra_residual_seconds": 4.9970734399999515,
+      "logging_seconds": 0.002738672999953451,
+      "verification_seconds": 0.3716627100000096,
+      "peak_allocated_bytes": 15498808320,
+      "peak_basis_bytes": 12039487488,
+      "projection_count": 3744,
+      "arnoldi_round_calls": 0,
+      "correction_directions": 183,
+      "settings": {
+        "m": 40,
+        "max_cycles": 20,
+        "tol": 1e-08,
+        "eps_initial": 1e-14,
+        "eps_basis": 1e-12,
+        "eps_solution": 1e-12,
+        "time_limit_seconds": 1200.0,
+        "record_checks": true,
+        "record_true_each_step": true
+      },
+      "probe_interval": 10,
+      "device": "cuda:0",
+      "optimization": {},
+      "problem": {
+        "family": "neumann",
+        "n": 12,
+        "d": 7,
+        "N": 35831808,
+        "problem_seed": 102,
+        "index": 1,
+        "reference_max_rank": 3,
+        "operator": "Neumann path-graph Kronecker sum / (4*d)",
+        "rhs": "A*x_star + 0.1*unit_constant",
+        "reference_terms": 3,
+        "local_frequencies": [
+          [
+            [
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            [
+              0,
+              1,
+              2,
+              4,
+              5,
+              10
+            ],
+            [
+              0,
+              2,
+              3,
+              5,
+              7,
+              10
+            ],
+            [
+              0,
+              1,
+              3,
+              5,
+              6,
+              10
+            ],
+            [
+              0,
+              2,
+              4,
+              7,
+              8,
+              9
+            ],
+            [
+              0,
+              3,
+              4,
+              6,
+              8,
+              10
+            ],
+            [
+              0,
+              1,
+              3,
+              4,
+              5,
+              9
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              3,
+              4,
+              6,
+              10
+            ],
+            [
+              2,
+              3,
+              4,
+              5,
+              11
+            ],
+            [
+              0,
+              3,
+              4,
+              6,
+              7,
+              9
+            ],
+            [
+              0,
+              2,
+              3,
+              5,
+              6,
+              10
+            ],
+            [
+              0,
+              2,
+              5,
+              7,
+              8,
+              10
+            ],
+            [
+              0,
+              1,
+              2,
+              6,
+              8,
+              9
+            ],
+            [
+              0,
+              3,
+              5,
+              7,
+              9,
+              11
+            ]
+          ],
+          [
+            [
+              0,
+              3,
+              4,
+              5,
+              6,
+              9
+            ],
+            [
+              0,
+              5,
+              7,
+              8,
+              9,
+              11
+            ],
+            [
+              1,
+              3,
+              9,
+              10,
+              11
+            ],
+            [
+              0,
+              1,
+              3,
+              4,
+              6,
+              11
+            ],
+            [
+              0,
+              5,
+              6,
+              8,
+              9,
+              11
+            ],
+            [
+              0,
+              2,
+              3,
+              7,
+              8,
+              10
+            ],
+            [
+              0,
+              4,
+              5,
+              8,
+              9,
+              10
+            ]
+          ]
+        ],
+        "dense_global_objects": false,
+        "gap": 0.002433869550780835,
+        "spectral_max": 0.9829629131445341,
+        "sigma": 0.0012169347753904175,
+        "zero_multiplicity": 1,
+        "null_action_norm": 1.8993162412651573e-17,
+        "reference_null_coefficient": 1.7863478985817363e-17,
+        "index_argument": "Each local connected path Laplacian is symmetric PSD with one zero. Its Kronecker sum has exactly one semisimple zero; index=1.",
+        "spectral_split": "0 < sigma=gap/2 < every nonzero eigenvalue",
+        "global_dense_allocations": false
+      },
+      "rhs_sha256": "1db430afa45aa7a21e70e1e223cd6f6b8f0e59e3e5333187404976bca72fc491",
+      "env": {
+        "gpu": "NVIDIA L4",
+        "cuda": "13.0",
+        "torch": "2.14.1+cu130",
+        "python": "3.13.18",
+        "dtype": "torch.float64",
+        "threads": 1
+      }
+    },
+    {
+      "method": "tt_sdgmres",
+      "steps": 104,
+      "status": "converged",
+      "residual": 9.810866966469804e-09,
+      "rel_error": 1.0680122383055419e-05,
+      "peak_rank": 167,
+      "peak_allocated_bytes": 976205824,
+      "peak_basis_bytes": 334029504,
+      "seed": 20261114,
+      "online": 7.020440283999989,
+      "extra": 3.594254425999992,
+      "wall": 10.61469470999998,
+      "verification_seconds": 0.3983760620000112,
+      "trace": [
+        {
+          "step": 0,
+          "seconds": 0.0,
+          "residual": 1.0,
+          "kind": "initial"
+        },
+        {
+          "step": 10,
+          "seconds": 0.31787960399998383,
+          "residual": 0.009627485969391931,
+          "kind": "plain",
+          "sketch_residual": 0.00914164295981671,
+          "rank": 64
+        },
+        {
+          "step": 20,
+          "seconds": 0.6288005859999544,
+          "residual": 0.0007981277268619064,
+          "kind": "plain",
+          "sketch_residual": 0.0007342182688452319,
+          "rank": 64
+        },
+        {
+          "step": 30,
+          "seconds": 1.0426743019999094,
+          "residual": 0.00018427842062030775,
+          "kind": "plain",
+          "sketch_residual": 0.00015598413423831164,
+          "rank": 128
+        },
+        {
+          "step": 40,
+          "seconds": 1.5237400809999428,
+          "residual": 3.437142921215228e-05,
+          "kind": "plain",
+          "sketch_residual": 3.051279594390324e-05,
+          "rank": 128
+        },
+        {
+          "step": 50,
+          "seconds": 2.1112862019999454,
+          "residual": 7.297529908179314e-06,
+          "kind": "plain",
+          "sketch_residual": 5.796182098224291e-06,
+          "rank": 128
+        },
+        {
+          "step": 60,
+          "seconds": 2.830382101999959,
+          "residual": 1.1809914344114044e-06,
+          "kind": "plain",
+          "sketch_residual": 8.723104925742113e-07,
+          "rank": 144
+        },
+        {
+          "step": 70,
+          "seconds": 3.645943016999979,
+          "residual": 2.559959606867707e-07,
+          "kind": "plain",
+          "sketch_residual": 2.0367544310663668e-07,
+          "rank": 144
+        },
+        {
+          "step": 80,
+          "seconds": 4.515574104999985,
+          "residual": 1.5510739106046005e-07,
+          "kind": "plain",
+          "sketch_residual": 1.2875319497187227e-07,
+          "rank": 150
+        },
+        {
+          "step": 90,
+          "seconds": 5.433080971999971,
+          "residual": 6.501434661437256e-08,
+          "kind": "plain",
+          "sketch_residual": 5.048569487326902e-08,
+          "rank": 159
+        },
+        {
+          "step": 100,
+          "seconds": 6.4431064619999745,
+          "residual": 2.5638433996120573e-08,
+          "kind": "plain",
+          "sketch_residual": 1.8622889346049294e-08,
+          "rank": 167
+        },
+        {
+          "step": 104,
+          "seconds": 7.020440283999989,
+          "residual": 9.810866966469804e-09,
+          "kind": "solver_check",
+          "sketch_residual": 7.874698412599346e-09,
+          "rank": 167
+        }
+      ],
+      "dense_check": 9.810866949186336e-09,
+      "stages": [
+        {
+          "arm": "plain",
+          "repeat": 1,
+          "seed": 20261114,
+          "status": "converged_transformed_residual",
+          "attempted_iterations": 104,
+          "last_completed_iteration": 104,
+          "online_seconds": 7.020440283999989,
+          "total_wall_seconds": 10.614711642999993,
+          "offline_audit_seconds": 3.594254425999992,
+          "setup_seconds": 0.033072612000012214,
+          "projection_seconds": 0,
+          "m7_calls": 0,
+          "function_dimensions": [],
+          "function_A_actions": 0,
+          "A_actions": 126,
+          "A_fused_layers": 208,
+          "audit_A_actions": 36,
+          "tt_rounds": 114,
+          "max_tt_rank": 167,
+          "max_arnoldi_relative_defect": 1.2981884735621599e-09,
+          "basis_storage_bytes": 334029504,
+          "local_round_stats": {
+            "calls": 103,
+            "single_calls": 0,
+            "sum_calls": 103,
+            "summands": 509,
+            "gaussian_columns": 199872,
+            "validation_tests": 621,
+            "failed_validation_tests": 3,
+            "basis_expansions": 1,
+            "failures": 0,
+            "zero_returns": 0,
+            "max_output_rank": 167,
+            "max_summands": 5,
+            "max_sample_entries": 382464,
+            "seconds": 2.854487788000114,
+            "norm_policy": "shared_KRP_estimate",
+            "validation_policy": "disjoint_pilot_and_fresh_KRP_validation",
+            "safety_factor": 0.5,
+            "deterministic_rounding_fallbacks": 0,
+            "initial_block": 32,
+            "increment": 32,
+            "probe_columns": 16,
+            "predicted_splits": 612,
+            "factor_batches": 106,
+            "qr_calls": 621,
+            "rank_transfers": 621,
+            "generator_device": "cuda:0"
+          },
+          "final_round_stats": {
+            "calls": 11,
+            "single_calls": 0,
+            "sum_calls": 11,
+            "summands": 654,
+            "gaussian_columns": 18784,
+            "validation_tests": 68,
+            "failed_validation_tests": 2,
+            "basis_expansions": 2,
+            "failures": 0,
+            "zero_returns": 0,
+            "max_output_rank": 89,
+            "max_summands": 104,
+            "max_sample_entries": 104832,
+            "seconds": 1.1023716769999794,
+            "norm_policy": "shared_KRP_estimate",
+            "validation_policy": "disjoint_pilot_and_fresh_KRP_validation",
+            "safety_factor": 0.5,
+            "deterministic_rounding_fallbacks": 0,
+            "initial_block": 32,
+            "increment": 32,
+            "probe_columns": 16,
+            "predicted_splits": 60,
+            "factor_batches": 13,
+            "qr_calls": 68,
+            "rank_transfers": 68,
+            "generator_device": "cuda:0"
+          },
+          "last_metrics": {
+            "drazin_relative_error": 1.0680122383055265e-05,
+            "null_relative_error": 7.1607747808330094e-12,
+            "correct_space_relative_error": 1.0680122383052866e-05,
+            "true_transformed_residual": 9.810866966469804e-09,
+            "transformed_backward_error": 4.428934582933998e-10
+          },
+          "failure": null,
+          "global_dense_allocations": false,
+          "stage": "plain",
+          "stage_tolerance": 1e-08
+        }
+      ],
+      "projection": {},
+      "device": "cuda:0",
+      "problem": {
+        "family": "neumann",
+        "n": 12,
+        "d": 7,
+        "N": 35831808,
+        "problem_seed": 102,
+        "index": 1,
+        "reference_max_rank": 3,
+        "operator": "Neumann path-graph Kronecker sum / (4*d)",
+        "rhs": "A*x_star + 0.1*unit_constant",
+        "reference_terms": 3,
+        "local_frequencies": [
+          [
+            [
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            [
+              0,
+              1,
+              2,
+              4,
+              5,
+              10
+            ],
+            [
+              0,
+              2,
+              3,
+              5,
+              7,
+              10
+            ],
+            [
+              0,
+              1,
+              3,
+              5,
+              6,
+              10
+            ],
+            [
+              0,
+              2,
+              4,
+              7,
+              8,
+              9
+            ],
+            [
+              0,
+              3,
+              4,
+              6,
+              8,
+              10
+            ],
+            [
+              0,
+              1,
+              3,
+              4,
+              5,
+              9
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              3,
+              4,
+              6,
+              10
+            ],
+            [
+              2,
+              3,
+              4,
+              5,
+              11
+            ],
+            [
+              0,
+              3,
+              4,
+              6,
+              7,
+              9
+            ],
+            [
+              0,
+              2,
+              3,
+              5,
+              6,
+              10
+            ],
+            [
+              0,
+              2,
+              5,
+              7,
+              8,
+              10
+            ],
+            [
+              0,
+              1,
+              2,
+              6,
+              8,
+              9
+            ],
+            [
+              0,
+              3,
+              5,
+              7,
+              9,
+              11
+            ]
+          ],
+          [
+            [
+              0,
+              3,
+              4,
+              5,
+              6,
+              9
+            ],
+            [
+              0,
+              5,
+              7,
+              8,
+              9,
+              11
+            ],
+            [
+              1,
+              3,
+              9,
+              10,
+              11
+            ],
+            [
+              0,
+              1,
+              3,
+              4,
+              6,
+              11
+            ],
+            [
+              0,
+              5,
+              6,
+              8,
+              9,
+              11
+            ],
+            [
+              0,
+              2,
+              3,
+              7,
+              8,
+              10
+            ],
+            [
+              0,
+              4,
+              5,
+              8,
+              9,
+              10
+            ]
+          ]
+        ],
+        "dense_global_objects": false,
+        "gap": 0.002433869550780835,
+        "spectral_max": 0.9829629131445341,
+        "sigma": 0.0012169347753904175,
+        "zero_multiplicity": 1,
+        "null_action_norm": 1.8993162412651573e-17,
+        "reference_null_coefficient": 1.7863478985817363e-17,
+        "index_argument": "Each local connected path Laplacian is symmetric PSD with one zero. Its Kronecker sum has exactly one semisimple zero; index=1.",
+        "spectral_split": "0 < sigma=gap/2 < every nonzero eigenvalue",
+        "global_dense_allocations": false
+      },
+      "rhs_sha256": "1db430afa45aa7a21e70e1e223cd6f6b8f0e59e3e5333187404976bca72fc491",
+      "env": {
+        "gpu": "NVIDIA L4",
+        "cuda": "13.0",
+        "torch": "2.14.1+cu130",
+        "python": "3.13.18",
+        "dtype": "torch.float64",
+        "threads": 1
+      }
+    },
+    {
+      "method": "sdgmres",
+      "steps": 105,
+      "seed": 20261114,
+      "status": "converged",
+      "online": 46.562780806000006,
+      "extra": 0.0,
+      "wall": 46.562780806000006,
+      "verification_seconds": 0.3756178739999996,
+      "residual": 8.068513658731722e-09,
+      "dense_check": 8.068513658731722e-09,
+      "rel_error": 4.8860956533877834e-06,
+      "peak_allocated_bytes": 19488571392,
+      "peak_basis_bytes": 30098718720,
+      "peak_rank": 0,
+      "trace": [
+        {
+          "step": 0,
+          "seconds": 0.0,
+          "residual": 1.0,
+          "sketch_residual": 1.0,
+          "kind": "initial"
+        },
+        {
+          "step": 10,
+          "seconds": 3.1417263609999964,
+          "residual": 0.00962748596900797,
+          "sketch_residual": 0.009141642959881971,
+          "kind": "check"
+        },
+        {
+          "step": 20,
+          "seconds": 6.281548098000002,
+          "residual": 0.0007981277072268683,
+          "sketch_residual": 0.0007342182651194051,
+          "kind": "check"
+        },
+        {
+          "step": 30,
+          "seconds": 9.434175388,
+          "residual": 0.00018427840634026248,
+          "sketch_residual": 0.00015598413715576292,
+          "kind": "check"
+        },
+        {
+          "step": 40,
+          "seconds": 12.60524508399999,
+          "residual": 3.437140280909828e-05,
+          "sketch_residual": 3.0512785246075325e-05,
+          "kind": "check"
+        },
+        {
+          "step": 50,
+          "seconds": 15.792536364,
+          "residual": 7.297541912317172e-06,
+          "sketch_residual": 5.7962113954438415e-06,
+          "kind": "check"
+        },
+        {
+          "step": 60,
+          "seconds": 19.948847847999986,
+          "residual": 1.1813827482759253e-06,
+          "sketch_residual": 8.722730156176411e-07,
+          "kind": "check"
+        },
+        {
+          "step": 70,
+          "seconds": 24.537388838,
+          "residual": 2.5599165969618886e-07,
+          "sketch_residual": 2.0364096145308794e-07,
+          "kind": "check"
+        },
+        {
+          "step": 80,
+          "seconds": 30.261712391000003,
+          "residual": 1.5337285709519945e-07,
+          "sketch_residual": 1.2698475112578708e-07,
+          "kind": "check"
+        },
+        {
+          "step": 90,
+          "seconds": 35.66394437700001,
+          "residual": 6.600408882286772e-08,
+          "sketch_residual": 5.049082954474256e-08,
+          "kind": "check"
+        },
+        {
+          "step": 100,
+          "seconds": 41.345314073,
+          "residual": 2.63352005455293e-08,
+          "sketch_residual": 1.883002436487897e-08,
+          "kind": "check"
+        },
+        {
+          "step": 104,
+          "seconds": 44.954866039999985,
+          "residual": 1.044100628458496e-08,
+          "sketch_residual": 7.968063202392705e-09,
+          "kind": "check"
+        },
+        {
+          "step": 105,
+          "seconds": 46.562780806000006,
+          "residual": 8.068513658731722e-09,
+          "sketch_residual": 5.776626330591864e-09,
+          "kind": "solver_check"
+        }
+      ],
+      "setup_seconds": 0.2409333220000036,
+      "timings": {
+        "images": 11.015971097999767,
+        "projection_ls": 0.20271316500006265,
+        "select": 29.08435901600008,
+        "reconstruct_check": 6.011693325999985
+      },
+      "stencil": {
+        "stencil_rhs_error": 0.0,
+        "stencil_random_error": 0.0,
+        "stencil_setup_seconds": 0.3043454299999979
+      },
+      "sketch": {
+        "method": "otts_r8",
+        "seeds": [
+          20261145,
+          20261173
+        ],
+        "rows": 480,
+        "block_rank": 8,
+        "cached_bytes": 265420800,
+        "verification": [
+          2.12411523902633e-15,
+          2.2672317198055774e-15
+        ]
+      },
+      "selection": {
+        "q": 4,
+        "algorithm": "sketch_select_pinv",
+        "rule": "full_small_LS_then_top_magnitudes_without_refit",
+        "normalization": "auxiliary_sketch_norm",
+        "svd_solves": 0,
+        "indices": [
+          [
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            3,
+            2,
+            1,
+            0
+          ],
+          [
+            4,
+            3,
+            2,
+            0
+          ],
+          [
+            5,
+            4,
+            2,
+            0
+          ],
+          [
+            6,
+            5,
+            0,
+            4
+          ],
+          [
+            7,
+            6,
+            1,
+            3
+          ],
+          [
+            8,
+            7,
+            5,
+            2
+          ],
+          [
+            9,
+            8,
+            0,
+            7
+          ],
+          [
+            10,
+            9,
+            8,
+            0
+          ],
+          [
+            11,
+            10,
+            4,
+            8
+          ],
+          [
+            12,
+            11,
+            5,
+            7
+          ],
+          [
+            13,
+            12,
+            6,
+            4
+          ],
+          [
+            14,
+            13,
+            7,
+            9
+          ],
+          [
+            15,
+            14,
+            9,
+            10
+          ],
+          [
+            16,
+            15,
+            10,
+            14
+          ],
+          [
+            17,
+            16,
+            15,
+            14
+          ],
+          [
+            18,
+            17,
+            3,
+            11
+          ],
+          [
+            19,
+            18,
+            13,
+            17
+          ],
+          [
+            20,
+            19,
+            16,
+            10
+          ],
+          [
+            21,
+            20,
+            16,
+            13
+          ],
+          [
+            22,
+            21,
+            15,
+            4
+          ],
+          [
+            23,
+            22,
+            5,
+            3
+          ],
+          [
+            24,
+            23,
+            7,
+            16
+          ],
+          [
+            25,
+            24,
+            14,
+            21
+          ],
+          [
+            26,
+            25,
+            7,
+            5
+          ],
+          [
+            27,
+            26,
+            21,
+            25
+          ],
+          [
+            28,
+            27,
+            7,
+            18
+          ],
+          [
+            29,
+            28,
+            20,
+            19
+          ],
+          [
+            30,
+            29,
+            4,
+            10
+          ],
+          [
+            31,
+            30,
+            23,
+            9
+          ],
+          [
+            32,
+            31,
+            21,
+            18
+          ],
+          [
+            33,
+            32,
+            16,
+            15
+          ],
+          [
+            34,
+            33,
+            14,
+            16
+          ],
+          [
+            35,
+            34,
+            29,
+            18
+          ],
+          [
+            36,
+            35,
+            28,
+            7
+          ],
+          [
+            37,
+            36,
+            24,
+            11
+          ],
+          [
+            38,
+            37,
+            7,
+            22
+          ],
+          [
+            39,
+            38,
+            10,
+            24
+          ],
+          [
+            40,
+            39,
+            9,
+            26
+          ],
+          [
+            41,
+            40,
+            11,
+            21
+          ],
+          [
+            42,
+            41,
+            24,
+            26
+          ],
+          [
+            43,
+            42,
+            25,
+            6
+          ],
+          [
+            44,
+            43,
+            8,
+            10
+          ],
+          [
+            45,
+            44,
+            15,
+            9
+          ],
+          [
+            46,
+            45,
+            20,
+            13
+          ],
+          [
+            47,
+            46,
+            23,
+            25
+          ],
+          [
+            48,
+            47,
+            29,
+            25
+          ],
+          [
+            49,
+            48,
+            23,
+            42
+          ],
+          [
+            50,
+            49,
+            26,
+            16
+          ],
+          [
+            51,
+            50,
+            42,
+            30
+          ],
+          [
+            52,
+            51,
+            10,
+            19
+          ],
+          [
+            53,
+            52,
+            24,
+            26
+          ],
+          [
+            54,
+            53,
+            22,
+            16
+          ],
+          [
+            55,
+            54,
+            11,
+            26
+          ],
+          [
+            56,
+            55,
+            44,
+            19
+          ],
+          [
+            57,
+            56,
+            25,
+            27
+          ],
+          [
+            58,
+            57,
+            26,
+            30
+          ],
+          [
+            59,
+            58,
+            35,
+            42
+          ],
+          [
+            60,
+            59,
+            30,
+            34
+          ],
+          [
+            61,
+            60,
+            27,
+            14
+          ],
+          [
+            62,
+            61,
+            18,
+            20
+          ],
+          [
+            63,
+            62,
+            23,
+            44
+          ],
+          [
+            64,
+            63,
+            21,
+            19
+          ],
+          [
+            65,
+            64,
+            23,
+            58
+          ],
+          [
+            66,
+            65,
+            19,
+            26
+          ],
+          [
+            67,
+            66,
+            15,
+            26
+          ],
+          [
+            68,
+            67,
+            20,
+            15
+          ],
+          [
+            69,
+            68,
+            24,
+            25
+          ],
+          [
+            70,
+            69,
+            59,
+            27
+          ],
+          [
+            71,
+            70,
+            19,
+            17
+          ],
+          [
+            72,
+            71,
+            23,
+            22
+          ],
+          [
+            73,
+            72,
+            25,
+            32
+          ],
+          [
+            74,
+            73,
+            20,
+            18
+          ],
+          [
+            75,
+            74,
+            37,
+            39
+          ],
+          [
+            76,
+            75,
+            20,
+            21
+          ],
+          [
+            77,
+            76,
+            24,
+            29
+          ],
+          [
+            78,
+            77,
+            32,
+            17
+          ],
+          [
+            79,
+            78,
+            19,
+            34
+          ],
+          [
+            80,
+            79,
+            67,
+            42
+          ],
+          [
+            81,
+            80,
+            15,
+            20
+          ],
+          [
+            82,
+            81,
+            24,
+            30
+          ],
+          [
+            83,
+            82,
+            22,
+            24
+          ],
+          [
+            84,
+            83,
+            16,
+            15
+          ],
+          [
+            85,
+            84,
+            20,
+            40
+          ],
+          [
+            86,
+            85,
+            18,
+            26
+          ],
+          [
+            87,
+            86,
+            24,
+            70
+          ],
+          [
+            88,
+            87,
+            67,
+            20
+          ],
+          [
+            89,
+            88,
+            38,
+            77
+          ],
+          [
+            90,
+            89,
+            15,
+            41
+          ],
+          [
+            91,
+            90,
+            20,
+            61
+          ],
+          [
+            92,
+            91,
+            20,
+            33
+          ],
+          [
+            93,
+            92,
+            23,
+            35
+          ],
+          [
+            94,
+            93,
+            59,
+            19
+          ],
+          [
+            95,
+            94,
+            32,
+            36
+          ],
+          [
+            96,
+            95,
+            17,
+            15
+          ],
+          [
+            97,
+            96,
+            28,
+            83
+          ],
+          [
+            98,
+            97,
+            81,
+            15
+          ],
+          [
+            99,
+            98,
+            24,
+            13
+          ],
+          [
+            100,
+            99,
+            18,
+            25
+          ],
+          [
+            101,
+            100,
+            30,
+            7
+          ],
+          [
+            102,
+            101,
+            92,
+            21
+          ],
+          [
+            103,
+            102,
+            61,
+            84
+          ]
+        ]
+      },
+      "restart": null,
+      "tt_rounds": 0,
+      "acceptance_checks": 12,
+      "sketch_residual": 5.776626330591864e-09,
+      "memory": {
+        "gpu_basis_rows": 58,
+        "host_basis_rows": 47,
+        "gpu_basis_bytes": 16625958912,
+        "host_basis_bytes": 13472759808,
+        "cpu_capacity_bytes": 14046068736,
+        "host_mode": "pinned",
+        "loaded_rows": 237,
+        "transfer_and_staging_seconds": 12.582474623999815,
+        "capacity": 58,
+        "vector_bytes": 286654464
+      },
+      "device": "cuda:0",
+      "problem": {
+        "family": "neumann",
+        "n": 12,
+        "d": 7,
+        "N": 35831808,
+        "problem_seed": 102,
+        "index": 1,
+        "reference_max_rank": 3,
+        "operator": "Neumann path-graph Kronecker sum / (4*d)",
+        "rhs": "A*x_star + 0.1*unit_constant",
+        "reference_terms": 3,
+        "local_frequencies": [
+          [
+            [
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            [
+              0,
+              1,
+              2,
+              4,
+              5,
+              10
+            ],
+            [
+              0,
+              2,
+              3,
+              5,
+              7,
+              10
+            ],
+            [
+              0,
+              1,
+              3,
+              5,
+              6,
+              10
+            ],
+            [
+              0,
+              2,
+              4,
+              7,
+              8,
+              9
+            ],
+            [
+              0,
+              3,
+              4,
+              6,
+              8,
+              10
+            ],
+            [
+              0,
+              1,
+              3,
+              4,
+              5,
+              9
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              3,
+              4,
+              6,
+              10
+            ],
+            [
+              2,
+              3,
+              4,
+              5,
+              11
+            ],
+            [
+              0,
+              3,
+              4,
+              6,
+              7,
+              9
+            ],
+            [
+              0,
+              2,
+              3,
+              5,
+              6,
+              10
+            ],
+            [
+              0,
+              2,
+              5,
+              7,
+              8,
+              10
+            ],
+            [
+              0,
+              1,
+              2,
+              6,
+              8,
+              9
+            ],
+            [
+              0,
+              3,
+              5,
+              7,
+              9,
+              11
+            ]
+          ],
+          [
+            [
+              0,
+              3,
+              4,
+              5,
+              6,
+              9
+            ],
+            [
+              0,
+              5,
+              7,
+              8,
+              9,
+              11
+            ],
+            [
+              1,
+              3,
+              9,
+              10,
+              11
+            ],
+            [
+              0,
+              1,
+              3,
+              4,
+              6,
+              11
+            ],
+            [
+              0,
+              5,
+              6,
+              8,
+              9,
+              11
+            ],
+            [
+              0,
+              2,
+              3,
+              7,
+              8,
+              10
+            ],
+            [
+              0,
+              4,
+              5,
+              8,
+              9,
+              10
+            ]
+          ]
+        ],
+        "dense_global_objects": false,
+        "gap": 0.002433869550780835,
+        "spectral_max": 0.9829629131445341,
+        "sigma": 0.0012169347753904175,
+        "zero_multiplicity": 1,
+        "null_action_norm": 1.8993162412651573e-17,
+        "reference_null_coefficient": 1.7863478985817363e-17,
+        "index_argument": "Each local connected path Laplacian is symmetric PSD with one zero. Its Kronecker sum has exactly one semisimple zero; index=1.",
+        "spectral_split": "0 < sigma=gap/2 < every nonzero eigenvalue",
+        "global_dense_allocations": false
+      },
+      "rhs_sha256": "1db430afa45aa7a21e70e1e223cd6f6b8f0e59e3e5333187404976bca72fc491",
+      "env": {
+        "gpu": "NVIDIA L4",
+        "cuda": "13.0",
+        "torch": "2.14.1+cu130",
+        "python": "3.13.18",
+        "dtype": "torch.float64",
+        "threads": 1
+      }
+    }
+  ],
+  "rhs_sha256": "1db430afa45aa7a21e70e1e223cd6f6b8f0e59e3e5333187404976bca72fc491",
+  "notes": "## L4 上的全向量 DGMRES 优化对比\n\n只运行下一格，自动核对 NVIDIA L4。三种方法使用同一等权 $12^7$ Neumann 算例、零初值和双精度。核对右端项哈希，均要求原空间相对变换残差不超过 $10^{-8}$。每种方法在独立进程中预热，正式运行一次。只在原始实现和优化实现之间比较 DGMRES 的加速比。\n\n两个 DGMRES 均重启，最多 40 个修正方向。原实现使用 MGS。优化实现保留完整基，使用批量 CGS，投影后范数降至投影前的 $1/\\sqrt{2}$ 或以下时再正交化一次。另采用融合七维差分、预分配基和增量 Givens QR。优化版先在真实网格上与独立差分算子核对右端项和随机输入，预热和编译单列。TT-sDGMRES 复用前一轮的预测式 KRP 截断与 TTStack 设置。\n\n累计净时间包含求解所需的初始化、算子乘、正交化、最小二乘、重构及必要的真实残差检查。每十个方向额外采集的诊断和求解后独立全向量复核分别计时。结果由 compare_fast_dgmres.py 校验后导出。\n",
+  "config": {
+    "n": 12,
+    "d": 7,
+    "N": 35831808,
+    "maxit": 160,
+    "rows": 480,
+    "round_eps": 1e-08,
+    "tol": 1e-08,
+    "rank_cap": 256,
+    "basis_bytes": 536870912,
+    "seconds": 420.0,
+    "function_dim": 24,
+    "function_round_eps": 1e-08,
+    "function_seconds": 90.0,
+    "seeds": [
+      20261114,
+      20261151,
+      20261188
+    ],
+    "repeats": 3,
+    "period": 10,
+    "restart": null,
+    "initial_guess": "zero",
+    "problem_seed": 102,
+    "python": "3.9.13",
+    "timing": "Online includes sketch setup, reconstruction, M7 and true-residual acceptance. Offline oracle/Arnoldi audits excluded from online, included in wall.",
+    "policy": "Common KRP rounder and cap; failed validation raises, no fallback. M7 uses A-only Arnoldi sign action, never nullspace oracle. At correction anchor changes and sketch RHS is refreshed; basis images remain valid.",
+    "stopping": "Both sketched and actual transformed relative residual <= tol. No Drazin or nullspace oracle in stopping. M7 only at multiples of 10, no extra final call.",
+    "source_sha256": {
+      "experiments\\tt_m7_comparison_20261114\\analyze.py": "0e1d824ee5f7180ec7f8d72c7da29363a7162574bcbdaa9f7cd8ff5368d7af67",
+      "experiments\\tt_m7_comparison_20261114\\build_bundle.py": "f0517474e8d041fef77dfdf6f987fd1777370cb41a1c40275f87cb457a9eb2d9",
+      "experiments\\tt_m7_comparison_20261114\\engine.py": "5c4196073ec8a02c27f7967a1be0a73bee27ed9f758f7f76f74a571a0af5bbe2",
+      "experiments\\tt_m7_comparison_20261114\\run.py": "5cbcd068594a47c550441873d2f808f5aee1b941faaa1c6f3d32568873626608",
+      "experiments\\tt_m7_comparison_20261114\\test_engine.py": "5a14342bf7d23aace452993a576693c628bcaceea8e48a46f86eb7262bb8fd61"
+    },
+    "dependency_sha256": {
+      ".\\experiments\\sketch_comparison_20261018\\problem_solver.py": "8ff32a6f017199db5770db9a5966a15514b2d2aec1fe150d47afaa1067709e33",
+      ".\\experiments\\sketch_comparison_20261018\\sketches.py": "a7c3cb4aaca9cf5735ecee8ed6b58ab19d1e64df83ac664418f2891a07e9d041",
+      ".\\experiments\\sketch_scaling_20261018\\bounded_sketches.py": "86c45ef62dbefb4a860fab4205eb2e8a96de86dae3984e966c7f12c1f9d34e16",
+      ".\\experiments\\ttstack_paper_sync_20261018\\fused_sketch.py": "61d74569d57f3adca92d3a48317975b47225fc5c5dbb70aad703eee42b11c670",
+      ".\\experiments\\sketch_select_orth_20261019\\orthogonalization.py": "616e55575e1022e77b7b1772f5fa78908ab0e9854cfc025e9b834af51f4fe4f1",
+      ".\\experiments\\rounding_comparison_20261016\\random_round.py": "378d5270d3763a4303307bebddfd3c36e6a862ab2f2b29c718f80f9c819093ba",
+      "pytorch_version\\tt_core.py": "a6fec3beb53c7210e649e6d7b477bc2d88b4babf9751de5d8df4f4aca5d901f0",
+      "pytorch_version\\runtime_setup.py": "c8b843929b71a5291eef21691535b70bbaaac3d13faa77d8f7a026183ad29167"
+    }
+  },
+  "sources": {
+    "experiments/tt_m7_comparison_20261114/engine.py": "d304dd88e848d98ab8d439bcf1bacb88196b90ccd2bc32ea89acfe6f1327dc61",
+    "experiments/sketch_comparison_20261018/problem_solver.py": "0b0bb675cf6a2ce0a86f2bc6ec0fbf876c772a20b06ad12db26e4b0314787ddd",
+    "experiments/sketch_comparison_20261018/sketches.py": "b623c35b1e7d987394b3ae74f96d20e4902d61da8af194dacc7f78be90ab789e",
+    "experiments/sketch_scaling_20261018/bounded_sketches.py": "5f6483c23e4812111b29525d3e8c66ea63bac289e549581161421493f85614af",
+    "experiments/ttstack_paper_sync_20261018/fused_sketch.py": "ce3d6674a1c861e5fde10139e498c38546db16bfb0f6bec109afea9baaa3b10d",
+    "experiments/sketch_select_orth_20261019/orthogonalization.py": "616e55575e1022e77b7b1772f5fa78908ab0e9854cfc025e9b834af51f4fe4f1",
+    "experiments/rounding_comparison_20261016/random_round.py": "65aeeb0bd21551eaf619ab1fc6fbaab01314090c0bc9b398c899d1feba757902",
+    "pytorch_version/tt_core.py": "a6fec3beb53c7210e649e6d7b477bc2d88b4babf9751de5d8df4f4aca5d901f0",
+    "pytorch_version/runtime_setup.py": "c8b843929b71a5291eef21691535b70bbaaac3d13faa77d8f7a026183ad29167",
+    "baseline_pkg/solver.py": "e38dd1ebec06140745402576649110ca347fbd07efac5140cff5451a0c5bcc78",
+    "baseline_pkg/tt_ops.py": "cb2b09da70034d820f5644fb7d71300e36f8d2a2f1ca1a82093cb34e020169fa",
+    "baseline_pkg/problem.py": "3426dc817246e497c7bbec7698c9cf399571cc629ac88ebe67633274c93144e3",
+    "baseline_pkg/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "product_space.py": "38a9a0079cda0c67c993d43c9d96644e42f8a15086e1404f00c81c95c7b490c7",
+    "compare_baselines.py": "acf45da8600644b6d3e24a6c2fa1337ac350c846c775dc519a5029419ef9579f",
+    "four_runner.py": "97d7de089be4c0b3119818bb74f92a8256ee4268f94d0f72dc60db9a3c964de9",
+    "fast_givens.py": "86eb7ca0fd64827cd6c61a9aad12e69625285df79fd50903c9ea25c2c64f7b6f",
+    "fast_stencil.py": "78f398213ce55e13cc008cd0bab122e546be281f7072e874efa36a18e3adce49",
+    "fast_dgmres.py": "90f2a26952e5ed23f0878dc50d3c7e44a56d17229773e529c70316aa7ab8f9fc"
+  },
+  "supplement": {
+    "cell": "nt-sdgmres-q4-l4",
+    "notes": "## 全向量 sDGMRES 与 TT-sDGMRES 的同策略对比\n\n在 NVIDIA L4 上只运行此单元，补测全向量 sDGMRES 一次。前三条曲线沿用上一单元的数据。采用同一 $12^7$ Neumann 算例、双精度、零初值、相同的两份固定正交 TTStack 草图，$s=480$，块秩 8，随机种子 20261145 和 20261173。使用与 TT 版相同的选基代码，求解全部历史基上的小问题后保留系数绝对值最大的 4 项，不再拟合，按辅助草图范数归一化。不重启，不做 TT 截断。\n\n每十个方向或模型残差达标时重构解，草图和真实相对变换残差都不超过 $10^{-8}$ 才判定成功。初始化、两份草图、历史方向选择、基向量传输、重构和双重检查均计入净时间。较早的完整基向量保存在主存，GPU 保留最近 58 个。独立算子和草图复核另计。稠密向量上仅以 TT 结构存储随机映射，不对未知量作低秩压缩。\n",
+    "sources": {
+      "experiments/tt_m7_comparison_20261114/engine.py": "d304dd88e848d98ab8d439bcf1bacb88196b90ccd2bc32ea89acfe6f1327dc61",
+      "experiments/sketch_comparison_20261018/problem_solver.py": "0b0bb675cf6a2ce0a86f2bc6ec0fbf876c772a20b06ad12db26e4b0314787ddd",
+      "experiments/sketch_comparison_20261018/sketches.py": "b623c35b1e7d987394b3ae74f96d20e4902d61da8af194dacc7f78be90ab789e",
+      "experiments/sketch_scaling_20261018/bounded_sketches.py": "5f6483c23e4812111b29525d3e8c66ea63bac289e549581161421493f85614af",
+      "experiments/ttstack_paper_sync_20261018/fused_sketch.py": "ce3d6674a1c861e5fde10139e498c38546db16bfb0f6bec109afea9baaa3b10d",
+      "experiments/sketch_select_orth_20261019/orthogonalization.py": "616e55575e1022e77b7b1772f5fa78908ab0e9854cfc025e9b834af51f4fe4f1",
+      "experiments/rounding_comparison_20261016/random_round.py": "65aeeb0bd21551eaf619ab1fc6fbaab01314090c0bc9b398c899d1feba757902",
+      "pytorch_version/tt_core.py": "a6fec3beb53c7210e649e6d7b477bc2d88b4babf9751de5d8df4f4aca5d901f0",
+      "pytorch_version/runtime_setup.py": "c8b843929b71a5291eef21691535b70bbaaac3d13faa77d8f7a026183ad29167",
+      "baseline_pkg/solver.py": "e38dd1ebec06140745402576649110ca347fbd07efac5140cff5451a0c5bcc78",
+      "baseline_pkg/tt_ops.py": "cb2b09da70034d820f5644fb7d71300e36f8d2a2f1ca1a82093cb34e020169fa",
+      "baseline_pkg/problem.py": "3426dc817246e497c7bbec7698c9cf399571cc629ac88ebe67633274c93144e3",
+      "baseline_pkg/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "product_space.py": "38a9a0079cda0c67c993d43c9d96644e42f8a15086e1404f00c81c95c7b490c7",
+      "compare_baselines.py": "acf45da8600644b6d3e24a6c2fa1337ac350c846c775dc519a5029419ef9579f",
+      "four_runner.py": "1821b0ac48a3d3e19422ca75e6e3551f062a572c046ee374786749aea29e2a0d",
+      "fast_givens.py": "86eb7ca0fd64827cd6c61a9aad12e69625285df79fd50903c9ea25c2c64f7b6f",
+      "fast_stencil.py": "78f398213ce55e13cc008cd0bab122e546be281f7072e874efa36a18e3adce49",
+      "fast_dgmres.py": "90f2a26952e5ed23f0878dc50d3c7e44a56d17229773e529c70316aa7ab8f9fc",
+      "full_sdgmres.py": "d6241c7aeff9a9742326754f0837214d5541baf45a5de8a2d1adc89862663e19",
+      "full_stack.py": "f0c1df4766f4a51c9144f7e58fc6057566cc520c2c164c3629933ab6b686c0dd"
+    }
+  }
+}

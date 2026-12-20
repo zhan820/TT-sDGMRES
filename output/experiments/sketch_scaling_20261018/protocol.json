@@ -1,0 +1,127 @@
+{
+  "cases": [
+    {
+      "name": "N10x4",
+      "n": 10,
+      "d": 4,
+      "seed": 102,
+      "family": "neumann"
+    },
+    {
+      "name": "N12x5",
+      "n": 12,
+      "d": 5,
+      "seed": 105,
+      "family": "neumann"
+    },
+    {
+      "name": "N16x5",
+      "n": 16,
+      "d": 5,
+      "seed": 106,
+      "family": "neumann"
+    }
+  ],
+  "methods": [
+    "kr",
+    "ttstack_r8"
+  ],
+  "seeds": [
+    107,
+    131,
+    163,
+    197,
+    229
+  ],
+  "case_seeds": {
+    "N10x4": [
+      107,
+      131,
+      163,
+      197,
+      229
+    ],
+    "N12x5": [
+      107,
+      131,
+      163,
+      197,
+      229
+    ],
+    "N16x5": [
+      107,
+      131,
+      163
+    ]
+  },
+  "settings": {
+    "maxit": 160,
+    "tol": 1e-09,
+    "round_eps": 1e-11,
+    "window": 4,
+    "seed": 20261018,
+    "rounding": "randomized",
+    "max_seconds": 180.0,
+    "max_basis_bytes": 536870912
+  },
+  "rows": 384,
+  "max_workspace_bytes": 268435456,
+  "dtype": "float64",
+  "device": "CPU",
+  "torch_threads": 1,
+  "blas": [
+    {
+      "filepath": ".\\Library\\bin\\mkl_rt.1.dll",
+      "prefix": "mkl_rt",
+      "user_api": "blas",
+      "internal_api": "mkl",
+      "version": "2021.4-Product",
+      "num_threads": 1,
+      "threading_layer": "sequential"
+    },
+    {
+      "filepath": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\lib\\libiomp5md.dll",
+      "prefix": "libiomp",
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "version": null,
+      "num_threads": 1
+    },
+    {
+      "filepath": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\lib\\libiompstubs5md.dll",
+      "prefix": "libiomp",
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "version": null,
+      "num_threads": 1
+    }
+  ],
+  "python": "3.9.13 (main, Aug 25 2022, 23:51:50) [MSC v.1916 64 bit (AMD64)]",
+  "numpy": "1.21.5",
+  "torch": "2.7.0+cpu",
+  "scipy": "1.9.1",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "memory_at_freeze": {
+    "total_physical": 16361480192,
+    "available_physical": 2897784832,
+    "load": 82
+  },
+  "started": "2026-10-18 16:59:04",
+  "inner_rounding": "original Gaussian Khatri-Rao adaptive rounder, unchanged sample widths8/8/16 and safety_factor=.5",
+  "outer_ttstack": "R=8, P=rows/8; compare same rows and same problem, same inner Round RNG",
+  "stopping": "only sketched LS relative residual <=tol; true transformed residual and known Drazin error after run only",
+  "accuracy_evaluation": "transformed relative residual <=1e-5 and Drazin forward error <=1e-3",
+  "pairing": "method/KR by same problem and outer seed; both completions and physical accuracy required for speed comparison",
+  "timing": "setup+solver includes complete basis generation and final reconstruction; excludes problem, warmup and diagnose",
+  "resource": "512MiB retained basis cap and 180s formal soft iteration cap; pilot uses120s; final reconstruction included; resource-limit is not success",
+  "case_selection": "Candidate ladder decided before independent seed11 pilot; formal N10x4,N12x5,N16x5 frozen before held-out seeds. N12x6 exploratory pilot only. Largest case uses3 paired seeds because KR pilot took94s, smaller cases5. Pilot failures retained.",
+  "workspace_selection": "Exploratory pilot used64MiB. Before formal seeds, raise BOTH methods to256MiB because the KR fixed reorder at image rank800,n16 alone exceeds64MiB. Formal speeds must not be inferred from pilot timings.",
+  "note": "No full physical tensor/matrix is assembled, including diagnostics; N and actual TT storage ranks reported together.",
+  "source_hashes": {
+    "experiments\\sketch_scaling_20261018\\run_scaling.py": "29d3e03eeadec4b81464e9b4a17f225c1789785d60d27650a2dc0d40659535fe",
+    "experiments\\sketch_scaling_20261018\\bounded_sketches.py": "173f4a52b4b8b3a96c4be79f92e0cda1357eba8b67ef4563404d15f8bbb7193d",
+    "experiments\\sketch_comparison_20261018\\problem_solver.py": "70c8642ae4a7d0dfb39df2d93f92fa24abc2c2f9d410c0a3f68d23a3eae41af0",
+    "experiments\\sketch_comparison_20261018\\sketches.py": "ea80abbf78aaa8df3d5c16a634f1f74f76f8e387fd9f85aa23f9b1eb262be456",
+    "experiments\\rounding_comparison_20261016\\random_round.py": "378d5270d3763a4303307bebddfd3c36e6a862ab2f2b29c718f80f9c819093ba"
+  }
+}

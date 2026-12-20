@@ -1,0 +1,9 @@
+﻿case,method,threshold,directions,seconds,residual
+overflow,sync1728,0.1,20,0.5030583189998197,0.057294567380139105
+overflow,sync1728,0.01,60,4.611449298999901,0.008066332450078444
+overflow,sync1728,0.001,130,36.043776636000075,0.0009512145714687133
+overflow,sync1728,0.0001,,,
+overflow,sync1728,1e-05,,,
+overflow,sync1728,1e-06,,,
+overflow,sync1728,1e-07,,,
+overflow,sync1728,1e-08,,,

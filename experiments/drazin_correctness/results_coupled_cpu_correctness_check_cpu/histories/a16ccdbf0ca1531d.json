@@ -1,0 +1,347 @@
+{
+  "case": {
+    "n": 3,
+    "physical_order": 2,
+    "N": 45,
+    "regular_block_size": 9,
+    "index": 2,
+    "convection": 2.0,
+    "diffusion": 0.05,
+    "coupling": 4.0,
+    "shift": 0.1,
+    "interaction_terms": 12,
+    "zero_amplitude": 1.0,
+    "problem_seed": 1729,
+    "method": "dgmres",
+    "seed": 0
+  },
+  "config": {
+    "m": 12,
+    "max_cycles": 4,
+    "window": 2,
+    "tol": 1e-08,
+    "eps_basis": 1e-12,
+    "eps_solution": 1e-12,
+    "eps_initial": 1e-14,
+    "sketch_rows": 32,
+    "sketch_rank": 4,
+    "record_true_each_step": true,
+    "seed": 0
+  },
+  "problem_metadata": {
+    "family": "coupled_convection_diffusion_regular_plus_nilpotent",
+    "dimension": 45,
+    "regular_block_size": 9,
+    "dims": [
+      5,
+      3,
+      3
+    ],
+    "physical_order": 2,
+    "grid_points_per_physical_mode": 3,
+    "index": 2,
+    "diffusion": 0.05,
+    "convection": 2.0,
+    "coupling": 4.0,
+    "shift": 0.1,
+    "operator_scale": 26.02,
+    "regular_symmetric_part_lower_bound": 0.023654575907443368,
+    "regular_operator_norm_upper_bound": 1.0,
+    "diffusion_weights": [
+      1.0,
+      0.1
+    ],
+    "convection_weights": [
+      1.0,
+      1.3
+    ],
+    "pair_potential_terms": 1,
+    "full_order_potential_terms": 12,
+    "physical_kronecker_terms": 18,
+    "similarity_condition_number_exact": 5.0,
+    "operator_mpo_ranks_before_compression": [
+      19,
+      19
+    ],
+    "operator_mpo_ranks": [
+      2,
+      4
+    ],
+    "operator_mpo_storage_bytes": 1264,
+    "matrix_free_operator_storage_bytes": 1368,
+    "dense_matrix_storage_bytes_if_materialized": 16200,
+    "reference_tt_ranks": [
+      1,
+      3
+    ],
+    "rhs_tt_ranks": [
+      2,
+      3
+    ],
+    "operator_mpo_reference_relative_error": 5.658604159445141e-15,
+    "rhs_tt_relative_error": 3.3478960967948816e-15,
+    "input_tolerance": 1e-14,
+    "construction_seed": 1729,
+    "dtype": "float64",
+    "device": "cpu",
+    "zero_amplitude": 1.0,
+    "zero_amplitude_definition": "norm(b_null)/norm(A x_reference)",
+    "index_certificate": "sym(B) positive definite; J_a^a=0 and J_a^(a-1)!=0",
+    "dense_matrix_constructed": false
+  },
+  "metrics": {
+    "round_calls": 0,
+    "matvec_calls": 11,
+    "projection_count": 66,
+    "max_tt_rank": 1,
+    "peak_basis_bytes": 3960,
+    "sketch_rows": 0,
+    "sketch_rank": 0,
+    "rounding": "deterministic_QR_SVD",
+    "initialization": "matrix_free_transformed_residual_then_TT_SVD",
+    "certification": "matrix_free_original_operator_full_vector_float64",
+    "small_least_squares": "torch_SVD_on_solver_device",
+    "breakdown_events": 1,
+    "breakdown_tol": 2.220446049250313e-14,
+    "initial_tt_relative_error": null,
+    "total_correction_directions": 11,
+    "rhs_tt_relative_error": 3.3478960967948816e-15,
+    "eps_initial": 1e-14,
+    "seconds": 0.014585299999999801,
+    "diagnostic_seconds": 0.012484500000000232,
+    "total_seconds": 0.027069800000000033,
+    "actual_device": "cpu",
+    "dtype": "torch.float64",
+    "final_true_relative_residual": 1.1944089184577398e-14
+  },
+  "history": [
+    {
+      "cycle": 0,
+      "arnoldi_step": 0,
+      "correction_dim": 0,
+      "total_arnoldi_steps": 0,
+      "model_relative_residual": 1.0,
+      "true_relative_residual": 1.0,
+      "seconds": 0.0008960999999998442
+    },
+    {
+      "cycle": 1,
+      "arnoldi_step": 11,
+      "correction_dim": 11,
+      "total_arnoldi_steps": 11,
+      "model_relative_residual": 1.1320500786512666e-14,
+      "model_denominator": 0.060226630931314966,
+      "true_relative_residual": 1.1944089184577398e-14,
+      "seconds": 0.013256299999999666,
+      "breakdown": true,
+      "small_sigma_min": 5.222073996385598e-31
+    }
+  ],
+  "model_history": [
+    {
+      "cycle": 1,
+      "arnoldi_step": 3,
+      "correction_dim": 1,
+      "total_arnoldi_steps": 3,
+      "model_relative_residual": 0.7520387966559712,
+      "model_denominator": 0.060226630931314966,
+      "model_absolute_residual": 0.0452927630522294,
+      "small_sigma_min": 0.12936879722366487,
+      "small_rank": 1,
+      "breakdown": false
+    },
+    {
+      "cycle": 1,
+      "arnoldi_step": 4,
+      "correction_dim": 2,
+      "total_arnoldi_steps": 4,
+      "model_relative_residual": 0.14329413894000717,
+      "model_denominator": 0.060226630931314966,
+      "model_absolute_residual": 0.00863012322056038,
+      "small_sigma_min": 0.1289596024679938,
+      "small_rank": 2,
+      "breakdown": false
+    },
+    {
+      "cycle": 1,
+      "arnoldi_step": 5,
+      "correction_dim": 3,
+      "total_arnoldi_steps": 5,
+      "model_relative_residual": 0.06448733560294893,
+      "model_denominator": 0.060226630931314966,
+      "model_absolute_residual": 0.0038838549611026527,
+      "small_sigma_min": 0.024093970480770378,
+      "small_rank": 3,
+      "breakdown": false
+    },
+    {
+      "cycle": 1,
+      "arnoldi_step": 6,
+      "correction_dim": 4,
+      "total_arnoldi_steps": 6,
+      "model_relative_residual": 0.06303794313869047,
+      "model_denominator": 0.060226630931314966,
+      "model_absolute_residual": 0.0037965629360831297,
+      "small_sigma_min": 0.02400076428610767,
+      "small_rank": 4,
+      "breakdown": false
+    },
+    {
+      "cycle": 1,
+      "arnoldi_step": 7,
+      "correction_dim": 5,
+      "total_arnoldi_steps": 7,
+      "model_relative_residual": 0.04521224776658949,
+      "model_denominator": 0.060226630931314966,
+      "model_absolute_residual": 0.0027229813598135546,
+      "small_sigma_min": 0.008760283754249528,
+      "small_rank": 5,
+      "breakdown": false
+    },
+    {
+      "cycle": 1,
+      "arnoldi_step": 8,
+      "correction_dim": 6,
+      "total_arnoldi_steps": 8,
+      "model_relative_residual": 0.04027866044270224,
+      "model_denominator": 0.060226630931314966,
+      "model_absolute_residual": 0.002425848016890383,
+      "small_sigma_min": 0.008748928154315773,
+      "small_rank": 6,
+      "breakdown": false
+    },
+    {
+      "cycle": 1,
+      "arnoldi_step": 9,
+      "correction_dim": 7,
+      "total_arnoldi_steps": 9,
+      "model_relative_residual": 0.03318691347937783,
+      "model_denominator": 0.060226630931314966,
+      "model_absolute_residual": 0.00199873598987197,
+      "small_sigma_min": 0.0026043296541880348,
+      "small_rank": 7,
+      "breakdown": false
+    },
+    {
+      "cycle": 1,
+      "arnoldi_step": 10,
+      "correction_dim": 8,
+      "total_arnoldi_steps": 10,
+      "model_relative_residual": 0.014148072891287968,
+      "model_denominator": 0.060226630931314966,
+      "model_absolute_residual": 0.0008520907644129427,
+      "small_sigma_min": 0.002603122958072106,
+      "small_rank": 8,
+      "breakdown": false
+    },
+    {
+      "cycle": 1,
+      "arnoldi_step": 11,
+      "correction_dim": 11,
+      "total_arnoldi_steps": 11,
+      "model_relative_residual": 1.1320500786512666e-14,
+      "model_denominator": 0.060226630931314966,
+      "model_absolute_residual": 6.817956228269591e-16,
+      "small_sigma_min": 5.222073996385598e-31,
+      "small_rank": 9,
+      "breakdown": true
+    }
+  ],
+  "true_residual_history": [
+    {
+      "cycle": 0,
+      "arnoldi_step": 0,
+      "correction_dim": 0,
+      "total_arnoldi_steps": 0,
+      "model_relative_residual": 1.0,
+      "true_relative_residual": 1.0,
+      "seconds": 0.0008960999999998442,
+      "record_kind": "initial"
+    },
+    {
+      "cycle": 1,
+      "arnoldi_step": 3,
+      "correction_dim": 1,
+      "total_arnoldi_steps": 3,
+      "true_relative_residual": 0.7520387966559712,
+      "seconds": 0.004044099999999773,
+      "record_kind": "diagnostic"
+    },
+    {
+      "cycle": 1,
+      "arnoldi_step": 4,
+      "correction_dim": 2,
+      "total_arnoldi_steps": 4,
+      "true_relative_residual": 0.14329413894000742,
+      "seconds": 0.004792499999999755,
+      "record_kind": "diagnostic"
+    },
+    {
+      "cycle": 1,
+      "arnoldi_step": 5,
+      "correction_dim": 3,
+      "total_arnoldi_steps": 5,
+      "true_relative_residual": 0.06448733560294892,
+      "seconds": 0.005578299999999814,
+      "record_kind": "diagnostic"
+    },
+    {
+      "cycle": 1,
+      "arnoldi_step": 6,
+      "correction_dim": 4,
+      "total_arnoldi_steps": 6,
+      "true_relative_residual": 0.06303794313869059,
+      "seconds": 0.006439599999999768,
+      "record_kind": "diagnostic"
+    },
+    {
+      "cycle": 1,
+      "arnoldi_step": 7,
+      "correction_dim": 5,
+      "total_arnoldi_steps": 7,
+      "true_relative_residual": 0.045212247766589476,
+      "seconds": 0.0073608999999996705,
+      "record_kind": "diagnostic"
+    },
+    {
+      "cycle": 1,
+      "arnoldi_step": 8,
+      "correction_dim": 6,
+      "total_arnoldi_steps": 8,
+      "true_relative_residual": 0.04027866044270232,
+      "seconds": 0.00839769999999973,
+      "record_kind": "diagnostic"
+    },
+    {
+      "cycle": 1,
+      "arnoldi_step": 9,
+      "correction_dim": 7,
+      "total_arnoldi_steps": 9,
+      "true_relative_residual": 0.03318691347937789,
+      "seconds": 0.009868699999999286,
+      "record_kind": "diagnostic"
+    },
+    {
+      "cycle": 1,
+      "arnoldi_step": 10,
+      "correction_dim": 8,
+      "total_arnoldi_steps": 10,
+      "true_relative_residual": 0.014148072891288091,
+      "seconds": 0.010921499999999806,
+      "record_kind": "diagnostic"
+    },
+    {
+      "cycle": 1,
+      "arnoldi_step": 11,
+      "correction_dim": 11,
+      "total_arnoldi_steps": 11,
+      "model_relative_residual": 1.1320500786512666e-14,
+      "model_denominator": 0.060226630931314966,
+      "true_relative_residual": 1.1944089184577398e-14,
+      "seconds": 0.013256299999999666,
+      "breakdown": true,
+      "small_sigma_min": 5.222073996385598e-31,
+      "record_kind": "solver_check"
+    }
+  ]
+}

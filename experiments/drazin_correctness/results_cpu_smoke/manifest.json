@@ -1,0 +1,90 @@
+{
+  "experiment": "Drazin solution correctness",
+  "smoke": true,
+  "cases": [
+    {
+      "dims": [
+        4,
+        4,
+        4
+      ],
+      "index": 1,
+      "zero_amplitude": 1.0,
+      "problem_seed": 1729,
+      "method": "dgmres",
+      "seed": 0
+    },
+    {
+      "dims": [
+        4,
+        4,
+        4
+      ],
+      "index": 1,
+      "zero_amplitude": 1.0,
+      "problem_seed": 1729,
+      "method": "tt_dgmres",
+      "seed": 0
+    },
+    {
+      "dims": [
+        4,
+        4,
+        4
+      ],
+      "index": 1,
+      "zero_amplitude": 1.0,
+      "problem_seed": 1729,
+      "method": "tt_sdgmres",
+      "seed": 0
+    }
+  ],
+  "solver_configs": {
+    "08fa042db7059fd8": {
+      "m": 20,
+      "window": 2,
+      "eps_basis": 1e-12,
+      "eps_solution": 1e-12,
+      "tol": 1e-08,
+      "max_cycles": 10,
+      "sketch_rows": 32,
+      "sketch_rank": 4,
+      "seed": 0
+    },
+    "be8749bad9e99cf0": {
+      "m": 20,
+      "window": 2,
+      "eps_basis": 1e-12,
+      "eps_solution": 1e-12,
+      "tol": 1e-08,
+      "max_cycles": 10,
+      "sketch_rows": 32,
+      "sketch_rank": 4,
+      "seed": 0
+    },
+    "cf6f18939560173b": {
+      "m": 20,
+      "window": 2,
+      "eps_basis": 1e-12,
+      "eps_solution": 1e-12,
+      "tol": 1e-08,
+      "max_cycles": 10,
+      "sketch_rows": 32,
+      "sketch_rank": 4,
+      "seed": 0
+    }
+  },
+  "sources": {
+    "tt_ops.py": "93201ded63ec91b22b2f5345c2d4ce45c44776f2902b08e3cbead0ad721a3061",
+    "solvers.py": "6b90e82dff165be08a98eed4eefb40d545d657011b3d806d343cd0a30e4f18d1",
+    "problems.py": "b7b9339c21b74b7c044f865885db6c9beb1571e42bd910ea9cc475956a5eacf5",
+    "run_experiment.py": "4c95add2a517062163b22d1338bd8d501d6d55edaef33ec2b991ab2b27cdfc51"
+  },
+  "input_conversion_tolerance": 1e-14,
+  "solution_success_threshold": 1e-06,
+  "rounding": "deterministic QR-SVD TT-round for both TT methods",
+  "residual_definition": "norm(A^a (b-Ax)) / norm(A^a b)",
+  "null_pollution_definition": "norm(P_zero x) / norm(x_reference)",
+  "timing_scope": "solve call including its diagnostics; input/MPO preparation excluded",
+  "note": "Small correctness cases; timings are not large-scale performance evidence."
+}

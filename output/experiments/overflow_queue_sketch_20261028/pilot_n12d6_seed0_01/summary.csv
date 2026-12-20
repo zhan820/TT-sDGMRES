@@ -1,0 +1,5 @@
+﻿seed,method,status,target_met,returned_correction_dimension,algorithm_seconds,representation_setup_seconds,total_seconds,first_target_seconds,last_verified_seconds,transformed_relative_residual,backward_error_upper_bound,error
+0,kr_fixed,resource_limit,False,,0.6536000000000004,0.12104040000000005,0.7746404000000005,,,,,MemoryError: actual_transformed_TT_monitor: needs 183.9 MiB; budget 177.0 MiB
+0,otts_fixed,resource_limit,False,,0.659573,0.1133643000000002,0.7729373000000002,,,,,MemoryError: actual_transformed_TT_monitor: needs 183.9 MiB; budget 136.4 MiB
+0,kr_adaptive,resource_limit,False,,0.4861116999999999,0.12415299999999974,0.6102646999999997,,,,,MemoryError: actual_transformed_TT_monitor: needs 183.9 MiB; budget 157.1 MiB
+0,otts_adaptive,resource_limit,False,,8.3744092,0.11637640000000005,8.4907856,,,,,MemoryError: actual_transformed_TT_monitor: needs 183.9 MiB; budget 124.4 MiB

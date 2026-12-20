@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "role": "Small independent correctness test, not experimental evidence",
+  "dense_dimension": 64,
+  "checks": [
+    {
+      "width": 2,
+      "reported": 2.1962141729815162e-15,
+      "true": 1.3031275390207475,
+      "recovered_sketch": 1.404570369816632,
+      "relative_recovery_error": 0.7599039260231452
+    },
+    {
+      "width": 50,
+      "reported": 2.1962141729815162e-15,
+      "true": 4.78513788887556e-15,
+      "recovered_sketch": 4.9839072051513965e-15,
+      "relative_recovery_error": 4.75124047466622e-15
+    }
+  ]
+}

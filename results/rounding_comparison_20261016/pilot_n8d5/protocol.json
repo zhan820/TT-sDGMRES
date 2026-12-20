@@ -1,0 +1,57 @@
+{
+  "problem": "Normalized Neumann-Poisson, incompatible RHS, CP rank 3, null_ratio=0.1",
+  "n": 8,
+  "d": 5,
+  "unknowns": 32768,
+  "problem_seed": 20260906,
+  "methods": {
+    "stta": "STTA local sums + deterministic tolerance postround; STTA final reconstruction",
+    "rr": "Adaptive KRP randomized local sums and final TT sum; retain all TT basis",
+    "hybrid": "Same adaptive KRP local sums as RR; STTA history/final reconstruction"
+  },
+  "shared": "Exact rank-2 TT operator, no preconditioner, index 1, ell 1, x0 zero, common initial round",
+  "schedule": [
+    [
+      "stta",
+      17
+    ],
+    [
+      "rr",
+      17
+    ],
+    [
+      "hybrid",
+      17
+    ]
+  ],
+  "args": {
+    "output": "results\\rounding_comparison_20261016\\pilot_n8d5",
+    "n": 8,
+    "d": 5,
+    "problem_seed": 20260906,
+    "threads": 4,
+    "maxit": 240,
+    "max_seconds": 180.0,
+    "round_eps": 3e-08,
+    "target": 1e-07,
+    "projected_tol": 3e-06,
+    "check_every": 10,
+    "stta_rank": 50,
+    "oversampling": 20,
+    "rr_block": 8,
+    "rr_validation": 16,
+    "methods": [
+      "stta",
+      "rr",
+      "hybrid"
+    ],
+    "seeds": [
+      17
+    ],
+    "single": false
+  },
+  "timing": "Solver setup, iterative kernels, reconstruction, true certification included; common problem construction and independent dense validation excluded",
+  "success": "Original eta_1 <= target and constant-mode leakage <= 1e-12; independent dense validation required",
+  "randomness": "Matched external sketch seeds; STTA seed+100000; RR seed+200000; isolated child process per trial",
+  "interpretation": "Only successful time-to-target runs are speed comparisons; three seeds are descriptive, not a significance claim"
+}

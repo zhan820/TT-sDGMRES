@@ -1,0 +1,11 @@
+{
+  "expected": 26,
+  "observed": 26,
+  "unique": true,
+  "settings_match": true,
+  "inner_rounding": "KRP",
+  "physical_residual_checks": 0,
+  "errors": 0,
+  "accuracy_met": 26,
+  "resource_limited": 0
+}

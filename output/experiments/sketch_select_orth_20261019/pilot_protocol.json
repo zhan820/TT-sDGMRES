@@ -1,0 +1,59 @@
+{
+  "cases": [
+    {
+      "name": "N8x4",
+      "n": 8,
+      "d": 4,
+      "seed": 103,
+      "family": "neumann"
+    },
+    {
+      "name": "J2_10x4",
+      "n": 10,
+      "d": 4,
+      "seed": 109,
+      "family": "jordan_neumann"
+    },
+    {
+      "name": "J3_8x4",
+      "n": 8,
+      "d": 4,
+      "seed": 113,
+      "family": "jordan3_neumann"
+    }
+  ],
+  "seeds": [
+    [
+      107,
+      20261018
+    ]
+  ],
+  "methods": [
+    "ell1",
+    "ssa2",
+    "ssa4"
+  ],
+  "maxit": 200,
+  "rows": 480,
+  "auxiliary_rows": 480,
+  "tol": 1e-09,
+  "round_eps": 1e-11,
+  "max_seconds": 120.0,
+  "selection": "paper pinv: full sketch LS then keep top coefficients; no subset refit",
+  "normalization": "ssa: actual post-round auxiliary sketch norm; ell1: TT norm",
+  "auxiliary": "independent OTTS R8 seed=outer_seed+7000003; rows are a pilot choice, not an OSE certificate",
+  "stopping": "only direct outer sketched transformed residual",
+  "rounding": "unchanged adaptive Khatri-Rao, one selected sum per extension and one final sum",
+  "diagnostics": "post-run only; included failures are not successful solution timings",
+  "source_hashes": {
+    "experiments\\sketch_select_orth_20261019\\run_experiments.py": "fc332cbe3f3bfa0c2ca29628f24c8fafeb30b0ef8e3a245cddc0c02fc5409b76",
+    "experiments\\sketch_select_orth_20261019\\adopted_solver.py": "c3797dbf8584d2504a72aeafc8c3e8cef4c6382c7bd1438a3b4ab58612f0f7bf",
+    "experiments\\sketch_select_orth_20261019\\orthogonalization.py": "616e55575e1022e77b7b1772f5fa78908ab0e9854cfc025e9b834af51f4fe4f1",
+    "experiments\\pure_rr_convergence_20261019\\solver.py": "eee12de4999d4cfa3a4af7b65cf0e4499b4924afd02afa8ca739367993b19d0c",
+    "experiments\\pure_rr_convergence_20261019\\problems.py": "54f43fb932c32a80da512bc0270c4e7b8592def8c1f19d182b14e5296b36933b",
+    "experiments\\sketch_comparison_20261018\\problem_solver.py": "8ff32a6f017199db5770db9a5966a15514b2d2aec1fe150d47afaa1067709e33",
+    "experiments\\rounding_comparison_20261016\\random_round.py": "378d5270d3763a4303307bebddfd3c36e6a862ab2f2b29c718f80f9c819093ba",
+    "experiments\\sketch_scaling_20261018\\bounded_sketches.py": "86c45ef62dbefb4a860fab4205eb2e8a96de86dae3984e966c7f12c1f9d34e16",
+    "experiments\\ttstack_paper_sync_20261018\\fused_sketch.py": "61d74569d57f3adca92d3a48317975b47225fc5c5dbb70aad703eee42b11c670"
+  }
+}

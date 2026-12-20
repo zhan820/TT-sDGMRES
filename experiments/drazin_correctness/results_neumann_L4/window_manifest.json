@@ -1,0 +1,547 @@
+{
+  "notebook_sha256": "1e9c2ceae914d977b8960e4692b49869f21e562a32813452f61b1c09928283b5",
+  "notebook_url": null,
+  "repetitions": 1,
+  "points": 837,
+  "windows": [
+    2,
+    1
+  ],
+  "measurement": "Synchronized seconds through each check, excluding additional diagnostic reconstruction and logging. The projected solve includes setup, lift, original-space correction and verification.",
+  "direct_check": "Full-vector stencil on final solution only, outside timing.",
+  "counts": "Each cycle of n steps has sum(min(j,window),j=1..n) projections and n additional Arnoldi TT-rounds. Compressed and correction steps apply only to projected solves.",
+  "rank_test": "A sketched least-squares matrix W is numerically rank deficient if any singular value is at most max(W.shape)*eps64*sigma_max(W). Blank denotes unavailable diagnostics in the earlier window-2 runs.",
+  "sessions": "Window 1 was measured in one L4 session. Window 2 uses earlier L4 measurements with the same software and solver settings except the window.",
+  "records": [
+    {
+      "method": "tt_sdgmres",
+      "seed": 0,
+      "environment": {
+        "gpu": "NVIDIA L4",
+        "torch": "2.14.1+cu130",
+        "cuda": "13.0",
+        "python": "3.13.18",
+        "dtype": "float64",
+        "memory_bytes": 23659151360
+      },
+      "settings": {
+        "m": 40,
+        "max_cycles": 20,
+        "window": 2,
+        "tol": 1e-08,
+        "eps_basis": 1e-12,
+        "eps_solution": 1e-12,
+        "eps_initial": 1e-14,
+        "sketch_rows": 256,
+        "sketch_rank": 16,
+        "record_true_each_step": true,
+        "time_limit_seconds": 1200,
+        "seed": 0
+      },
+      "warmup_residual": 8.490266997546874e-09,
+      "problem": {
+        "family": "neumann_poisson_kronecker_sum",
+        "dimension": 248832,
+        "dims": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "physical_order": 5,
+        "grid_points_per_physical_mode": 12,
+        "index": 1,
+        "weights": [
+          1.0,
+          1.025,
+          1.05,
+          1.075,
+          1.1
+        ],
+        "operator_scale": 21.0,
+        "smallest_positive_eigenvalue": 0.003245159401041113,
+        "largest_eigenvalue": 0.9829629131445342,
+        "nonzero_spectral_condition": 302.9012728401507,
+        "operator_mpo_ranks": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "operator_mpo_storage_bytes": 18432,
+        "matrix_free_operator_storage_bytes": 40,
+        "reference_tt_ranks": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "rhs_tt_ranks": [
+          9,
+          9,
+          9,
+          9
+        ],
+        "reference_storage_bytes": 5376,
+        "rhs_storage_bytes": 25056,
+        "reference_cp_terms": 4,
+        "reference_local_coefficients": "normal / (1+k)^1.5 in normalized cosine basis; first-mode k=0 excluded",
+        "reference_norm": 0.9999999999999997,
+        "reference_null_component": 2.8101562031043378e-18,
+        "regular_rhs_norm": 0.07588264541583793,
+        "zero_amplitude": 1.0,
+        "zero_amplitude_definition": "norm(b_null)/norm(A x_reference)",
+        "input_tolerance": 1e-14,
+        "rhs_truncated": false,
+        "construction_seed": 1729,
+        "dtype": "float64",
+        "device": "cuda",
+        "index_certificate": "symmetric positive semidefinite; kernel is the constant tensor",
+        "dense_matrix_constructed": false,
+        "full_vectors_constructed": false
+      },
+      "status": "converged",
+      "iterations": 234,
+      "cycles": 10,
+      "check_seconds": 114.36901695199958,
+      "solver_seconds": 114.39843387799954,
+      "diagnostic_seconds": 449.1261225350005,
+      "true_relative_residual": 8.588295919833988e-09,
+      "dense_check": 8.588295921084131e-09,
+      "relative_solution_error": 2.754970093046729e-06,
+      "projection_count": 458,
+      "arnoldi_round_calls": 692,
+      "window": 2,
+      "least_squares_solves": 224
+    },
+    {
+      "method": "projected_tt_sdgmres",
+      "seed": 0,
+      "environment": {
+        "gpu": "NVIDIA L4",
+        "torch": "2.14.1+cu130",
+        "cuda": "13.0",
+        "python": "3.13.18",
+        "dtype": "float64",
+        "memory_bytes": 23659151360
+      },
+      "settings": {
+        "m": 40,
+        "max_cycles": 20,
+        "window": 2,
+        "tol": 1e-08,
+        "eps_basis": 1e-12,
+        "eps_solution": 1e-12,
+        "eps_initial": 1e-14,
+        "sketch_rows": 256,
+        "sketch_rank": 16,
+        "record_true_each_step": true,
+        "time_limit_seconds": 1200,
+        "seed": 0
+      },
+      "warmup_residual": 8.592765364924333e-09,
+      "problem": {
+        "family": "neumann_poisson_kronecker_sum",
+        "dimension": 248832,
+        "dims": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "physical_order": 5,
+        "grid_points_per_physical_mode": 12,
+        "index": 1,
+        "weights": [
+          1.0,
+          1.025,
+          1.05,
+          1.075,
+          1.1
+        ],
+        "operator_scale": 21.0,
+        "smallest_positive_eigenvalue": 0.003245159401041113,
+        "largest_eigenvalue": 0.9829629131445342,
+        "nonzero_spectral_condition": 302.9012728401507,
+        "operator_mpo_ranks": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "operator_mpo_storage_bytes": 18432,
+        "matrix_free_operator_storage_bytes": 40,
+        "reference_tt_ranks": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "rhs_tt_ranks": [
+          9,
+          9,
+          9,
+          9
+        ],
+        "reference_storage_bytes": 5376,
+        "rhs_storage_bytes": 25056,
+        "reference_cp_terms": 4,
+        "reference_local_coefficients": "normal / (1+k)^1.5 in normalized cosine basis; first-mode k=0 excluded",
+        "reference_norm": 0.9999999999999997,
+        "reference_null_component": 2.8101562031043378e-18,
+        "regular_rhs_norm": 0.07588264541583793,
+        "zero_amplitude": 1.0,
+        "zero_amplitude_definition": "norm(b_null)/norm(A x_reference)",
+        "input_tolerance": 1e-14,
+        "rhs_truncated": false,
+        "construction_seed": 1729,
+        "dtype": "float64",
+        "device": "cuda",
+        "index_certificate": "symmetric positive semidefinite; kernel is the constant tensor",
+        "dense_matrix_constructed": false,
+        "full_vectors_constructed": false
+      },
+      "status": "converged",
+      "iterations": 209,
+      "check_seconds": 47.67685224199994,
+      "solver_seconds": 47.67685224199994,
+      "true_relative_residual": 9.903571828042585e-09,
+      "dense_check": 9.903571825775694e-09,
+      "relative_solution_error": 5.657215882068639e-06,
+      "elapsed_seconds": 47.67685224199994,
+      "diagnostic_seconds": 164.10610732900005,
+      "cycles": 8,
+      "setup_seconds": 0.023253054000008433,
+      "start_ranks": [
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "reduced_dims": [
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "compressed_steps": 197,
+      "correction_steps": 12,
+      "projected_start_residual": 4.411563681034378e-07,
+      "true_residual": 9.903571828042585e-09,
+      "constant_component": 1.1832913578315177e-30,
+      "converged": true,
+      "projection_count": 410,
+      "arnoldi_round_calls": 619,
+      "window": 2,
+      "least_squares_solves": 201
+    },
+    {
+      "method": "tt_sdgmres",
+      "seed": 0,
+      "environment": {
+        "gpu": "NVIDIA L4",
+        "torch": "2.14.1+cu130",
+        "cuda": "13.0",
+        "python": "3.13.18",
+        "dtype": "float64",
+        "memory_bytes": 23659151360
+      },
+      "settings": {
+        "m": 40,
+        "max_cycles": 20,
+        "window": 1,
+        "tol": 1e-08,
+        "eps_basis": 1e-12,
+        "eps_solution": 1e-12,
+        "eps_initial": 1e-14,
+        "sketch_rows": 256,
+        "sketch_rank": 16,
+        "record_true_each_step": true,
+        "time_limit_seconds": 1200,
+        "seed": 0
+      },
+      "warmup_residual": 9.475966880685084e-09,
+      "problem": {
+        "family": "neumann_poisson_kronecker_sum",
+        "dimension": 248832,
+        "dims": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "physical_order": 5,
+        "grid_points_per_physical_mode": 12,
+        "index": 1,
+        "weights": [
+          1.0,
+          1.025,
+          1.05,
+          1.075,
+          1.1
+        ],
+        "operator_scale": 21.0,
+        "smallest_positive_eigenvalue": 0.003245159401041113,
+        "largest_eigenvalue": 0.9829629131445342,
+        "nonzero_spectral_condition": 302.9012728401507,
+        "operator_mpo_ranks": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "operator_mpo_storage_bytes": 18432,
+        "matrix_free_operator_storage_bytes": 40,
+        "reference_tt_ranks": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "rhs_tt_ranks": [
+          9,
+          9,
+          9,
+          9
+        ],
+        "reference_storage_bytes": 5376,
+        "rhs_storage_bytes": 25056,
+        "reference_cp_terms": 4,
+        "reference_local_coefficients": "normal / (1+k)^1.5 in normalized cosine basis; first-mode k=0 excluded",
+        "reference_norm": 0.9999999999999997,
+        "reference_null_component": 2.8101562031043378e-18,
+        "regular_rhs_norm": 0.07588264541583793,
+        "zero_amplitude": 1.0,
+        "zero_amplitude_definition": "norm(b_null)/norm(A x_reference)",
+        "input_tolerance": 1e-14,
+        "rhs_truncated": false,
+        "construction_seed": 1729,
+        "dtype": "float64",
+        "device": "cuda",
+        "index_certificate": "symmetric positive semidefinite; kernel is the constant tensor",
+        "dense_matrix_constructed": false,
+        "full_vectors_constructed": false
+      },
+      "status": "converged",
+      "iterations": 210,
+      "cycles": 8,
+      "check_seconds": 94.2402095700009,
+      "solver_seconds": 94.27157799300102,
+      "diagnostic_seconds": 477.297012496999,
+      "true_relative_residual": 9.898579562168223e-09,
+      "dense_check": 9.898579568381684e-09,
+      "relative_solution_error": 4.260355780166731e-06,
+      "diagnostics": [
+        {
+          "projection_count": 210,
+          "arnoldi_round_calls": 420,
+          "max_tt_rank": 144,
+          "breakdown_events": 0,
+          "dims": [
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "steps": 210,
+          "cycles": 8,
+          "deficient": 4,
+          "smallest_sigma": 1.734557374095994e-13,
+          "checked_steps": [
+            41,
+            82,
+            123,
+            164,
+            201,
+            204,
+            206,
+            210
+          ]
+        }
+      ],
+      "projection_count": 210,
+      "arnoldi_round_calls": 420,
+      "rank_deficient_solves": 4,
+      "window": 1,
+      "least_squares_solves": 202
+    },
+    {
+      "method": "projected_tt_sdgmres",
+      "seed": 0,
+      "environment": {
+        "gpu": "NVIDIA L4",
+        "torch": "2.14.1+cu130",
+        "cuda": "13.0",
+        "python": "3.13.18",
+        "dtype": "float64",
+        "memory_bytes": 23659151360
+      },
+      "settings": {
+        "m": 40,
+        "max_cycles": 20,
+        "window": 1,
+        "tol": 1e-08,
+        "eps_basis": 1e-12,
+        "eps_solution": 1e-12,
+        "eps_initial": 1e-14,
+        "sketch_rows": 256,
+        "sketch_rank": 16,
+        "record_true_each_step": true,
+        "time_limit_seconds": 1200,
+        "seed": 0
+      },
+      "warmup_residual": 9.004930989972223e-09,
+      "problem": {
+        "family": "neumann_poisson_kronecker_sum",
+        "dimension": 248832,
+        "dims": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "physical_order": 5,
+        "grid_points_per_physical_mode": 12,
+        "index": 1,
+        "weights": [
+          1.0,
+          1.025,
+          1.05,
+          1.075,
+          1.1
+        ],
+        "operator_scale": 21.0,
+        "smallest_positive_eigenvalue": 0.003245159401041113,
+        "largest_eigenvalue": 0.9829629131445342,
+        "nonzero_spectral_condition": 302.9012728401507,
+        "operator_mpo_ranks": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "operator_mpo_storage_bytes": 18432,
+        "matrix_free_operator_storage_bytes": 40,
+        "reference_tt_ranks": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "rhs_tt_ranks": [
+          9,
+          9,
+          9,
+          9
+        ],
+        "reference_storage_bytes": 5376,
+        "rhs_storage_bytes": 25056,
+        "reference_cp_terms": 4,
+        "reference_local_coefficients": "normal / (1+k)^1.5 in normalized cosine basis; first-mode k=0 excluded",
+        "reference_norm": 0.9999999999999997,
+        "reference_null_component": 2.8101562031043378e-18,
+        "regular_rhs_norm": 0.07588264541583793,
+        "zero_amplitude": 1.0,
+        "zero_amplitude_definition": "norm(b_null)/norm(A x_reference)",
+        "input_tolerance": 1e-14,
+        "rhs_truncated": false,
+        "construction_seed": 1729,
+        "dtype": "float64",
+        "device": "cuda",
+        "index_certificate": "symmetric positive semidefinite; kernel is the constant tensor",
+        "dense_matrix_constructed": false,
+        "full_vectors_constructed": false
+      },
+      "status": "converged",
+      "iterations": 211,
+      "check_seconds": 45.32560262700022,
+      "solver_seconds": 45.32560262700022,
+      "true_relative_residual": 8.342412574271902e-09,
+      "dense_check": 8.342412584606326e-09,
+      "relative_solution_error": 4.400373157465534e-06,
+      "elapsed_seconds": 45.32560262700022,
+      "diagnostic_seconds": 202.71957385199974,
+      "cycles": 7,
+      "setup_seconds": 0.022538299999979472,
+      "start_ranks": [
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "reduced_dims": [
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "compressed_steps": 199,
+      "correction_steps": 12,
+      "projected_start_residual": 3.603516204916239e-07,
+      "true_residual": 8.342412574271902e-09,
+      "constant_component": 3.862262991962074e-27,
+      "converged": true,
+      "diagnostics": [
+        {
+          "projection_count": 199,
+          "arnoldi_round_calls": 398,
+          "max_tt_rank": 81,
+          "breakdown_events": 0,
+          "dims": [
+            9,
+            9,
+            9,
+            9,
+            9
+          ],
+          "steps": 199,
+          "cycles": 6,
+          "deficient": 4,
+          "smallest_sigma": 1.2335321695324818e-13,
+          "checked_steps": [
+            41,
+            82,
+            123,
+            164,
+            197,
+            199
+          ]
+        },
+        {
+          "projection_count": 12,
+          "arnoldi_round_calls": 24,
+          "max_tt_rank": 144,
+          "breakdown_events": 0,
+          "dims": [
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "steps": 12,
+          "cycles": 1,
+          "deficient": 0,
+          "smallest_sigma": 0.0004713314442721347,
+          "checked_steps": [
+            12
+          ]
+        }
+      ],
+      "projection_count": 211,
+      "arnoldi_round_calls": 422,
+      "rank_deficient_solves": 4,
+      "window": 1,
+      "least_squares_solves": 204
+    }
+  ]
+}

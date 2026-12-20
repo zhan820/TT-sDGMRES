@@ -1,0 +1,56 @@
+{
+  "indices": [
+    1,
+    2,
+    3
+  ],
+  "curves_per_panel": 9,
+  "measured_observations": 157,
+  "analytic_anchors": 9,
+  "artifacts": {
+    "jordan_indices_overlay.pdf": {
+      "sha256": "5ad3624166cd66d72b9fd7e27c32918dfb2a3f3847dfa705540a06389f5fcce3",
+      "bytes": 36017
+    },
+    "jordan_indices_overlay.svg": {
+      "sha256": "e930521eeb9e220c8590b894375411aa0de51b4a98f3d8208a25bce5c76bdc83",
+      "bytes": 52548
+    },
+    "jordan_indices_overlay.png": {
+      "sha256": "931973022a8093438fcd33b45ee86fe0d4cde4396f9936ea96914dabc8a34af7",
+      "bytes": 593848
+    },
+    "jordan_indices_overlay.preview.png": {
+      "sha256": "8316c4c67562db70a624f9ff572ff8540aad9f5b38c0b4377e07bd00241b02db",
+      "bytes": 169127
+    },
+    "jordan_indices_overlay.source_data.json": {
+      "sha256": "c5e73b772dc41a239bb00f86408cbdff678601ba1c2d1068997dcd0c6e1a7de3",
+      "bytes": 418539
+    },
+    "jordan_indices_overlay.trajectory.csv": {
+      "sha256": "19534030d4d78c9477f3c035f517f78be9d0f94eea9a576b12e96125ca4c6f2e",
+      "bytes": 118747
+    },
+    "jordan_indices_overlay.caption.txt": {
+      "sha256": "fe012509c2e7a358ee7282bc72f5cf4b4cc9bdd6ff0e2b71952ab3e9a9e2b934",
+      "bytes": 1648
+    },
+    "jordan_indices_overlay.alignment.json": {
+      "sha256": "fde14f419828f721a65dcf0da8bb31617c2582df3a69235da6ea200321e8b61b",
+      "bytes": 1408
+    },
+    "jordan_indices_overlay.collision.json": {
+      "sha256": "400cbfa3471a0613f92f67953300b675f54084fdf228128bb53960c65bfe2e69",
+      "bytes": 595
+    },
+    "jordan_indices_overlay.qa_notes.json": {
+      "sha256": "9f610ae3cee612ec57200a595d14b5da39cc36c6d984baaf5e647aab00d8008a",
+      "bytes": 5699
+    },
+    "plot_overlay.py": {
+      "sha256": "3369f9d745cd9bc78d46d165afe95c25ea4fbf29fb322554d2cf5effce09757f",
+      "bytes": 27878
+    }
+  }
+}

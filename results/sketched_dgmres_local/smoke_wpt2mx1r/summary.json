@@ -1,0 +1,35 @@
+{
+  "mode": "smoke",
+  "verified": true,
+  "all_target_met": true,
+  "rows": [
+    {
+      "method": "original_TT_DGMRES",
+      "seed": 17,
+      "seconds": 0.11927479999999946,
+      "iterations": 5,
+      "eta": 6.618073949920699e-16,
+      "target_met": true,
+      "solution_ranks": [
+        4
+      ],
+      "peak_basis_rank": null,
+      "source": ".\\results\\sketched_dgmres_local\\smoke_wpt2mx1r\\original\\original__seed17.json"
+    },
+    {
+      "method": "sketched_TT_DGMRES",
+      "seed": 17,
+      "seconds": 0.047325499999999465,
+      "iterations": 5,
+      "eta": 3.179311999394477e-16,
+      "target_met": true,
+      "solution_ranks": [
+        4
+      ],
+      "peak_basis_rank": 3,
+      "source": ".\\results\\sketched_dgmres_local\\smoke_wpt2mx1r\\sketched\\sketched__seed17.json"
+    }
+  ],
+  "whole_method_speedup_vs_sketched_median": null,
+  "scope": "极小算例仅检查入口与正确性，不用于评价加速。"
+}

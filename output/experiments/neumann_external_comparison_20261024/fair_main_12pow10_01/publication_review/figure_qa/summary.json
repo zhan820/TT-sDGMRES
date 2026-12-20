@@ -1,0 +1,47 @@
+[
+  {
+    "check": "source_preflight",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "check": "neumann_residual_candidate_time.fonts",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "check": "neumann_residual_candidate_time.collisions",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "check": "neumann_residual_algorithm_time.fonts",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "check": "neumann_residual_algorithm_time.collisions",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "check": "neumann_residual_work_counts.fonts",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "check": "neumann_residual_work_counts.collisions",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "check": "neumann_returned_solution_accuracy.fonts",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "check": "neumann_returned_solution_accuracy.collisions",
+    "exit_code": 0,
+    "stderr": ""
+  }
+]

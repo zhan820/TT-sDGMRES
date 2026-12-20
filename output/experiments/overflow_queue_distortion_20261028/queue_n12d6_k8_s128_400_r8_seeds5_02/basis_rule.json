@@ -1,0 +1,7 @@
+{
+  "rule": "ell=1 from paper-aligned TT-sDGMRES; shared across all sketches",
+  "initial": "v1=normalize(round(Ab,round_eps,rank_cap))",
+  "recurrence": "u=Av; h=<v,u>; w=round(u-hv); v_next=w/||w||",
+  "measured_columns": "Z_k=[unrounded Ab, unrounded A**2 v1,...,unrounded A**2 vk]",
+  "source_model": "experiments/overflow_queue_sketch_20261028/problem.py"
+}

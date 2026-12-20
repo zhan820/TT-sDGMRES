@@ -1,0 +1,6 @@
+{
+  "phase": "cpu_correctness_check",
+  "runs": 3,
+  "residual_successes": 3,
+  "formal_performance_results": false
+}

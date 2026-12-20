@@ -1,0 +1,255 @@
+{
+  "summary": {
+    "method": "hybrid",
+    "config": {
+      "method": "hybrid",
+      "index": 1,
+      "maxit": 12,
+      "sketch_rows": 24,
+      "local_window": 1,
+      "round_eps": 3e-08,
+      "target_eta": 1e-07,
+      "projected_tol": 3e-06,
+      "check_every": 1,
+      "stta_rank": 6,
+      "oversampling": 8,
+      "rr_initial_block": 8,
+      "rr_increment": 8,
+      "rr_validation_samples": 16,
+      "seed": 17,
+      "max_seconds": 30.0
+    },
+    "status": "true_target_met",
+    "target_met": true,
+    "iterations": 5,
+    "solver_seconds": 0.04324050000000135,
+    "diagnostics_seconds": 0.0007120000000000459,
+    "total_seconds": 0.04395250000000139,
+    "eta": 3.21677340160546e-16,
+    "transformed_relative_residual": 3.17482891642974e-15,
+    "ordinary_relative_residual": 0.09950371902099855,
+    "transformed_residual_norm": 3.5794471271565973e-16,
+    "solution_norm": 1.000000000000001,
+    "relative_target_space_leakage": 1.520632110846985e-16,
+    "forward_error": 1.6630268081129557e-15,
+    "solution_ranks": [
+      4
+    ],
+    "peak_basis_rank": 4,
+    "peak_unrounded_image_rank": 16,
+    "peak_basis_bytes": 192,
+    "peak_stta_bytes": 6720,
+    "peak_accounted_persistent_bytes": 9984,
+    "timings": {
+      "initial_A": 0.00041199999999896875,
+      "norm": 0.002551199999997422,
+      "external_sketch_setup": 0.0002911000000000996,
+      "external_sketch": 0.001869199999998017,
+      "stta_setup": 0.00015400000000020952,
+      "rr_setup": 2.729999999928623e-05,
+      "shared_initial_round": 0.0010815999999991277,
+      "range_projection": 0.0040370999999943535,
+      "stta_capture": 0.0025630999999997073,
+      "arnoldi_A": 0.0011465000000008274,
+      "objective_A": 0.0010184000000013071,
+      "least_squares": 0.0014489999999991454,
+      "stta_reconstruction": 0.003622299999999967,
+      "stta_final_postround": 0.004259900000002759,
+      "true_verification": 0.012071899999996916,
+      "orthogonalization_inner": 0.0008871999999993108,
+      "rr_local_sum": 0.003971500000002237
+    },
+    "counts": {
+      "initial_A": 1,
+      "norm": 7,
+      "external_sketch_setup": 1,
+      "external_sketch": 6,
+      "stta_setup": 1,
+      "rr_setup": 1,
+      "shared_initial_round": 1,
+      "range_projection": 10,
+      "stta_capture": 5,
+      "arnoldi_A": 5,
+      "objective_A": 5,
+      "least_squares": 5,
+      "stta_reconstruction": 5,
+      "stta_final_postround": 5,
+      "true_verification": 5,
+      "orthogonalization_inner": 4,
+      "rr_local_sum": 4
+    },
+    "rr_stats": {
+      "calls": 4,
+      "single_calls": 0,
+      "sum_calls": 4,
+      "summands": 8,
+      "gaussian_columns": 128,
+      "validation_tests": 4,
+      "failed_validation_tests": 0,
+      "basis_expansions": 0,
+      "failures": 0,
+      "zero_returns": 0,
+      "max_output_rank": 3,
+      "max_summands": 2,
+      "max_sample_entries": 48,
+      "seconds": 0.003943699999998884,
+      "norm_policy": "shared_KRP_estimate",
+      "validation_policy": "fresh_independent_KRP_empirical",
+      "safety_factor": 0.5,
+      "deterministic_rounding_fallbacks": 0
+    },
+    "rr_final_stats": {},
+    "memory_note": "Accounted persistent components only; excludes temporary QR/SVD/RR workspace and process RSS",
+    "problem": {
+      "n_mode": 3,
+      "d": 2,
+      "shape": [
+        3,
+        3
+      ],
+      "unknowns": 9,
+      "index": 1,
+      "operator_norm_scaled": 1.0,
+      "lambda_min_positive_scaled": 0.16666666666666663,
+      "kappa_on_range": 6.000000000000002,
+      "cp_rank": 3,
+      "null_ratio": 0.1,
+      "seed": 20260906
+    },
+    "problem_seed": 20260906,
+    "measurement_wall_seconds": 0.044175799999999654
+  },
+  "history": [
+    {
+      "iteration": 1,
+      "projected_relative_residual": 0.5101499883767688,
+      "basis_ranks": [
+        4
+      ],
+      "basis_max_rank": 4,
+      "basis_bytes": 192,
+      "stta_bytes": 2112,
+      "accounted_persistent_bytes": 3840,
+      "coefficient_norm": 0.24812395160633058,
+      "true_eta": 0.15107545406352296,
+      "true_transformed_relative_residual": 0.4835565617674791,
+      "solution_max_rank": 4,
+      "elapsed_seconds": 0.014033100000000687
+    },
+    {
+      "iteration": 2,
+      "projected_relative_residual": 0.22263684730723018,
+      "basis_ranks": [
+        4
+      ],
+      "basis_max_rank": 4,
+      "basis_bytes": 192,
+      "stta_bytes": 3264,
+      "accounted_persistent_bytes": 5376,
+      "coefficient_norm": 0.4466678399081648,
+      "true_eta": 0.05618503496710167,
+      "true_transformed_relative_residual": 0.27877711887144446,
+      "solution_max_rank": 4,
+      "elapsed_seconds": 0.02224520000000041
+    },
+    {
+      "iteration": 3,
+      "projected_relative_residual": 0.14008303803566013,
+      "basis_ranks": [
+        4
+      ],
+      "basis_max_rank": 4,
+      "basis_bytes": 192,
+      "stta_bytes": 4416,
+      "accounted_persistent_bytes": 6912,
+      "coefficient_norm": 0.5231737240503795,
+      "true_eta": 0.028689990287149744,
+      "true_transformed_relative_residual": 0.16998078045503087,
+      "solution_max_rank": 4,
+      "elapsed_seconds": 0.029936100000000465
+    },
+    {
+      "iteration": 4,
+      "projected_relative_residual": 0.07653765196046719,
+      "basis_ranks": [
+        4
+      ],
+      "basis_max_rank": 4,
+      "basis_bytes": 192,
+      "stta_bytes": 5568,
+      "accounted_persistent_bytes": 8448,
+      "coefficient_norm": 0.688606201930924,
+      "true_eta": 0.009872565084344224,
+      "true_transformed_relative_residual": 0.08541662802483328,
+      "solution_max_rank": 4,
+      "elapsed_seconds": 0.03723060000000089
+    },
+    {
+      "iteration": 5,
+      "projected_relative_residual": 9.134357860324456e-16,
+      "basis_ranks": [
+        4
+      ],
+      "basis_max_rank": 4,
+      "basis_bytes": 192,
+      "stta_bytes": 6720,
+      "accounted_persistent_bytes": 9984,
+      "coefficient_norm": 0.9008685774249491,
+      "true_eta": 3.21677340160546e-16,
+      "true_transformed_relative_residual": 3.17482891642974e-15,
+      "solution_max_rank": 4,
+      "elapsed_seconds": 0.04323970000000088
+    }
+  ],
+  "environment": {
+    "python": "3.9.13 (main, Aug 25 2022, 23:51:50) [MSC v.1916 64 bit (AMD64)]",
+    "executable": "python",
+    "torch": "2.7.0+cpu",
+    "numpy": "1.21.5",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "threads": 4,
+    "threadpools": [
+      {
+        "filepath": ".\\Library\\bin\\mkl_rt.1.dll",
+        "prefix": "mkl_rt",
+        "user_api": "blas",
+        "internal_api": "mkl",
+        "version": "2021.4-Product",
+        "num_threads": 1,
+        "threading_layer": "sequential"
+      },
+      {
+        "filepath": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\lib\\libiomp5md.dll",
+        "prefix": "libiomp",
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "version": null,
+        "num_threads": 4
+      },
+      {
+        "filepath": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\lib\\libiompstubs5md.dll",
+        "prefix": "libiomp",
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "version": null,
+        "num_threads": 1
+      }
+    ],
+    "pid": 36500,
+    "common_problem_setup_seconds_excluded": 4.083353800000001,
+    "source_sha256": {
+      ".\\experiments\\rounding_comparison_20261016\\random_round.py": "378d5270d3763a4303307bebddfd3c36e6a862ab2f2b29c718f80f9c819093ba",
+      ".\\experiments\\rounding_comparison_20261016\\run_experiment.py": "fa536a2c6e9ea4ecc50f94a49e1577942ac22880608b1c279cdfa3d6de090388",
+      ".\\experiments\\rounding_comparison_20261016\\solver.py": "35d9a52773d2b4e36139392f21bccc8f9eba317510d0c1885d71f779490c8cdd",
+      ".\\experiments\\rounding_comparison_20261016\\stta_ops.py": "605be27ca1831fead1a35256c5eee79697f454f35064c809bbcf9c9850763810",
+      ".\\experiments\\rounding_comparison_20261016\\test_random_round.py": "9269ecc1ec0ad84e6fc45f6d1edefcb5c2371cb87af0214e107eb461bae73564",
+      ".\\experiments\\rounding_comparison_20261016\\test_stta_ops.py": "77259e0d043b75cd174f9c38bd2c76668c8be9dc8f3cfb228b5db9ed453d381d",
+      ".\\experiments\\rounding_comparison_20261016\\verify_results.py": "30a5398102a986f4980f59222d5e860d978186e21578de717d33759ef60d2b30",
+      "pytorch_version\\tt_core.py": "a6fec3beb53c7210e649e6d7b477bc2d88b4babf9751de5d8df4f4aca5d901f0",
+      "pytorch_version\\backend_cells.json": "8df85f8bc82f8f123b7356b5d3e18187769f6b7eac4213bca850d5f84e397133",
+      ".\\reproduce_tt_sgmres\\tt_sgmres_pytorch.py": "3a18a183f05ee7fa21e2e7f7f59aa0612463f41ac0f957557f2a4f79ffe63924",
+      ".\\experiments\\sgmres_fourway_20261015\\source_stta.py": "3e294284c4c0c4f6d8a682f9e0a37b1bd84ea74e8f1c51f1a28e5d9858911379"
+    },
+    "engine_hash": "b3545e9689200e3e717a836853809127b05c61f138a2397f353767a76e9f76b2"
+  }
+}

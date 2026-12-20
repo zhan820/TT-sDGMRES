@@ -1,0 +1,405 @@
+{
+  "source_sha256": "6db189cddece1bfef36a8796f07f887a6f902dae84bc599455bd7ff6c1e29a56",
+  "source_rows": 80,
+  "N": 1024,
+  "indices": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "selected_rows": 12,
+  "amplitude": 1.0,
+  "seed": 0,
+  "residual_threshold": 1e-08,
+  "metric": "timed",
+  "curves": [
+    {
+      "run_key": "a83fadcebb7bffd3",
+      "method": "dgmres",
+      "index": 1,
+      "seed": 0,
+      "steps": [
+        0,
+        20
+      ],
+      "values": [
+        1.0,
+        5.105479333940141e-09
+      ],
+      "check_steps": [
+        0,
+        20
+      ],
+      "check_values": [
+        1.0,
+        5.105479333940141e-09
+      ],
+      "history_sha256": "935651930887519ebe9ef5630571043d944f8f3b4d264530a55669209644a1e2",
+      "seconds": [
+        0.00014856799998597126,
+        0.04774697500033653
+      ]
+    },
+    {
+      "run_key": "3ed9a9d2f303fa4c",
+      "method": "tt_dgmres",
+      "index": 1,
+      "seed": 0,
+      "steps": [
+        0,
+        20
+      ],
+      "values": [
+        1.0,
+        5.105482178985532e-09
+      ],
+      "check_steps": [
+        0,
+        20
+      ],
+      "check_values": [
+        1.0,
+        5.105482178985532e-09
+      ],
+      "history_sha256": "11f2de0fe3cdb6a7bf3bd003651fed38870d9e5156170b8bd30d40fde7565cc7",
+      "seconds": [
+        0.0022675580003124196,
+        2.656674123000357
+      ]
+    },
+    {
+      "run_key": "71361ec7feea838f",
+      "method": "tt_sdgmres",
+      "index": 1,
+      "seed": 0,
+      "steps": [
+        0,
+        19,
+        22
+      ],
+      "values": [
+        1.0,
+        1.4821667491769907e-08,
+        6.1814702629662474e-09
+      ],
+      "check_steps": [
+        0,
+        19,
+        22
+      ],
+      "check_values": [
+        1.0,
+        1.4821667491769907e-08,
+        6.1814702629662474e-09
+      ],
+      "history_sha256": "a3b7826b2cf586ea93044b591f67253edbf95acaf40d4c4b6234d9f6af087981",
+      "seconds": [
+        0.0023359359997812135,
+        0.9802056999997149,
+        1.1381534339998325
+      ]
+    },
+    {
+      "run_key": "a5ab4c7dad71a644",
+      "method": "dgmres",
+      "index": 2,
+      "seed": 0,
+      "steps": [
+        0,
+        22
+      ],
+      "values": [
+        1.0,
+        9.436623169634484e-09
+      ],
+      "check_steps": [
+        0,
+        22
+      ],
+      "check_values": [
+        1.0,
+        9.436623169634484e-09
+      ],
+      "history_sha256": "cc89e1b90a7ca801985fe6ac03b1979ab35b5706775f0bf45a503f6cc43a6cda",
+      "seconds": [
+        0.00016768400018918328,
+        0.05056585400006952
+      ]
+    },
+    {
+      "run_key": "2dee066ea07d24d4",
+      "method": "tt_dgmres",
+      "index": 2,
+      "seed": 0,
+      "steps": [
+        0,
+        22
+      ],
+      "values": [
+        1.0,
+        9.43662646537085e-09
+      ],
+      "check_steps": [
+        0,
+        22
+      ],
+      "check_values": [
+        1.0,
+        9.43662646537085e-09
+      ],
+      "history_sha256": "2a7910b70b0184b56df25a66548f5810eb39e748935c07f7f0194c1211a8fae6",
+      "seconds": [
+        0.0023611110000274493,
+        3.1317882490002376
+      ]
+    },
+    {
+      "run_key": "4ca7c2a3136f37b8",
+      "method": "tt_sdgmres",
+      "index": 2,
+      "seed": 0,
+      "steps": [
+        0,
+        22,
+        25
+      ],
+      "values": [
+        1.0,
+        1.1552312814358817e-08,
+        9.402226675767775e-09
+      ],
+      "check_steps": [
+        0,
+        22,
+        25
+      ],
+      "check_values": [
+        1.0,
+        1.1552312814358817e-08,
+        9.402226675767775e-09
+      ],
+      "history_sha256": "0ae899f6291a20577b01f2f4c6577cf936b16691c7fea7c4bc492f31b40bcd1b",
+      "seconds": [
+        0.0020746549998875707,
+        1.1346014820001074,
+        1.2966326549999394
+      ]
+    },
+    {
+      "run_key": "e36bde962ce03156",
+      "method": "dgmres",
+      "index": 3,
+      "seed": 0,
+      "steps": [
+        0,
+        23,
+        31
+      ],
+      "values": [
+        1.0,
+        2.6627414934928207e-08,
+        6.985167105906789e-09
+      ],
+      "check_steps": [
+        0,
+        23,
+        31
+      ],
+      "check_values": [
+        1.0,
+        2.6627414934928207e-08,
+        6.985167105906789e-09
+      ],
+      "history_sha256": "508c1ab09eef27f78b8b430aea036c10bda6ee8a04558802b8a3bfbf87ba4487",
+      "seconds": [
+        0.0002077539998026623,
+        0.05364799300014056,
+        0.06176420200017674
+      ]
+    },
+    {
+      "run_key": "d73763eae9f390f5",
+      "method": "tt_dgmres",
+      "index": 3,
+      "seed": 0,
+      "steps": [
+        0,
+        23,
+        31
+      ],
+      "values": [
+        1.0,
+        2.6627420119758437e-08,
+        6.985172574200281e-09
+      ],
+      "check_steps": [
+        0,
+        23,
+        31
+      ],
+      "check_values": [
+        1.0,
+        2.6627420119758437e-08,
+        6.985172574200281e-09
+      ],
+      "history_sha256": "7866504340ab47123d7774871a19141c79f2787040ba68c0242afca9e934ca02",
+      "seconds": [
+        0.0021748580002167728,
+        3.3818030960001124,
+        3.936156657000083
+      ]
+    },
+    {
+      "run_key": "c9c3eb83098eceeb",
+      "method": "tt_sdgmres",
+      "index": 3,
+      "seed": 0,
+      "steps": [
+        0,
+        23,
+        31
+      ],
+      "values": [
+        1.0,
+        3.168411502020229e-08,
+        7.959372191134333e-09
+      ],
+      "check_steps": [
+        0,
+        23,
+        31
+      ],
+      "check_values": [
+        1.0,
+        3.168411502020229e-08,
+        7.959372191134333e-09
+      ],
+      "history_sha256": "b81a2c076f9b408ac2504cd4ecbe5814066a2c31beab74582c3a8ad4787e41c8",
+      "seconds": [
+        0.0021387289998529013,
+        1.1753167249999024,
+        1.5598113559999547
+      ]
+    },
+    {
+      "run_key": "fa9088c030aa6c7e",
+      "method": "dgmres",
+      "index": 4,
+      "seed": 0,
+      "steps": [
+        0,
+        24,
+        35
+      ],
+      "values": [
+        1.0,
+        5.7016848158145596e-08,
+        9.473214221351482e-09
+      ],
+      "check_steps": [
+        0,
+        24,
+        35
+      ],
+      "check_values": [
+        1.0,
+        5.7016848158145596e-08,
+        9.473214221351482e-09
+      ],
+      "history_sha256": "643bedd141bc672c01b06d5b84f844a02ce25d3bd7fa4e7775bdfa7ed1576fef",
+      "seconds": [
+        0.0002526910002416116,
+        0.056989170000179,
+        0.06974289400022826
+      ]
+    },
+    {
+      "run_key": "063d2c023a01064e",
+      "method": "tt_dgmres",
+      "index": 4,
+      "seed": 0,
+      "steps": [
+        0,
+        24,
+        35
+      ],
+      "values": [
+        1.0,
+        5.70168594459185e-08,
+        9.473217340694574e-09
+      ],
+      "check_steps": [
+        0,
+        24,
+        35
+      ],
+      "check_values": [
+        1.0,
+        5.70168594459185e-08,
+        9.473217340694574e-09
+      ],
+      "history_sha256": "a3ba073219603fc2eec5d8439285b1599bcfde484065e9fca49cf50aab6d1fb4",
+      "seconds": [
+        0.0023948759999257163,
+        4.034281231000023,
+        4.961945594000099
+      ]
+    },
+    {
+      "run_key": "c12954e4c346bd38",
+      "method": "tt_sdgmres",
+      "index": 4,
+      "seed": 0,
+      "steps": [
+        0,
+        24,
+        36
+      ],
+      "values": [
+        1.0,
+        7.546026044067169e-08,
+        7.471944436451315e-09
+      ],
+      "check_steps": [
+        0,
+        24,
+        36
+      ],
+      "check_values": [
+        1.0,
+        7.546026044067169e-08,
+        7.471944436451315e-09
+      ],
+      "history_sha256": "7554ffe8fe5c9116b0a700cf2afb905027e59fcd07044112e9b04c8f42161c07",
+      "seconds": [
+        0.0022342110000863613,
+        1.222295294000105,
+        1.7976785260002544
+      ]
+    }
+  ],
+  "trace_sha256": null,
+  "trace_provenance": null,
+  "figure_question": "When did each solver verify the specified residual tolerance?",
+  "archetype": "quantitative_grid",
+  "physical_size_inches": [
+    7.2,
+    5.5
+  ],
+  "selection_rule": "largest supplied N, specified generalized-nullspace amplitude and sketch seed; all available indices",
+  "unplotted_rows": 68,
+  "unplotted_rows_destination": "All original observations remain in the terminal-results tables.",
+  "aggregation": "none; each curve is one observed run",
+  "spread": "not applicable to fixed-seed trajectories; other seeds are in the terminal table",
+  "interpolation": "none; line segments join recorded points only",
+  "point_offsets": "none, all timestamped checks are shown",
+  "true_denominator": "norm(A^a b)",
+  "model_denominator": "original model_denominator; sketched method uses norm(S A^a b) in each cycle",
+  "font_contract": "User-requested monochrome SIAM-style serif typography replaces the Nature default sans-serif.",
+  "alignment_status": "PASS",
+  "horizontal_axis": "history.seconds",
+  "time_unit": "s",
+  "time_origin": "start of solve including initialization and residual checks",
+  "observation_count": 32
+}

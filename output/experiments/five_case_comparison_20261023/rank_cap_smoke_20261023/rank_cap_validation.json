@@ -1,0 +1,130 @@
+{
+  "passed": true,
+  "groups": 15,
+  "rank_cap": 3,
+  "records": [
+    {
+      "case": "neumann",
+      "method": "tt_dgmres",
+      "status": "iteration_limit",
+      "final_rank": 3,
+      "basis_forced": 72,
+      "update_forced": 14
+    },
+    {
+      "case": "neumann",
+      "method": "sketched_standard",
+      "status": "iteration_limit",
+      "final_rank": 3,
+      "basis_forced": 72,
+      "update_forced": 14
+    },
+    {
+      "case": "neumann",
+      "method": "accelerated",
+      "status": "iteration_limit",
+      "final_rank": 3,
+      "basis_forced": 16,
+      "update_forced": 4
+    },
+    {
+      "case": "coupled_diffusion",
+      "method": "tt_dgmres",
+      "status": "iteration_limit",
+      "final_rank": 3,
+      "basis_forced": 72,
+      "update_forced": 14
+    },
+    {
+      "case": "coupled_diffusion",
+      "method": "sketched_standard",
+      "status": "iteration_limit",
+      "final_rank": 3,
+      "basis_forced": 72,
+      "update_forced": 14
+    },
+    {
+      "case": "coupled_diffusion",
+      "method": "accelerated",
+      "status": "iteration_limit",
+      "final_rank": 3,
+      "basis_forced": 16,
+      "update_forced": 4
+    },
+    {
+      "case": "convection_diffusion",
+      "method": "tt_dgmres",
+      "status": "iteration_limit",
+      "final_rank": 3,
+      "basis_forced": 72,
+      "update_forced": 14
+    },
+    {
+      "case": "convection_diffusion",
+      "method": "sketched_standard",
+      "status": "iteration_limit",
+      "final_rank": 3,
+      "basis_forced": 72,
+      "update_forced": 14
+    },
+    {
+      "case": "convection_diffusion",
+      "method": "accelerated",
+      "status": "iteration_limit",
+      "final_rank": 3,
+      "basis_forced": 16,
+      "update_forced": 4
+    },
+    {
+      "case": "markov",
+      "method": "tt_dgmres",
+      "status": "iteration_limit",
+      "final_rank": 3,
+      "basis_forced": 72,
+      "update_forced": 14
+    },
+    {
+      "case": "markov",
+      "method": "sketched_standard",
+      "status": "iteration_limit",
+      "final_rank": 3,
+      "basis_forced": 72,
+      "update_forced": 14
+    },
+    {
+      "case": "markov",
+      "method": "accelerated",
+      "status": "iteration_limit",
+      "final_rank": 3,
+      "basis_forced": 16,
+      "update_forced": 4
+    },
+    {
+      "case": "jordan",
+      "method": "tt_dgmres",
+      "status": "iteration_limit",
+      "final_rank": 3,
+      "basis_forced": 72,
+      "update_forced": 14
+    },
+    {
+      "case": "jordan",
+      "method": "sketched_standard",
+      "status": "iteration_limit",
+      "final_rank": 3,
+      "basis_forced": 72,
+      "update_forced": 14
+    },
+    {
+      "case": "jordan",
+      "method": "accelerated",
+      "status": "iteration_limit",
+      "final_rank": 3,
+      "basis_forced": 16,
+      "update_forced": 4
+    }
+  ],
+  "png_count": 10,
+  "pdf_count": 10,
+  "scope": "4^3, 8 steps; forced rank-cap workflow only, not a convergence comparison"
+}

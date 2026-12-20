@@ -1,0 +1,94 @@
+{
+  "case": "neumann",
+  "problem_parameters": {
+    "n": 4,
+    "d": 3,
+    "seed": 2026,
+    "reference_terms": 3,
+    "null_component": 0.1,
+    "diffusion": 1.0
+  },
+  "solver_config": {
+    "max_iterations": 8,
+    "cycle_length": 5,
+    "tolerance": 1e-06,
+    "basis_round_tolerance": 1e-09,
+    "update_round_tolerance": 1e-09,
+    "sketch_rows": 48,
+    "auxiliary_rows": 48,
+    "sketch_block_rank": 8,
+    "sketch_workspace_bytes": 67108864,
+    "seed": 20261023,
+    "white_threshold": 10000.0,
+    "restart_threshold": 1000000.0,
+    "max_restarts": 4,
+    "rescue_after_restarts": 2,
+    "rescue_directions": 4,
+    "initial_block": 8,
+    "increment": 8,
+    "validation_samples": 16,
+    "safety_factor": 0.5,
+    "adaptive_max_rank": null,
+    "max_basis_bytes": 536870912,
+    "power_cache_bytes": 268435456,
+    "reuse_operator_power": true,
+    "breakdown_relative_tolerance": 1.4210854715202004e-14,
+    "diagnostic_power_budget_bytes": 268435456,
+    "max_seconds": 60.0
+  },
+  "shape": [
+    4,
+    4,
+    4
+  ],
+  "N": 64,
+  "problem_metadata": {
+    "family": "neumann",
+    "shape": [
+      4,
+      4,
+      4
+    ],
+    "N": 64,
+    "n": 4,
+    "d": 3,
+    "index": 1,
+    "problem_seed": 2026,
+    "parameters": {
+      "n": 4,
+      "d": 3,
+      "seed": 2026,
+      "reference_terms": 3,
+      "null_component": 0.1,
+      "diffusion": 1.0
+    },
+    "operator": "diffusion * Neumann Kronecker sum / (4*d)",
+    "operator_ranks": [
+      2,
+      2
+    ],
+    "reference_max_rank": 3,
+    "rhs": "b = A*x_star + null_component*q; A^index*q = 0",
+    "reference": "x_star = A^D*b is manufactured, and is never used by the solver",
+    "null_basis_kind": "orthonormal nullspace basis",
+    "dense_global_objects": false,
+    "boundary": "homogeneous Neumann",
+    "symmetric": true
+  },
+  "problem_build_seconds": 0.013608800000000087,
+  "diagnostic_setup_seconds": 0.0034568000000003707,
+  "diagnostic_definition": {
+    "metric": "transformed_normwise_backward_error_frobenius",
+    "definition": "norm(A^a b - A^(a+1) x)/(norm(A^(a+1),'fro')*norm(x)+norm(A^a b))",
+    "norm_evaluation": "exact formal TT difference followed by nontruncating QR",
+    "diagnostic_power_budget_bytes": 268435456,
+    "operator_frobenius_norm": 3.3665016461206925,
+    "transformed_operator_frobenius_norm": 1.8905221696859502,
+    "b_norm": 0.4348392949125301,
+    "transformed_rhs_norm": 0.22077365356384443,
+    "setup_seconds": 0.0034492999999997664
+  },
+  "default_plot_metric": "transformed_system_Frobenius_scaled_normwise_backward_error",
+  "diagnostics_control_stopping": false,
+  "smoke_run": true
+}

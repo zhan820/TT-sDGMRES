@@ -1,0 +1,19 @@
+{
+  "command": "python experiments/ttstack_round_ablation_20261018/test_ttstack_round.py",
+  "tests_run": 7,
+  "passed": 7,
+  "failed": 0,
+  "test_wall_seconds": 0.576,
+  "coverage": [
+    "tiny dense suffix contractions for all cuts, ranks 1/4/8 and partial output block",
+    "R=1 exact same-seed equivalence to KRP sampling and adaptive rounding",
+    "single tensor and weighted sum compression: actual relative error <= requested epsilon",
+    "explicit rank cap failure with no deterministic fallback",
+    "unit second moment Monte Carlo",
+    "private RNG does not change global generator"
+  ],
+  "monte_carlo_draws_per_rank": 512,
+  "mean_squared_norm_ratio": {"1": 0.9548520308487327, "4": 1.0141576711707954, "8": 1.0043420957385003},
+  "standard_error": {"1": 0.027326074625849867, "4": 0.02413654843926408, "8": 0.02139114160887797},
+  "note": "Small correctness and scaling checks, not a high-probability adaptive error theorem. Tests ran after all benchmark timers ended."
+}

@@ -1,0 +1,1465 @@
+{
+ "method": "amen",
+ "trace": [
+  {
+   "step": 0,
+   "seconds": 0.015295700000001133,
+   "rank": 2,
+   "ranks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "eta": 12137.560192357276
+  },
+  {
+   "step": 1,
+   "seconds": 0.16220170000000067,
+   "rank": 6,
+   "ranks": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "eta": 0.010798305608358306,
+   "local_residual": 12811.494877647954,
+   "max_change": 12761.48263765802,
+   "native_last": false
+  },
+  {
+   "step": 2,
+   "seconds": 0.6612453000000009,
+   "rank": 10,
+   "ranks": [
+    9,
+    9,
+    10,
+    10,
+    10,
+    10,
+    10,
+    9,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "eta": 1.3751068935043181e-05,
+   "local_residual": 0.00446116447281378,
+   "max_change": 0.008935402638895903,
+   "native_last": false
+  },
+  {
+   "step": 3,
+   "seconds": 1.3486094000000008,
+   "rank": 13,
+   "ranks": [
+    11,
+    11,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    13,
+    13,
+    13,
+    13,
+    13,
+    13,
+    12
+   ],
+   "eta": 3.176482879421038e-07,
+   "local_residual": 1.3536083321812805e-06,
+   "max_change": 4.604301231585638e-06,
+   "native_last": false
+  },
+  {
+   "step": 4,
+   "seconds": 2.133582500000001,
+   "rank": 15,
+   "ranks": [
+    12,
+    13,
+    14,
+    14,
+    14,
+    14,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    14,
+    13
+   ],
+   "eta": 3.75091412365218e-08,
+   "local_residual": 1.1275206421097675e-08,
+   "max_change": 9.57244412604714e-08,
+   "native_last": false
+  },
+  {
+   "step": 5,
+   "seconds": 2.7847420000000014,
+   "rank": 18,
+   "ranks": [
+    13,
+    15,
+    16,
+    16,
+    16,
+    17,
+    17,
+    18,
+    18,
+    18,
+    18,
+    17,
+    17,
+    16,
+    14
+   ],
+   "eta": 1.614476097346215e-08,
+   "local_residual": 3.6529040069214665e-10,
+   "max_change": 1.2744688684288888e-08,
+   "native_last": false
+  },
+  {
+   "step": 6,
+   "seconds": 3.2718811,
+   "rank": 19,
+   "ranks": [
+    14,
+    15,
+    17,
+    17,
+    18,
+    18,
+    18,
+    19,
+    19,
+    18,
+    18,
+    18,
+    17,
+    16,
+    14
+   ],
+   "eta": 1.1897983871989467e-08,
+   "local_residual": 9.620993687539831e-11,
+   "max_change": 2.1533583527006657e-09,
+   "native_last": false
+  },
+  {
+   "step": 7,
+   "seconds": 3.4496742000000005,
+   "rank": 15,
+   "ranks": [
+    11,
+    12,
+    13,
+    14,
+    14,
+    14,
+    14,
+    15,
+    15,
+    14,
+    14,
+    14,
+    13,
+    12,
+    10
+   ],
+   "eta": 1.0993037094093277e-08,
+   "local_residual": 2.0286567071889205e-11,
+   "max_change": 6.193597488914631e-09,
+   "native_last": true
+  }
+ ],
+ "seconds": 3.450237399999999,
+ "peak_rank": 19,
+ "status": "native_stop",
+ "converged": false,
+ "steps": 7,
+ "residual": 1.0993037094093277e-08,
+ "solution_rank": 15,
+ "gamma": 9.849327523889823,
+ "seed": 20261116,
+ "setup_s": 0.00427050000000051,
+ "local_tol": 1e-10,
+ "initial_guess": "normalized_centered",
+ "iteration_unit": "sweep",
+ "gauge": "A + gamma e e^T, e = ones / sqrt(N)",
+ "first_hit": 3,
+ "n": 20,
+ "d": 16,
+ "case": "neumann",
+ "visits": [
+  [
+   1,
+   "backward",
+   15
+  ],
+  [
+   1,
+   "backward",
+   14
+  ],
+  [
+   1,
+   "backward",
+   13
+  ],
+  [
+   1,
+   "backward",
+   12
+  ],
+  [
+   1,
+   "backward",
+   11
+  ],
+  [
+   1,
+   "backward",
+   10
+  ],
+  [
+   1,
+   "backward",
+   9
+  ],
+  [
+   1,
+   "backward",
+   8
+  ],
+  [
+   1,
+   "backward",
+   7
+  ],
+  [
+   1,
+   "backward",
+   6
+  ],
+  [
+   1,
+   "backward",
+   5
+  ],
+  [
+   1,
+   "backward",
+   4
+  ],
+  [
+   1,
+   "backward",
+   3
+  ],
+  [
+   1,
+   "backward",
+   2
+  ],
+  [
+   1,
+   "backward",
+   1
+  ],
+  [
+   1,
+   "forward",
+   0
+  ],
+  [
+   1,
+   "forward",
+   1
+  ],
+  [
+   1,
+   "forward",
+   2
+  ],
+  [
+   1,
+   "forward",
+   3
+  ],
+  [
+   1,
+   "forward",
+   4
+  ],
+  [
+   1,
+   "forward",
+   5
+  ],
+  [
+   1,
+   "forward",
+   6
+  ],
+  [
+   1,
+   "forward",
+   7
+  ],
+  [
+   1,
+   "forward",
+   8
+  ],
+  [
+   1,
+   "forward",
+   9
+  ],
+  [
+   1,
+   "forward",
+   10
+  ],
+  [
+   1,
+   "forward",
+   11
+  ],
+  [
+   1,
+   "forward",
+   12
+  ],
+  [
+   1,
+   "forward",
+   13
+  ],
+  [
+   1,
+   "forward",
+   14
+  ],
+  [
+   1,
+   "forward",
+   15
+  ],
+  [
+   2,
+   "backward",
+   15
+  ],
+  [
+   2,
+   "backward",
+   14
+  ],
+  [
+   2,
+   "backward",
+   13
+  ],
+  [
+   2,
+   "backward",
+   12
+  ],
+  [
+   2,
+   "backward",
+   11
+  ],
+  [
+   2,
+   "backward",
+   10
+  ],
+  [
+   2,
+   "backward",
+   9
+  ],
+  [
+   2,
+   "backward",
+   8
+  ],
+  [
+   2,
+   "backward",
+   7
+  ],
+  [
+   2,
+   "backward",
+   6
+  ],
+  [
+   2,
+   "backward",
+   5
+  ],
+  [
+   2,
+   "backward",
+   4
+  ],
+  [
+   2,
+   "backward",
+   3
+  ],
+  [
+   2,
+   "backward",
+   2
+  ],
+  [
+   2,
+   "backward",
+   1
+  ],
+  [
+   2,
+   "forward",
+   0
+  ],
+  [
+   2,
+   "forward",
+   1
+  ],
+  [
+   2,
+   "forward",
+   2
+  ],
+  [
+   2,
+   "forward",
+   3
+  ],
+  [
+   2,
+   "forward",
+   4
+  ],
+  [
+   2,
+   "forward",
+   5
+  ],
+  [
+   2,
+   "forward",
+   6
+  ],
+  [
+   2,
+   "forward",
+   7
+  ],
+  [
+   2,
+   "forward",
+   8
+  ],
+  [
+   2,
+   "forward",
+   9
+  ],
+  [
+   2,
+   "forward",
+   10
+  ],
+  [
+   2,
+   "forward",
+   11
+  ],
+  [
+   2,
+   "forward",
+   12
+  ],
+  [
+   2,
+   "forward",
+   13
+  ],
+  [
+   2,
+   "forward",
+   14
+  ],
+  [
+   2,
+   "forward",
+   15
+  ],
+  [
+   3,
+   "backward",
+   15
+  ],
+  [
+   3,
+   "backward",
+   14
+  ],
+  [
+   3,
+   "backward",
+   13
+  ],
+  [
+   3,
+   "backward",
+   12
+  ],
+  [
+   3,
+   "backward",
+   11
+  ],
+  [
+   3,
+   "backward",
+   10
+  ],
+  [
+   3,
+   "backward",
+   9
+  ],
+  [
+   3,
+   "backward",
+   8
+  ],
+  [
+   3,
+   "backward",
+   7
+  ],
+  [
+   3,
+   "backward",
+   6
+  ],
+  [
+   3,
+   "backward",
+   5
+  ],
+  [
+   3,
+   "backward",
+   4
+  ],
+  [
+   3,
+   "backward",
+   3
+  ],
+  [
+   3,
+   "backward",
+   2
+  ],
+  [
+   3,
+   "backward",
+   1
+  ],
+  [
+   3,
+   "forward",
+   0
+  ],
+  [
+   3,
+   "forward",
+   1
+  ],
+  [
+   3,
+   "forward",
+   2
+  ],
+  [
+   3,
+   "forward",
+   3
+  ],
+  [
+   3,
+   "forward",
+   4
+  ],
+  [
+   3,
+   "forward",
+   5
+  ],
+  [
+   3,
+   "forward",
+   6
+  ],
+  [
+   3,
+   "forward",
+   7
+  ],
+  [
+   3,
+   "forward",
+   8
+  ],
+  [
+   3,
+   "forward",
+   9
+  ],
+  [
+   3,
+   "forward",
+   10
+  ],
+  [
+   3,
+   "forward",
+   11
+  ],
+  [
+   3,
+   "forward",
+   12
+  ],
+  [
+   3,
+   "forward",
+   13
+  ],
+  [
+   3,
+   "forward",
+   14
+  ],
+  [
+   3,
+   "forward",
+   15
+  ],
+  [
+   4,
+   "backward",
+   15
+  ],
+  [
+   4,
+   "backward",
+   14
+  ],
+  [
+   4,
+   "backward",
+   13
+  ],
+  [
+   4,
+   "backward",
+   12
+  ],
+  [
+   4,
+   "backward",
+   11
+  ],
+  [
+   4,
+   "backward",
+   10
+  ],
+  [
+   4,
+   "backward",
+   9
+  ],
+  [
+   4,
+   "backward",
+   8
+  ],
+  [
+   4,
+   "backward",
+   7
+  ],
+  [
+   4,
+   "backward",
+   6
+  ],
+  [
+   4,
+   "backward",
+   5
+  ],
+  [
+   4,
+   "backward",
+   4
+  ],
+  [
+   4,
+   "backward",
+   3
+  ],
+  [
+   4,
+   "backward",
+   2
+  ],
+  [
+   4,
+   "backward",
+   1
+  ],
+  [
+   4,
+   "forward",
+   0
+  ],
+  [
+   4,
+   "forward",
+   1
+  ],
+  [
+   4,
+   "forward",
+   2
+  ],
+  [
+   4,
+   "forward",
+   3
+  ],
+  [
+   4,
+   "forward",
+   4
+  ],
+  [
+   4,
+   "forward",
+   5
+  ],
+  [
+   4,
+   "forward",
+   6
+  ],
+  [
+   4,
+   "forward",
+   7
+  ],
+  [
+   4,
+   "forward",
+   8
+  ],
+  [
+   4,
+   "forward",
+   9
+  ],
+  [
+   4,
+   "forward",
+   10
+  ],
+  [
+   4,
+   "forward",
+   11
+  ],
+  [
+   4,
+   "forward",
+   12
+  ],
+  [
+   4,
+   "forward",
+   13
+  ],
+  [
+   4,
+   "forward",
+   14
+  ],
+  [
+   4,
+   "forward",
+   15
+  ],
+  [
+   5,
+   "backward",
+   15
+  ],
+  [
+   5,
+   "backward",
+   14
+  ],
+  [
+   5,
+   "backward",
+   13
+  ],
+  [
+   5,
+   "backward",
+   12
+  ],
+  [
+   5,
+   "backward",
+   11
+  ],
+  [
+   5,
+   "backward",
+   10
+  ],
+  [
+   5,
+   "backward",
+   9
+  ],
+  [
+   5,
+   "backward",
+   8
+  ],
+  [
+   5,
+   "backward",
+   7
+  ],
+  [
+   5,
+   "backward",
+   6
+  ],
+  [
+   5,
+   "backward",
+   5
+  ],
+  [
+   5,
+   "backward",
+   4
+  ],
+  [
+   5,
+   "backward",
+   3
+  ],
+  [
+   5,
+   "backward",
+   2
+  ],
+  [
+   5,
+   "backward",
+   1
+  ],
+  [
+   5,
+   "forward",
+   0
+  ],
+  [
+   5,
+   "forward",
+   1
+  ],
+  [
+   5,
+   "forward",
+   2
+  ],
+  [
+   5,
+   "forward",
+   3
+  ],
+  [
+   5,
+   "forward",
+   4
+  ],
+  [
+   5,
+   "forward",
+   5
+  ],
+  [
+   5,
+   "forward",
+   6
+  ],
+  [
+   5,
+   "forward",
+   7
+  ],
+  [
+   5,
+   "forward",
+   8
+  ],
+  [
+   5,
+   "forward",
+   9
+  ],
+  [
+   5,
+   "forward",
+   10
+  ],
+  [
+   5,
+   "forward",
+   11
+  ],
+  [
+   5,
+   "forward",
+   12
+  ],
+  [
+   5,
+   "forward",
+   13
+  ],
+  [
+   5,
+   "forward",
+   14
+  ],
+  [
+   5,
+   "forward",
+   15
+  ],
+  [
+   6,
+   "backward",
+   15
+  ],
+  [
+   6,
+   "backward",
+   14
+  ],
+  [
+   6,
+   "backward",
+   13
+  ],
+  [
+   6,
+   "backward",
+   12
+  ],
+  [
+   6,
+   "backward",
+   11
+  ],
+  [
+   6,
+   "backward",
+   10
+  ],
+  [
+   6,
+   "backward",
+   9
+  ],
+  [
+   6,
+   "backward",
+   8
+  ],
+  [
+   6,
+   "backward",
+   7
+  ],
+  [
+   6,
+   "backward",
+   6
+  ],
+  [
+   6,
+   "backward",
+   5
+  ],
+  [
+   6,
+   "backward",
+   4
+  ],
+  [
+   6,
+   "backward",
+   3
+  ],
+  [
+   6,
+   "backward",
+   2
+  ],
+  [
+   6,
+   "backward",
+   1
+  ],
+  [
+   6,
+   "forward",
+   0
+  ],
+  [
+   6,
+   "forward",
+   1
+  ],
+  [
+   6,
+   "forward",
+   2
+  ],
+  [
+   6,
+   "forward",
+   3
+  ],
+  [
+   6,
+   "forward",
+   4
+  ],
+  [
+   6,
+   "forward",
+   5
+  ],
+  [
+   6,
+   "forward",
+   6
+  ],
+  [
+   6,
+   "forward",
+   7
+  ],
+  [
+   6,
+   "forward",
+   8
+  ],
+  [
+   6,
+   "forward",
+   9
+  ],
+  [
+   6,
+   "forward",
+   10
+  ],
+  [
+   6,
+   "forward",
+   11
+  ],
+  [
+   6,
+   "forward",
+   12
+  ],
+  [
+   6,
+   "forward",
+   13
+  ],
+  [
+   6,
+   "forward",
+   14
+  ],
+  [
+   6,
+   "forward",
+   15
+  ],
+  [
+   7,
+   "backward",
+   15
+  ],
+  [
+   7,
+   "backward",
+   14
+  ],
+  [
+   7,
+   "backward",
+   13
+  ],
+  [
+   7,
+   "backward",
+   12
+  ],
+  [
+   7,
+   "backward",
+   11
+  ],
+  [
+   7,
+   "backward",
+   10
+  ],
+  [
+   7,
+   "backward",
+   9
+  ],
+  [
+   7,
+   "backward",
+   8
+  ],
+  [
+   7,
+   "backward",
+   7
+  ],
+  [
+   7,
+   "backward",
+   6
+  ],
+  [
+   7,
+   "backward",
+   5
+  ],
+  [
+   7,
+   "backward",
+   4
+  ],
+  [
+   7,
+   "backward",
+   3
+  ],
+  [
+   7,
+   "backward",
+   2
+  ],
+  [
+   7,
+   "backward",
+   1
+  ],
+  [
+   7,
+   "forward",
+   0
+  ],
+  [
+   7,
+   "forward",
+   1
+  ],
+  [
+   7,
+   "forward",
+   2
+  ],
+  [
+   7,
+   "forward",
+   3
+  ],
+  [
+   7,
+   "forward",
+   4
+  ],
+  [
+   7,
+   "forward",
+   5
+  ],
+  [
+   7,
+   "forward",
+   6
+  ],
+  [
+   7,
+   "forward",
+   7
+  ],
+  [
+   7,
+   "forward",
+   8
+  ],
+  [
+   7,
+   "forward",
+   9
+  ],
+  [
+   7,
+   "forward",
+   10
+  ],
+  [
+   7,
+   "forward",
+   11
+  ],
+  [
+   7,
+   "forward",
+   12
+  ],
+  [
+   7,
+   "forward",
+   13
+  ],
+  [
+   7,
+   "forward",
+   14
+  ],
+  [
+   7,
+   "forward",
+   15
+  ]
+ ],
+ "ref_checks": {
+  "method": "separable_heat_gauss",
+  "coarse": {
+   "order": 10,
+   "ratio": 2.0,
+   "panels": 18,
+   "nodes": 180,
+   "t_max": 3.2489527759518255,
+   "tt_tolerance": 5e-14,
+   "max_rank": 21,
+   "centered_rel": 1.4114791789531194e-13,
+   "null_rel": 5.131075667631032e-16
+  },
+  "fine": {
+   "order": 14,
+   "ratio": 1.8,
+   "panels": 21,
+   "nodes": 294,
+   "t_max": 4.061190969939782,
+   "tt_tolerance": 8e-15,
+   "max_rank": 22,
+   "centered_rel": 1.7970743744024994e-13,
+   "null_rel": 3.0539937409754407e-16
+  },
+  "refinement_rel": 8.644571041786147e-14,
+  "centered_rel": 1.7970743744024994e-13,
+  "null_rel": 3.0539937409754407e-16,
+  "pi_check_rel": 3.1346453415701845e-15,
+  "elapsed": 1.5336077000000001
+ },
+ "tol": 1e-06,
+ "source_bundle": "dcdf144d7f1f9c4faf65d59b10c4913abe27e9c6b84bc3985053d24663b4a2c0",
+ "setup_rhs_s": 0.007328000000001111,
+ "cpu": "AMD Ryzen 5 6600H",
+ "threads": 1,
+ "precision": "FP64",
+ "measured": [
+  {
+   "seed": 20261116,
+   "sweep": 0,
+   "backward": 0,
+   "forward": 0,
+   "rank": 2,
+   "solution_rel": 12137.560192357276,
+   "sweep_s": 0.0,
+   "net_s": 0.013651600000001096,
+   "projection_s": 0.002010999999999541,
+   "check_s": 0.01098310000000069,
+   "monitored_s": 0.024634700000001786,
+   "native_last": false
+  },
+  {
+   "seed": 20261116,
+   "sweep": 1,
+   "backward": 15,
+   "forward": 16,
+   "rank": 6,
+   "solution_rel": 0.010798305608358306,
+   "sweep_s": 0.12710560000000015,
+   "net_s": 0.14203550000000043,
+   "projection_s": 0.0032892999999987182,
+   "check_s": 0.030783500000000075,
+   "monitored_s": 0.1728190000000005,
+   "native_last": false
+  },
+  {
+   "seed": 20261116,
+   "sweep": 2,
+   "backward": 15,
+   "forward": 16,
+   "rank": 10,
+   "solution_rel": 1.3751068935043164e-05,
+   "sweep_s": 0.48469610000000074,
+   "net_s": 0.626543400000001,
+   "projection_s": 0.0031010999999985245,
+   "check_s": 0.04513099999999959,
+   "monitored_s": 0.6716744000000006,
+   "native_last": false
+  },
+  {
+   "seed": 20261116,
+   "sweep": 3,
+   "backward": 15,
+   "forward": 16,
+   "rank": 13,
+   "solution_rel": 3.176482879421049e-07,
+   "sweep_s": 0.6672393000000003,
+   "net_s": 1.293240700000002,
+   "projection_s": 0.002559099999999148,
+   "check_s": 0.0652557999999992,
+   "monitored_s": 1.358496500000001,
+   "native_last": false
+  },
+  {
+   "seed": 20261116,
+   "sweep": 4,
+   "backward": 15,
+   "forward": 16,
+   "rank": 15,
+   "solution_rel": 3.750914124439563e-08,
+   "sweep_s": 0.7672790999999997,
+   "net_s": 2.0606072000000033,
+   "projection_s": 0.0026465000000008843,
+   "check_s": 0.08294979999999974,
+   "monitored_s": 2.143557000000003,
+   "native_last": false
+  },
+  {
+   "seed": 20261116,
+   "sweep": 5,
+   "backward": 15,
+   "forward": 16,
+   "rank": 18,
+   "solution_rel": 1.6144760973186368e-08,
+   "sweep_s": 0.6320051000000007,
+   "net_s": 2.6926752,
+   "projection_s": 0.0027093999999969753,
+   "check_s": 0.10210419999999942,
+   "monitored_s": 2.7947793999999995,
+   "native_last": false
+  },
+  {
+   "seed": 20261116,
+   "sweep": 6,
+   "backward": 15,
+   "forward": 16,
+   "rank": 19,
+   "solution_rel": 1.1897983872000998e-08,
+   "sweep_s": 0.46684279999999845,
+   "net_s": 3.1599327000000024,
+   "projection_s": 0.003124100000000851,
+   "check_s": 0.12240049999999947,
+   "monitored_s": 3.282333200000002,
+   "native_last": false
+  },
+  {
+   "seed": 20261116,
+   "sweep": 7,
+   "backward": 15,
+   "forward": 16,
+   "rank": 15,
+   "solution_rel": 1.0993037094091803e-08,
+   "sweep_s": 0.1628266000000007,
+   "net_s": 3.321411600000003,
+   "projection_s": 0.0017764000000006774,
+   "check_s": 0.13736699999999935,
+   "monitored_s": 3.4587786000000023,
+   "native_last": true
+  }
+ ]
+}

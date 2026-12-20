@@ -1,0 +1,35 @@
+[
+  {
+    "method": "dgmres",
+    "index": 1,
+    "runs": 1,
+    "completed": 1,
+    "residual_successes": 1,
+    "solution_successes": 1,
+    "max_relative_solution_error": 1.0150934969718514e-08,
+    "max_true_relative_residual": 4.4525614787996225e-09,
+    "median_wall_seconds": 0.008875799999999767
+  },
+  {
+    "method": "tt_dgmres",
+    "index": 1,
+    "runs": 1,
+    "completed": 1,
+    "residual_successes": 1,
+    "solution_successes": 1,
+    "max_relative_solution_error": 1.0150932910982892e-08,
+    "max_true_relative_residual": 4.452561552507918e-09,
+    "median_wall_seconds": 0.19709600000000016
+  },
+  {
+    "method": "tt_sdgmres",
+    "index": 1,
+    "runs": 1,
+    "completed": 1,
+    "residual_successes": 1,
+    "solution_successes": 1,
+    "max_relative_solution_error": 2.2994666377184874e-08,
+    "max_true_relative_residual": 6.83924715190839e-09,
+    "median_wall_seconds": 0.06864000000000026
+  }
+]

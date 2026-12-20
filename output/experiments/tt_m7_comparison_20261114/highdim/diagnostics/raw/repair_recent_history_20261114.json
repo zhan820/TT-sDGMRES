@@ -1,0 +1,46 @@
+{
+  "verified_success": false,
+  "status": "failed",
+  "error": "KRP validation failed at natural rank 20 on split 18: 1.8309243514824378e-09 > 2.2239726090542768e-10",
+  "case": "repair",
+  "variant": "recent_history",
+  "config": {
+    "device": "cuda",
+    "smoke": false,
+    "d": 20,
+    "n": 20,
+    "cases": [
+      "neumann",
+      "repair"
+    ],
+    "strategy": "hist",
+    "sample_seed": 20261214,
+    "variants": [
+      "select_history",
+      "recent_history",
+      "select_fixed",
+      "recent_fixed"
+    ],
+    "seeds": [
+      20261114
+    ],
+    "maxit": 300,
+    "period": 10,
+    "seconds": 1000.0,
+    "tol": 1e-06,
+    "round_eps": 1e-10,
+    "solution_eps": 1e-10,
+    "rank_cap": 600,
+    "restart": null,
+    "card": "A100",
+    "seed": 20261114,
+    "history": true
+  },
+  "hardware": "NVIDIA A100-SXM4-40GB",
+  "seed": 20261114,
+  "torch_version": "2.14.1+cu130",
+  "exact_size": "104857600000000000000000000",
+  "sketch": "BTTS",
+  "block_rank": 16,
+  "source_sha256": "8353ccb92ba3079228dec9d2b257c8ff811ee6635f6f6b06f4bd12747783ba62"
+}

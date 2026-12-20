@@ -1,0 +1,7 @@
+{
+  "method": "dgmres",
+  "N": 216,
+  "true_relative_residual": 9.603343462042006e-09,
+  "status": "converged",
+  "formal_result": false
+}

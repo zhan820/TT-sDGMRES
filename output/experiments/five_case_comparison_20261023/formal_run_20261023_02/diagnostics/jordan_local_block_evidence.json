@@ -1,0 +1,211 @@
+{
+  "based_on": "jordan_error_decomposition.json",
+  "a": 3,
+  "gamma": 0.2,
+  "records": [
+    {
+      "method": "tt_dgmres",
+      "modes": [
+        {
+          "spatial_frequency": [
+            3,
+            1,
+            0,
+            0,
+            0
+          ],
+          "spatial_eigenvalue": 0.03269673925243841,
+          "head_error_norm": 0.06910179161502678,
+          "M_head_error_norm": 7.795523970633937e-07,
+          "directional_error_over_transformed_residual": 88642.90825778498,
+          "M_head_singular_values": [
+            0.0002596089949600321,
+            1.8906896667499678e-06,
+            3.0416787292207757e-09
+          ],
+          "M_head_condition": 85350.5639718036,
+          "squared_alignment_with_smallest_right_singular_vector": 0.8791209105638873,
+          "fraction_of_total_squared_error": 0.0670403833778932
+        },
+        {
+          "spatial_frequency": [
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "spatial_eigenvalue": 0.029289321881345243,
+          "head_error_norm": 0.043961243188156876,
+          "M_head_error_norm": 3.87671804785607e-07,
+          "directional_error_over_transformed_residual": 113398.09252434192,
+          "M_head_singular_values": [
+            0.00020784100164511311,
+            1.2191929778590919e-06,
+            1.5729253892721348e-09
+          ],
+          "M_head_condition": 132136.5927860639,
+          "squared_alignment_with_smallest_right_singular_vector": 0.9390108363881389,
+          "fraction_of_total_squared_error": 0.02713299934706924
+        },
+        {
+          "spatial_frequency": [
+            3,
+            1,
+            0,
+            1,
+            0
+          ],
+          "spatial_eigenvalue": 0.03610415662353158,
+          "head_error_norm": 0.04308357166834068,
+          "M_head_error_norm": 6.171680574641591e-07,
+          "directional_error_over_transformed_residual": 69808.49243132237,
+          "M_head_singular_values": [
+            0.000317342359020968,
+            2.8062986425215966e-06,
+            5.508387985364705e-09
+          ],
+          "M_head_condition": 57610.74925443129,
+          "squared_alignment_with_smallest_right_singular_vector": 0.7536492458234114,
+          "fraction_of_total_squared_error": 0.026060411812504597
+        }
+      ]
+    },
+    {
+      "method": "sketched_standard",
+      "modes": [
+        {
+          "spatial_frequency": [
+            3,
+            1,
+            0,
+            0,
+            0
+          ],
+          "spatial_eigenvalue": 0.03269673925243841,
+          "head_error_norm": 0.21280040449056964,
+          "M_head_error_norm": 4.92886887712169e-08,
+          "directional_error_over_transformed_residual": 4317428.80153141,
+          "M_head_singular_values": [
+            0.0002596089949600321,
+            1.8906896667499678e-06,
+            3.0416787292207757e-09
+          ],
+          "M_head_condition": 85350.5639718036,
+          "squared_alignment_with_smallest_right_singular_vector": 0.9990034942489715,
+          "fraction_of_total_squared_error": 0.15328284918944152
+        },
+        {
+          "spatial_frequency": [
+            3,
+            1,
+            0,
+            1,
+            0
+          ],
+          "spatial_eigenvalue": 0.03610415662353158,
+          "head_error_norm": 0.1377750864010087,
+          "M_head_error_norm": 1.0715620267704877e-08,
+          "directional_error_over_transformed_residual": 12857406.567143874,
+          "M_head_singular_values": [
+            0.000317342359020968,
+            2.8062986425215966e-06,
+            5.508387985364705e-09
+          ],
+          "M_head_condition": 57610.74925443129,
+          "squared_alignment_with_smallest_right_singular_vector": 0.9997086759747368,
+          "fraction_of_total_squared_error": 0.0642525029491147
+        },
+        {
+          "spatial_frequency": [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "spatial_eigenvalue": 0.006814834742186337,
+          "head_error_norm": 0.1361239903163154,
+          "M_head_error_norm": 1.5804515377468863e-08,
+          "directional_error_over_transformed_residual": 8612980.97823206,
+          "M_head_singular_values": [
+            1.1151823596886742e-05,
+            3.5935752519919167e-09,
+            2.503752008219661e-13
+          ],
+          "M_head_condition": 44540447.93684041,
+          "squared_alignment_with_smallest_right_singular_vector": 0.9982929242436421,
+          "fraction_of_total_squared_error": 0.0627217271698349
+        }
+      ]
+    },
+    {
+      "method": "accelerated",
+      "modes": [
+        {
+          "spatial_frequency": [
+            3,
+            1,
+            0,
+            0,
+            0
+          ],
+          "spatial_eigenvalue": 0.03269673925243841,
+          "head_error_norm": 0.0780294399385266,
+          "M_head_error_norm": 1.3143534146037935e-06,
+          "directional_error_over_transformed_residual": 59367.1679713696,
+          "M_head_singular_values": [
+            0.0002596089949600321,
+            1.8906896667499678e-06,
+            3.0416787292207757e-09
+          ],
+          "M_head_condition": 85350.5639718036,
+          "squared_alignment_with_smallest_right_singular_vector": 0.9647472726871912,
+          "fraction_of_total_squared_error": 0.079199015731612
+        },
+        {
+          "spatial_frequency": [
+            3,
+            1,
+            1,
+            1,
+            0
+          ],
+          "spatial_eigenvalue": 0.039511573994624745,
+          "head_error_norm": 0.06401929932317707,
+          "M_head_error_norm": 1.244900641830327e-06,
+          "directional_error_over_transformed_residual": 51425.22798369843,
+          "M_head_singular_values": [
+            0.0003811255505800651,
+            4.018294232401508e-06,
+            9.453272340602784e-09
+          ],
+          "M_head_condition": 40316.78521976897,
+          "squared_alignment_with_smallest_right_singular_vector": 0.9483414711603186,
+          "fraction_of_total_squared_error": 0.053311958533612064
+        },
+        {
+          "spatial_frequency": [
+            3,
+            1,
+            0,
+            1,
+            0
+          ],
+          "spatial_eigenvalue": 0.03610415662353158,
+          "head_error_norm": 0.06400923987520019,
+          "M_head_error_norm": 1.2094339241768478e-06,
+          "directional_error_over_transformed_residual": 52924.958193781014,
+          "M_head_singular_values": [
+            0.000317342359020968,
+            2.8062986425215966e-06,
+            5.508387985364705e-09
+          ],
+          "M_head_condition": 57610.74925443129,
+          "squared_alignment_with_smallest_right_singular_vector": 0.9459637188131271,
+          "fraction_of_total_squared_error": 0.053295205910262274
+        }
+      ]
+    }
+  ]
+}

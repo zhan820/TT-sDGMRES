@@ -1,0 +1,17 @@
+{
+  "n": 12,
+  "d": 6,
+  "maxit": 50,
+  "rows": 100,
+  "seed": 3,
+  "problem_seed": 2026,
+  "round_eps": 1e-05,
+  "update_eps": 1e-05,
+  "target": 1e-08,
+  "check_every": 5,
+  "window": 1,
+  "preconditioner": "none",
+  "restart": false,
+  "stta": false,
+  "rank_cap": null
+}

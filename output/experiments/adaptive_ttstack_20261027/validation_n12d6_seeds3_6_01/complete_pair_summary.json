@@ -1,0 +1,133 @@
+{
+  "scope": "All four methods reach the same actual backward-error target for the same seed",
+  "declared_seeds": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "complete_pair_seeds": [
+    5,
+    6
+  ],
+  "requested_runs": 16,
+  "target_successes": 12,
+  "all_failures": [
+    {
+      "seed": 3,
+      "method": "otts_adaptive",
+      "status": "resource_limit",
+      "error": "MemoryError: actual_backward_TT_monitor: needs 126.8 MiB; budget 126.3 MiB",
+      "last_valid_eta": 2.258207457772053e-07
+    },
+    {
+      "seed": 4,
+      "method": "otts_fixed",
+      "status": "resource_limit",
+      "error": "MemoryError: actual_backward_TT_monitor: needs 126.8 MiB; budget 120.4 MiB",
+      "last_valid_eta": 6.542530874392624e-08
+    },
+    {
+      "seed": 4,
+      "method": "kr_adaptive",
+      "status": "resource_limit",
+      "error": "MemoryError: actual_backward_TT_monitor: needs 125.9 MiB; budget 105.3 MiB",
+      "last_valid_eta": 8.169558326716441e-06
+    },
+    {
+      "seed": 4,
+      "method": "otts_adaptive",
+      "status": "resource_limit",
+      "error": "MemoryError: actual_backward_TT_monitor: needs 105.5 MiB; budget 102.8 MiB",
+      "last_valid_eta": 5.573626295258942e-05
+    }
+  ],
+  "time_rows": [
+    {
+      "method": "kr_fixed",
+      "times_seconds": {
+        "5": 37.0763227,
+        "6": 35.021158699999994
+      },
+      "median_seconds_complete_pairs": 36.048740699999996
+    },
+    {
+      "method": "otts_fixed",
+      "times_seconds": {
+        "5": 35.1170557,
+        "6": 35.2527675
+      },
+      "median_seconds_complete_pairs": 35.1849116
+    },
+    {
+      "method": "kr_adaptive",
+      "times_seconds": {
+        "5": 33.7532257,
+        "6": 33.1596108
+      },
+      "median_seconds_complete_pairs": 33.45641825
+    },
+    {
+      "method": "otts_adaptive",
+      "times_seconds": {
+        "5": 34.166860400000004,
+        "6": 32.0223441
+      },
+      "median_seconds_complete_pairs": 33.09460225
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "baseline": "kr_fixed",
+      "candidate": "otts_adaptive",
+      "pairs": [
+        {
+          "seed": 5,
+          "speedup": 1.085154511299493,
+          "time_reduction_percent": 7.847224557682453
+        },
+        {
+          "seed": 6,
+          "speedup": 1.093647566544012,
+          "time_reduction_percent": 8.562865168707267
+        }
+      ],
+      "median_paired_speedup": 1.0894010389217526
+    },
+    {
+      "baseline": "otts_fixed",
+      "candidate": "otts_adaptive",
+      "pairs": [
+        {
+          "seed": 5,
+          "speedup": 1.0278104364543836,
+          "time_reduction_percent": 2.705794324323141
+        },
+        {
+          "seed": 6,
+          "speedup": 1.1008802912713689,
+          "time_reduction_percent": 9.163602261864966
+        }
+      ],
+      "median_paired_speedup": 1.0643453638628761
+    },
+    {
+      "baseline": "kr_adaptive",
+      "candidate": "otts_adaptive",
+      "pairs": [
+        {
+          "seed": 5,
+          "speedup": 0.9878936871823317,
+          "time_reduction_percent": -1.2254671706829035
+        },
+        {
+          "seed": 6,
+          "speedup": 1.0355147860646468,
+          "time_reduction_percent": 3.429674452029474
+        }
+      ],
+      "median_paired_speedup": 1.0117042366234892
+    }
+  ],
+  "interpretation": "Resource-stopped elapsed times are not time-to-target. Per-method successful-subset medians mix different seeds and must not be used as a matched speedup comparison. This is an exploratory same-input validation with memory pressure, not a clean four-seed timing confirmation."
+}

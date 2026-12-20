@@ -1,0 +1,231 @@
+{
+  "passed": true,
+  "run": ".\\output\\experiments\\neumann_papertruncation_20261024\\formal_01",
+  "audited_source_hashes": {
+    "experiments/neumann_papertruncation_20261024/shared.py": {
+      "expected": "db3a1ff0c6178c8548e08bc3b3de244de9248c07e9e72960a78dcebe86511dd0",
+      "current": "db3a1ff0c6178c8548e08bc3b3de244de9248c07e9e72960a78dcebe86511dd0",
+      "snapshot": "db3a1ff0c6178c8548e08bc3b3de244de9248c07e9e72960a78dcebe86511dd0"
+    },
+    "experiments/neumann_papertruncation_20261024/problem.py": {
+      "expected": "b7a5840728033649f74f80b28a05c583c4c46ebe25364376e2c3f6bbeb9ca28c",
+      "current": "b7a5840728033649f74f80b28a05c583c4c46ebe25364376e2c3f6bbeb9ca28c",
+      "snapshot": "b7a5840728033649f74f80b28a05c583c4c46ebe25364376e2c3f6bbeb9ca28c"
+    },
+    "experiments/neumann_papertruncation_20261024/neumann_kernels.py": {
+      "expected": "2af9ff0f77839c72a8bd59efb9c6d42f49eab039a6a7068a98cf31c1a1b8591c",
+      "current": "2af9ff0f77839c72a8bd59efb9c6d42f49eab039a6a7068a98cf31c1a1b8591c",
+      "snapshot": "2af9ff0f77839c72a8bd59efb9c6d42f49eab039a6a7068a98cf31c1a1b8591c"
+    },
+    "experiments/paper_figure5_python_sourceport_20261024/source_tt.py": {
+      "expected": "a36593308ddae68515e30f6e2bd45b33773b72b125fb66cffe182917597edc61",
+      "current": "a36593308ddae68515e30f6e2bd45b33773b72b125fb66cffe182917597edc61",
+      "snapshot": "a36593308ddae68515e30f6e2bd45b33773b72b125fb66cffe182917597edc61"
+    },
+    "experiments/paper_figure5_python_sourceport_20261024/source_algorithms.py": {
+      "expected": "c308553d8c0d765de63f69c260f765cf58e8046e89e1286ac362f54cfb7d7196",
+      "current": "c308553d8c0d765de63f69c260f765cf58e8046e89e1286ac362f54cfb7d7196",
+      "snapshot": "c308553d8c0d765de63f69c260f765cf58e8046e89e1286ac362f54cfb7d7196"
+    },
+    "experiments/paper_figure5_python_sourceport_20261024/amen_source.py": {
+      "expected": "4bcc27cb990179b015fb9ed7107fe3f15530dd9c16d4a28320b6b4ad1c186105",
+      "current": "4bcc27cb990179b015fb9ed7107fe3f15530dd9c16d4a28320b6b4ad1c186105",
+      "snapshot": "4bcc27cb990179b015fb9ed7107fe3f15530dd9c16d4a28320b6b4ad1c186105"
+    }
+  },
+  "records": [
+    {
+      "n": 128,
+      "input_sha256": "f28985ab9efe7b21390915bac4669d212a9404231b38498769e66a4600ebaf01",
+      "inputs_match_formal_run": true,
+      "q_norm": 0.9999999999999999,
+      "A_q_norm": 0.0,
+      "qT_b": 0.09999999999999985,
+      "qT_reference": -1.4716722186743592e-19,
+      "reference_equation_relative_residual": 2.0466296355827426e-15,
+      "amen_direct_G_relative_residual": 3.4611011436143997e-09,
+      "amen_saved_G_relative_residual": 3.461101313542359e-09,
+      "direct_vs_saved_G_absolute_difference": 1.699279593230007e-16,
+      "amen_direct_Drazin_relative_error": 7.314374589159444e-08,
+      "amen_saved_Drazin_relative_error": 7.314374589159444e-08,
+      "amen_null_component_relative": 2.1282991012401012e-11,
+      "original_equation_relative_residual": 0.41786185659793196,
+      "original_equation_residual_lower_bound": 0.4178618565979316,
+      "transformed_original_relative_residual": 2.1537160076211432e-09,
+      "actual_G_MPO_vs_A_plus_projector_relative_error": 1.5472587799371791e-15,
+      "recorded_constraint": {
+        "reformulation": "G=A+q*q^T; f=b-q*(q^T*b)",
+        "target": "unique zero-mean Drazin solution of the original inconsistent problem",
+        "null_coefficient": 0.09999999999999985,
+        "reference_used": false,
+        "explicit_global_matrix": false,
+        "operator_ranks": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "rebuilt_constraint": {
+        "reformulation": "G=A+q*q^T; f=b-q*(q^T*b)",
+        "target": "unique zero-mean Drazin solution of the original inconsistent problem",
+        "null_coefficient": 0.09999999999999985,
+        "reference_used": false,
+        "explicit_global_matrix": false,
+        "operator_ranks": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "original_status": "native_local_tolerance",
+      "original_target_met": true
+    },
+    {
+      "n": 256,
+      "input_sha256": "fdb11ec36ddfd910e942a4c984851daad4229ecdbb27ec815b782e9a66588749",
+      "inputs_match_formal_run": true,
+      "q_norm": 1.0,
+      "A_q_norm": 0.0,
+      "qT_b": 0.1000000000000001,
+      "qT_reference": -1.5410026791527376e-19,
+      "reference_equation_relative_residual": 2.3506698910421007e-15,
+      "amen_direct_G_relative_residual": 3.530769451776073e-09,
+      "amen_saved_G_relative_residual": 3.5307692928253894e-09,
+      "direct_vs_saved_G_absolute_difference": 1.589506836418259e-16,
+      "amen_direct_Drazin_relative_error": 1.809037298780143e-07,
+      "amen_saved_Drazin_relative_error": 1.809037298780143e-07,
+      "amen_null_component_relative": 4.274669763116194e-11,
+      "original_equation_relative_residual": 0.45555785702802837,
+      "original_equation_residual_lower_bound": 0.45555785702802837,
+      "transformed_original_relative_residual": 2.272176865851079e-09,
+      "actual_G_MPO_vs_A_plus_projector_relative_error": null,
+      "recorded_constraint": {
+        "reformulation": "G=A+q*q^T; f=b-q*(q^T*b)",
+        "target": "unique zero-mean Drazin solution of the original inconsistent problem",
+        "null_coefficient": 0.1000000000000001,
+        "reference_used": false,
+        "explicit_global_matrix": false,
+        "operator_ranks": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "rebuilt_constraint": {
+        "reformulation": "G=A+q*q^T; f=b-q*(q^T*b)",
+        "target": "unique zero-mean Drazin solution of the original inconsistent problem",
+        "null_coefficient": 0.1000000000000001,
+        "reference_used": false,
+        "explicit_global_matrix": false,
+        "operator_ranks": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "original_status": "native_local_tolerance",
+      "original_target_met": true
+    },
+    {
+      "n": 512,
+      "input_sha256": "1558d214beb24d0187f9ab0bbffbda1205a852c8ea6dc5bfa6a09927a238b97f",
+      "inputs_match_formal_run": true,
+      "q_norm": 0.999999999999999,
+      "A_q_norm": 0.0,
+      "qT_b": 0.09999999999999962,
+      "qT_reference": -9.026547926405463e-21,
+      "reference_equation_relative_residual": 7.038138418780581e-15,
+      "amen_direct_G_relative_residual": 2.725305371438679e-09,
+      "amen_saved_G_relative_residual": 2.7253054158456105e-09,
+      "direct_vs_saved_G_absolute_difference": 4.440693145019695e-17,
+      "amen_direct_Drazin_relative_error": 5.5121477714780185e-08,
+      "amen_saved_Drazin_relative_error": 5.5121477714780185e-08,
+      "amen_null_component_relative": 2.7293254892214193e-11,
+      "original_equation_relative_residual": 0.48213529821125023,
+      "original_equation_residual_lower_bound": 0.48213529821124895,
+      "transformed_original_relative_residual": 1.6428845874015265e-09,
+      "actual_G_MPO_vs_A_plus_projector_relative_error": null,
+      "recorded_constraint": {
+        "reformulation": "G=A+q*q^T; f=b-q*(q^T*b)",
+        "target": "unique zero-mean Drazin solution of the original inconsistent problem",
+        "null_coefficient": 0.09999999999999962,
+        "reference_used": false,
+        "explicit_global_matrix": false,
+        "operator_ranks": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "rebuilt_constraint": {
+        "reformulation": "G=A+q*q^T; f=b-q*(q^T*b)",
+        "target": "unique zero-mean Drazin solution of the original inconsistent problem",
+        "null_coefficient": 0.09999999999999962,
+        "reference_used": false,
+        "explicit_global_matrix": false,
+        "operator_ranks": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "original_status": "native_local_tolerance",
+      "original_target_met": true
+    },
+    {
+      "n": 1024,
+      "input_sha256": "76f11463c2952b9e8bc0aab214f1492e18bfe439f4df721292d24836202b7058",
+      "inputs_match_formal_run": true,
+      "q_norm": 1.0,
+      "A_q_norm": 0.0,
+      "qT_b": 0.10000000000000002,
+      "qT_reference": -1.7334594443713426e-19,
+      "reference_equation_relative_residual": 8.076966829378599e-15,
+      "amen_direct_G_relative_residual": 3.652390451474692e-09,
+      "amen_saved_G_relative_residual": 3.652390328156887e-09,
+      "direct_vs_saved_G_absolute_difference": 1.2331780501430856e-16,
+      "amen_direct_Drazin_relative_error": 1.0326148197260459e-07,
+      "amen_saved_Drazin_relative_error": 1.0326148197260459e-07,
+      "amen_null_component_relative": 7.503615734496142e-12,
+      "original_equation_relative_residual": 0.5183411003875761,
+      "original_equation_residual_lower_bound": 0.5183411003875777,
+      "transformed_original_relative_residual": 2.9444390687955196e-09,
+      "actual_G_MPO_vs_A_plus_projector_relative_error": null,
+      "recorded_constraint": {
+        "reformulation": "G=A+q*q^T; f=b-q*(q^T*b)",
+        "target": "unique zero-mean Drazin solution of the original inconsistent problem",
+        "null_coefficient": 0.10000000000000002,
+        "reference_used": false,
+        "explicit_global_matrix": false,
+        "operator_ranks": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "rebuilt_constraint": {
+        "reformulation": "G=A+q*q^T; f=b-q*(q^T*b)",
+        "target": "unique zero-mean Drazin solution of the original inconsistent problem",
+        "null_coefficient": 0.10000000000000002,
+        "reference_used": false,
+        "explicit_global_matrix": false,
+        "operator_ranks": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "original_status": "native_local_tolerance",
+      "original_target_met": true
+    }
+  ],
+  "conclusion": "AMEn solves (A+qqT)x=(I-qqT)b; its unique exact target equals A^D b=A^dagger b for this symmetric path-Neumann problem. Saved outputs approximate that target; no new solve performed."
+}

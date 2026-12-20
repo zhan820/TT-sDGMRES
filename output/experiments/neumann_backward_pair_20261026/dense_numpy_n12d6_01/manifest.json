@@ -1,0 +1,80 @@
+{
+  "methods": [
+    "dgmres"
+  ],
+  "n": 12,
+  "d": 6,
+  "N": 2985984,
+  "shape": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+  ],
+  "target": 1e-08,
+  "config": {
+    "maxit": 200,
+    "stop_tol": 1e-12,
+    "max_seconds": 600.0,
+    "max_basis_bytes": 2272960512,
+    "memory_reserve_bytes": 402653184,
+    "action_workspace_vectors": 4.0,
+    "checkpoints": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      24,
+      32,
+      48,
+      64,
+      72,
+      80,
+      88,
+      96,
+      104,
+      112,
+      120,
+      128,
+      160,
+      200
+    ],
+    "native_monitor_gap": 10,
+    "dgks_reorthogonalize": true
+  },
+  "method": "ordinary complete-vector DGMRES, index1, full MGS/DGKS, matrix-free A",
+  "rhs": ".\\output\\experiments\\neumann_backward_pair_20261026\\dense_numpy_input_n12d6_01\\b.npy",
+  "metadata": ".\\output\\experiments\\neumann_backward_pair_20261026\\dense_numpy_input_n12d6_01\\problem_metadata.json",
+  "dense_rhs_sha256": "7bc8d2b2dab79c2524dec67780d4b08c3e1a6ab74e20121d54901b8ac6a12218",
+  "rhs_file_sha256": "15c256f8d1acabd37034efdc71579c7aef22ffcd3a31566d097a415b88d24c36",
+  "staged_from_run": ".\\output\\experiments\\neumann_backward_pair_20261026\\neumann_n12d6_01",
+  "source_tt_input_sha256": "8eb7295bc13c8b5dc63c85e2c91650e9f243982d1782aa2ac4064633670f758e",
+  "representation": "complete float64 NumPy vectors; no TT runtime; no basis memmap",
+  "representation_setup_seconds": 0.16458430000000002,
+  "available_bytes_after_representation_setup": 2809831424,
+  "requested_basis_mib": 3072.0,
+  "basis_headroom_bytes": 134217728,
+  "basis_budget_policy": "min(requested_basis_bytes, available_after_setup-reserve-headroom)",
+  "dynamic_reserve_bytes": 402653184,
+  "reference_used_for_benchmark_stopping": false,
+  "target_definition": "actual eta_D=||A(b-Ax)||/(||A||_2^2||x||+||Ab||) <= target",
+  "metric_keys": [
+    "spectral_backward_error",
+    "transformed_relative_residual",
+    "transformed_residual_norm",
+    "solution_norm"
+  ],
+  "native_model_is_only_monitor_trigger": true,
+  "torch_loaded": false,
+  "threads": 1,
+  "source_sha256": {
+    "experiments/neumann_backward_pair_20261026/run_dense_numpy.py": "a4da669fd8a0facfe91e77cd1a15343e09bb03288b2df1ce4f8325ae5b9bbb00",
+    "experiments/neumann_dense_pair_20261026/dense_solver.py": "eb16abcf0f1e252bfb9389ea4012b39e5a09518b7c741b43efb6315bd41936ac",
+    "experiments/neumann_dense_pair_20261026/dense_problem.py": "e4e1c37e4439519e121f3c527b9d9c2b117a91fecc0b59270e56b671f0e272c6"
+  },
+  "timing": "all Arnoldi work, monitors, checkpoint vector saves and logging included; staged input/Abnorm setup separately reported",
+  "checkpoint_timestamp": "after actual evaluation and NPY save, before JSON/console logging; final endpoint is updated after solve return"
+}

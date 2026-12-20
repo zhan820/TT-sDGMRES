@@ -1,0 +1,21 @@
+{
+  "label": "main_d3",
+  "iteration": 30,
+  "status": "iteration_limit",
+  "elapsed_seconds": 0.5804325000000001,
+  "seeds": [
+    {
+      "seed": 3,
+      "first_crossing": null,
+      "status": "iteration_limit",
+      "diagnostics": 0.07377739999999999,
+      "recovery_seconds": 0.0704593,
+      "label": "main_d3",
+      "d": 3,
+      "n": 16,
+      "rows": 400,
+      "round_eps": 1e-05,
+      "target": 1e-05
+    }
+  ]
+}

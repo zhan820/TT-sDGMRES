@@ -1,0 +1,21 @@
+{
+  "label": "main_d5",
+  "iteration": 30,
+  "status": "iteration_limit",
+  "elapsed_seconds": 191.8735508,
+  "seeds": [
+    {
+      "seed": 3,
+      "first_crossing": null,
+      "status": "iteration_limit",
+      "diagnostics": 17.037455700000024,
+      "recovery_seconds": 0.34152309999994523,
+      "label": "main_d5",
+      "d": 5,
+      "n": 16,
+      "rows": 400,
+      "round_eps": 1e-05,
+      "target": 1e-05
+    }
+  ]
+}

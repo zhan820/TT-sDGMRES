@@ -1,0 +1,268 @@
+{
+  "summary": {
+    "method": "rr",
+    "config": {
+      "method": "rr",
+      "index": 1,
+      "maxit": 12,
+      "sketch_rows": 24,
+      "local_window": 1,
+      "round_eps": 3e-08,
+      "target_eta": 1e-07,
+      "projected_tol": 3e-06,
+      "check_every": 1,
+      "stta_rank": 6,
+      "oversampling": 8,
+      "rr_initial_block": 8,
+      "rr_increment": 8,
+      "rr_validation_samples": 16,
+      "seed": 17,
+      "max_seconds": 30.0
+    },
+    "status": "true_target_met",
+    "target_met": true,
+    "iterations": 5,
+    "solver_seconds": 0.03895809999999855,
+    "diagnostics_seconds": 0.0006972000000011747,
+    "total_seconds": 0.03965529999999973,
+    "eta": 1.6336805967393348e-16,
+    "transformed_relative_residual": 1.6123785393617163e-15,
+    "ordinary_relative_residual": 0.09950371902099868,
+    "transformed_residual_norm": 1.8178692088698473e-16,
+    "solution_norm": 1.0000000000000007,
+    "relative_target_space_leakage": 1.5330610453761695e-16,
+    "forward_error": 1.2327127553705479e-15,
+    "solution_ranks": [
+      4
+    ],
+    "peak_basis_rank": 4,
+    "peak_unrounded_image_rank": 16,
+    "peak_basis_bytes": 960,
+    "peak_stta_bytes": 0,
+    "peak_accounted_persistent_bytes": 4032,
+    "timings": {
+      "initial_A": 0.0005375000000000796,
+      "norm": 0.0024675999999974607,
+      "external_sketch_setup": 0.00026470000000067273,
+      "external_sketch": 0.002032899999999671,
+      "rr_setup": 5.149999999964905e-05,
+      "shared_initial_round": 0.001037099999999569,
+      "range_projection": 0.003971499999998684,
+      "arnoldi_A": 0.0011657000000013795,
+      "objective_A": 0.0009900000000016007,
+      "least_squares": 0.0013401999999995695,
+      "rr_reconstruction": 0.006699899999999204,
+      "true_verification": 0.011108000000000118,
+      "orthogonalization_inner": 0.000860599999999323,
+      "rr_local_sum": 0.004385199999999756
+    },
+    "counts": {
+      "initial_A": 1,
+      "norm": 7,
+      "external_sketch_setup": 1,
+      "external_sketch": 6,
+      "rr_setup": 2,
+      "shared_initial_round": 1,
+      "range_projection": 10,
+      "arnoldi_A": 5,
+      "objective_A": 5,
+      "least_squares": 5,
+      "rr_reconstruction": 5,
+      "true_verification": 5,
+      "orthogonalization_inner": 4,
+      "rr_local_sum": 4
+    },
+    "rr_stats": {
+      "calls": 4,
+      "single_calls": 0,
+      "sum_calls": 4,
+      "summands": 8,
+      "gaussian_columns": 128,
+      "validation_tests": 4,
+      "failed_validation_tests": 0,
+      "basis_expansions": 0,
+      "failures": 0,
+      "zero_returns": 0,
+      "max_output_rank": 3,
+      "max_summands": 2,
+      "max_sample_entries": 48,
+      "seconds": 0.004358399999999207,
+      "norm_policy": "shared_KRP_estimate",
+      "validation_policy": "fresh_independent_KRP_empirical",
+      "safety_factor": 0.5,
+      "deterministic_rounding_fallbacks": 0
+    },
+    "rr_final_stats": {
+      "calls": 5,
+      "single_calls": 0,
+      "sum_calls": 5,
+      "summands": 15,
+      "gaussian_columns": 160,
+      "validation_tests": 5,
+      "failed_validation_tests": 0,
+      "basis_expansions": 0,
+      "failures": 0,
+      "zero_returns": 0,
+      "max_output_rank": 3,
+      "max_summands": 5,
+      "max_sample_entries": 48,
+      "seconds": 0.006661400000000484,
+      "norm_policy": "shared_KRP_estimate",
+      "validation_policy": "fresh_independent_KRP_empirical",
+      "safety_factor": 0.5,
+      "deterministic_rounding_fallbacks": 0
+    },
+    "memory_note": "Accounted persistent components only; excludes temporary QR/SVD/RR workspace and process RSS",
+    "problem": {
+      "n_mode": 3,
+      "d": 2,
+      "shape": [
+        3,
+        3
+      ],
+      "unknowns": 9,
+      "index": 1,
+      "operator_norm_scaled": 1.0,
+      "lambda_min_positive_scaled": 0.16666666666666663,
+      "kappa_on_range": 6.000000000000002,
+      "cp_rank": 3,
+      "null_ratio": 0.1,
+      "seed": 20260906
+    },
+    "problem_seed": 20260906,
+    "measurement_wall_seconds": 0.039858900000000475
+  },
+  "history": [
+    {
+      "iteration": 1,
+      "projected_relative_residual": 0.5101499883767688,
+      "basis_ranks": [
+        4
+      ],
+      "basis_max_rank": 4,
+      "basis_bytes": 192,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 1728,
+      "coefficient_norm": 0.24812395160633058,
+      "true_eta": 0.15107545406352324,
+      "true_transformed_relative_residual": 0.48355656176747963,
+      "solution_max_rank": 4,
+      "elapsed_seconds": 0.013134700000000166
+    },
+    {
+      "iteration": 2,
+      "projected_relative_residual": 0.22263684730723018,
+      "basis_ranks": [
+        4
+      ],
+      "basis_max_rank": 4,
+      "basis_bytes": 384,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 2304,
+      "coefficient_norm": 0.4466678399081648,
+      "true_eta": 0.05618503496710182,
+      "true_transformed_relative_residual": 0.27877711887144485,
+      "solution_max_rank": 4,
+      "elapsed_seconds": 0.020162400000000247
+    },
+    {
+      "iteration": 3,
+      "projected_relative_residual": 0.14008303803566013,
+      "basis_ranks": [
+        4
+      ],
+      "basis_max_rank": 4,
+      "basis_bytes": 576,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 2880,
+      "coefficient_norm": 0.5231737240503795,
+      "true_eta": 0.02868999028714967,
+      "true_transformed_relative_residual": 0.1699807804550302,
+      "solution_max_rank": 4,
+      "elapsed_seconds": 0.02616599999999991
+    },
+    {
+      "iteration": 4,
+      "projected_relative_residual": 0.07653765196046719,
+      "basis_ranks": [
+        4
+      ],
+      "basis_max_rank": 4,
+      "basis_bytes": 768,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 3456,
+      "coefficient_norm": 0.688606201930924,
+      "true_eta": 0.009872565084344248,
+      "true_transformed_relative_residual": 0.08541662802483346,
+      "solution_max_rank": 4,
+      "elapsed_seconds": 0.03325779999999945
+    },
+    {
+      "iteration": 5,
+      "projected_relative_residual": 9.134357860324456e-16,
+      "basis_ranks": [
+        4
+      ],
+      "basis_max_rank": 4,
+      "basis_bytes": 960,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 4032,
+      "coefficient_norm": 0.9008685774249491,
+      "true_eta": 1.6336805967393348e-16,
+      "true_transformed_relative_residual": 1.6123785393617163e-15,
+      "solution_max_rank": 4,
+      "elapsed_seconds": 0.03895719999999869
+    }
+  ],
+  "environment": {
+    "python": "3.9.13 (main, Aug 25 2022, 23:51:50) [MSC v.1916 64 bit (AMD64)]",
+    "executable": "python",
+    "torch": "2.7.0+cpu",
+    "numpy": "1.21.5",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "threads": 4,
+    "threadpools": [
+      {
+        "filepath": ".\\Library\\bin\\mkl_rt.1.dll",
+        "prefix": "mkl_rt",
+        "user_api": "blas",
+        "internal_api": "mkl",
+        "version": "2021.4-Product",
+        "num_threads": 1,
+        "threading_layer": "sequential"
+      },
+      {
+        "filepath": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\lib\\libiomp5md.dll",
+        "prefix": "libiomp",
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "version": null,
+        "num_threads": 4
+      },
+      {
+        "filepath": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\lib\\libiompstubs5md.dll",
+        "prefix": "libiomp",
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "version": null,
+        "num_threads": 1
+      }
+    ],
+    "pid": 41120,
+    "common_problem_setup_seconds_excluded": 4.5340721,
+    "source_sha256": {
+      ".\\experiments\\rounding_comparison_20261016\\random_round.py": "378d5270d3763a4303307bebddfd3c36e6a862ab2f2b29c718f80f9c819093ba",
+      ".\\experiments\\rounding_comparison_20261016\\run_experiment.py": "fa536a2c6e9ea4ecc50f94a49e1577942ac22880608b1c279cdfa3d6de090388",
+      ".\\experiments\\rounding_comparison_20261016\\solver.py": "35d9a52773d2b4e36139392f21bccc8f9eba317510d0c1885d71f779490c8cdd",
+      ".\\experiments\\rounding_comparison_20261016\\stta_ops.py": "605be27ca1831fead1a35256c5eee79697f454f35064c809bbcf9c9850763810",
+      ".\\experiments\\rounding_comparison_20261016\\test_random_round.py": "9269ecc1ec0ad84e6fc45f6d1edefcb5c2371cb87af0214e107eb461bae73564",
+      ".\\experiments\\rounding_comparison_20261016\\test_stta_ops.py": "77259e0d043b75cd174f9c38bd2c76668c8be9dc8f3cfb228b5db9ed453d381d",
+      ".\\experiments\\rounding_comparison_20261016\\verify_results.py": "30a5398102a986f4980f59222d5e860d978186e21578de717d33759ef60d2b30",
+      "pytorch_version\\tt_core.py": "a6fec3beb53c7210e649e6d7b477bc2d88b4babf9751de5d8df4f4aca5d901f0",
+      "pytorch_version\\backend_cells.json": "8df85f8bc82f8f123b7356b5d3e18187769f6b7eac4213bca850d5f84e397133",
+      ".\\reproduce_tt_sgmres\\tt_sgmres_pytorch.py": "3a18a183f05ee7fa21e2e7f7f59aa0612463f41ac0f957557f2a4f79ffe63924",
+      ".\\experiments\\sgmres_fourway_20261015\\source_stta.py": "3e294284c4c0c4f6d8a682f9e0a37b1bd84ea74e8f1c51f1a28e5d9858911379"
+    },
+    "engine_hash": "b3545e9689200e3e717a836853809127b05c61f138a2397f353767a76e9f76b2"
+  }
+}

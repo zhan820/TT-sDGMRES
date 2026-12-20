@@ -1,0 +1,65 @@
+{
+  "cases": [
+    {
+      "name": "N8x4",
+      "n": 8,
+      "d": 4,
+      "seed": 103,
+      "family": "neumann"
+    },
+    {
+      "name": "N12x5",
+      "n": 12,
+      "d": 5,
+      "seed": 105,
+      "family": "neumann"
+    },
+    {
+      "name": "J2_10x4",
+      "n": 10,
+      "d": 4,
+      "seed": 109,
+      "family": "jordan_neumann"
+    },
+    {
+      "name": "J3_8x4",
+      "n": 8,
+      "d": 4,
+      "seed": 113,
+      "family": "jordan3_neumann"
+    }
+  ],
+  "seeds": [
+    [
+      107,
+      20261018
+    ],
+    [
+      131,
+      20261019
+    ],
+    [
+      163,
+      20261020
+    ]
+  ],
+  "kappa_max": 30,
+  "subset_cap": 8,
+  "overlap_max": 0.7,
+  "maxit": 200,
+  "rows": 480,
+  "tol": 1e-09,
+  "round_eps": 1e-11,
+  "methods": [
+    "ell1",
+    "joint"
+  ],
+  "stopping": "Direct sketched residual only",
+  "final": "One whole-basis randomized adaptive KRP sum-round, no STTA",
+  "diagnostics": "Only after timed solver, no acceptance or stop changes",
+  "source_hashes": {
+    ".\\experiments\\guarded_orth_20261019\\run_experiments.py": "64b43ec456bfd5a5c20ecf44a9e312eae3cb6598463288a6ee30e35584c50f48",
+    ".\\experiments\\guarded_orth_20261019\\orthogonalization.py": "a8b352f958b9093017e02099beb29287ef54006df1b4a8942552bd94452b8264",
+    ".\\experiments\\pure_rr_convergence_20261019\\solver.py": "eae7550f5e3eeb2bb176adb197cf8520276db50d36afedc5c7f969b9189f3702"
+  }
+}

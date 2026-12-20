@@ -1,0 +1,85 @@
+{
+  "cases": [
+    {
+      "name": "N8x4",
+      "n": 8,
+      "d": 4,
+      "seed": 103,
+      "family": "neumann"
+    },
+    {
+      "name": "J2_10x4",
+      "n": 10,
+      "d": 4,
+      "seed": 109,
+      "family": "jordan_neumann"
+    },
+    {
+      "name": "J3_8x4",
+      "n": 8,
+      "d": 4,
+      "seed": 113,
+      "family": "jordan3_neumann"
+    }
+  ],
+  "seeds": [
+    [
+      187,
+      20261021
+    ],
+    [
+      211,
+      20261022
+    ],
+    [
+      241,
+      20261023
+    ]
+  ],
+  "methods": [
+    "ell1",
+    "whiten_restart",
+    "rescue"
+  ],
+  "rows": 480,
+  "auxiliary_rows": 480,
+  "solver": {
+    "maxit": 240,
+    "tol": 1e-09,
+    "round_eps": 1e-11,
+    "check_every": 1,
+    "white_threshold": 10000.0,
+    "restart_threshold": 1000000.0,
+    "stagnation_window": 10,
+    "stagnation_ratio": 0.9,
+    "white_wait": 0,
+    "max_restarts": 6,
+    "fallback_budget": 4,
+    "restart_requires_stagnation": false,
+    "guard_innovation": 0.1,
+    "guard_budgets": [
+      4,
+      8
+    ],
+    "restart_canonicalize": true,
+    "max_seconds": 120.0,
+    "max_basis_bytes": 536870912
+  },
+  "stopping": "direct sketched transformed residual only; fixed denominator across cycles",
+  "diagnostics": "post-run only; normalized physical TT basis QR/SVD, actual residual and forward error",
+  "normalization": "physical TT norm for every variant",
+  "rounding": "original adaptive randomized Khatri-Rao; no STTA or deterministic fallback",
+  "thresholds": "experimental choices; no claimed TTStack OSE certificate",
+  "timing": "outer/aux setup + solver + final reconstruction; excludes post-run diagnostics",
+  "source_hashes": {
+    "experiments\\triggered_stability_20261019\\run_experiments.py": "6058ca05b73a5cee06badeec098ef777ca6cfafde88d2119b5828c7e20054bd6",
+    "experiments\\triggered_stability_20261019\\stability_solver.py": "354b17c3edfdda39b09697457becf108860e61add1912b2150ee3660540f10ba",
+    "experiments\\pure_rr_convergence_20261019\\solver.py": "eee12de4999d4cfa3a4af7b65cf0e4499b4924afd02afa8ca739367993b19d0c",
+    "experiments\\sketch_select_orth_20261019\\orthogonalization.py": "616e55575e1022e77b7b1772f5fa78908ab0e9854cfc025e9b834af51f4fe4f1",
+    "experiments\\pure_rr_convergence_20261019\\problems.py": "54f43fb932c32a80da512bc0270c4e7b8592def8c1f19d182b14e5296b36933b",
+    "experiments\\sketch_comparison_20261018\\problem_solver.py": "8ff32a6f017199db5770db9a5966a15514b2d2aec1fe150d47afaa1067709e33",
+    "experiments\\rounding_comparison_20261016\\random_round.py": "378d5270d3763a4303307bebddfd3c36e6a862ab2f2b29c718f80f9c819093ba",
+    "experiments\\sketch_scaling_20261018\\bounded_sketches.py": "86c45ef62dbefb4a860fab4205eb2e8a96de86dae3984e966c7f12c1f9d34e16",
+    "experiments\\ttstack_paper_sync_20261018\\fused_sketch.py": "61d74569d57f3adca92d3a48317975b47225fc5c5dbb70aad703eee42b11c670"
+  }
+}

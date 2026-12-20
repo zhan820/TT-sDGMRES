@@ -1,0 +1,115 @@
+{
+  "source_rows": 160,
+  "excluded_rows": 0,
+  "source_sha256": "d70a477650ac48153fd86d2f11ccfd5dc9ee899682adef044c36cf1ef6416af8",
+  "aggregation": "maximum within method/index over all N, zero amplitudes and available seeds",
+  "spread": "not applicable: observed maxima, not estimates of means",
+  "point_offsets": "none; each method has a separate column with common row scales",
+  "residual_threshold": 1e-08,
+  "solution_threshold": 1e-06,
+  "physical_size_inches": [
+    7.2,
+    5.1
+  ],
+  "data": [
+    {
+      "method": "dgmres",
+      "index": 1,
+      "runs": 8,
+      "true_relative_residual": 5.166362819079717e-09,
+      "relative_solution_error": 2.347319443833322e-08
+    },
+    {
+      "method": "dgmres",
+      "index": 2,
+      "runs": 8,
+      "true_relative_residual": 9.28073813659007e-09,
+      "relative_solution_error": 1.316154740920085e-07
+    },
+    {
+      "method": "dgmres",
+      "index": 3,
+      "runs": 8,
+      "true_relative_residual": 8.377299677748442e-09,
+      "relative_solution_error": 3.509957201534908e-07
+    },
+    {
+      "method": "dgmres",
+      "index": 4,
+      "runs": 8,
+      "true_relative_residual": 8.38138172035246e-09,
+      "relative_solution_error": 1.2329809350624116e-06
+    },
+    {
+      "method": "tt_dgmres",
+      "index": 1,
+      "runs": 8,
+      "true_relative_residual": 5.166367603356725e-09,
+      "relative_solution_error": 2.347319173439022e-08
+    },
+    {
+      "method": "tt_dgmres",
+      "index": 2,
+      "runs": 8,
+      "true_relative_residual": 9.28073551824127e-09,
+      "relative_solution_error": 1.316154743286459e-07
+    },
+    {
+      "method": "tt_dgmres",
+      "index": 3,
+      "runs": 8,
+      "true_relative_residual": 8.377299141171705e-09,
+      "relative_solution_error": 3.5099605478615165e-07
+    },
+    {
+      "method": "tt_dgmres",
+      "index": 4,
+      "runs": 8,
+      "true_relative_residual": 8.381380455591042e-09,
+      "relative_solution_error": 1.2330003946247622e-06
+    },
+    {
+      "method": "tt_sdgmres",
+      "index": 1,
+      "runs": 24,
+      "true_relative_residual": 8.049947995477312e-09,
+      "relative_solution_error": 4.7312413925057675e-08
+    },
+    {
+      "method": "tt_sdgmres",
+      "index": 2,
+      "runs": 24,
+      "true_relative_residual": 9.815483934781071e-09,
+      "relative_solution_error": 1.7154603576036278e-07
+    },
+    {
+      "method": "tt_sdgmres",
+      "index": 3,
+      "runs": 24,
+      "true_relative_residual": 9.674669201683069e-09,
+      "relative_solution_error": 4.449830985719468e-07
+    },
+    {
+      "method": "tt_sdgmres",
+      "index": 4,
+      "runs": 24,
+      "true_relative_residual": 9.530689510503944e-09,
+      "relative_solution_error": 1.6812041538960552e-06
+    }
+  ],
+  "alignment_status": "PASS",
+  "qa_contract": {
+    "journal_style": "black-and-white SIAM-style serif figure",
+    "requested_exports": [
+      "PDF",
+      "PNG"
+    ],
+    "static_preflight_exceptions": [
+      "Serif STIX font is intentionally retained for the established SIAM-style task.",
+      "PDF vector plus 400-dpi PNG are the requested deliverables; SVG/TIFF are not required for this task."
+    ],
+    "pdf_glyph_min_pt": 5.81,
+    "collision_result": "PASS; zero fail and zero warn",
+    "visual_review": "Six panels inspected; DGMRES separately visible in first column; labels and common row limits are complete."
+  }
+}

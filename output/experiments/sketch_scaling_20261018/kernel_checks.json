@@ -1,0 +1,17 @@
+{
+  "timing_note": "All checks ran after every benchmark timer had finished.",
+  "bounded_sketch_tests": {
+    "tests_run": 4,
+    "passed": 4,
+    "failed": 0,
+    "wall_seconds": 0.036,
+    "coverage": ["same Gaussian factors and forced-batch algebraic equivalence", "small-input original kernel path", "feasible workspace planning", "argument validation and private RNG"]
+  },
+  "storage_guard_tests": {
+    "tests_run": 2,
+    "passed": 2,
+    "failed": 0,
+    "wall_seconds": 0.099,
+    "coverage": ["storage cap returns nonconverged resource status", "nonbinding cap preserves identical computation"]
+  }
+}

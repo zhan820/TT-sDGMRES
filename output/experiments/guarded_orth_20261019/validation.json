@@ -1,0 +1,24 @@
+{
+  "paired_runs": 24,
+  "formal_guarded_runs": 12,
+  "guarded_final_successes": 12,
+  "baseline_final_successes": 0,
+  "all_records_sketch_stopped": true,
+  "physical_checks_inside_solver": 0,
+  "deterministic_rounding_fallbacks": 0,
+  "frozen_sources_hash_verified": true,
+  "unit_tests_passed": 11,
+  "post_audit_changes": [
+    "Zero Av classified as basis breakdown",
+    "Explicit nonfinite diagnostic rejection",
+    "Returned innovation norm rescaled to original Av units",
+    "Exceptional-exit Gram diagnostic cropped to completed LS basis"
+  ],
+  "replay": "N8x4 seed107: all LS residuals/coefficient norms/ranks and final errors exactly match frozen run",
+  "formal_timing_sources": "executed_sources/ and hashes in protocol.json",
+  "maintained_source_hashes": {
+    "orthogonalization.py": "7d2fb37cd5fdeb2b8b30e95d645c226ce6634f1ef2437689b2f1ce29960598b1",
+    "run_experiments.py": "00a98e5bc7d2b7420351584739ebe3b2c18a7447a28c81864c5c7bb6d805c837",
+    "test_guard.py": "c2f3ab17027b22922906a7a5cd409a8c48119644479eb6892c7365670eb2dc49"
+  }
+}

@@ -1,0 +1,2431 @@
+{
+  "summary": {
+    "method": "rr",
+    "config": {
+      "method": "rr",
+      "index": 1,
+      "maxit": 240,
+      "sketch_rows": 480,
+      "local_window": 1,
+      "round_eps": 3e-08,
+      "target_eta": 1e-07,
+      "projected_tol": 3e-06,
+      "check_every": 10,
+      "stta_rank": 50,
+      "oversampling": 20,
+      "rr_initial_block": 8,
+      "rr_increment": 8,
+      "rr_validation_samples": 16,
+      "seed": 29,
+      "max_seconds": 300.0
+    },
+    "status": "true_target_met",
+    "target_met": true,
+    "iterations": 130,
+    "solver_seconds": 7.742518999999999,
+    "diagnostics_seconds": 0.0038871999999994244,
+    "total_seconds": 7.746406199999998,
+    "eta": 9.146128957430254e-08,
+    "transformed_relative_residual": 1.8808131629373048e-05,
+    "ordinary_relative_residual": 0.09950373457866063,
+    "transformed_residual_norm": 9.189887867034107e-08,
+    "solution_norm": 0.9998982937965549,
+    "relative_target_space_leakage": 1.3764637431743871e-15,
+    "forward_error": 0.0001797279785237422,
+    "solution_ranks": [
+      11,
+      57,
+      57,
+      11
+    ],
+    "peak_basis_rank": 49,
+    "peak_unrounded_image_rank": 196,
+    "peak_basis_bytes": 14421040,
+    "peak_stta_bytes": 0,
+    "peak_accounted_persistent_bytes": 15611440,
+    "timings": {
+      "initial_A": 0.001037099999999569,
+      "norm": 0.16122559999998387,
+      "external_sketch_setup": 0.0014896000000002019,
+      "external_sketch": 0.7306621999999994,
+      "rr_setup": 3.509999999984359e-05,
+      "shared_initial_round": 0.0025781000000000276,
+      "range_projection": 0.12153259999999833,
+      "arnoldi_A": 0.11316789999998189,
+      "objective_A": 0.1658589000000008,
+      "least_squares": 0.12607750000000095,
+      "orthogonalization_inner": 0.11844439999999867,
+      "rr_local_sum": 1.6272949999999957,
+      "rr_reconstruction": 3.924809499999996,
+      "true_verification": 0.5446906
+    },
+    "counts": {
+      "initial_A": 1,
+      "norm": 132,
+      "external_sketch_setup": 1,
+      "external_sketch": 131,
+      "rr_setup": 2,
+      "shared_initial_round": 1,
+      "range_projection": 143,
+      "arnoldi_A": 130,
+      "objective_A": 130,
+      "least_squares": 130,
+      "orthogonalization_inner": 129,
+      "rr_local_sum": 129,
+      "rr_reconstruction": 13,
+      "true_verification": 13
+    },
+    "rr_stats": {
+      "calls": 129,
+      "single_calls": 0,
+      "sum_calls": 129,
+      "summands": 258,
+      "gaussian_columns": 60176,
+      "validation_tests": 1290,
+      "failed_validation_tests": 774,
+      "basis_expansions": 774,
+      "failures": 0,
+      "zero_returns": 0,
+      "max_output_rank": 48,
+      "max_summands": 2,
+      "max_sample_entries": 7680,
+      "seconds": 1.6261691999999979,
+      "norm_policy": "shared_KRP_estimate",
+      "validation_policy": "fresh_independent_KRP_empirical",
+      "safety_factor": 0.5,
+      "deterministic_rounding_fallbacks": 0
+    },
+    "rr_final_stats": {
+      "calls": 13,
+      "single_calls": 0,
+      "sum_calls": 13,
+      "summands": 910,
+      "gaussian_columns": 11040,
+      "validation_tests": 255,
+      "failed_validation_tests": 203,
+      "basis_expansions": 203,
+      "failures": 0,
+      "zero_returns": 0,
+      "max_output_rank": 72,
+      "max_summands": 130,
+      "max_sample_entries": 11520,
+      "seconds": 3.9246732000000026,
+      "norm_policy": "shared_KRP_estimate",
+      "validation_policy": "fresh_independent_KRP_empirical",
+      "safety_factor": 0.5,
+      "deterministic_rounding_fallbacks": 0
+    },
+    "memory_note": "Accounted persistent components only; excludes temporary QR/SVD/RR workspace and process RSS",
+    "problem": {
+      "n_mode": 10,
+      "d": 5,
+      "shape": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "unknowns": 100000,
+      "index": 1,
+      "operator_norm_scaled": 1.0,
+      "lambda_min_positive_scaled": 0.0050171261873833235,
+      "kappa_on_range": 199.31729094530687,
+      "cp_rank": 3,
+      "null_ratio": 0.1,
+      "seed": 20260906
+    },
+    "problem_seed": 20260906,
+    "measurement_wall_seconds": 7.747448900000001
+  },
+  "history": [
+    {
+      "iteration": 1,
+      "projected_relative_residual": 0.5257122061551573,
+      "basis_ranks": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "basis_max_rank": 10,
+      "basis_bytes": 25600,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 225280,
+      "coefficient_norm": 0.08779593839671368,
+      "true_eta": null,
+      "elapsed_seconds": 0.02766629999999992
+    },
+    {
+      "iteration": 2,
+      "projected_relative_residual": 0.2969199184912248,
+      "basis_ranks": [
+        11,
+        13,
+        13,
+        11
+      ],
+      "basis_max_rank": 13,
+      "basis_bytes": 63760,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 271120,
+      "coefficient_norm": 0.12900213216246137,
+      "true_eta": null,
+      "elapsed_seconds": 0.044912999999999315
+    },
+    {
+      "iteration": 3,
+      "projected_relative_residual": 0.25314240609443855,
+      "basis_ranks": [
+        11,
+        16,
+        16,
+        11
+      ],
+      "basis_max_rank": 16,
+      "basis_bytes": 114160,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 329200,
+      "coefficient_norm": 0.1439208562556099,
+      "true_eta": null,
+      "elapsed_seconds": 0.06483929999999916
+    },
+    {
+      "iteration": 4,
+      "projected_relative_residual": 0.17474766043162968,
+      "basis_ranks": [
+        11,
+        19,
+        19,
+        11
+      ],
+      "basis_max_rank": 19,
+      "basis_bytes": 178240,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 400960,
+      "coefficient_norm": 0.18430959456208035,
+      "true_eta": null,
+      "elapsed_seconds": 0.08522859999999977
+    },
+    {
+      "iteration": 5,
+      "projected_relative_residual": 0.14880496475341937,
+      "basis_ranks": [
+        11,
+        22,
+        22,
+        11
+      ],
+      "basis_max_rank": 22,
+      "basis_bytes": 257440,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 487840,
+      "coefficient_norm": 0.20538103836537838,
+      "true_eta": null,
+      "elapsed_seconds": 0.1074609999999998
+    },
+    {
+      "iteration": 6,
+      "projected_relative_residual": 0.11248784086775024,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 353200,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 591280,
+      "coefficient_norm": 0.22547233675060868,
+      "true_eta": null,
+      "elapsed_seconds": 0.13134389999999918
+    },
+    {
+      "iteration": 7,
+      "projected_relative_residual": 0.08367097702461197,
+      "basis_ranks": [
+        11,
+        33,
+        33,
+        11
+      ],
+      "basis_max_rank": 33,
+      "basis_bytes": 500160,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 745920,
+      "coefficient_norm": 0.2354675379391496,
+      "true_eta": null,
+      "elapsed_seconds": 0.15906989999999954
+    },
+    {
+      "iteration": 8,
+      "projected_relative_residual": 0.06307365875815815,
+      "basis_ranks": [
+        11,
+        33,
+        33,
+        11
+      ],
+      "basis_max_rank": 33,
+      "basis_bytes": 647120,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 900560,
+      "coefficient_norm": 0.25345346067339575,
+      "true_eta": null,
+      "elapsed_seconds": 0.19054989999999972
+    },
+    {
+      "iteration": 9,
+      "projected_relative_residual": 0.05156982677262053,
+      "basis_ranks": [
+        11,
+        41,
+        41,
+        11
+      ],
+      "basis_max_rank": 41,
+      "basis_bytes": 855520,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 1116640,
+      "coefficient_norm": 0.2635882499694357,
+      "true_eta": null,
+      "elapsed_seconds": 0.22853379999999923
+    },
+    {
+      "iteration": 10,
+      "projected_relative_residual": 0.04206676076499695,
+      "basis_ranks": [
+        11,
+        41,
+        41,
+        11
+      ],
+      "basis_max_rank": 41,
+      "basis_bytes": 1063920,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 1332720,
+      "coefficient_norm": 0.30002722621232264,
+      "true_eta": 0.0005879368306550366,
+      "true_transformed_relative_residual": 0.0551827135658745,
+      "solution_max_rank": 41,
+      "elapsed_seconds": 0.3302790999999994
+    },
+    {
+      "iteration": 11,
+      "projected_relative_residual": 0.03569755452053221,
+      "basis_ranks": [
+        11,
+        41,
+        41,
+        11
+      ],
+      "basis_max_rank": 41,
+      "basis_bytes": 1272320,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 1548800,
+      "coefficient_norm": 0.343912999143302,
+      "true_eta": null,
+      "elapsed_seconds": 0.36887629999999927
+    },
+    {
+      "iteration": 12,
+      "projected_relative_residual": 0.028521865905750204,
+      "basis_ranks": [
+        11,
+        49,
+        41,
+        11
+      ],
+      "basis_max_rank": 49,
+      "basis_bytes": 1514000,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 1798160,
+      "coefficient_norm": 0.4090290195869488,
+      "true_eta": null,
+      "elapsed_seconds": 0.4081986999999998
+    },
+    {
+      "iteration": 13,
+      "projected_relative_residual": 0.02289210321657833,
+      "basis_ranks": [
+        11,
+        49,
+        49,
+        11
+      ],
+      "basis_max_rank": 49,
+      "basis_bytes": 1794080,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 2085920,
+      "coefficient_norm": 0.5359730079333508,
+      "true_eta": null,
+      "elapsed_seconds": 0.45540809999999965
+    },
+    {
+      "iteration": 14,
+      "projected_relative_residual": 0.018777044606167383,
+      "basis_ranks": [
+        11,
+        49,
+        49,
+        11
+      ],
+      "basis_max_rank": 49,
+      "basis_bytes": 2074160,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 2373680,
+      "coefficient_norm": 0.8836588540556743,
+      "true_eta": null,
+      "elapsed_seconds": 0.5009635999999995
+    },
+    {
+      "iteration": 15,
+      "projected_relative_residual": 0.01569996335928598,
+      "basis_ranks": [
+        11,
+        49,
+        49,
+        11
+      ],
+      "basis_max_rank": 49,
+      "basis_bytes": 2354240,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 2661440,
+      "coefficient_norm": 1.2315773314970913,
+      "true_eta": null,
+      "elapsed_seconds": 0.5485533
+    },
+    {
+      "iteration": 16,
+      "projected_relative_residual": 0.013688917334970655,
+      "basis_ranks": [
+        11,
+        49,
+        49,
+        11
+      ],
+      "basis_max_rank": 49,
+      "basis_bytes": 2634320,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 2949200,
+      "coefficient_norm": 1.626433141554646,
+      "true_eta": null,
+      "elapsed_seconds": 0.6079960999999994
+    },
+    {
+      "iteration": 17,
+      "projected_relative_residual": 0.011978141476038432,
+      "basis_ranks": [
+        11,
+        49,
+        49,
+        11
+      ],
+      "basis_max_rank": 49,
+      "basis_bytes": 2914400,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 3236960,
+      "coefficient_norm": 2.6348112077905683,
+      "true_eta": null,
+      "elapsed_seconds": 0.6513449999999992
+    },
+    {
+      "iteration": 18,
+      "projected_relative_residual": 0.01059975615363146,
+      "basis_ranks": [
+        11,
+        49,
+        49,
+        11
+      ],
+      "basis_max_rank": 49,
+      "basis_bytes": 3194480,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 3524720,
+      "coefficient_norm": 4.0798728313164565,
+      "true_eta": null,
+      "elapsed_seconds": 0.6903367999999999
+    },
+    {
+      "iteration": 19,
+      "projected_relative_residual": 0.009216158048799643,
+      "basis_ranks": [
+        11,
+        49,
+        49,
+        11
+      ],
+      "basis_max_rank": 49,
+      "basis_bytes": 3474560,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 3812480,
+      "coefficient_norm": 6.43392921852226,
+      "true_eta": null,
+      "elapsed_seconds": 0.731909299999999
+    },
+    {
+      "iteration": 20,
+      "projected_relative_residual": 0.006930108974019619,
+      "basis_ranks": [
+        11,
+        41,
+        49,
+        11
+      ],
+      "basis_max_rank": 49,
+      "basis_bytes": 3716240,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 4061840,
+      "coefficient_norm": 14.513200104606657,
+      "true_eta": 6.466757386730263e-05,
+      "true_transformed_relative_residual": 0.009286292740075693,
+      "solution_max_rank": 57,
+      "elapsed_seconds": 0.9009565999999998
+    },
+    {
+      "iteration": 21,
+      "projected_relative_residual": 0.005527185758747396,
+      "basis_ranks": [
+        11,
+        41,
+        41,
+        11
+      ],
+      "basis_max_rank": 41,
+      "basis_bytes": 3924640,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 4277920,
+      "coefficient_norm": 24.346759062613916,
+      "true_eta": null,
+      "elapsed_seconds": 0.938910299999999
+    },
+    {
+      "iteration": 22,
+      "projected_relative_residual": 0.0047601353677104346,
+      "basis_ranks": [
+        11,
+        41,
+        41,
+        11
+      ],
+      "basis_max_rank": 41,
+      "basis_bytes": 4133040,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 4494000,
+      "coefficient_norm": 29.86906192905372,
+      "true_eta": null,
+      "elapsed_seconds": 0.9752751999999996
+    },
+    {
+      "iteration": 23,
+      "projected_relative_residual": 0.00420618323562228,
+      "basis_ranks": [
+        11,
+        41,
+        41,
+        11
+      ],
+      "basis_max_rank": 41,
+      "basis_bytes": 4341440,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 4710080,
+      "coefficient_norm": 51.79985594420381,
+      "true_eta": null,
+      "elapsed_seconds": 1.0106458999999992
+    },
+    {
+      "iteration": 24,
+      "projected_relative_residual": 0.004023642743779183,
+      "basis_ranks": [
+        11,
+        41,
+        41,
+        11
+      ],
+      "basis_max_rank": 41,
+      "basis_bytes": 4549840,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 4926160,
+      "coefficient_norm": 61.99280448790892,
+      "true_eta": null,
+      "elapsed_seconds": 1.0493853999999994
+    },
+    {
+      "iteration": 25,
+      "projected_relative_residual": 0.003689223673702942,
+      "basis_ranks": [
+        11,
+        41,
+        41,
+        11
+      ],
+      "basis_max_rank": 41,
+      "basis_bytes": 4758240,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 5142240,
+      "coefficient_norm": 150.21070945398867,
+      "true_eta": null,
+      "elapsed_seconds": 1.0869828000000004
+    },
+    {
+      "iteration": 26,
+      "projected_relative_residual": 0.003310615540410821,
+      "basis_ranks": [
+        11,
+        41,
+        41,
+        11
+      ],
+      "basis_max_rank": 41,
+      "basis_bytes": 4966640,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 5358320,
+      "coefficient_norm": 380.8825427082533,
+      "true_eta": null,
+      "elapsed_seconds": 1.122647699999999
+    },
+    {
+      "iteration": 27,
+      "projected_relative_residual": 0.002622065622820639,
+      "basis_ranks": [
+        11,
+        41,
+        41,
+        11
+      ],
+      "basis_max_rank": 41,
+      "basis_bytes": 5175040,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 5574400,
+      "coefficient_norm": 1053.048137249268,
+      "true_eta": null,
+      "elapsed_seconds": 1.1523896999999996
+    },
+    {
+      "iteration": 28,
+      "projected_relative_residual": 0.002146653757148137,
+      "basis_ranks": [
+        11,
+        41,
+        41,
+        11
+      ],
+      "basis_max_rank": 41,
+      "basis_bytes": 5383440,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 5790480,
+      "coefficient_norm": 1813.9976001572873,
+      "true_eta": null,
+      "elapsed_seconds": 1.1893474
+    },
+    {
+      "iteration": 29,
+      "projected_relative_residual": 0.0018388740018557674,
+      "basis_ranks": [
+        11,
+        41,
+        33,
+        11
+      ],
+      "basis_max_rank": 41,
+      "basis_bytes": 5558560,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 5973280,
+      "coefficient_norm": 2711.460325418295,
+      "true_eta": null,
+      "elapsed_seconds": 1.2207067
+    },
+    {
+      "iteration": 30,
+      "projected_relative_residual": 0.001711640542187382,
+      "basis_ranks": [
+        11,
+        41,
+        33,
+        11
+      ],
+      "basis_max_rank": 41,
+      "basis_bytes": 5733680,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 6156080,
+      "coefficient_norm": 3502.0444099967904,
+      "true_eta": 2.00990628585607e-05,
+      "true_transformed_relative_residual": 0.003179842424926038,
+      "solution_max_rank": 65,
+      "elapsed_seconds": 1.4392059999999995
+    },
+    {
+      "iteration": 31,
+      "projected_relative_residual": 0.0016353731318111797,
+      "basis_ranks": [
+        11,
+        41,
+        33,
+        11
+      ],
+      "basis_max_rank": 41,
+      "basis_bytes": 5908800,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 6338880,
+      "coefficient_norm": 3832.624463321124,
+      "true_eta": null,
+      "elapsed_seconds": 1.4685743999999987
+    },
+    {
+      "iteration": 32,
+      "projected_relative_residual": 0.0015781030011488247,
+      "basis_ranks": [
+        11,
+        33,
+        33,
+        11
+      ],
+      "basis_max_rank": 33,
+      "basis_bytes": 6055760,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 6493520,
+      "coefficient_norm": 3232.8869818363564,
+      "true_eta": null,
+      "elapsed_seconds": 1.498093
+    },
+    {
+      "iteration": 33,
+      "projected_relative_residual": 0.0015777161434243462,
+      "basis_ranks": [
+        11,
+        33,
+        33,
+        11
+      ],
+      "basis_max_rank": 33,
+      "basis_bytes": 6202720,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 6648160,
+      "coefficient_norm": 3551.267786891571,
+      "true_eta": null,
+      "elapsed_seconds": 1.5256480999999988
+    },
+    {
+      "iteration": 34,
+      "projected_relative_residual": 0.0014966706796581527,
+      "basis_ranks": [
+        11,
+        33,
+        33,
+        11
+      ],
+      "basis_max_rank": 33,
+      "basis_bytes": 6349680,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 6802800,
+      "coefficient_norm": 2191.969209647912,
+      "true_eta": null,
+      "elapsed_seconds": 1.5500406999999994
+    },
+    {
+      "iteration": 35,
+      "projected_relative_residual": 0.001486100282319336,
+      "basis_ranks": [
+        11,
+        33,
+        33,
+        11
+      ],
+      "basis_max_rank": 33,
+      "basis_bytes": 6496640,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 6957440,
+      "coefficient_norm": 1987.8742257364665,
+      "true_eta": null,
+      "elapsed_seconds": 1.5748217000000002
+    },
+    {
+      "iteration": 36,
+      "projected_relative_residual": 0.0013981606214419388,
+      "basis_ranks": [
+        11,
+        33,
+        33,
+        11
+      ],
+      "basis_max_rank": 33,
+      "basis_bytes": 6643600,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 7112080,
+      "coefficient_norm": 4977.861042129199,
+      "true_eta": null,
+      "elapsed_seconds": 1.6179423999999996
+    },
+    {
+      "iteration": 37,
+      "projected_relative_residual": 0.001306744010253575,
+      "basis_ranks": [
+        11,
+        33,
+        33,
+        11
+      ],
+      "basis_max_rank": 33,
+      "basis_bytes": 6790560,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 7266720,
+      "coefficient_norm": 6529.111735408433,
+      "true_eta": null,
+      "elapsed_seconds": 1.6471089
+    },
+    {
+      "iteration": 38,
+      "projected_relative_residual": 0.0013067407799338508,
+      "basis_ranks": [
+        11,
+        33,
+        33,
+        11
+      ],
+      "basis_max_rank": 33,
+      "basis_bytes": 6937520,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 7421360,
+      "coefficient_norm": 6491.780662069098,
+      "true_eta": null,
+      "elapsed_seconds": 1.6730814999999994
+    },
+    {
+      "iteration": 39,
+      "projected_relative_residual": 0.0011919634453949166,
+      "basis_ranks": [
+        11,
+        33,
+        33,
+        11
+      ],
+      "basis_max_rank": 33,
+      "basis_bytes": 7084480,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 7576000,
+      "coefficient_norm": 7696.422095026779,
+      "true_eta": null,
+      "elapsed_seconds": 1.7031941999999995
+    },
+    {
+      "iteration": 40,
+      "projected_relative_residual": 0.0011265057652164443,
+      "basis_ranks": [
+        11,
+        33,
+        33,
+        11
+      ],
+      "basis_max_rank": 33,
+      "basis_bytes": 7231440,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 7730640,
+      "coefficient_norm": 10367.390415511732,
+      "true_eta": 1.2725143517557946e-05,
+      "true_transformed_relative_residual": 0.0021425747241878095,
+      "solution_max_rank": 65,
+      "elapsed_seconds": 1.9485786000000003
+    },
+    {
+      "iteration": 41,
+      "projected_relative_residual": 0.001087067282844878,
+      "basis_ranks": [
+        11,
+        33,
+        33,
+        11
+      ],
+      "basis_max_rank": 33,
+      "basis_bytes": 7378400,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 7885280,
+      "coefficient_norm": 15071.909074944593,
+      "true_eta": null,
+      "elapsed_seconds": 1.9765591000000002
+    },
+    {
+      "iteration": 42,
+      "projected_relative_residual": 0.0010336459847093418,
+      "basis_ranks": [
+        11,
+        33,
+        33,
+        11
+      ],
+      "basis_max_rank": 33,
+      "basis_bytes": 7525360,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 8039920,
+      "coefficient_norm": 27245.746858756243,
+      "true_eta": null,
+      "elapsed_seconds": 2.0046670000000004
+    },
+    {
+      "iteration": 43,
+      "projected_relative_residual": 0.0009867453649863047,
+      "basis_ranks": [
+        11,
+        33,
+        33,
+        11
+      ],
+      "basis_max_rank": 33,
+      "basis_bytes": 7672320,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 8194560,
+      "coefficient_norm": 33497.21174232192,
+      "true_eta": null,
+      "elapsed_seconds": 2.0326651999999994
+    },
+    {
+      "iteration": 44,
+      "projected_relative_residual": 0.000922274784411544,
+      "basis_ranks": [
+        11,
+        33,
+        33,
+        11
+      ],
+      "basis_max_rank": 33,
+      "basis_bytes": 7819280,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 8349200,
+      "coefficient_norm": 50193.73856999241,
+      "true_eta": null,
+      "elapsed_seconds": 2.0591242999999997
+    },
+    {
+      "iteration": 45,
+      "projected_relative_residual": 0.0008985576152109088,
+      "basis_ranks": [
+        11,
+        33,
+        33,
+        11
+      ],
+      "basis_max_rank": 33,
+      "basis_bytes": 7966240,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 8503840,
+      "coefficient_norm": 52887.579194751444,
+      "true_eta": null,
+      "elapsed_seconds": 2.085715399999999
+    },
+    {
+      "iteration": 46,
+      "projected_relative_residual": 0.0008600122076488605,
+      "basis_ranks": [
+        11,
+        33,
+        33,
+        11
+      ],
+      "basis_max_rank": 33,
+      "basis_bytes": 8113200,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 8658480,
+      "coefficient_norm": 74421.90215745819,
+      "true_eta": null,
+      "elapsed_seconds": 2.1132134000000002
+    },
+    {
+      "iteration": 47,
+      "projected_relative_residual": 0.0008139695356305787,
+      "basis_ranks": [
+        11,
+        33,
+        33,
+        11
+      ],
+      "basis_max_rank": 33,
+      "basis_bytes": 8260160,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 8813120,
+      "coefficient_norm": 95459.9263894825,
+      "true_eta": null,
+      "elapsed_seconds": 2.136672999999999
+    },
+    {
+      "iteration": 48,
+      "projected_relative_residual": 0.0007790299602708145,
+      "basis_ranks": [
+        11,
+        33,
+        33,
+        11
+      ],
+      "basis_max_rank": 33,
+      "basis_bytes": 8407120,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 8967760,
+      "coefficient_norm": 98993.36087035188,
+      "true_eta": null,
+      "elapsed_seconds": 2.1670097999999998
+    },
+    {
+      "iteration": 49,
+      "projected_relative_residual": 0.0007337259561363672,
+      "basis_ranks": [
+        11,
+        33,
+        33,
+        11
+      ],
+      "basis_max_rank": 33,
+      "basis_bytes": 8554080,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 9122400,
+      "coefficient_norm": 127720.32369480794,
+      "true_eta": null,
+      "elapsed_seconds": 2.1913042999999996
+    },
+    {
+      "iteration": 50,
+      "projected_relative_residual": 0.0007336695365041502,
+      "basis_ranks": [
+        11,
+        33,
+        25,
+        11
+      ],
+      "basis_max_rank": 33,
+      "basis_bytes": 8672880,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 9248880,
+      "coefficient_norm": 127791.55201916514,
+      "true_eta": 6.674395600599343e-06,
+      "true_transformed_relative_residual": 0.0012214426688156284,
+      "solution_max_rank": 73,
+      "elapsed_seconds": 2.5082397
+    },
+    {
+      "iteration": 51,
+      "projected_relative_residual": 0.000727240641342907,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 8768640,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 9352320,
+      "coefficient_norm": 130224.40483821246,
+      "true_eta": null,
+      "elapsed_seconds": 2.5305837999999996
+    },
+    {
+      "iteration": 52,
+      "projected_relative_residual": 0.0006888298964858294,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 8864400,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 9455760,
+      "coefficient_norm": 167222.4868953128,
+      "true_eta": null,
+      "elapsed_seconds": 2.553623899999999
+    },
+    {
+      "iteration": 53,
+      "projected_relative_residual": 0.0006820291516871982,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 8960160,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 9559200,
+      "coefficient_norm": 148073.33973248577,
+      "true_eta": null,
+      "elapsed_seconds": 2.576778199999999
+    },
+    {
+      "iteration": 54,
+      "projected_relative_residual": 0.0006688524860434301,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 9055920,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 9662640,
+      "coefficient_norm": 105758.21469874092,
+      "true_eta": null,
+      "elapsed_seconds": 2.6063298999999995
+    },
+    {
+      "iteration": 55,
+      "projected_relative_residual": 0.0006663830735140961,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 9151680,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 9766080,
+      "coefficient_norm": 130887.82363941042,
+      "true_eta": null,
+      "elapsed_seconds": 2.6386858
+    },
+    {
+      "iteration": 56,
+      "projected_relative_residual": 0.0006503847206329173,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 9247440,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 9869520,
+      "coefficient_norm": 66531.5530887164,
+      "true_eta": null,
+      "elapsed_seconds": 2.6670624999999992
+    },
+    {
+      "iteration": 57,
+      "projected_relative_residual": 0.0006370731593081741,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 9343200,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 9972960,
+      "coefficient_norm": 56342.71067524967,
+      "true_eta": null,
+      "elapsed_seconds": 2.6933619
+    },
+    {
+      "iteration": 58,
+      "projected_relative_residual": 0.0006059192903752623,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 9438960,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 10076400,
+      "coefficient_norm": 134852.44952112364,
+      "true_eta": null,
+      "elapsed_seconds": 2.719982899999999
+    },
+    {
+      "iteration": 59,
+      "projected_relative_residual": 0.000590381478539671,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 9534720,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 10179840,
+      "coefficient_norm": 138936.48364059045,
+      "true_eta": null,
+      "elapsed_seconds": 2.7486081999999987
+    },
+    {
+      "iteration": 60,
+      "projected_relative_residual": 0.0005849043467532541,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 9630480,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 10283280,
+      "coefficient_norm": 166766.7135395147,
+      "true_eta": 5.125058189010913e-06,
+      "true_transformed_relative_residual": 0.0009662203039587084,
+      "solution_max_rank": 73,
+      "elapsed_seconds": 3.1149458
+    },
+    {
+      "iteration": 61,
+      "projected_relative_residual": 0.0005777351705928615,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 9726240,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 10386720,
+      "coefficient_norm": 158535.7187695435,
+      "true_eta": null,
+      "elapsed_seconds": 3.1373749999999996
+    },
+    {
+      "iteration": 62,
+      "projected_relative_residual": 0.0005636875809365465,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 9822000,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 10490160,
+      "coefficient_norm": 166612.22357271877,
+      "true_eta": null,
+      "elapsed_seconds": 3.1607231999999987
+    },
+    {
+      "iteration": 63,
+      "projected_relative_residual": 0.0005560359346152062,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 9917760,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 10593600,
+      "coefficient_norm": 132895.2643076484,
+      "true_eta": null,
+      "elapsed_seconds": 3.184491499999999
+    },
+    {
+      "iteration": 64,
+      "projected_relative_residual": 0.0005399935627852572,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 10013520,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 10697040,
+      "coefficient_norm": 79621.10015974991,
+      "true_eta": null,
+      "elapsed_seconds": 3.2086397
+    },
+    {
+      "iteration": 65,
+      "projected_relative_residual": 0.0004979407797047025,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 10109280,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 10800480,
+      "coefficient_norm": 129705.99625369345,
+      "true_eta": null,
+      "elapsed_seconds": 3.2317574000000002
+    },
+    {
+      "iteration": 66,
+      "projected_relative_residual": 0.0004656943915094455,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 10205040,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 10903920,
+      "coefficient_norm": 179431.21691392543,
+      "true_eta": null,
+      "elapsed_seconds": 3.2554656999999994
+    },
+    {
+      "iteration": 67,
+      "projected_relative_residual": 0.0004367474282626793,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 10300800,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 11007360,
+      "coefficient_norm": 178993.98011355483,
+      "true_eta": null,
+      "elapsed_seconds": 3.2789417999999992
+    },
+    {
+      "iteration": 68,
+      "projected_relative_residual": 0.00040008243029949933,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 10396560,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 11110800,
+      "coefficient_norm": 198358.5080279599,
+      "true_eta": null,
+      "elapsed_seconds": 3.304042999999999
+    },
+    {
+      "iteration": 69,
+      "projected_relative_residual": 0.000374401154407521,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 10492320,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 11214240,
+      "coefficient_norm": 192968.38090839976,
+      "true_eta": null,
+      "elapsed_seconds": 3.328877099999999
+    },
+    {
+      "iteration": 70,
+      "projected_relative_residual": 0.0003475238864443542,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 10588080,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 11317680,
+      "coefficient_norm": 161506.22207600813,
+      "true_eta": 3.2375179293251595e-06,
+      "true_transformed_relative_residual": 0.0006433819586278663,
+      "solution_max_rank": 73,
+      "elapsed_seconds": 3.7420336999999995
+    },
+    {
+      "iteration": 71,
+      "projected_relative_residual": 0.0003420568270976979,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 10683840,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 11421120,
+      "coefficient_norm": 153926.01511513744,
+      "true_eta": null,
+      "elapsed_seconds": 3.7632896999999987
+    },
+    {
+      "iteration": 72,
+      "projected_relative_residual": 0.0003316277948377136,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 10779600,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 11524560,
+      "coefficient_norm": 128515.18161170273,
+      "true_eta": null,
+      "elapsed_seconds": 3.7876684999999997
+    },
+    {
+      "iteration": 73,
+      "projected_relative_residual": 0.00031493660240154887,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 10875360,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 11628000,
+      "coefficient_norm": 100760.83674278394,
+      "true_eta": null,
+      "elapsed_seconds": 3.8108777
+    },
+    {
+      "iteration": 74,
+      "projected_relative_residual": 0.00029000169040160613,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 10971120,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 11731440,
+      "coefficient_norm": 92600.18892436374,
+      "true_eta": null,
+      "elapsed_seconds": 3.8346533999999997
+    },
+    {
+      "iteration": 75,
+      "projected_relative_residual": 0.00026530182837126233,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 11066880,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 11834880,
+      "coefficient_norm": 85883.36998776502,
+      "true_eta": null,
+      "elapsed_seconds": 3.8586225999999995
+    },
+    {
+      "iteration": 76,
+      "projected_relative_residual": 0.00023279068978045676,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 11162640,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 11938320,
+      "coefficient_norm": 100002.07547703615,
+      "true_eta": null,
+      "elapsed_seconds": 3.881262199999999
+    },
+    {
+      "iteration": 77,
+      "projected_relative_residual": 0.00019589133594382006,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 11258400,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 12041760,
+      "coefficient_norm": 115058.7949139255,
+      "true_eta": null,
+      "elapsed_seconds": 3.9044479999999995
+    },
+    {
+      "iteration": 78,
+      "projected_relative_residual": 0.00018138309669894637,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 11354160,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 12145200,
+      "coefficient_norm": 95089.53284593801,
+      "true_eta": null,
+      "elapsed_seconds": 3.928142199999999
+    },
+    {
+      "iteration": 79,
+      "projected_relative_residual": 0.0001592317654026947,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 11449920,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 12248640,
+      "coefficient_norm": 91920.14762400297,
+      "true_eta": null,
+      "elapsed_seconds": 3.9517648999999997
+    },
+    {
+      "iteration": 80,
+      "projected_relative_residual": 0.00014379945459465086,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 11545680,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 12352080,
+      "coefficient_norm": 92981.00845148729,
+      "true_eta": 1.229472675427211e-06,
+      "true_transformed_relative_residual": 0.00025133936575395187,
+      "solution_max_rank": 73,
+      "elapsed_seconds": 4.384932
+    },
+    {
+      "iteration": 81,
+      "projected_relative_residual": 0.00011780740586450241,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 11641440,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 12455520,
+      "coefficient_norm": 162586.1694541187,
+      "true_eta": null,
+      "elapsed_seconds": 4.409457599999999
+    },
+    {
+      "iteration": 82,
+      "projected_relative_residual": 0.00010158305308033344,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 11737200,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 12558960,
+      "coefficient_norm": 226936.59678352464,
+      "true_eta": null,
+      "elapsed_seconds": 4.431273099999999
+    },
+    {
+      "iteration": 83,
+      "projected_relative_residual": 9.783623629748392e-05,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 11832960,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 12662400,
+      "coefficient_norm": 167138.53297497015,
+      "true_eta": null,
+      "elapsed_seconds": 4.4565674
+    },
+    {
+      "iteration": 84,
+      "projected_relative_residual": 8.430510467265965e-05,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 11928720,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 12765840,
+      "coefficient_norm": 351219.08786013396,
+      "true_eta": null,
+      "elapsed_seconds": 4.480952399999999
+    },
+    {
+      "iteration": 85,
+      "projected_relative_residual": 7.80897002894802e-05,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 12024480,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 12869280,
+      "coefficient_norm": 325843.1886295499,
+      "true_eta": null,
+      "elapsed_seconds": 4.505152699999999
+    },
+    {
+      "iteration": 86,
+      "projected_relative_residual": 6.944055917986308e-05,
+      "basis_ranks": [
+        11,
+        25,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 12120240,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 12972720,
+      "coefficient_norm": 406162.01546851604,
+      "true_eta": null,
+      "elapsed_seconds": 4.525721099999999
+    },
+    {
+      "iteration": 87,
+      "projected_relative_residual": 6.94380841730956e-05,
+      "basis_ranks": [
+        11,
+        17,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 12192960,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 13053120,
+      "coefficient_norm": 405521.29398759,
+      "true_eta": null,
+      "elapsed_seconds": 4.547873499999999
+    },
+    {
+      "iteration": 88,
+      "projected_relative_residual": 6.941653575086521e-05,
+      "basis_ranks": [
+        11,
+        17,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 12265680,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 13133520,
+      "coefficient_norm": 405720.4439013425,
+      "true_eta": null,
+      "elapsed_seconds": 4.5700867999999994
+    },
+    {
+      "iteration": 89,
+      "projected_relative_residual": 6.919103668571585e-05,
+      "basis_ranks": [
+        11,
+        17,
+        25,
+        11
+      ],
+      "basis_max_rank": 25,
+      "basis_bytes": 12338400,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 13213920,
+      "coefficient_norm": 394974.78204939095,
+      "true_eta": null,
+      "elapsed_seconds": 4.590998699999999
+    },
+    {
+      "iteration": 90,
+      "projected_relative_residual": 6.909368967866568e-05,
+      "basis_ranks": [
+        11,
+        17,
+        17,
+        11
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 12393200,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 13276400,
+      "coefficient_norm": 391918.2770416341,
+      "true_eta": 5.543967395001497e-07,
+      "true_transformed_relative_residual": 0.00011374026227504536,
+      "solution_max_rank": 65,
+      "elapsed_seconds": 5.056576599999999
+    },
+    {
+      "iteration": 91,
+      "projected_relative_residual": 6.90912253259243e-05,
+      "basis_ranks": [
+        11,
+        17,
+        17,
+        11
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 12448000,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 13338880,
+      "coefficient_norm": 392961.21630098746,
+      "true_eta": null,
+      "elapsed_seconds": 5.074924799999999
+    },
+    {
+      "iteration": 92,
+      "projected_relative_residual": 6.827288135338383e-05,
+      "basis_ranks": [
+        11,
+        17,
+        17,
+        11
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 12502800,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 13401360,
+      "coefficient_norm": 369835.7334865529,
+      "true_eta": null,
+      "elapsed_seconds": 5.0958072
+    },
+    {
+      "iteration": 93,
+      "projected_relative_residual": 6.55598559111375e-05,
+      "basis_ranks": [
+        11,
+        17,
+        17,
+        11
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 12557600,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 13463840,
+      "coefficient_norm": 253471.44738251602,
+      "true_eta": null,
+      "elapsed_seconds": 5.114520999999999
+    },
+    {
+      "iteration": 94,
+      "projected_relative_residual": 6.186258437255642e-05,
+      "basis_ranks": [
+        11,
+        17,
+        17,
+        11
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 12612400,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 13526320,
+      "coefficient_norm": 112719.82318535556,
+      "true_eta": null,
+      "elapsed_seconds": 5.1328635
+    },
+    {
+      "iteration": 95,
+      "projected_relative_residual": 5.523630421616722e-05,
+      "basis_ranks": [
+        11,
+        17,
+        17,
+        11
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 12667200,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 13588800,
+      "coefficient_norm": 302983.5658791186,
+      "true_eta": null,
+      "elapsed_seconds": 5.151235599999999
+    },
+    {
+      "iteration": 96,
+      "projected_relative_residual": 5.517326158107957e-05,
+      "basis_ranks": [
+        11,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 12719120,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 13648400,
+      "coefficient_norm": 301075.03616531764,
+      "true_eta": null,
+      "elapsed_seconds": 5.1691695
+    },
+    {
+      "iteration": 97,
+      "projected_relative_residual": 5.517197910156138e-05,
+      "basis_ranks": [
+        11,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 12771040,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 13708000,
+      "coefficient_norm": 301637.49341549206,
+      "true_eta": null,
+      "elapsed_seconds": 5.1868452
+    },
+    {
+      "iteration": 98,
+      "projected_relative_residual": 5.133996234955646e-05,
+      "basis_ranks": [
+        11,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 12822960,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 13767600,
+      "coefficient_norm": 353909.63051692245,
+      "true_eta": null,
+      "elapsed_seconds": 5.205612099999999
+    },
+    {
+      "iteration": 99,
+      "projected_relative_residual": 4.9050179930307354e-05,
+      "basis_ranks": [
+        11,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 12874880,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 13827200,
+      "coefficient_norm": 377881.2952315491,
+      "true_eta": null,
+      "elapsed_seconds": 5.223964
+    },
+    {
+      "iteration": 100,
+      "projected_relative_residual": 4.7014821705608396e-05,
+      "basis_ranks": [
+        11,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 12926800,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 13886800,
+      "coefficient_norm": 384526.02923724416,
+      "true_eta": 3.781639336875101e-07,
+      "true_transformed_relative_residual": 7.770352420998175e-05,
+      "solution_max_rank": 65,
+      "elapsed_seconds": 5.736976099999999
+    },
+    {
+      "iteration": 101,
+      "projected_relative_residual": 4.540304712615955e-05,
+      "basis_ranks": [
+        11,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 12978720,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 13946400,
+      "coefficient_norm": 367362.70626448514,
+      "true_eta": null,
+      "elapsed_seconds": 5.756298699999999
+    },
+    {
+      "iteration": 102,
+      "projected_relative_residual": 4.4696337413147695e-05,
+      "basis_ranks": [
+        11,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 13030640,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 14006000,
+      "coefficient_norm": 344872.96726730326,
+      "true_eta": null,
+      "elapsed_seconds": 5.775190099999999
+    },
+    {
+      "iteration": 103,
+      "projected_relative_residual": 4.364145335477523e-05,
+      "basis_ranks": [
+        11,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 13082560,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 14065600,
+      "coefficient_norm": 309737.2395873537,
+      "true_eta": null,
+      "elapsed_seconds": 5.793163899999999
+    },
+    {
+      "iteration": 104,
+      "projected_relative_residual": 4.151896795585595e-05,
+      "basis_ranks": [
+        11,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 13134480,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 14125200,
+      "coefficient_norm": 253564.4333083741,
+      "true_eta": null,
+      "elapsed_seconds": 5.8130522000000004
+    },
+    {
+      "iteration": 105,
+      "projected_relative_residual": 3.4853016584858405e-05,
+      "basis_ranks": [
+        11,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 13186400,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 14184800,
+      "coefficient_norm": 100819.54137974406,
+      "true_eta": null,
+      "elapsed_seconds": 5.8308423
+    },
+    {
+      "iteration": 106,
+      "projected_relative_residual": 3.1937307981805704e-05,
+      "basis_ranks": [
+        11,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 13238320,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 14244400,
+      "coefficient_norm": 106280.42134752772,
+      "true_eta": null,
+      "elapsed_seconds": 5.8458359
+    },
+    {
+      "iteration": 107,
+      "projected_relative_residual": 3.1887186929978246e-05,
+      "basis_ranks": [
+        11,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 13290240,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 14304000,
+      "coefficient_norm": 100877.57473318817,
+      "true_eta": null,
+      "elapsed_seconds": 5.8634028
+    },
+    {
+      "iteration": 108,
+      "projected_relative_residual": 3.013743997683403e-05,
+      "basis_ranks": [
+        11,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 13342160,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 14363600,
+      "coefficient_norm": 116107.11042172472,
+      "true_eta": null,
+      "elapsed_seconds": 5.879400099999999
+    },
+    {
+      "iteration": 109,
+      "projected_relative_residual": 2.9998603414290732e-05,
+      "basis_ranks": [
+        9,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 13391200,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 14420320,
+      "coefficient_norm": 118184.28513170606,
+      "true_eta": null,
+      "elapsed_seconds": 5.8945929
+    },
+    {
+      "iteration": 110,
+      "projected_relative_residual": 2.9551109730199996e-05,
+      "basis_ranks": [
+        9,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 13440240,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 14477040,
+      "coefficient_norm": 132985.44595795733,
+      "true_eta": 2.561877079982963e-07,
+      "true_transformed_relative_residual": 5.265554992449484e-05,
+      "solution_max_rank": 73,
+      "elapsed_seconds": 6.4127658
+    },
+    {
+      "iteration": 111,
+      "projected_relative_residual": 2.7356301185984658e-05,
+      "basis_ranks": [
+        9,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 13489280,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 14533760,
+      "coefficient_norm": 144436.19237872408,
+      "true_eta": null,
+      "elapsed_seconds": 6.4304458
+    },
+    {
+      "iteration": 112,
+      "projected_relative_residual": 2.6360041837245174e-05,
+      "basis_ranks": [
+        9,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 13538320,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 14590480,
+      "coefficient_norm": 150828.67096365246,
+      "true_eta": null,
+      "elapsed_seconds": 6.4481326
+    },
+    {
+      "iteration": 113,
+      "projected_relative_residual": 2.4889241731827255e-05,
+      "basis_ranks": [
+        9,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 13587360,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 14647200,
+      "coefficient_norm": 148868.73601051726,
+      "true_eta": null,
+      "elapsed_seconds": 6.462186
+    },
+    {
+      "iteration": 114,
+      "projected_relative_residual": 2.4232935893696645e-05,
+      "basis_ranks": [
+        9,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 13636400,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 14703920,
+      "coefficient_norm": 147570.42894175262,
+      "true_eta": null,
+      "elapsed_seconds": 6.4783935
+    },
+    {
+      "iteration": 115,
+      "projected_relative_residual": 2.3216241982445166e-05,
+      "basis_ranks": [
+        9,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 13685440,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 14760640,
+      "coefficient_norm": 118206.79604527833,
+      "true_eta": null,
+      "elapsed_seconds": 6.4960738000000005
+    },
+    {
+      "iteration": 116,
+      "projected_relative_residual": 2.3166883927423987e-05,
+      "basis_ranks": [
+        9,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 13734480,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 14817360,
+      "coefficient_norm": 117139.94231481031,
+      "true_eta": null,
+      "elapsed_seconds": 6.515395799999999
+    },
+    {
+      "iteration": 117,
+      "projected_relative_residual": 2.1955424526097678e-05,
+      "basis_ranks": [
+        9,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 13783520,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 14874080,
+      "coefficient_norm": 75561.10628566523,
+      "true_eta": null,
+      "elapsed_seconds": 6.5311931
+    },
+    {
+      "iteration": 118,
+      "projected_relative_residual": 2.085451135464176e-05,
+      "basis_ranks": [
+        9,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 13832560,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 14930800,
+      "coefficient_norm": 55841.80840723387,
+      "true_eta": null,
+      "elapsed_seconds": 6.547829299999999
+    },
+    {
+      "iteration": 119,
+      "projected_relative_residual": 1.9542723228093614e-05,
+      "basis_ranks": [
+        9,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 13881600,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 14987520,
+      "coefficient_norm": 52176.60043405877,
+      "true_eta": null,
+      "elapsed_seconds": 6.562857
+    },
+    {
+      "iteration": 120,
+      "projected_relative_residual": 1.9142494652294003e-05,
+      "basis_ranks": [
+        9,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 13930640,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 15044240,
+      "coefficient_norm": 48498.31253667906,
+      "true_eta": 1.5952252033573366e-07,
+      "true_transformed_relative_residual": 3.2798503905987703e-05,
+      "solution_max_rank": 57,
+      "elapsed_seconds": 7.0406206
+    },
+    {
+      "iteration": 121,
+      "projected_relative_residual": 1.756121931904711e-05,
+      "basis_ranks": [
+        9,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 13979680,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 15100960,
+      "coefficient_norm": 65191.92203962594,
+      "true_eta": null,
+      "elapsed_seconds": 7.0557142
+    },
+    {
+      "iteration": 122,
+      "projected_relative_residual": 1.7549716068044125e-05,
+      "basis_ranks": [
+        9,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 14028720,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 15157680,
+      "coefficient_norm": 65933.82505492617,
+      "true_eta": null,
+      "elapsed_seconds": 7.0689114
+    },
+    {
+      "iteration": 123,
+      "projected_relative_residual": 1.667891661701084e-05,
+      "basis_ranks": [
+        9,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 14077760,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 15214400,
+      "coefficient_norm": 58296.79405400692,
+      "true_eta": null,
+      "elapsed_seconds": 7.0854919999999995
+    },
+    {
+      "iteration": 124,
+      "projected_relative_residual": 1.4798941579500339e-05,
+      "basis_ranks": [
+        9,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 14126800,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 15271120,
+      "coefficient_norm": 83164.77005349696,
+      "true_eta": null,
+      "elapsed_seconds": 7.1057304
+    },
+    {
+      "iteration": 125,
+      "projected_relative_residual": 1.4637233641171511e-05,
+      "basis_ranks": [
+        9,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 14175840,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 15327840,
+      "coefficient_norm": 80551.00030991541,
+      "true_eta": null,
+      "elapsed_seconds": 7.124192099999999
+    },
+    {
+      "iteration": 126,
+      "projected_relative_residual": 1.218202814450801e-05,
+      "basis_ranks": [
+        9,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 14224880,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 15384560,
+      "coefficient_norm": 86699.50214682912,
+      "true_eta": null,
+      "elapsed_seconds": 7.1430537
+    },
+    {
+      "iteration": 127,
+      "projected_relative_residual": 1.1764970318221658e-05,
+      "basis_ranks": [
+        9,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 14273920,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 15441280,
+      "coefficient_norm": 81733.4836676773,
+      "true_eta": null,
+      "elapsed_seconds": 7.1618732
+    },
+    {
+      "iteration": 128,
+      "projected_relative_residual": 1.0881276092777031e-05,
+      "basis_ranks": [
+        9,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 14322960,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 15498000,
+      "coefficient_norm": 69750.51171732286,
+      "true_eta": null,
+      "elapsed_seconds": 7.179954399999999
+    },
+    {
+      "iteration": 129,
+      "projected_relative_residual": 1.047508071369629e-05,
+      "basis_ranks": [
+        9,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 14372000,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 15554720,
+      "coefficient_norm": 68528.72900394122,
+      "true_eta": null,
+      "elapsed_seconds": 7.1988175
+    },
+    {
+      "iteration": 130,
+      "projected_relative_residual": 9.222495581137994e-06,
+      "basis_ranks": [
+        9,
+        17,
+        17,
+        9
+      ],
+      "basis_max_rank": 17,
+      "basis_bytes": 14421040,
+      "stta_bytes": 0,
+      "accounted_persistent_bytes": 15611440,
+      "coefficient_norm": 47224.47830717746,
+      "true_eta": 9.146128957430254e-08,
+      "true_transformed_relative_residual": 1.8808131629373048e-05,
+      "solution_max_rank": 57,
+      "elapsed_seconds": 7.742518099999999
+    }
+  ],
+  "environment": {
+    "python": "3.9.13 (main, Aug 25 2022, 23:51:50) [MSC v.1916 64 bit (AMD64)]",
+    "executable": "python",
+    "torch": "2.7.0+cpu",
+    "numpy": "1.21.5",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "threads": 4,
+    "threadpools": [
+      {
+        "filepath": ".\\Library\\bin\\mkl_rt.1.dll",
+        "prefix": "mkl_rt",
+        "user_api": "blas",
+        "internal_api": "mkl",
+        "version": "2021.4-Product",
+        "num_threads": 1,
+        "threading_layer": "sequential"
+      },
+      {
+        "filepath": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\lib\\libiomp5md.dll",
+        "prefix": "libiomp",
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "version": null,
+        "num_threads": 4
+      },
+      {
+        "filepath": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\lib\\libiompstubs5md.dll",
+        "prefix": "libiomp",
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "version": null,
+        "num_threads": 1
+      }
+    ],
+    "pid": 45152,
+    "common_problem_setup_seconds_excluded": 3.9360853999999996,
+    "source_sha256": {
+      ".\\experiments\\rounding_comparison_20261016\\random_round.py": "378d5270d3763a4303307bebddfd3c36e6a862ab2f2b29c718f80f9c819093ba",
+      ".\\experiments\\rounding_comparison_20261016\\run_experiment.py": "fa536a2c6e9ea4ecc50f94a49e1577942ac22880608b1c279cdfa3d6de090388",
+      ".\\experiments\\rounding_comparison_20261016\\solver.py": "35d9a52773d2b4e36139392f21bccc8f9eba317510d0c1885d71f779490c8cdd",
+      ".\\experiments\\rounding_comparison_20261016\\stta_ops.py": "605be27ca1831fead1a35256c5eee79697f454f35064c809bbcf9c9850763810",
+      ".\\experiments\\rounding_comparison_20261016\\test_random_round.py": "9269ecc1ec0ad84e6fc45f6d1edefcb5c2371cb87af0214e107eb461bae73564",
+      ".\\experiments\\rounding_comparison_20261016\\test_solver.py": "fe5143be186e9b6edac47beb4cc73816e60bc76d97e4d4ad98b4a99b3662f159",
+      ".\\experiments\\rounding_comparison_20261016\\test_stta_ops.py": "77259e0d043b75cd174f9c38bd2c76668c8be9dc8f3cfb228b5db9ed453d381d",
+      ".\\experiments\\rounding_comparison_20261016\\verify_results.py": "30a5398102a986f4980f59222d5e860d978186e21578de717d33759ef60d2b30",
+      "pytorch_version\\tt_core.py": "a6fec3beb53c7210e649e6d7b477bc2d88b4babf9751de5d8df4f4aca5d901f0",
+      "pytorch_version\\backend_cells.json": "8df85f8bc82f8f123b7356b5d3e18187769f6b7eac4213bca850d5f84e397133",
+      ".\\reproduce_tt_sgmres\\tt_sgmres_pytorch.py": "3a18a183f05ee7fa21e2e7f7f59aa0612463f41ac0f957557f2a4f79ffe63924",
+      ".\\experiments\\sgmres_fourway_20261015\\source_stta.py": "3e294284c4c0c4f6d8a682f9e0a37b1bd84ea74e8f1c51f1a28e5d9858911379"
+    },
+    "engine_hash": "b3545e9689200e3e717a836853809127b05c61f138a2397f353767a76e9f76b2"
+  }
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "rows": 16,
+    "seed": 0,
+    "method": "kr",
+    "status": "complete",
+    "completed_checkpoints": [
+      1,
+      2
+    ]
+  },
+  {
+    "rows": 16,
+    "seed": 0,
+    "method": "otts_R4",
+    "status": "complete",
+    "completed_checkpoints": [
+      1,
+      2
+    ]
+  },
+  {
+    "rows": 16,
+    "seed": 1,
+    "method": "kr",
+    "status": "complete",
+    "completed_checkpoints": [
+      1,
+      2
+    ]
+  },
+  {
+    "rows": 16,
+    "seed": 1,
+    "method": "otts_R4",
+    "status": "complete",
+    "completed_checkpoints": [
+      1,
+      2
+    ]
+  },
+  {
+    "rows": 32,
+    "seed": 0,
+    "method": "kr",
+    "status": "complete",
+    "completed_checkpoints": [
+      1,
+      2
+    ]
+  },
+  {
+    "rows": 32,
+    "seed": 0,
+    "method": "otts_R4",
+    "status": "complete",
+    "completed_checkpoints": [
+      1,
+      2
+    ]
+  },
+  {
+    "rows": 32,
+    "seed": 1,
+    "method": "kr",
+    "status": "complete",
+    "completed_checkpoints": [
+      1,
+      2
+    ]
+  },
+  {
+    "rows": 32,
+    "seed": 1,
+    "method": "otts_R4",
+    "status": "complete",
+    "completed_checkpoints": [
+      1,
+      2
+    ]
+  }
+]

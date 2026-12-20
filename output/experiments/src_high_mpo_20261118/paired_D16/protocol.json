@@ -1,0 +1,195 @@
+{
+  "arm": "suite",
+  "out": "output\\experiments\\src_high_mpo_20261118\\paired_D16",
+  "n": 6,
+  "d": 5,
+  "terms": 15,
+  "rows": 480,
+  "seed": 20261118,
+  "repeats": 3,
+  "tol": 1e-09,
+  "round_eps": 1e-11,
+  "maxit": 200,
+  "seconds": 600.0,
+  "rank_cap": 256,
+  "N": 7776,
+  "problem": {
+    "family": "high_mpo_psd_product_sum",
+    "n": 6,
+    "d": 5,
+    "N": 7776,
+    "terms": 15,
+    "problem_seed": 102,
+    "index": 1,
+    "operator_ranks": [
+      16,
+      16,
+      16,
+      16
+    ],
+    "operator": "I - average of K tensor products of symmetric positive definite constant-preserving local factors",
+    "local_complement_spectrum_bounds": [
+      0.8,
+      0.98
+    ],
+    "positive_operator_spectrum_bounds": [
+      0.02,
+      0.6723199999999999
+    ],
+    "max_local_constant_defect": 4.775249788392736e-16,
+    "reference_terms": 3,
+    "reference_max_rank": 3,
+    "rhs": "A*x_star + 0.1*unit_constant",
+    "dense_global_matrix": false,
+    "independent_validation": "Short vector plus separate Kronecker term mode-products",
+    "rank_audit": {
+      "relative_rank_threshold": 1e-11,
+      "numerical_operator_ranks": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "relative_smallest_singular_values": [
+        7.2270446136245025e-06,
+        0.00014139273039647494,
+        0.00015893064348502888,
+        3.099388297561304e-05
+      ],
+      "interface_singular_values": [
+        [
+          33.91596827725147,
+          0.6200063954859374,
+          0.03049786712291942,
+          0.025955186352902195,
+          0.022953738835658204,
+          0.02132219214582612,
+          0.017545719808649506,
+          0.016907954321347528,
+          0.014934808488570706,
+          0.012735650933573834,
+          0.00872868903064138,
+          0.006947618689073184,
+          0.005895248972561506,
+          0.003567215989271358,
+          0.0018611624318502639,
+          0.00024511221585396976
+        ],
+        [
+          33.913184625686526,
+          0.7560828851346975,
+          0.03539893431830457,
+          0.027424876202539864,
+          0.02610029353890931,
+          0.02486416250834483,
+          0.02192487861432148,
+          0.01920466134892482,
+          0.018336304849506303,
+          0.014576426002395558,
+          0.01385195891109288,
+          0.013398325703104785,
+          0.010149422931251166,
+          0.008041084757057176,
+          0.005843203975778683,
+          0.004795077770665574
+        ],
+        [
+          33.913051829264084,
+          0.761888427351294,
+          0.03651694228221813,
+          0.02885373945442969,
+          0.026745876259125268,
+          0.024338940434273013,
+          0.023265448804402306,
+          0.019126783572045773,
+          0.016508137585095013,
+          0.014623318087532106,
+          0.013960847660160825,
+          0.012256364524925812,
+          0.011419029512123556,
+          0.008243979521629849,
+          0.007331219545352428,
+          0.0053898231497660765
+        ],
+        [
+          33.91612577353036,
+          0.6115003187176165,
+          0.03230492568110919,
+          0.027397022760838285,
+          0.02215977804714569,
+          0.020162650566542453,
+          0.015363084419996124,
+          0.012583788139844962,
+          0.012420443683981682,
+          0.010988978729119536,
+          0.008558378169321253,
+          0.007408074101954843,
+          0.0054624458712001205,
+          0.002892029795997659,
+          0.0017611738616664025,
+          0.0010511924332109734
+        ]
+      ],
+      "method": "QR of CP local-factor columns followed by small interface SVD; no full operator"
+    }
+  },
+  "problem_seed": 102,
+  "source_hashes": {
+    ".\\experiments\\src_high_mpo_20261118\\run_benchmark.py": "024aeb1e34814a64eb6c46d7a7feb9a7180f586368be37efc3cb7bc0bf772563",
+    ".\\experiments\\src_high_mpo_20261118\\problem.py": "497eec82860f638f62bf3be40d011fea4281735566548e640a05234f34cefaf5",
+    ".\\experiments\\src_neumann_20261117\\src_round.py": "33bcc619dc99c56d84275e8c248a1a3225d3ca545895b53eb3654a104aacf7f2",
+    ".\\experiments\\sketch_comparison_20261018\\problem_solver.py": "8ff32a6f017199db5770db9a5966a15514b2d2aec1fe150d47afaa1067709e33",
+    ".\\experiments\\sketch_comparison_20261018\\sketches.py": "a7c3cb4aaca9cf5735ecee8ed6b58ab19d1e64df83ac664418f2891a07e9d041",
+    ".\\experiments\\sketch_scaling_20261018\\bounded_sketches.py": "86c45ef62dbefb4a860fab4205eb2e8a96de86dae3984e966c7f12c1f9d34e16",
+    ".\\experiments\\ttstack_paper_sync_20261018\\fused_sketch.py": "61d74569d57f3adca92d3a48317975b47225fc5c5dbb70aad703eee42b11c670",
+    ".\\experiments\\sketch_select_orth_20261019\\orthogonalization.py": "616e55575e1022e77b7b1772f5fa78908ab0e9854cfc025e9b834af51f4fe4f1",
+    ".\\experiments\\rounding_comparison_20261016\\random_round.py": "378d5270d3763a4303307bebddfd3c36e6a862ab2f2b29c718f80f9c819093ba",
+    "pytorch_version\\tt_core.py": "a6fec3beb53c7210e649e6d7b477bc2d88b4babf9751de5d8df4f4aca5d901f0",
+    "pytorch_version\\runtime_setup.py": "c8b843929b71a5291eef21691535b70bbaaac3d13faa77d8f7a026183ad29167"
+  },
+  "dtype": "float64",
+  "device": "CPU",
+  "threads": 1,
+  "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "python": "3.9.13",
+  "libraries": {
+    "torch": "2.7.0+cpu",
+    "numpy": "1.21.5"
+  },
+  "blas": [
+    {
+      "filepath": ".\\Library\\bin\\mkl_rt.1.dll",
+      "prefix": "mkl_rt",
+      "user_api": "blas",
+      "internal_api": "mkl",
+      "version": "2021.4-Product",
+      "num_threads": 1,
+      "threading_layer": "sequential"
+    },
+    {
+      "filepath": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\lib\\libiomp5md.dll",
+      "prefix": "libiomp",
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "version": null,
+      "num_threads": 1
+    },
+    {
+      "filepath": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\lib\\libiompstubs5md.dll",
+      "prefix": "libiomp",
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "version": null,
+      "num_threads": 1
+    }
+  ],
+  "base": "adopted q=4 pinv sketch-select + implicit KRP sum_round",
+  "common_stop": "sketch<=tol AND true transformed relative residual<=tol",
+  "timing": "sketch setup+initial g+iterations+reconstruction+acceptance; problem construction and validation denominator preparation separately recorded, not timed; post-run diagnostics excluded",
+  "memory": "process peak working set through timed solve, including interpreter and setup, excluding post-run diagnostics",
+  "rows_policy": "same independent outer/selection sketches; compression random streams independent",
+  "ordering": "alternating paired order; sequential subprocesses, no parallel timed solves",
+  "initial_g": "Exact MPO action then two QR sweeps; no numerical rank truncation",
+  "validation": "Independent short dense vectors and local Kronecker actions; no global matrix; validation is timed",
+  "compared_to_previous": "Same q4/KRP/SRC implementations and precision; changed problem; no SRC cache optimization"
+}

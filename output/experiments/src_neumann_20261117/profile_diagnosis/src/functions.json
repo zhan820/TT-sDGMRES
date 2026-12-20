@@ -1,0 +1,1042 @@
+{
+  "note": "Profiling overhead; not formal timings",
+  "selected": [
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 219,
+      "function": "sum_products",
+      "primitive_calls": 72,
+      "calls": 72,
+      "self_seconds": 0.118302,
+      "cumulative_seconds": 14.8889572
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 142,
+      "function": "_prefixes",
+      "primitive_calls": 2407,
+      "calls": 2407,
+      "self_seconds": 0.1108717,
+      "cumulative_seconds": 6.4870893
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 129,
+      "function": "_prefix_step",
+      "primitive_calls": 36941,
+      "calls": 36941,
+      "self_seconds": 0.472843,
+      "cumulative_seconds": 6.2775489
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 154,
+      "function": "_sample",
+      "primitive_calls": 2839,
+      "calls": 2839,
+      "self_seconds": 0.40949250000000004,
+      "cumulative_seconds": 4.1256793
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 66,
+      "function": "sum_round",
+      "primitive_calls": 2,
+      "calls": 2,
+      "self_seconds": 9e-06,
+      "cumulative_seconds": 2.4371399
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 70,
+      "function": "_timed_sum",
+      "primitive_calls": 2,
+      "calls": 2,
+      "self_seconds": 0.0007348000000000001,
+      "cumulative_seconds": 2.4371309
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 141,
+      "function": "_sum_round",
+      "primitive_calls": 2,
+      "calls": 2,
+      "self_seconds": 0.0158283,
+      "cumulative_seconds": 2.4363821000000003
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 190,
+      "function": "_residual",
+      "primitive_calls": 4310,
+      "calls": 4310,
+      "self_seconds": 1.5809407000000002,
+      "cumulative_seconds": 1.5809407000000002
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 97,
+      "function": "_tails",
+      "primitive_calls": 67,
+      "calls": 67,
+      "self_seconds": 1.2524199,
+      "cumulative_seconds": 1.3945057
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 307,
+      "function": "<listcomp>",
+      "primitive_calls": 360,
+      "calls": 360,
+      "self_seconds": 0.0050904,
+      "cumulative_seconds": 1.1909255
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 178,
+      "function": "_right_step",
+      "primitive_calls": 1770,
+      "calls": 1770,
+      "self_seconds": 0.028949700000000002,
+      "cumulative_seconds": 1.1858351
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 197,
+      "function": "_sample_basis",
+      "primitive_calls": 4310,
+      "calls": 4310,
+      "self_seconds": 0.4066981,
+      "cumulative_seconds": 1.1292208000000001
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 114,
+      "function": "_combine_sketch",
+      "primitive_calls": 77,
+      "calls": 77,
+      "self_seconds": 0.6818592,
+      "cumulative_seconds": 0.7048749000000001
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 117,
+      "function": "_observe",
+      "primitive_calls": 52801,
+      "calls": 52801,
+      "self_seconds": 0.0871731,
+      "cumulative_seconds": 0.1523507
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 201,
+      "function": "<listcomp>",
+      "primitive_calls": 10,
+      "calls": 10,
+      "self_seconds": 0.1199159,
+      "cumulative_seconds": 0.1256016
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 249,
+      "function": "<listcomp>",
+      "primitive_calls": 10,
+      "calls": 10,
+      "self_seconds": 0.12001120000000001,
+      "cumulative_seconds": 0.12001120000000001
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 122,
+      "function": "_factors",
+      "primitive_calls": 2407,
+      "calls": 2407,
+      "self_seconds": 0.0074254,
+      "cumulative_seconds": 0.1052019
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 126,
+      "function": "<listcomp>",
+      "primitive_calls": 2407,
+      "calls": 2407,
+      "self_seconds": 0.0080076,
+      "cumulative_seconds": 0.097251
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 128,
+      "function": "_sample_basis",
+      "primitive_calls": 120,
+      "calls": 120,
+      "self_seconds": 0.011379700000000001,
+      "cumulative_seconds": 0.0317315
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 121,
+      "function": "_orthogonal_residual",
+      "primitive_calls": 120,
+      "calls": 120,
+      "self_seconds": 0.030660700000000003,
+      "cumulative_seconds": 0.030660700000000003
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 63,
+      "function": "_validate",
+      "primitive_calls": 72,
+      "calls": 72,
+      "self_seconds": 0.0087104,
+      "cumulative_seconds": 0.0138542
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 59,
+      "function": "_fingerprint",
+      "primitive_calls": 2556,
+      "calls": 2556,
+      "self_seconds": 0.0021033000000000002,
+      "cumulative_seconds": 0.0035485
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 90,
+      "function": "_factors",
+      "primitive_calls": 67,
+      "calls": 67,
+      "self_seconds": 0.00029790000000000003,
+      "cumulative_seconds": 0.0031337
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 93,
+      "function": "<dictcomp>",
+      "primitive_calls": 67,
+      "calls": 67,
+      "self_seconds": 0.0002433,
+      "cumulative_seconds": 0.0028098000000000003
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 239,
+      "function": "<listcomp>",
+      "primitive_calls": 72,
+      "calls": 72,
+      "self_seconds": 0.00019240000000000001,
+      "cumulative_seconds": 0.0019355000000000002
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 158,
+      "function": "<genexpr>",
+      "primitive_calls": 1015,
+      "calls": 1015,
+      "self_seconds": 0.0013043,
+      "cumulative_seconds": 0.0017202
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 181,
+      "function": "<listcomp>",
+      "primitive_calls": 2,
+      "calls": 2,
+      "self_seconds": 0.0007608000000000001,
+      "cumulative_seconds": 0.001601
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 267,
+      "function": "<genexpr>",
+      "primitive_calls": 2130,
+      "calls": 2130,
+      "self_seconds": 0.0014583,
+      "cumulative_seconds": 0.0014583
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 309,
+      "function": "<listcomp>",
+      "primitive_calls": 72,
+      "calls": 72,
+      "self_seconds": 0.0001874,
+      "cumulative_seconds": 0.0012827000000000001
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 195,
+      "function": "<listcomp>",
+      "primitive_calls": 2,
+      "calls": 2,
+      "self_seconds": 6.32e-05,
+      "cumulative_seconds": 0.0006022
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 266,
+      "function": "<listcomp>",
+      "primitive_calls": 360,
+      "calls": 360,
+      "self_seconds": 0.00048370000000000005,
+      "cumulative_seconds": 0.00048370000000000005
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 86,
+      "function": "<genexpr>",
+      "primitive_calls": 1974,
+      "calls": 1974,
+      "self_seconds": 0.0004626,
+      "cumulative_seconds": 0.0004626
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 312,
+      "function": "<listcomp>",
+      "primitive_calls": 72,
+      "calls": 72,
+      "self_seconds": 0.00019710000000000002,
+      "cumulative_seconds": 0.00019710000000000002
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 205,
+      "function": "<genexpr>",
+      "primitive_calls": 735,
+      "calls": 735,
+      "self_seconds": 0.0001951,
+      "cumulative_seconds": 0.0001951
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 113,
+      "function": "<genexpr>",
+      "primitive_calls": 426,
+      "calls": 426,
+      "self_seconds": 0.00012910000000000002,
+      "cumulative_seconds": 0.0001571
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 1,
+      "function": "<module>",
+      "primitive_calls": 1,
+      "calls": 1,
+      "self_seconds": 9.5e-06,
+      "cumulative_seconds": 0.0001139
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 112,
+      "function": "<listcomp>",
+      "primitive_calls": 72,
+      "calls": 72,
+      "self_seconds": 0.00010760000000000001,
+      "cumulative_seconds": 0.00010760000000000001
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 251,
+      "function": "<listcomp>",
+      "primitive_calls": 72,
+      "calls": 72,
+      "self_seconds": 8.33e-05,
+      "cumulative_seconds": 8.33e-05
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 28,
+      "function": "SRCRounder",
+      "primitive_calls": 1,
+      "calls": 1,
+      "self_seconds": 1.45e-05,
+      "cumulative_seconds": 6.26e-05
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 1,
+      "function": "<module>",
+      "primitive_calls": 1,
+      "calls": 1,
+      "self_seconds": 8.5e-06,
+      "cumulative_seconds": 5e-05
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 29,
+      "function": "__init__",
+      "primitive_calls": 1,
+      "calls": 1,
+      "self_seconds": 3.1700000000000005e-05,
+      "cumulative_seconds": 4.1200000000000005e-05
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 32,
+      "function": "__init__",
+      "primitive_calls": 2,
+      "calls": 2,
+      "self_seconds": 1.7500000000000002e-05,
+      "cumulative_seconds": 2.18e-05
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 163,
+      "function": "<listcomp>",
+      "primitive_calls": 2,
+      "calls": 2,
+      "self_seconds": 1.69e-05,
+      "cumulative_seconds": 1.69e-05
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 166,
+      "function": "<listcomp>",
+      "primitive_calls": 2,
+      "calls": 2,
+      "self_seconds": 7.000000000000001e-06,
+      "cumulative_seconds": 7.000000000000001e-06
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 167,
+      "function": "<listcomp>",
+      "primitive_calls": 2,
+      "calls": 2,
+      "self_seconds": 6.300000000000001e-06,
+      "cumulative_seconds": 6.300000000000001e-06
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 257,
+      "function": "<listcomp>",
+      "primitive_calls": 2,
+      "calls": 2,
+      "self_seconds": 5.9e-06,
+      "cumulative_seconds": 5.9e-06
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 31,
+      "function": "KRPRounder",
+      "primitive_calls": 1,
+      "calls": 1,
+      "self_seconds": 4.4e-06,
+      "cumulative_seconds": 4.4e-06
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 27,
+      "function": "RandomRoundFailure",
+      "primitive_calls": 1,
+      "calls": 1,
+      "self_seconds": 7.000000000000001e-07,
+      "cumulative_seconds": 7.000000000000001e-07
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 24,
+      "function": "SRCFailure",
+      "primitive_calls": 1,
+      "calls": 1,
+      "self_seconds": 6.000000000000001e-07,
+      "cumulative_seconds": 6.000000000000001e-07
+    },
+    {
+      "file": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\functional.py",
+      "line": 225,
+      "function": "einsum",
+      "primitive_calls": 116299,
+      "calls": 116299,
+      "self_seconds": 0.5568691,
+      "cumulative_seconds": 10.0180095
+    }
+  ],
+  "top_cumulative": [
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.exec>",
+      "primitive_calls": 1,
+      "calls": 2227,
+      "self_seconds": 0.0668755,
+      "cumulative_seconds": 31.612901100000002
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\run_benchmark.py",
+      "line": 1,
+      "function": "<module>",
+      "primitive_calls": 1,
+      "calls": 1,
+      "self_seconds": 0.0007213,
+      "cumulative_seconds": 31.6128813
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\run_benchmark.py",
+      "line": 64,
+      "function": "one",
+      "primitive_calls": 1,
+      "calls": 1,
+      "self_seconds": 0.0066636,
+      "cumulative_seconds": 28.351017100000004
+    },
+    {
+      "file": ".\\experiments\\sketch_comparison_20261018\\problem_solver.py",
+      "line": 170,
+      "function": "call",
+      "primitive_calls": 589,
+      "calls": 589,
+      "self_seconds": 0.0036945000000000003,
+      "cumulative_seconds": 28.034500400000002
+    },
+    {
+      "file": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\utils\\_contextlib.py",
+      "line": 113,
+      "function": "decorate_context",
+      "primitive_calls": 291,
+      "calls": 365,
+      "self_seconds": 0.0060904,
+      "cumulative_seconds": 25.113270800000002
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\run_benchmark.py",
+      "line": 30,
+      "function": "src_extension",
+      "primitive_calls": 72,
+      "calls": 72,
+      "self_seconds": 0.005824,
+      "cumulative_seconds": 17.8517945
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 219,
+      "function": "sum_products",
+      "primitive_calls": 72,
+      "calls": 72,
+      "self_seconds": 0.118302,
+      "cumulative_seconds": 14.8889572
+    },
+    {
+      "file": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\functional.py",
+      "line": 225,
+      "function": "einsum",
+      "primitive_calls": 116299,
+      "calls": 116299,
+      "self_seconds": 0.5568691,
+      "cumulative_seconds": 10.0180095
+    },
+    {
+      "file": ".\\experiments\\ttstack_paper_sync_20261018\\fused_sketch.py",
+      "line": 145,
+      "function": "apply_operator_chain",
+      "primitive_calls": 145,
+      "calls": 145,
+      "self_seconds": 0.0757815,
+      "cumulative_seconds": 9.5021059
+    },
+    {
+      "file": ".\\experiments\\ttstack_paper_sync_20261018\\fused_sketch.py",
+      "line": 111,
+      "function": "_contract_mode",
+      "primitive_calls": 894,
+      "calls": 894,
+      "self_seconds": 0.07394150000000001,
+      "cumulative_seconds": 9.362177500000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method torch.einsum>",
+      "primitive_calls": 116299,
+      "calls": 116299,
+      "self_seconds": 9.295309900000001,
+      "cumulative_seconds": 9.295309900000001
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\run_benchmark.py",
+      "line": 94,
+      "function": "<lambda>",
+      "primitive_calls": 73,
+      "calls": 73,
+      "self_seconds": 0.0004443,
+      "cumulative_seconds": 7.3479688
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 142,
+      "function": "_prefixes",
+      "primitive_calls": 2407,
+      "calls": 2407,
+      "self_seconds": 0.1108717,
+      "cumulative_seconds": 6.4870893
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 129,
+      "function": "_prefix_step",
+      "primitive_calls": 36941,
+      "calls": 36941,
+      "self_seconds": 0.472843,
+      "cumulative_seconds": 6.2775489
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method torch.mm>",
+      "primitive_calls": 2694,
+      "calls": 2694,
+      "self_seconds": 5.4503336000000004,
+      "cumulative_seconds": 5.4503336000000004
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 154,
+      "function": "_sample",
+      "primitive_calls": 2839,
+      "calls": 2839,
+      "self_seconds": 0.40949250000000004,
+      "cumulative_seconds": 4.1256793
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'reshape' of 'torch._C.TensorBase' objects>",
+      "primitive_calls": 46117,
+      "calls": 46117,
+      "self_seconds": 3.7316035000000003,
+      "cumulative_seconds": 3.7316035000000003
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 1002,
+      "function": "_find_and_load",
+      "primitive_calls": 16,
+      "calls": 1128,
+      "self_seconds": 0.0084423,
+      "cumulative_seconds": 3.2357876
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 967,
+      "function": "_find_and_load_unlocked",
+      "primitive_calls": 16,
+      "calls": 1128,
+      "self_seconds": 0.0046486,
+      "cumulative_seconds": 3.2351526
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 659,
+      "function": "_load_unlocked",
+      "primitive_calls": 16,
+      "calls": 1082,
+      "self_seconds": 0.004815000000000001,
+      "cumulative_seconds": 3.223017
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 844,
+      "function": "exec_module",
+      "primitive_calls": 16,
+      "calls": 1011,
+      "self_seconds": 0.0035565,
+      "cumulative_seconds": 3.2221387000000004
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 220,
+      "function": "_call_with_frames_removed",
+      "primitive_calls": 16,
+      "calls": 1464,
+      "self_seconds": 0.0011776,
+      "cumulative_seconds": 3.1945889000000003
+    },
+    {
+      "file": ".\\experiments\\sketch_comparison_20261018\\problem_solver.py",
+      "line": 1,
+      "function": "<module>",
+      "primitive_calls": 1,
+      "calls": 1,
+      "self_seconds": 5.6800000000000005e-05,
+      "cumulative_seconds": 3.1137258
+    },
+    {
+      "file": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\__init__.py",
+      "line": 1,
+      "function": "<module>",
+      "primitive_calls": 1,
+      "calls": 1,
+      "self_seconds": 0.001634,
+      "cumulative_seconds": 2.6883538000000002
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.__import__>",
+      "primitive_calls": 101,
+      "calls": 599,
+      "self_seconds": 0.0011944,
+      "cumulative_seconds": 2.4454067
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 66,
+      "function": "sum_round",
+      "primitive_calls": 2,
+      "calls": 2,
+      "self_seconds": 9e-06,
+      "cumulative_seconds": 2.4371399
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 70,
+      "function": "_timed_sum",
+      "primitive_calls": 2,
+      "calls": 2,
+      "self_seconds": 0.0007348000000000001,
+      "cumulative_seconds": 2.4371309
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 141,
+      "function": "_sum_round",
+      "primitive_calls": 2,
+      "calls": 2,
+      "self_seconds": 0.0158283,
+      "cumulative_seconds": 2.4363821000000003
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 1033,
+      "function": "_handle_fromlist",
+      "primitive_calls": 146,
+      "calls": 955,
+      "self_seconds": 0.0022304,
+      "cumulative_seconds": 2.3949416
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\run_benchmark.py",
+      "line": 31,
+      "function": "<lambda>",
+      "primitive_calls": 72,
+      "calls": 72,
+      "self_seconds": 0.0005020000000000001,
+      "cumulative_seconds": 2.1666635000000003
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 190,
+      "function": "_residual",
+      "primitive_calls": 4310,
+      "calls": 4310,
+      "self_seconds": 1.5809407000000002,
+      "cumulative_seconds": 1.5809407000000002
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 97,
+      "function": "_tails",
+      "primitive_calls": 67,
+      "calls": 67,
+      "self_seconds": 1.2524199,
+      "cumulative_seconds": 1.3945057
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 307,
+      "function": "<listcomp>",
+      "primitive_calls": 360,
+      "calls": 360,
+      "self_seconds": 0.0050904,
+      "cumulative_seconds": 1.1909255
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 178,
+      "function": "_right_step",
+      "primitive_calls": 1770,
+      "calls": 1770,
+      "self_seconds": 0.028949700000000002,
+      "cumulative_seconds": 1.1858351
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\src_round.py",
+      "line": 197,
+      "function": "_sample_basis",
+      "primitive_calls": 4310,
+      "calls": 4310,
+      "self_seconds": 0.4066981,
+      "cumulative_seconds": 1.1292208000000001
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 916,
+      "function": "get_code",
+      "primitive_calls": 1011,
+      "calls": 1011,
+      "self_seconds": 0.012541100000000001,
+      "cumulative_seconds": 0.9361538
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method torch.bmm>",
+      "primitive_calls": 1338,
+      "calls": 1338,
+      "self_seconds": 0.8568104000000001,
+      "cumulative_seconds": 0.8568104000000001
+    },
+    {
+      "file": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\_meta_registrations.py",
+      "line": 2,
+      "function": "<module>",
+      "primitive_calls": 1,
+      "calls": 1,
+      "self_seconds": 0.0014432000000000002,
+      "cumulative_seconds": 0.819393
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 1036,
+      "function": "get_data",
+      "primitive_calls": 1013,
+      "calls": 1013,
+      "self_seconds": 0.0053672,
+      "cumulative_seconds": 0.7309891000000001
+    },
+    {
+      "file": ".\\experiments\\sketch_select_orth_20261019\\orthogonalization.py",
+      "line": 133,
+      "function": "_apply",
+      "primitive_calls": 73,
+      "calls": 73,
+      "self_seconds": 0.00016020000000000002,
+      "cumulative_seconds": 0.7161421
+    },
+    {
+      "file": ".\\experiments\\sketch_select_orth_20261019\\orthogonalization.py",
+      "line": 134,
+      "function": "apply",
+      "primitive_calls": 73,
+      "calls": 73,
+      "self_seconds": 0.0016718000000000002,
+      "cumulative_seconds": 0.7154602
+    },
+    {
+      "file": ".\\experiments\\sketch_scaling_20261018\\bounded_sketches.py",
+      "line": 168,
+      "function": "apply",
+      "primitive_calls": 74,
+      "calls": 74,
+      "self_seconds": 0.0005642,
+      "cumulative_seconds": 0.7096696
+    },
+    {
+      "file": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "line": 114,
+      "function": "_combine_sketch",
+      "primitive_calls": 77,
+      "calls": 77,
+      "self_seconds": 0.6818592,
+      "cumulative_seconds": 0.7048749000000001
+    },
+    {
+      "file": ".\\experiments\\sketch_comparison_20261018\\sketches.py",
+      "line": 124,
+      "function": "apply",
+      "primitive_calls": 74,
+      "calls": 74,
+      "self_seconds": 0.0196038,
+      "cumulative_seconds": 0.7006195000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method torch._C._linalg.linalg_qr>",
+      "primitive_calls": 4498,
+      "calls": 4498,
+      "self_seconds": 0.6622143,
+      "cumulative_seconds": 0.6622143
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method io.open_code>",
+      "primitive_calls": 1013,
+      "calls": 1013,
+      "self_seconds": 0.6426477,
+      "cumulative_seconds": 0.6426477
+    },
+    {
+      "file": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\_decomp\\__init__.py",
+      "line": 2,
+      "function": "<module>",
+      "primitive_calls": 1,
+      "calls": 1,
+      "self_seconds": 7.27e-05,
+      "cumulative_seconds": 0.6295022
+    },
+    {
+      "file": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\_decomp\\decompositions.py",
+      "line": 3,
+      "function": "<module>",
+      "primitive_calls": 1,
+      "calls": 1,
+      "self_seconds": 0.0013781000000000002,
+      "cumulative_seconds": 0.5307052
+    },
+    {
+      "file": "pytorch_version\\tt_core.py",
+      "line": 425,
+      "function": "ttn_norm",
+      "primitive_calls": 11,
+      "calls": 11,
+      "self_seconds": 0.00011870000000000001,
+      "cumulative_seconds": 0.5257408
+    },
+    {
+      "file": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\_prims\\__init__.py",
+      "line": 2,
+      "function": "<module>",
+      "primitive_calls": 1,
+      "calls": 1,
+      "self_seconds": 0.0005516000000000001,
+      "cumulative_seconds": 0.4852367
+    },
+    {
+      "file": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\_prims\\__init__.py",
+      "line": 267,
+      "function": "_make_prim",
+      "primitive_calls": 126,
+      "calls": 126,
+      "self_seconds": 0.0031681,
+      "cumulative_seconds": 0.471729
+    },
+    {
+      "file": "pytorch_version\\tt_core.py",
+      "line": 414,
+      "function": "_ttn_left_qr",
+      "primitive_calls": 11,
+      "calls": 11,
+      "self_seconds": 0.0009291000000000001,
+      "cumulative_seconds": 0.4599166
+    },
+    {
+      "file": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\_library\\custom_ops.py",
+      "line": 48,
+      "function": "custom_op",
+      "primitive_calls": 113,
+      "calls": 113,
+      "self_seconds": 0.0002682,
+      "cumulative_seconds": 0.44186390000000003
+    },
+    {
+      "file": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\_library\\custom_ops.py",
+      "line": 145,
+      "function": "inner",
+      "primitive_calls": 113,
+      "calls": 113,
+      "self_seconds": 0.0009189000000000001,
+      "cumulative_seconds": 0.4411104
+    },
+    {
+      "file": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\_library\\custom_ops.py",
+      "line": 186,
+      "function": "__init__",
+      "primitive_calls": 113,
+      "calls": 113,
+      "self_seconds": 0.0005739,
+      "cumulative_seconds": 0.43456520000000004
+    },
+    {
+      "file": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\functional.py",
+      "line": 2,
+      "function": "<module>",
+      "primitive_calls": 1,
+      "calls": 1,
+      "self_seconds": 8.86e-05,
+      "cumulative_seconds": 0.4144891
+    },
+    {
+      "file": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\_library\\custom_ops.py",
+      "line": 589,
+      "function": "_register_to_dispatcher",
+      "primitive_calls": 113,
+      "calls": 113,
+      "self_seconds": 0.0012222000000000001,
+      "cumulative_seconds": 0.4126827
+    },
+    {
+      "file": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\nn\\__init__.py",
+      "line": 2,
+      "function": "<module>",
+      "primitive_calls": 1,
+      "calls": 1,
+      "self_seconds": 3.26e-05,
+      "cumulative_seconds": 0.4046401
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method nt.stat>",
+      "primitive_calls": 6822,
+      "calls": 6822,
+      "self_seconds": 0.3914248,
+      "cumulative_seconds": 0.39142590000000005
+    },
+    {
+      "file": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\__init__.py",
+      "line": 158,
+      "function": "_load_dll_libraries",
+      "primitive_calls": 1,
+      "calls": 1,
+      "self_seconds": 0.3681396,
+      "cumulative_seconds": 0.372398
+    },
+    {
+      "file": "<frozen importlib._bootstrap>",
+      "line": 901,
+      "function": "_find_spec",
+      "primitive_calls": 1105,
+      "calls": 1105,
+      "self_seconds": 0.009729900000000001,
+      "cumulative_seconds": 0.3653852
+    },
+    {
+      "file": ".\\experiments\\src_neumann_20261117\\run_benchmark.py",
+      "line": 106,
+      "function": "verify",
+      "primitive_calls": 2,
+      "calls": 2,
+      "self_seconds": 6.230000000000001e-05,
+      "cumulative_seconds": 0.35468710000000003
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 1415,
+      "function": "find_spec",
+      "primitive_calls": 1087,
+      "calls": 1087,
+      "self_seconds": 0.0011678,
+      "cumulative_seconds": 0.34843290000000005
+    },
+    {
+      "file": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\nn\\modules\\__init__.py",
+      "line": 1,
+      "function": "<module>",
+      "primitive_calls": 1,
+      "calls": 1,
+      "self_seconds": 0.0001528,
+      "cumulative_seconds": 0.34834960000000004
+    },
+    {
+      "file": "<frozen importlib._bootstrap_external>",
+      "line": 1383,
+      "function": "_get_spec",
+      "primitive_calls": 1087,
+      "calls": 1087,
+      "self_seconds": 0.0046896,
+      "cumulative_seconds": 0.34726510000000005
+    }
+  ]
+}

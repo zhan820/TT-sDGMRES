@@ -1,0 +1,9 @@
+{
+  "primary": "residual_reliability",
+  "normalization": "Both use norm(Ab)",
+  "true": "norm(Ab-A^2*xhat)/norm(Ab)",
+  "sketch": "norm(W*y-SAb)/norm(Ab)",
+  "original_definition": "residual_original_normalization",
+  "ratio_statistic": "Five-seed median at first ORIGINAL reported criterion <= target",
+  "solver_changed": false
+}

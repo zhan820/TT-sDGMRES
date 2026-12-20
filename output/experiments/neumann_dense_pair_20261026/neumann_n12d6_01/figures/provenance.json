@@ -1,0 +1,59 @@
+{
+  "kind": "continuous_monitored_full_vector_vs_TT_accuracy",
+  "run": ".\\output\\experiments\\neumann_dense_pair_20261026\\neumann_n12d6_01",
+  "source": {
+    "source_sha256": {
+      "manifest.json": "d55968e60723d32bea589b7b2d5c31717bce199f3363f39d6592e07fa92c2910",
+      "summary.json": "345b3aae4d3d2b9b1f64868abbf1971dfef66170eb50091d8314f0838ad790a4",
+      "trajectory.json": "da25178b5fb18f3b19db39a2cc4510f4200f1b768663016926f63477ed3be8ab",
+      "completed.json": "ea88bd6774a444231121be4650c1fbc72e094d36b0318d1a251b71cb6d81ad06"
+    },
+    "execution_snapshot_sha256": {
+      "experiments/neumann_dense_pair_20261026/run.py": "b22db40c74a2ba16898f8ef9b815c8ba814bda02821718e5d294d12bb758605b",
+      "experiments/neumann_dense_pair_20261026/dense_solver.py": "eb16abcf0f1e252bfb9389ea4012b39e5a09518b7c741b43efb6315bd41936ac",
+      "experiments/neumann_dense_pair_20261026/dense_problem.py": "e4e1c37e4439519e121f3c527b9d9c2b117a91fecc0b59270e56b671f0e272c6",
+      "experiments/neumann_pair_accuracy_20261026/run.py": "69102174c4e7aa08363013ecacffc5147bc20c6c7f4d6a674473a5f9db1b77a3",
+      "experiments/neumann_pair_accuracy_20261026/full_solver.py": "18f0b98767a492532a90484d3cf2a9c03590dbd0af45eaf23e081af3452fbe7d",
+      "experiments/neumann_pair_accuracy_20261026/sketched_solver.py": "1136ad9ffd53d935bcf7ce220c39b590a35c308ed99f89b99d95574bc5a27cef",
+      "experiments/neumann_papertruncation_20261024/shared.py": "db3a1ff0c6178c8548e08bc3b3de244de9248c07e9e72960a78dcebe86511dd0",
+      "experiments/neumann_papertruncation_20261024/problem.py": "b7a5840728033649f74f80b28a05c583c4c46ebe25364376e2c3f6bbeb9ca28c",
+      "experiments/neumann_papertruncation_20261024/neumann_kernels.py": "2af9ff0f77839c72a8bd59efb9c6d42f49eab039a6a7068a98cf31c1a1b8591c",
+      "experiments/neumann_papertruncation_20261024/sparse_fused.py": "22da8131893df943228418e62d9abc5f3370c7c25b2328f5a6f635d1148dd7d3",
+      "experiments/paper_figure5_python_sourceport_20261024/source_tt.py": "a36593308ddae68515e30f6e2bd45b33773b72b125fb66cffe182917597edc61",
+      "experiments/paper_figure5_python_sourceport_20261024/source_algorithms.py": "c308553d8c0d765de63f69c260f765cf58e8046e89e1286ac362f54cfb7d7196",
+      "experiments/paper_figure5_python_sourceport_20261024/amen_source.py": "4bcc27cb990179b015fb9ed7107fe3f15530dd9c16d4a28320b6b4ad1c186105",
+      "experiments/sketch_scaling_20261018/bounded_sketches.py": "86c45ef62dbefb4a860fab4205eb2e8a96de86dae3984e966c7f12c1f9d34e16",
+      "experiments/sketch_comparison_20261018/sketches.py": "a7c3cb4aaca9cf5735ecee8ed6b58ab19d1e64df83ac664418f2891a07e9d041",
+      "experiments/ttstack_paper_sync_20261018/fused_sketch.py": "61d74569d57f3adca92d3a48317975b47225fc5c5dbb70aad703eee42b11c670"
+    },
+    "completion": {
+      "completed": true,
+      "records": 2,
+      "sources_unchanged": true,
+      "both_methods_achieved": false,
+      "trajectory_points": 27
+    }
+  },
+  "plot_source": ".\\experiments\\neumann_dense_pair_20261026\\plot.py",
+  "plot_source_sha256": "eac2519faf20fdd82139586c25ee1353632dffc9da54e1752b4d502e49a653ff",
+  "point_count": 27,
+  "points_per_method": {
+    "dgmres": 11,
+    "sdgmres": 16
+  },
+  "target": 1e-08,
+  "both_actual_metrics_required": true,
+  "baseline_method": "full-vector DGMRES; no TT truncation; explicit length-N vectors; matrix-free A",
+  "randomized_method": "TT-sDGMRES with ell=1; tensor-train arithmetic",
+  "continuous_run_per_method": true,
+  "independent_capped_runs": false,
+  "representation_setup_excluded_from_solve_clock": true,
+  "time_field": "wall_seconds",
+  "all_monitor_recovery_evaluation_costs_retained": true,
+  "all_checkpoints_used": true,
+  "display_markers_spaced_only": true,
+  "initial_overshoots_and_unconverged_endpoints_retained": true,
+  "smoothing": false,
+  "synthetic_points": false,
+  "author_measurements_used": false
+}

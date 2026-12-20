@@ -1,0 +1,304 @@
+{
+  "created_at": "2026-10-23T15:52:30.220185",
+  "purpose": "Independent restart-residual verification only; no solver rerun or source edit",
+  "source_solution": ".\\output\\experiments\\five_case_comparison_20261023\\formal_run_20261023_02\\jordan\\accelerated_solution.pt",
+  "source_solution_sha256": "3904caa9da7b0b882bc38cbfc138cc6ed01d1040926ce938981cc3225c143d72",
+  "problem_parameters": {
+    "n": 12,
+    "d": 6,
+    "seed": 2026,
+    "reference_terms": 3,
+    "null_component": 0.1,
+    "jordan_index": 3,
+    "jordan_strength": 0.2,
+    "tail_min": 0.25,
+    "tail_max": 0.75
+  },
+  "index": 3,
+  "shape": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+  ],
+  "algorithm": "QR-compact x and b; apply A then exact QR; form b-Ax then exact QR; repeat original A and exact two-sweep QR a times; final TT QR norm",
+  "truncation": "none: reduced QR sweeps only; no singular-value threshold or TT-round",
+  "raw_core_guard_bytes": 268435456,
+  "stages": [
+    {
+      "stage": "initial_solution_exact_QR",
+      "before": {
+        "core_bytes": 2192640,
+        "core_MiB": 2.091064453125,
+        "ranks": [
+          12,
+          104,
+          112,
+          80,
+          12
+        ]
+      },
+      "after": {
+        "core_bytes": 2192640,
+        "core_MiB": 2.091064453125,
+        "ranks": [
+          12,
+          104,
+          112,
+          80,
+          12
+        ]
+      },
+      "seconds": 0.02396430000000027
+    },
+    {
+      "stage": "rhs_exact_QR",
+      "before": {
+        "core_bytes": 20160,
+        "core_MiB": 0.01922607421875,
+        "ranks": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "after": {
+        "core_bytes": 20160,
+        "core_MiB": 0.01922607421875,
+        "ranks": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "seconds": 0.0008656999999998582
+    },
+    {
+      "stage": "Ax_raw_MPO_action",
+      "predicted_core_bytes": 8765952,
+      "result": {
+        "core_bytes": 8765952,
+        "core_MiB": 8.35986328125,
+        "ranks": [
+          24,
+          208,
+          224,
+          160,
+          24
+        ]
+      },
+      "seconds": 0.006003199999999875
+    },
+    {
+      "stage": "Ax_exact_QR",
+      "before": {
+        "core_bytes": 8765952,
+        "core_MiB": 8.35986328125,
+        "ranks": [
+          24,
+          208,
+          224,
+          160,
+          24
+        ]
+      },
+      "after": {
+        "core_bytes": 6527232,
+        "core_MiB": 6.224853515625,
+        "ranks": [
+          12,
+          144,
+          224,
+          144,
+          12
+        ]
+      },
+      "seconds": 0.08447749999999976
+    },
+    {
+      "stage": "b_minus_Ax_formal_sum",
+      "result": {
+        "core_bytes": 7251648,
+        "core_MiB": 6.91571044921875,
+        "ranks": [
+          19,
+          151,
+          231,
+          151,
+          19
+        ]
+      },
+      "seconds": 0.002737999999999907
+    },
+    {
+      "stage": "b_minus_Ax_exact_QR",
+      "before": {
+        "core_bytes": 7251648,
+        "core_MiB": 6.91571044921875,
+        "ranks": [
+          19,
+          151,
+          231,
+          151,
+          19
+        ]
+      },
+      "after": {
+        "core_bytes": 6720768,
+        "core_MiB": 6.409423828125,
+        "ranks": [
+          12,
+          144,
+          231,
+          144,
+          12
+        ]
+      },
+      "seconds": 0.08182460000000003
+    },
+    {
+      "stage": "residual_power_1_raw_MPO_action",
+      "predicted_core_bytes": 26878464,
+      "result": {
+        "core_bytes": 26878464,
+        "core_MiB": 25.63330078125,
+        "ranks": [
+          24,
+          288,
+          462,
+          288,
+          24
+        ]
+      },
+      "seconds": 0.015358500000000053
+    },
+    {
+      "stage": "residual_power_1_exact_QR",
+      "before": {
+        "core_bytes": 26878464,
+        "core_MiB": 25.63330078125,
+        "ranks": [
+          24,
+          288,
+          462,
+          288,
+          24
+        ]
+      },
+      "after": {
+        "core_bytes": 13107456,
+        "core_MiB": 12.500244140625,
+        "ranks": [
+          12,
+          144,
+          462,
+          144,
+          12
+        ]
+      },
+      "seconds": 0.2749256
+    },
+    {
+      "stage": "residual_power_2_raw_MPO_action",
+      "predicted_core_bytes": 52425216,
+      "result": {
+        "core_bytes": 52425216,
+        "core_MiB": 49.99658203125,
+        "ranks": [
+          24,
+          288,
+          924,
+          288,
+          24
+        ]
+      },
+      "seconds": 0.02611140000000045
+    },
+    {
+      "stage": "residual_power_2_exact_QR",
+      "before": {
+        "core_bytes": 52425216,
+        "core_MiB": 49.99658203125,
+        "ranks": [
+          24,
+          288,
+          924,
+          288,
+          24
+        ]
+      },
+      "after": {
+        "core_bytes": 25880832,
+        "core_MiB": 24.681884765625,
+        "ranks": [
+          12,
+          144,
+          924,
+          144,
+          12
+        ]
+      },
+      "seconds": 0.7771042000000001
+    },
+    {
+      "stage": "residual_power_3_raw_MPO_action",
+      "predicted_core_bytes": 103518720,
+      "result": {
+        "core_bytes": 103518720,
+        "core_MiB": 98.72314453125,
+        "ranks": [
+          24,
+          288,
+          1848,
+          288,
+          24
+        ]
+      },
+      "seconds": 0.05302329999999955
+    },
+    {
+      "stage": "residual_power_3_exact_QR",
+      "before": {
+        "core_bytes": 103518720,
+        "core_MiB": 98.72314453125,
+        "ranks": [
+          24,
+          288,
+          1848,
+          288,
+          24
+        ]
+      },
+      "after": {
+        "core_bytes": 48109824,
+        "core_MiB": 45.881103515625,
+        "ranks": [
+          12,
+          144,
+          1728,
+          144,
+          12
+        ]
+      },
+      "seconds": 2.045458
+    }
+  ],
+  "setup_seconds": 0.018110200000000187,
+  "computation_seconds": 4.1893471,
+  "final_norm_seconds": 0.7966278000000004,
+  "max_raw_core_bytes": 103518720,
+  "max_raw_core_MiB": 98.72314453125,
+  "memory_scope": "Reported raw/core bytes are TT core storage, NOT process peak memory; excludes concurrent vectors, QR factors/workspaces, allocator and BLAS internal buffers.",
+  "old_uncompacted_586_MiB_path_executed": false,
+  "transformed_residual_norm": 6.801153023710232e-06,
+  "stored_terminal_transformed_residual_norm": 6.8011530235121015e-06,
+  "absolute_difference": 1.9813032372520065e-16,
+  "relative_difference": 2.913187264574832e-11,
+  "agrees_with_terminal_rtol_1e_6": true
+}

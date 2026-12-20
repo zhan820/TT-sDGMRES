@@ -1,0 +1,110 @@
+{
+  "relative_action_error": 5.677687358959763e-15,
+  "Bq_norm": 0.0,
+  "commutation_relative_error": 6.734791566558272e-15,
+  "null_component_relative": 1.269206680398225e-16,
+  "source_STTA_relative_action_error": 4.722605484733899e-15,
+  "source_STTA_Bq_norm": 0.0,
+  "production_interval_checks": [
+    {
+      "n": 128,
+      "log_laplace_terms": 23,
+      "log_laplace_sampled_defect": 0.0006918945102099006,
+      "source_q8_terms": 17,
+      "source_q8_sampled_defect": 0.014644718422266778
+    },
+    {
+      "n": 256,
+      "log_laplace_terms": 24,
+      "log_laplace_sampled_defect": 0.0006918947671635811,
+      "source_q8_terms": 17,
+      "source_q8_sampled_defect": 0.014644718422266556
+    },
+    {
+      "n": 512,
+      "log_laplace_terms": 26,
+      "log_laplace_sampled_defect": 0.0006918935255465497,
+      "source_q8_terms": 17,
+      "source_q8_sampled_defect": 0.014644718422266556
+    },
+    {
+      "n": 1024,
+      "log_laplace_terms": 27,
+      "log_laplace_sampled_defect": 0.0006918948490628463,
+      "source_q8_terms": 17,
+      "source_q8_sampled_defect": 0.04188331798149303
+    }
+  ],
+  "statistics": {
+    "kind": "positive exponential-sum right preconditioner on range(A)",
+    "zero_mode": "B*q=0; frequency zero coefficient explicitly projected",
+    "evaluation": "orthonormal local DCT-II, diagonal heat factors, inverse DCT-II",
+    "summation": "deterministic",
+    "compression": "ordered deterministic TT sums and ordinary TT-round; no hard rank cap",
+    "compression_tolerance_is_STTA_error_certificate": null,
+    "setup_seconds": 0.002632100000000026,
+    "apply_seconds": 0.027706199999999903,
+    "calls": 3,
+    "round_calls": 36,
+    "round_seconds": 0.022215999999998015,
+    "transform_seconds": 0.0005414999999997505,
+    "peak_input_rank": 4,
+    "peak_output_rank": 5,
+    "peak_sum_rank": 9,
+    "filter_bytes": 544,
+    "nodes": [
+      40.970562748477136,
+      13.492488086630539,
+      4.443366713937402,
+      1.4632962895917137,
+      0.48189496140764454,
+      0.15869838219494806,
+      0.05226279278315418,
+      0.01721126246983168,
+      0.005668039154251228,
+      0.0018666072817399295,
+      0.0006147139512314836,
+      0.00020243853409078848,
+      6.666736618345421e-05,
+      2.195499850757422e-05,
+      7.230253526757992e-06,
+      2.3810780967788075e-06,
+      7.84140263128778e-07
+    ],
+    "weights": [
+      45.50685355048895,
+      14.986386278348958,
+      4.935339540333322,
+      1.6253135296243668,
+      0.535250725505627,
+      0.17626958364181755,
+      0.058049367589195475,
+      0.019116906092845144,
+      0.0062956086128090885,
+      0.0020732794110711245,
+      0.000682775531443568,
+      0.0002248526772844387,
+      7.404882593710619e-05,
+      2.4385872069148473e-05,
+      8.030792508148109e-06,
+      2.6447128126502894e-06,
+      8.709608490444649e-07
+    ],
+    "quadrature": {
+      "formula": "source sinc coefficients t=tau*exp(k*eta),w=tau*eta*exp(k*eta)",
+      "q": 8,
+      "terms": 17,
+      "eta": 1.1107207345395915,
+      "tau": 0.005668039154251228,
+      "tail_factor": 2.0,
+      "tau_rule": "tail_factor/(exp(q*eta)*lambda_min_positive)",
+      "lambda_min": 0.048815536468908745,
+      "lambda_max": 0.8535533905932737,
+      "scalar_grid_points": 8193,
+      "scalar_grid_max_defect": 0.014644718422266667,
+      "certificate": "numerical scalar grid check; no uniform spectral error certificate"
+    },
+    "reference_used": false,
+    "dense_global_objects": false
+  }
+}

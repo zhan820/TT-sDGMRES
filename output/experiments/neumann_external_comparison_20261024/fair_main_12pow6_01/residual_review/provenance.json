@@ -1,0 +1,13 @@
+{
+  "raw_results_sha256": "e44c25213d1f2355cf91237a1042383b3c9bf54ffeb5aa966aff260b6d186f64",
+  "source_sha256": "cc18fcc3ca8cf3a865383304039156e20d58a41e2ad2536a770619aa7f201f9e",
+  "no_solver_reruns": true,
+  "original_results_unchanged": true,
+  "plots": [
+    ".\\output\\experiments\\neumann_external_comparison_20261024\\fair_main_12pow6_01\\residual_review\\neumann_residual_vs_candidate_time.png",
+    ".\\output\\experiments\\neumann_external_comparison_20261024\\fair_main_12pow6_01\\residual_review\\neumann_residual_vs_algorithm_time.png",
+    ".\\output\\experiments\\neumann_external_comparison_20261024\\fair_main_12pow6_01\\residual_review\\neumann_residual_vs_krylov_steps.png",
+    ".\\output\\experiments\\neumann_external_comparison_20261024\\fair_main_12pow6_01\\residual_review\\neumann_residual_vs_als_sweeps.png",
+    ".\\output\\experiments\\neumann_external_comparison_20261024\\fair_main_12pow6_01\\residual_review\\neumann_solution_error_vs_algorithm_time.png"
+  ]
+}

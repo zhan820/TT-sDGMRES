@@ -1,0 +1,51 @@
+{
+  "python": "3.9.13 (main, Aug 25 2022, 23:51:50) [MSC v.1916 64 bit (AMD64)]",
+  "torch": "2.7.0+cpu",
+  "numpy": "1.21.5",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "threads": 4,
+  "engine_hash": "b3545e9689200e3e717a836853809127b05c61f138a2397f353767a76e9f76b2",
+  "problem": {
+    "n_mode": 12,
+    "d": 6,
+    "shape": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    "unknowns": 2985984,
+    "index": 1,
+    "operator_norm_scaled": 1.0,
+    "lambda_min_positive_scaled": 0.002888730020166543,
+    "kappa_on_range": 346.1728832458865,
+    "cp_rank": 3,
+    "null_ratio": 0.1,
+    "seed": 20260906
+  },
+  "problem_setup_seconds_excluded": 0.024973699999999432,
+  "source_sha256": {
+    ".\\experiments\\sketched_dgmres_20261016\\run_comparison.py": "24d3e65a7d260e7c5afe8bd0f79421b6428a8d4058ffbc9dde2a21f8cac45408",
+    ".\\experiments\\sketched_dgmres_20261016\\solver.py": "3226279f2f0f60674f08b57e8284c459ca560185645b4ff2f812fa893fedc51e",
+    "pytorch_version\\tt_core.py": "a6fec3beb53c7210e649e6d7b477bc2d88b4babf9751de5d8df4f4aca5d901f0",
+    "pytorch_version\\backend_cells.json": "8df85f8bc82f8f123b7356b5d3e18187769f6b7eac4213bca850d5f84e397133",
+    "pytorch_version\\notebook_optimization_adapter.py": "87ee520880e98dc0aa28952181dce7441556d7dd2312f8a2afb6a39e3608a26b",
+    ".\\experiments\\sgmres_fourway_20261015\\source_stta.py": "3e294284c4c0c4f6d8a682f9e0a37b1bd84ea74e8f1c51f1a28e5d9858911379"
+  },
+  "executable": "python",
+  "argv": [
+    "experiments/sketched_dgmres_20261016/run_comparison.py",
+    "--output",
+    "results/sketched_dgmres_20261016/formal_repeats",
+    "--methods",
+    "sketched",
+    "--seeds",
+    "29",
+    "43",
+    "--threads",
+    "4"
+  ],
+  "PID": 33224
+}

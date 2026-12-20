@@ -1,0 +1,41 @@
+{
+  "completed": [
+    {
+      "label": "main_d3",
+      "status": "all_true_target_met",
+      "iteration": 50,
+      "elapsed_seconds": 7.030346216999533
+    },
+    {
+      "label": "main_d5",
+      "status": "all_true_target_met",
+      "iteration": 70,
+      "elapsed_seconds": 190.94917848000023
+    },
+    {
+      "label": "main_d7",
+      "status": "all_true_target_met",
+      "iteration": 50,
+      "elapsed_seconds": 717.9902715729995
+    },
+    {
+      "label": "main_d9",
+      "status": "all_true_target_met",
+      "iteration": 55,
+      "elapsed_seconds": 1448.818412599
+    },
+    {
+      "label": "control_rows800",
+      "status": "all_true_target_met",
+      "iteration": 70,
+      "elapsed_seconds": 248.36511855400022
+    },
+    {
+      "label": "control_round1e7",
+      "status": "all_true_target_met",
+      "iteration": 60,
+      "elapsed_seconds": 262.18899107000107
+    }
+  ],
+  "total": 6
+}

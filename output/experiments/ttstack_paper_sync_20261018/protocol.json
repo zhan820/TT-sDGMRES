@@ -1,0 +1,135 @@
+{
+  "cases": [
+    {
+      "name": "N10x4",
+      "n": 10,
+      "d": 4,
+      "seed": 102,
+      "family": "neumann"
+    },
+    {
+      "name": "N12x5",
+      "n": 12,
+      "d": 5,
+      "seed": 105,
+      "family": "neumann"
+    },
+    {
+      "name": "N16x5",
+      "n": 16,
+      "d": 5,
+      "seed": 106,
+      "family": "neumann"
+    }
+  ],
+  "arms": {
+    "gaussian_assembled": [
+      "ttstack_r8",
+      "assembled"
+    ],
+    "orthogonal_assembled": [
+      "otts_r8",
+      "assembled"
+    ],
+    "gaussian_fused": [
+      "ttstack_r8",
+      "fused"
+    ],
+    "orthogonal_fused": [
+      "otts_r8",
+      "fused"
+    ]
+  },
+  "rows": 384,
+  "block_rank": 8,
+  "blocks": 48,
+  "settings": {
+    "maxit": 160,
+    "tol": 1e-09,
+    "round_eps": 1e-11,
+    "window": 4,
+    "seed": 20261018,
+    "rounding": "randomized",
+    "max_seconds": 180.0,
+    "max_basis_bytes": 536870912
+  },
+  "workspace_bytes": 268435456,
+  "seeds": {
+    "N10x4": [
+      107,
+      131,
+      163
+    ],
+    "N12x5": [
+      107,
+      131,
+      163
+    ],
+    "N16x5": [
+      107
+    ]
+  },
+  "case_arms": {
+    "N10x4": [
+      "gaussian_assembled",
+      "orthogonal_assembled",
+      "gaussian_fused",
+      "orthogonal_fused"
+    ],
+    "N12x5": [
+      "gaussian_assembled",
+      "orthogonal_assembled",
+      "gaussian_fused",
+      "orthogonal_fused"
+    ],
+    "N16x5": [
+      "gaussian_assembled",
+      "orthogonal_fused"
+    ]
+  },
+  "dtype": "float64",
+  "device": "CPU",
+  "torch_threads": 1,
+  "blas": [
+    {
+      "filepath": ".\\Library\\bin\\mkl_rt.1.dll",
+      "prefix": "mkl_rt",
+      "user_api": "blas",
+      "internal_api": "mkl",
+      "version": "2021.4-Product",
+      "num_threads": 1,
+      "threading_layer": "sequential"
+    },
+    {
+      "filepath": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\lib\\libiomp5md.dll",
+      "prefix": "libiomp",
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "version": null,
+      "num_threads": 1
+    },
+    {
+      "filepath": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\lib\\libiompstubs5md.dll",
+      "prefix": "libiomp",
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "version": null,
+      "num_threads": 1
+    }
+  ],
+  "design": "2x2 three paired seeds at small/medium sizes; one exploratory baseline-vs-both pair at largest prior size",
+  "timing": "sketch setup + complete solver incl final reconstruction; excludes problem generation, warmup, post-run diagnostics",
+  "stopping": "only sketched LS residual; no physical residual checks in solver",
+  "inner_rounding": "original KRP adaptive 8/8/16, safety .5; unchanged independent RNG",
+  "orthogonalization": "original true-TT-inner-product window MGS, window4",
+  "quality": "post-run transformed residual<=1e-5 and known Drazin forward error<=1e-3, same as previous benchmark",
+  "source": "TTSTAK.pdf Definition3.4 p5 and Fig4/section5.2.2 p16; generalized exact chain contraction for A^(a+1)",
+  "source_hashes": {
+    "experiments\\ttstack_paper_sync_20261018\\run_comparison.py": "15bf5958b99052e27bf58ba7d3d2d5cd88a03b47850d222e59036a99128acf8c",
+    "experiments\\ttstack_paper_sync_20261018\\fused_sketch.py": "61d74569d57f3adca92d3a48317975b47225fc5c5dbb70aad703eee42b11c670",
+    "experiments\\sketch_comparison_20261018\\problem_solver.py": "889c91eee0dd3805981480307833df7d0122af5014fe54430391500cac9d4341",
+    "experiments\\sketch_comparison_20261018\\sketches.py": "a7c3cb4aaca9cf5735ecee8ed6b58ab19d1e64df83ac664418f2891a07e9d041",
+    "experiments\\sketch_scaling_20261018\\bounded_sketches.py": "86c45ef62dbefb4a860fab4205eb2e8a96de86dae3984e966c7f12c1f9d34e16",
+    "experiments\\rounding_comparison_20261016\\random_round.py": "378d5270d3763a4303307bebddfd3c36e6a862ab2f2b29c718f80f9c819093ba"
+  }
+}

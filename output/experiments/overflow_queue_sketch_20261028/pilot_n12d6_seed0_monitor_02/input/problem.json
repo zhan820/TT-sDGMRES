@@ -1,0 +1,81 @@
+{
+  "family": "overflow_queue",
+  "case": "classical_cascaded_overflow",
+  "shape": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+  ],
+  "N": 2985984,
+  "n": 12,
+  "d": 6,
+  "capacity": 11,
+  "index": 1,
+  "symmetric": false,
+  "generator_convention": "Q row generator; A=-Q and A*1=0",
+  "cascade": "arrival at a full queue tries later queues until first nonfull; otherwise leaves",
+  "parameters": {
+    "n": 12,
+    "d": 6,
+    "seed": 2026,
+    "reference_terms": 3,
+    "null_component": 0.1,
+    "arrival_rates": [
+      1.2,
+      1.0999999999999999,
+      1.0,
+      0.8999999999999999,
+      0.7999999999999999,
+      0.7
+    ],
+    "service_rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "overflow_probabilities": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "problem_seed": 2026,
+  "operator": "negative of classical cascade-overflow row generator",
+  "operator_ranks": [
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "operator_norm_lower_bound": 11.7,
+  "operator_norm_lower_bound_definition": "max_j |A_jj| = sum_i(lambda_i+mu_i) <= ||A||_2",
+  "rhs": "b=A*x_star+null_component*q; x_star=A*y/||A*y||, q=1/sqrt(N)*1",
+  "reference": "x_star is manufactured only during staging and is omitted from the result",
+  "reference_use": "RHS construction only; no solver or monitor access",
+  "primary_metric": "transformed_relative_residual",
+  "backward_error_upper_bound_definition": "||A(b-Ax)||_2/(L_A^2||x||_2+||Ab||_2), L_A<=||A||_2",
+  "zero_initial_guess": true,
+  "transformed_rhs_nonzero": true,
+  "model_reference": "Kressner and Macedo (2014), Low-rank tensor methods for communicating Markov processes, Section 4.1",
+  "model_reference_url": "https://www.epfl.ch/labs/mathicse/wp-content/uploads/2018/10/17.2014_DK-FM.pdf",
+  "source_capacity": 10,
+  "capacity_change_note": "n=12 uses capacity 11; source paper used 10",
+  "global_matrix_formed": false,
+  "global_vector_formed": false,
+  "dense_global_objects": false,
+  "input_sha256": "fe8f30ed7172972a5d4f07c219167a1d20c55f6c35ff37ddcfc000430743e538",
+  "tt_input_file_sha256": "66f65359b5073fde1f0de11ea32f6d5865ad0aa9a76122ffe035ba68ba3cbff6",
+  "reference_passed_to_workers": false,
+  "primary_metric_definition": "||A(b-Ax)||_2/||Ab||_2",
+  "assembly_seconds": 0.10877520000000018
+}

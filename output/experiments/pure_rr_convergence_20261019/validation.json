@@ -1,0 +1,26 @@
+{
+  "unit_tests": {
+    "passed": 6,
+    "failed": 0,
+    "coverage": [
+      "existing solver exact control",
+      "independent reconstruction RNG",
+      "no deterministic rounding fallback",
+      "Jordan3 exact operator and index/reference"
+    ]
+  },
+  "experiment_verification": {
+    "source_hashes_match": true,
+    "all_expected_records_present": true,
+    "no_in_solver_physical_checks": true,
+    "no_deterministic_rounding_fallback": true
+  },
+  "counts": {
+    "broad_runs": 42,
+    "ablation_basis_runs": 6,
+    "ablation_final_attempts": 12,
+    "broad_sketch_met": 42,
+    "broad_reconstructed": 10,
+    "broad_both": 10
+  }
+}

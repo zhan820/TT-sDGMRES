@@ -1,0 +1,40 @@
+{
+  "micro": {
+    "observed": 270,
+    "expected": 270,
+    "unique_keys": 270,
+    "errors": 0
+  },
+  "geometry": {
+    "observed": 270,
+    "expected": 270,
+    "unique_keys": 270,
+    "errors": 0
+  },
+  "solver": {
+    "observed": 60,
+    "expected": 60,
+    "unique_keys": 60,
+    "errors": 0,
+    "protocol_match": true,
+    "physical_residual_checks": 0,
+    "randomized_rounding": true,
+    "accuracy_met": 60,
+    "sketch_stop_met": 60,
+    "max_transformed_rel_residual": 2.2852458116161876e-09,
+    "max_forward_error": 0.00037248503859162337,
+    "common_basis_prefix_check": true
+  },
+  "space_J8x4": {
+    "retained_rank": 25,
+    "retained_condition": 1340554.0399466846
+  },
+  "space_N10x4": {
+    "retained_rank": 25,
+    "retained_condition": 50351.02903924624
+  },
+  "space_N8x3": {
+    "retained_rank": 25,
+    "retained_condition": 214815.02100431474
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "cancelled": true,
+  "superseded": true,
+  "reason": "User corrected the baseline to ordinary non-TT DGMRES and requested scale 12^6. This earlier TT-versus-TT run was stopped and must not be used as the requested comparison.",
+  "preserve_partial_data": true
+}

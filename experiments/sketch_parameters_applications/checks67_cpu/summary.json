@@ -1,0 +1,26 @@
+{
+  "purpose": "CPU correctness checks only",
+  "formal": false,
+  "cases": 8,
+  "all_converged": true,
+  "oracle": {
+    "N": 45,
+    "index": 1,
+    "purpose": "small CPU construction check, not a formal experiment",
+    "mpo_matrix_relative_error": 9.468707937519057e-16,
+    "drazin_reference_relative_error": 8.473070152453121e-16,
+    "reference_transformed_relative_residual": 8.393679771001508e-16,
+    "null_chain_terminal_norm": 4.791677621681513e-17,
+    "null_chain_penultimate_norm": 1.0000000000000002,
+    "reference_null_component_relative": 1.609787682141623e-16,
+    "drazin_commutator_relative": 3.414772241849993e-16,
+    "drazin_power_identity_relative": 1.353114757693227e-15,
+    "regular_min_symmetric_eigenvalue": 0.06807883725201491,
+    "certified_lower_bound": 0.04453632887928194,
+    "regular_relative_nonnormality": 0.08865390465719286,
+    "operator_mpo_ranks": [
+      1,
+      4
+    ]
+  }
+}

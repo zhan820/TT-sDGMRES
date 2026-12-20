@@ -1,0 +1,57 @@
+[
+  {
+    "check": "source_preflight",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "check": "neumann_residual_vs_candidate_time.fonts",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "check": "neumann_residual_vs_candidate_time.collisions",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "check": "neumann_residual_vs_algorithm_time.fonts",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "check": "neumann_residual_vs_algorithm_time.collisions",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "check": "neumann_residual_vs_krylov_steps.fonts",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "check": "neumann_residual_vs_krylov_steps.collisions",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "check": "neumann_residual_vs_als_sweeps.fonts",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "check": "neumann_residual_vs_als_sweeps.collisions",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "check": "neumann_solution_error_vs_algorithm_time.fonts",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "check": "neumann_solution_error_vs_algorithm_time.collisions",
+    "exit_code": 0,
+    "stderr": ""
+  }
+]

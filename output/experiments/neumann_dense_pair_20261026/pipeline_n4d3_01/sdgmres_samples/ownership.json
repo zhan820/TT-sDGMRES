@@ -1,0 +1,21 @@
+{
+  "token": "97037dd5295349d5ae70d66b6e4f2c2b",
+  "purpose": "owned TT-sDGMRES STTA samples",
+  "shape": [
+    4,
+    4,
+    4
+  ],
+  "y_ranks": [
+    1,
+    16,
+    16,
+    1
+  ],
+  "z_ranks": [
+    1,
+    36,
+    36,
+    1
+  ]
+}

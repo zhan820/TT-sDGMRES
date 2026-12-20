@@ -1,0 +1,138 @@
+{
+  "config": {
+    "n": 12,
+    "d": 6,
+    "maxit": 50,
+    "rows": 100,
+    "seed": 3,
+    "problem_seed": 2026,
+    "round_eps": 1e-05,
+    "update_eps": 1e-05,
+    "target": 1e-08,
+    "check_every": 5,
+    "window": 1,
+    "preconditioner": "none",
+    "restart": false,
+    "stta": false,
+    "rank_cap": null
+  },
+  "repeats": 3,
+  "warmup_relative_differences": [
+    0.0,
+    0.0,
+    5.203845295603313e-16
+  ],
+  "methods": {
+    "separate": {
+      "sketch_column_seconds": {
+        "median": 0.4321666000000022,
+        "minimum": 0.41248979999999946,
+        "maximum": 0.4714073999999999
+      },
+      "sketch_total_seconds": {
+        "median": 0.4333801000000044,
+        "minimum": 0.4138068999999973,
+        "maximum": 0.4732011000000007
+      },
+      "total_seconds": {
+        "median": 3.147981399999999,
+        "minimum": 3.1195455999999995,
+        "maximum": 3.221241899999999
+      },
+      "true_relative_residual": {
+        "median": 0.0002745977638025117,
+        "minimum": 0.0002745977638025117,
+        "maximum": 0.0002745977638025117
+      },
+      "model_relative_residual": {
+        "median": 4.38955510481542e-06,
+        "minimum": 4.38955510481542e-06,
+        "maximum": 4.38955510481542e-06
+      }
+    },
+    "reuse": {
+      "sketch_column_seconds": {
+        "median": 0.38848280000000024,
+        "minimum": 0.36082120000000195,
+        "maximum": 0.3989191999999875
+      },
+      "sketch_total_seconds": {
+        "median": 0.3898791000000026,
+        "minimum": 0.36187739999999735,
+        "maximum": 0.4000956000000109
+      },
+      "total_seconds": {
+        "median": 3.0892891999999996,
+        "minimum": 3.0136149000000003,
+        "maximum": 3.1398927999999993
+      },
+      "true_relative_residual": {
+        "median": 0.0002745977638025117,
+        "minimum": 0.0002745977638025117,
+        "maximum": 0.0002745977638025117
+      },
+      "model_relative_residual": {
+        "median": 4.38955510481542e-06,
+        "minimum": 4.38955510481542e-06,
+        "maximum": 4.38955510481542e-06
+      }
+    },
+    "reuse_fused": {
+      "sketch_column_seconds": {
+        "median": 0.45459070000000423,
+        "minimum": 0.44847209999999293,
+        "maximum": 0.49233800000001793
+      },
+      "sketch_total_seconds": {
+        "median": 0.455574299999995,
+        "minimum": 0.44949400000000495,
+        "maximum": 0.493375400000005
+      },
+      "total_seconds": {
+        "median": 3.1302634000000005,
+        "minimum": 3.0863124000000006,
+        "maximum": 3.2450560000000017
+      },
+      "true_relative_residual": {
+        "median": 0.0002745977633726758,
+        "minimum": 0.0002745977633726758,
+        "maximum": 0.0002745977633726758
+      },
+      "model_relative_residual": {
+        "median": 4.38955510694534e-06,
+        "minimum": 4.38955510694534e-06,
+        "maximum": 4.38955510694534e-06
+      }
+    }
+  },
+  "verification": [
+    {
+      "path": "separate",
+      "common_basis_bitwise_identical": true,
+      "relative_sketch_matrix_difference": 0.0,
+      "relative_final_solution_difference": 1.7647202066653514e-15
+    },
+    {
+      "path": "reuse",
+      "common_basis_bitwise_identical": true,
+      "relative_sketch_matrix_difference": 0.0,
+      "relative_final_solution_difference": 1.7647202066653514e-15
+    },
+    {
+      "path": "reuse_fused",
+      "common_basis_bitwise_identical": true,
+      "relative_sketch_matrix_difference": 7.400049323617728e-16,
+      "relative_final_solution_difference": 1.2317125986086684e-12
+    }
+  ],
+  "primary_timing": "Accumulated computation of the 50 sketch columns",
+  "total_timing": "Complete solve including all checkpoint recovery and residual verification",
+  "paths": {
+    "separate": "Compute Av for Arnoldi, separately recompute Av and A(Av), then apply S.",
+    "reuse": "Reuse Arnoldi's unrounded Av, explicitly form A(Av), then apply S.",
+    "reuse_fused": "Reuse Arnoldi's unrounded Av, directly contract S A(Av) with local Neumann kernels."
+  },
+  "previous_experiment_path": "reuse_fused",
+  "run_source_sha256": "434f4c51bbf4aca04db7a2edecb64ddd85f0c61dd20b574a92adec7638a2cbca",
+  "driver_source_sha256": "9146953b19eb216ea9c73a5cb4cf6ce88dcb0a95665fe2db98f1bf5b54e59b6b"
+}

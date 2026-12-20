@@ -1,0 +1,28 @@
+[
+  {
+    "iteration": 1,
+    "correction_dimension": 1,
+    "returned_iteration": 1,
+    "completed_krylov_steps": 1,
+    "reason": "scheduled",
+    "final": false,
+    "sketched_residual": 0.29379714492003994,
+    "elapsed_seconds": 0.18687239999999994,
+    "started_at_perf_counter": 2.9996115,
+    "monitor_seconds_before": 0.0,
+    "recovery_seconds_total": 0.03602470000000002,
+    "reconstruction_matches_latest_small_solve": true,
+    "transformed_relative_residual": 0.34029397327985045,
+    "backward_error_upper_bound": 0.22062763058758064,
+    "transformed_residual_norm": 70.17756179427816,
+    "solution_norm": 0.817117310908828,
+    "seed": 0,
+    "method": "kr_adaptive",
+    "k": 1,
+    "target_met": false,
+    "wall_seconds": 0.4746075000000003,
+    "solution_path": ".\\output\\experiments\\overflow_queue_sketch_20261028\\pilot_n12d6_seed0_monitor_02\\seed_0000\\kr_adaptive\\checkpoints\\k00001_000.pt",
+    "solution_rank": 33,
+    "returned_final_endpoint": true
+  }
+]

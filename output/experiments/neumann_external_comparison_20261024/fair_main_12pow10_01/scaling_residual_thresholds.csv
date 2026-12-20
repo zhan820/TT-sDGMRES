@@ -1,0 +1,16 @@
+﻿relative_residual_threshold,method,label,attained,candidate_source,first_saved_step,candidate_available_seconds,actual_transformed_relative_residual,relative_nullspace_component,offline_nullspace_tolerance,native_status,observation_coverage,interpretation
+0.0001,amen,AMEn (zero-mean Neumann formulation),True,history,3,0.32762089999999944,2.358637943744201e-08,2.2996914870285683e-14,1e-08,converged_local_residual,complete,observed_hit
+1e-06,amen,AMEn (zero-mean Neumann formulation),True,history,3,0.32762089999999944,2.358637943744201e-08,2.2996914870285683e-14,1e-08,converged_local_residual,complete,observed_hit
+1e-08,amen,AMEn (zero-mean Neumann formulation),True,history,4,0.4037115999999985,4.0501762178185763e-10,3.329581414446739e-15,1e-08,converged_local_residual,complete,observed_hit
+0.0001,mals,MALS / two-site DMRG (zero-mean),True,history,1,0.8038265999999998,6.262722433449947e-11,5.745014903460318e-13,1e-08,iterate_change_tolerance_met,complete,observed_hit
+1e-06,mals,MALS / two-site DMRG (zero-mean),True,history,1,0.8038265999999998,6.262722433449947e-11,5.745014903460318e-13,1e-08,iterate_change_tolerance_met,complete,observed_hit
+1e-08,mals,MALS / two-site DMRG (zero-mean),True,history,1,0.8038265999999998,6.262722433449947e-11,5.745014903460318e-13,1e-08,iterate_change_tolerance_met,complete,observed_hit
+0.0001,ours,"Our TT-sDGMRES (ell=1, adaptive)",True,history,22,4.928041999999994,8.496981249049432e-05,8.096426891394993e-14,1e-08,iteration_limit,some_diagnostics_missing,observed_hit
+1e-06,ours,"Our TT-sDGMRES (ell=1, adaptive)",False,,,,,,1e-08,iteration_limit,some_diagnostics_missing,no_recorded_hit_some_diagnostics_missing
+1e-08,ours,"Our TT-sDGMRES (ell=1, adaptive)",False,,,,,,1e-08,iteration_limit,some_diagnostics_missing,no_recorded_hit_some_diagnostics_missing
+0.0001,paper_sgmres,Enhanced TT-sGMRES (zero-mean system),True,history,26,6.329964899999936,8.018261932088589e-05,1.2390542653761895e-12,1e-08,iteration_limit,complete,observed_hit
+1e-06,paper_sgmres,Enhanced TT-sGMRES (zero-mean system),False,,,,,,1e-08,iteration_limit,complete,no_recorded_hit
+1e-08,paper_sgmres,Enhanced TT-sGMRES (zero-mean system),False,,,,,,1e-08,iteration_limit,complete,no_recorded_hit
+0.0001,tt_dgmres,TT-DGMRES,True,history,23,18.902871300000186,8.103665061438232e-05,7.476121605875543e-14,1e-08,time_limit,some_diagnostics_missing,observed_hit
+1e-06,tt_dgmres,TT-DGMRES,True,terminal_only_supplement,50,324.29806350000047,6.963738712022832e-07,4.299196831474236e-13,1e-08,time_limit,some_diagnostics_missing,observed_hit
+1e-08,tt_dgmres,TT-DGMRES,False,,,,,,1e-08,time_limit,some_diagnostics_missing,no_recorded_hit_some_diagnostics_missing

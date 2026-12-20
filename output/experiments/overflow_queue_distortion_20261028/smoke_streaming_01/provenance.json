@@ -1,0 +1,48 @@
+{
+  "basis_sha256": [
+    "a2093d92ec57a5a81806afa0cbbd15024a37106d60f92332a382c19b8a6ae0a9",
+    "785294d180625920d024fe97ad7f6e675f2535af64c7f266a8a9604ef17ad31c"
+  ],
+  "status": "complete",
+  "completed_k": 2,
+  "requested_max_k": 2,
+  "stop_error": null,
+  "available_checkpoints": [
+    1,
+    2
+  ],
+  "exact_gram": [
+    [
+      2468.5911976331013,
+      3120.8781355245965,
+      837.4414193280049
+    ],
+    [
+      3120.8781355245965,
+      4323.1550447044665,
+      2164.798256231268
+    ],
+    [
+      837.4414193280049,
+      2164.798256231268,
+      3874.151898953367
+    ]
+  ],
+  "exact_image_bytes": [
+    23040,
+    18792,
+    18792
+  ],
+  "exact_image_norms": [
+    49.684919217334965,
+    65.7507037582448,
+    62.24268550563485
+  ],
+  "elapsed_seconds": 2.981106,
+  "all_methods_same_basis": true,
+  "no_dense_global_matrix": true,
+  "total_random_sketches": 8,
+  "attempted_random_sketches": 8,
+  "requested_random_sketches": 8,
+  "caveat": "Empirical fixed-subspace distortion; rank-deficient Gram results apply only to retained numerical span; orthogonal TTStack OSE is not proved by source paper; data-dependent selection is not used."
+}

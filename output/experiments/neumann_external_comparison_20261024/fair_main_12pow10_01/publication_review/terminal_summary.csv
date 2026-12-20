@@ -1,0 +1,6 @@
+﻿method,kind,history_index,iteration,algorithm_seconds,candidate_available_seconds,transformed_relative_residual,relative_solution_error,relative_nullspace_component,metric_source,diagnostic_status,native_status
+ours,terminal,,60,21.501061199999924,21.501061199999924,1.4916181937885268e-06,0.0005394516708424733,1.8725213894381696e-10,streaming_terminal_diagnostics,workspace_limit,iteration_limit
+paper_sgmres,terminal,,60,16.17478549999973,16.17478549999973,6.7776493978960275e-06,6.0572063814709615e-05,6.348056479694454e-10,raw_results,evaluated,iteration_limit
+tt_dgmres,terminal,,50,324.29806350000047,324.29806350000047,6.963738712022832e-07,0.0005900858436133237,4.299196831474236e-13,streaming_terminal_diagnostics,workspace_limit,time_limit
+amen,terminal,,6,0.501078399999999,0.501078399999999,3.1894329622664424e-12,3.965903566248408e-12,5.043157125693242e-17,raw_results,evaluated,converged_local_residual
+mals,terminal,,2,0.9619049000000004,0.9619049000000004,4.806757651661653e-12,5.430647981967177e-12,2.7931293119814934e-17,raw_results,evaluated,iterate_change_tolerance_met

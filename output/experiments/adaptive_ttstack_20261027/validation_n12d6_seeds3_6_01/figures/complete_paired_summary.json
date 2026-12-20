@@ -1,0 +1,35 @@
+{
+  "complete_all_arm_successful_seeds": [
+    5,
+    6
+  ],
+  "scope": "Post hoc complete survivors only; descriptive subset, not the result for all four prescribed seeds.",
+  "times": [
+    {
+      "kr_fixed": 37.0763227,
+      "otts_fixed": 35.1170557,
+      "kr_adaptive": 33.7532257,
+      "otts_adaptive": 34.166860400000004,
+      "seed": 5
+    },
+    {
+      "kr_fixed": 35.021158699999994,
+      "otts_fixed": 35.2527675,
+      "kr_adaptive": 33.1596108,
+      "otts_adaptive": 32.0223441,
+      "seed": 6
+    }
+  ],
+  "comparison_kr_fixed_vs_otts_adaptive": [
+    {
+      "seed": 5,
+      "speedup": 1.085154511299493,
+      "time_reduction_fraction": 0.07847224557682453
+    },
+    {
+      "seed": 6,
+      "speedup": 1.093647566544012,
+      "time_reduction_fraction": 0.08562865168707268
+    }
+  ]
+}

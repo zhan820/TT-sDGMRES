@@ -1,0 +1,128 @@
+{
+  "config": {
+    "n": 12,
+    "d": 6,
+    "maxit": 50,
+    "rows": 100,
+    "seed": 3,
+    "problem_seed": 2026,
+    "round_eps": 1e-05,
+    "update_eps": 1e-05,
+    "target": 1e-08,
+    "check_every": 5,
+    "window": 1,
+    "preconditioner": "none",
+    "restart": false,
+    "stta": false,
+    "rank_cap": null,
+    "method_order": [
+      "kr",
+      "coordinate"
+    ]
+  },
+  "common_basis_bitwise_identical": true,
+  "common_basis_count": 51,
+  "source_sha256": "3d0117d42e06e792889556efae97d694b33bb7241142a1c9eab4f999f34b4d41",
+  "python": "3.9.13 (main, Aug 25 2022, 23:51:50) [MSC v.1916 64 bit (AMD64)]",
+  "numpy": "1.21.5",
+  "torch": "2.7.0+cpu",
+  "thread_count": 1,
+  "methods": [
+    {
+      "method": "kr",
+      "status": "iteration_limit",
+      "final": {
+        "iteration": 50,
+        "arnoldi_steps": 50,
+        "model_relative_residual": 4.38955510694534e-06,
+        "ls_rank": 50,
+        "ls_condition": 387581987.1066429,
+        "coefficient_norm": 16.153109100271994,
+        "basis_rank": 19,
+        "arnoldi_basis_rank": 19,
+        "true_relative_residual": 0.0002745977633726758,
+        "backward_error": 2.673313557738558e-05,
+        "residual_norm": 2.8612788633619356e-05,
+        "solution_norm": 0.9998931185619544,
+        "nullspace_component": 4.8844503262968455e-08,
+        "solution_rank": 30,
+        "elapsed_seconds": 2.9768252000000004,
+        "iteration_seconds": 1.072134399999996,
+        "phase_seconds": {
+          "initialization": 0.0040845999999987725,
+          "matvec": 0.028802000000004213,
+          "orthogonalization": 0.05523329999999227,
+          "rounding": 0.4816592999999951,
+          "normalization": 0.03817550000000125,
+          "sketch": 0.4465143000000005,
+          "least_squares": 0.017665400000003828,
+          "recovery": 1.7185670000000037,
+          "validation": 0.16831519999999855
+        }
+      },
+      "phase_seconds": {
+        "initialization": 0.0040845999999987725,
+        "matvec": 0.028802000000004213,
+        "orthogonalization": 0.05523329999999227,
+        "rounding": 0.4816592999999951,
+        "normalization": 0.03817550000000125,
+        "sketch": 0.4465143000000005,
+        "least_squares": 0.017665400000003828,
+        "recovery": 1.7185670000000037,
+        "validation": 0.16831519999999855
+      },
+      "total_seconds": 2.9773051000000006,
+      "arnoldi_steps": 50,
+      "correction_dimension": 50,
+      "peak_observed_rss_mib": 253.83203125
+    },
+    {
+      "method": "coordinate",
+      "status": "iteration_limit",
+      "final": {
+        "iteration": 50,
+        "arnoldi_steps": 51,
+        "model_relative_residual": 0.00013285272498628174,
+        "ls_rank": 50,
+        "ls_condition": 161.3411211019819,
+        "coefficient_norm": 0.7206524659881296,
+        "basis_rank": 19,
+        "arnoldi_basis_rank": 19,
+        "true_relative_residual": 0.00036160441923081664,
+        "backward_error": 3.531053695978918e-05,
+        "residual_norm": 3.767878765418809e-05,
+        "solution_norm": 0.9965372472044133,
+        "nullspace_component": 3.3769494491634003e-07,
+        "solution_rank": 12,
+        "elapsed_seconds": 2.0850579000000007,
+        "iteration_seconds": 0.6540698999999854,
+        "phase_seconds": {
+          "initialization": 0.0036061000000007226,
+          "matvec": 0.029063399999994743,
+          "orthogonalization": 0.05259760000000746,
+          "rounding": 0.5068912999999959,
+          "normalization": 0.044860499999995085,
+          "sketch": 0.0,
+          "least_squares": 0.01705099999999149,
+          "recovery": 1.3394413999999966,
+          "validation": 0.0742788999999977
+        }
+      },
+      "phase_seconds": {
+        "initialization": 0.0036061000000007226,
+        "matvec": 0.029063399999994743,
+        "orthogonalization": 0.05259760000000746,
+        "rounding": 0.5068912999999959,
+        "normalization": 0.044860499999995085,
+        "sketch": 0.0,
+        "least_squares": 0.01705099999999149,
+        "recovery": 1.3394413999999966,
+        "validation": 0.0742788999999977
+      },
+      "total_seconds": 2.085574300000001,
+      "arnoldi_steps": 51,
+      "correction_dimension": 50,
+      "peak_observed_rss_mib": 252.90234375
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "repeat": 1,
+    "path": "separate",
+    "basis_identical": true,
+    "rhs_identical": true,
+    "max_column_relative_difference": 0.0,
+    "max_true_residual_absolute_difference": 0.0
+  },
+  {
+    "repeat": 1,
+    "path": "reuse",
+    "basis_identical": true,
+    "rhs_identical": true,
+    "max_column_relative_difference": 0.0,
+    "max_true_residual_absolute_difference": 0.0
+  },
+  {
+    "repeat": 1,
+    "path": "reuse_fused",
+    "basis_identical": true,
+    "rhs_identical": true,
+    "max_column_relative_difference": 1.3556735064105464e-15,
+    "max_true_residual_absolute_difference": 2.0375057977611855e-12
+  },
+  {
+    "repeat": 2,
+    "path": "separate",
+    "basis_identical": true,
+    "rhs_identical": true,
+    "max_column_relative_difference": 0.0,
+    "max_true_residual_absolute_difference": 0.0
+  },
+  {
+    "repeat": 2,
+    "path": "reuse",
+    "basis_identical": true,
+    "rhs_identical": true,
+    "max_column_relative_difference": 0.0,
+    "max_true_residual_absolute_difference": 0.0
+  },
+  {
+    "repeat": 2,
+    "path": "reuse_fused",
+    "basis_identical": true,
+    "rhs_identical": true,
+    "max_column_relative_difference": 1.3556735064105464e-15,
+    "max_true_residual_absolute_difference": 2.0375057977611855e-12
+  },
+  {
+    "repeat": 3,
+    "path": "separate",
+    "basis_identical": true,
+    "rhs_identical": true,
+    "max_column_relative_difference": 0.0,
+    "max_true_residual_absolute_difference": 0.0
+  },
+  {
+    "repeat": 3,
+    "path": "reuse",
+    "basis_identical": true,
+    "rhs_identical": true,
+    "max_column_relative_difference": 0.0,
+    "max_true_residual_absolute_difference": 0.0
+  },
+  {
+    "repeat": 3,
+    "path": "reuse_fused",
+    "basis_identical": true,
+    "rhs_identical": true,
+    "max_column_relative_difference": 1.3556735064105464e-15,
+    "max_true_residual_absolute_difference": 2.0375057977611855e-12
+  }
+]

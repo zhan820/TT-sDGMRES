@@ -1,0 +1,74 @@
+[
+  {
+    "d": 3,
+    "k": 0,
+    "n_draws": 64,
+    "median_ratio": 0.9992198382412905,
+    "median_absolute_relative_error": 0.03709793396016137,
+    "q25_error": 0.017552685619846964,
+    "q75_error": 0.08092892011670472
+  },
+  {
+    "d": 3,
+    "k": 5,
+    "n_draws": 64,
+    "median_ratio": 0.9867985358436052,
+    "median_absolute_relative_error": 0.05258374682216166,
+    "q25_error": 0.02261480009954628,
+    "q75_error": 0.08307626257925985
+  },
+  {
+    "d": 5,
+    "k": 0,
+    "n_draws": 64,
+    "median_ratio": 0.8939358515277569,
+    "median_absolute_relative_error": 0.15393485847032717,
+    "q25_error": 0.0603458305879746,
+    "q75_error": 0.24966506575983619
+  },
+  {
+    "d": 5,
+    "k": 5,
+    "n_draws": 64,
+    "median_ratio": 0.9558441484585375,
+    "median_absolute_relative_error": 0.0707771762544342,
+    "q25_error": 0.032019391653306,
+    "q75_error": 0.12977848950968165
+  },
+  {
+    "d": 7,
+    "k": 0,
+    "n_draws": 64,
+    "median_ratio": 0.860007361605579,
+    "median_absolute_relative_error": 0.16927398653237102,
+    "q25_error": 0.07742575412694835,
+    "q75_error": 0.3424078716220101
+  },
+  {
+    "d": 7,
+    "k": 5,
+    "n_draws": 64,
+    "median_ratio": 0.9098954078046622,
+    "median_absolute_relative_error": 0.14403713864873058,
+    "q25_error": 0.07578897194169162,
+    "q75_error": 0.2286936616926484
+  },
+  {
+    "d": 9,
+    "k": 0,
+    "n_draws": 64,
+    "median_ratio": 0.6298590679785863,
+    "median_absolute_relative_error": 0.38688187871452523,
+    "q25_error": 0.18015703316735995,
+    "q75_error": 0.5333586562372091
+  },
+  {
+    "d": 9,
+    "k": 5,
+    "n_draws": 64,
+    "median_ratio": 0.808161350510962,
+    "median_absolute_relative_error": 0.2521462487685775,
+    "q25_error": 0.11925814416193786,
+    "q75_error": 0.3458498343091515
+  }
+]

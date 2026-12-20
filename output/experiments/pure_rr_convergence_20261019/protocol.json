@@ -1,0 +1,158 @@
+{
+  "cases": [
+    {
+      "name": "N8x4",
+      "n": 8,
+      "d": 4,
+      "seed": 103,
+      "family": "neumann"
+    },
+    {
+      "name": "N10x5",
+      "n": 10,
+      "d": 5,
+      "seed": 110,
+      "family": "neumann"
+    },
+    {
+      "name": "N12x5",
+      "n": 12,
+      "d": 5,
+      "seed": 105,
+      "family": "neumann"
+    },
+    {
+      "name": "J2_6x4",
+      "n": 6,
+      "d": 4,
+      "seed": 111,
+      "family": "jordan_neumann"
+    },
+    {
+      "name": "J2_10x4",
+      "n": 10,
+      "d": 4,
+      "seed": 109,
+      "family": "jordan_neumann"
+    },
+    {
+      "name": "J2_8x5",
+      "n": 8,
+      "d": 5,
+      "seed": 112,
+      "family": "jordan_neumann"
+    },
+    {
+      "name": "J3_8x4",
+      "n": 8,
+      "d": 4,
+      "seed": 113,
+      "family": "jordan3_neumann"
+    }
+  ],
+  "seed_pairs": [
+    [
+      107,
+      20261018
+    ],
+    [
+      131,
+      20261019
+    ],
+    [
+      163,
+      20261020
+    ]
+  ],
+  "regimes": {
+    "standard": {
+      "tol": 1e-06,
+      "round_eps": 1e-08
+    },
+    "strict": {
+      "tol": 1e-09,
+      "round_eps": 1e-11
+    }
+  },
+  "broad": {
+    "maxit": 240,
+    "rows": 480,
+    "block_rank": 8,
+    "blocks": 60,
+    "basis_style": "pure_rr",
+    "final": "whole",
+    "expected": 42
+  },
+  "ablation": {
+    "case": "J2_10x4",
+    "maxit": 160,
+    "rows": 384,
+    "regime": "strict",
+    "expected_basis_runs": 6,
+    "basis_styles": [
+      "pure_rr",
+      "two_round"
+    ],
+    "final_modes": [
+      "whole",
+      "sequential"
+    ],
+    "note": "Each basis generated once, identical basis/LS coefficients for both final modes"
+  },
+  "stopping": "Only direct small sketch LS residual, no physical-residual verification or restart in iteration",
+  "diagnostics": "All post-run: transformed relative residual, known Drazin forward error, nullspace leakage",
+  "diagnostic_markers": "10*tol transformed residual and 1e-3 forward error are reporting markers only; raw errors always retained",
+  "rounding": "unchanged KRP adaptive initial8 increment8 validation16 safety0.5; no deterministic fallback",
+  "outer": "orthogonal TTStack + exact fused unrounded S A^(a+1) v",
+  "changes_from_20261016": "Reuses pureRR local/final compression strategy; current outer OTTS/fused, exact initial g, no per-step range projection, only sketch stopping. Not a literal repeat of legacy solver with certification.",
+  "randomness": "same paired initial seeds; local and final independent; final alternatives reset to same initial final seed",
+  "limits": "per basis run soft180seconds and512MiB retained basis, workspace256MiB; failures and nonconvergence retained",
+  "hardware": {
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python": "3.9.13 (main, Aug 25 2022, 23:51:50) [MSC v.1916 64 bit (AMD64)]",
+    "torch": "2.7.0+cpu",
+    "threads": 1,
+    "pools": [
+      {
+        "filepath": ".\\Library\\bin\\mkl_rt.1.dll",
+        "prefix": "mkl_rt",
+        "user_api": "blas",
+        "internal_api": "mkl",
+        "version": "2021.4-Product",
+        "num_threads": 1,
+        "threading_layer": "sequential"
+      },
+      {
+        "filepath": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\lib\\libiomp5md.dll",
+        "prefix": "libiomp",
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "version": null,
+        "num_threads": 1
+      },
+      {
+        "filepath": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\lib\\libiompstubs5md.dll",
+        "prefix": "libiomp",
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "version": null,
+        "num_threads": 1
+      }
+    ]
+  },
+  "source_hashes": {
+    ".\\experiments\\pure_rr_convergence_20261019\\run_experiments.py": "c2c1bc130da7a9f32c51e234ca2d9875f4abb70ac84377e0b091b5c540168c76",
+    ".\\experiments\\pure_rr_convergence_20261019\\solver.py": "eae7550f5e3eeb2bb176adb197cf8520276db50d36afedc5c7f969b9189f3702",
+    ".\\experiments\\pure_rr_convergence_20261019\\problems.py": "54f43fb932c32a80da512bc0270c4e7b8592def8c1f19d182b14e5296b36933b",
+    ".\\experiments\\sketch_comparison_20261018\\problem_solver.py": "8ff32a6f017199db5770db9a5966a15514b2d2aec1fe150d47afaa1067709e33",
+    ".\\experiments\\rounding_comparison_20261016\\random_round.py": "378d5270d3763a4303307bebddfd3c36e6a862ab2f2b29c718f80f9c819093ba",
+    ".\\experiments\\sketch_scaling_20261018\\bounded_sketches.py": "86c45ef62dbefb4a860fab4205eb2e8a96de86dae3984e966c7f12c1f9d34e16",
+    ".\\experiments\\sketch_comparison_20261018\\sketches.py": "a7c3cb4aaca9cf5735ecee8ed6b58ab19d1e64df83ac664418f2891a07e9d041",
+    ".\\experiments\\ttstack_paper_sync_20261018\\fused_sketch.py": "61d74569d57f3adca92d3a48317975b47225fc5c5dbb70aad703eee42b11c670",
+    "pytorch_version\\tt_core.py": "a6fec3beb53c7210e649e6d7b477bc2d88b4babf9751de5d8df4f4aca5d901f0"
+  },
+  "protocol_maintenance": {
+    "reason": "Normalize tuple/list JSON representation when comparing resumed protocol; numerical experiment settings and algorithm unchanged",
+    "previous_runner_sha256": "c8f48f8f0c3d88dcabc7d1b426978123eccd9f99e1d694218133872a4a4115ec"
+  }
+}

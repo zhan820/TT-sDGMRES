@@ -1,0 +1,397 @@
+{
+  "groups": [
+    {
+      "case": "N10x4",
+      "N": 10000,
+      "comparable_pairs": 1,
+      "median_ell1_seconds": 3.0499080000000003,
+      "median_selective_seconds": 4.954366800000001,
+      "paired_ratio": 1.624431556624003,
+      "paired_orth_ratio": 2.7671738920182576,
+      "ell1_iterations": [
+        133
+      ],
+      "selective_iterations": [
+        75
+      ],
+      "fixed_prefix_ratio": 1.5011111573428744,
+      "fixed_orth_ratio": 2.047997112782876,
+      "fixed_ell1_seconds": 0.4934258000000007,
+      "fixed_selective_seconds": 0.7215390999999993,
+      "fixed_ell1_orth_seconds": 0.20031150000000064,
+      "fixed_selective_orth_seconds": 0.4046639000000045,
+      "ell1_status": {
+        "attempted": 3,
+        "errors": 2,
+        "sketch_converged": 1,
+        "accuracy_eligible": 1
+      },
+      "ell1_corrections_per_step": 1.0,
+      "selective_status": {
+        "attempted": 3,
+        "errors": 0,
+        "sketch_converged": 3,
+        "accuracy_eligible": 3
+      },
+      "selective_corrections_per_step": 1.9864864864864864
+    },
+    {
+      "case": "N12x5",
+      "N": 248832,
+      "comparable_pairs": 3,
+      "median_ell1_seconds": 6.3540160999999955,
+      "median_selective_seconds": 16.050201099999995,
+      "paired_ratio": 2.525993143139818,
+      "paired_orth_ratio": 4.278920194651008,
+      "ell1_iterations": [
+        128,
+        122,
+        121
+      ],
+      "selective_iterations": [
+        73,
+        73,
+        73
+      ],
+      "fixed_prefix_ratio": 1.429834733970197,
+      "fixed_orth_ratio": 1.8243977881151412,
+      "fixed_ell1_seconds": 1.1037598000000024,
+      "fixed_selective_seconds": 1.578194100000001,
+      "fixed_ell1_orth_seconds": 0.5371279000000015,
+      "fixed_selective_orth_seconds": 0.9767469999999889,
+      "ell1_status": {
+        "attempted": 3,
+        "errors": 0,
+        "sketch_converged": 3,
+        "accuracy_eligible": 3
+      },
+      "ell1_corrections_per_step": 1.0,
+      "selective_status": {
+        "attempted": 3,
+        "errors": 0,
+        "sketch_converged": 3,
+        "accuracy_eligible": 3
+      },
+      "selective_corrections_per_step": 1.9861111111111112
+    },
+    {
+      "case": "J10x4",
+      "N": 2000,
+      "comparable_pairs": 0,
+      "median_ell1_seconds": null,
+      "median_selective_seconds": null,
+      "paired_ratio": null,
+      "paired_orth_ratio": null,
+      "ell1_iterations": [],
+      "selective_iterations": [],
+      "fixed_prefix_ratio": 1.3048192151644098,
+      "fixed_orth_ratio": 2.2078125344120116,
+      "fixed_ell1_seconds": 0.6340742000000006,
+      "fixed_selective_seconds": 0.824865,
+      "fixed_ell1_orth_seconds": 0.13621699999999848,
+      "fixed_selective_orth_seconds": 0.3007415999999976,
+      "ell1_status": {
+        "attempted": 3,
+        "errors": 2,
+        "sketch_converged": 0,
+        "accuracy_eligible": 0
+      },
+      "ell1_corrections_per_step": 1.0,
+      "selective_status": {
+        "attempted": 3,
+        "errors": 0,
+        "sketch_converged": 3,
+        "accuracy_eligible": 2
+      },
+      "selective_corrections_per_step": 3.2527472527472527
+    }
+  ],
+  "paired_full": [
+    {
+      "case": "N10x4",
+      "sketch_seed": 107,
+      "round_seed": 20261018,
+      "ell1_status": "sketch_tolerance_met",
+      "selective_status": "sketch_tolerance_met",
+      "comparable": true,
+      "ell1_seconds": 3.0499080000000003,
+      "selective_seconds": 4.954366800000001,
+      "ratio": 1.624431556624003,
+      "ell1_iterations": 133,
+      "selective_iterations": 75,
+      "ell1_orth_seconds": 1.0256848000000112,
+      "selective_orth_seconds": 2.838248199999999,
+      "orth_ratio": 2.7671738920182576
+    },
+    {
+      "case": "N10x4",
+      "sketch_seed": 131,
+      "round_seed": 20261019,
+      "ell1_status": "error",
+      "selective_status": "sketch_tolerance_met",
+      "comparable": false
+    },
+    {
+      "case": "N10x4",
+      "sketch_seed": 163,
+      "round_seed": 20261020,
+      "ell1_status": "error",
+      "selective_status": "sketch_tolerance_met",
+      "comparable": false
+    },
+    {
+      "case": "N12x5",
+      "sketch_seed": 107,
+      "round_seed": 20261018,
+      "ell1_status": "sketch_tolerance_met",
+      "selective_status": "sketch_tolerance_met",
+      "comparable": true,
+      "ell1_seconds": 6.985737199999999,
+      "selective_seconds": 17.675270100000002,
+      "ratio": 2.5301939643535407,
+      "ell1_iterations": 128,
+      "selective_iterations": 73,
+      "ell1_orth_seconds": 2.753097199999985,
+      "selective_orth_seconds": 11.716056699999989,
+      "orth_ratio": 4.255591375415315
+    },
+    {
+      "case": "N12x5",
+      "sketch_seed": 131,
+      "round_seed": 20261019,
+      "ell1_status": "sketch_tolerance_met",
+      "selective_status": "sketch_tolerance_met",
+      "comparable": true,
+      "ell1_seconds": 6.3540160999999955,
+      "selective_seconds": 16.050201099999995,
+      "ratio": 2.525993143139818,
+      "ell1_iterations": 122,
+      "selective_iterations": 73,
+      "ell1_orth_seconds": 2.479121999999961,
+      "selective_orth_seconds": 10.617661399999974,
+      "orth_ratio": 4.282831341095815
+    },
+    {
+      "case": "N12x5",
+      "sketch_seed": 163,
+      "round_seed": 20261020,
+      "ell1_status": "sketch_tolerance_met",
+      "selective_status": "sketch_tolerance_met",
+      "comparable": true,
+      "ell1_seconds": 6.233156000000008,
+      "selective_seconds": 15.605138100000005,
+      "ratio": 2.503569315447902,
+      "ell1_iterations": 121,
+      "selective_iterations": 73,
+      "ell1_orth_seconds": 2.431078900000003,
+      "selective_orth_seconds": 10.40239259999997,
+      "orth_ratio": 4.278920194651008
+    },
+    {
+      "case": "J10x4",
+      "sketch_seed": 107,
+      "round_seed": 20261018,
+      "ell1_status": "error",
+      "selective_status": "sketch_tolerance_met",
+      "comparable": false
+    },
+    {
+      "case": "J10x4",
+      "sketch_seed": 131,
+      "round_seed": 20261019,
+      "ell1_status": "error",
+      "selective_status": "sketch_tolerance_met",
+      "comparable": false
+    },
+    {
+      "case": "J10x4",
+      "sketch_seed": 163,
+      "round_seed": 20261020,
+      "ell1_status": "iteration_limit",
+      "selective_status": "sketch_tolerance_met",
+      "comparable": false
+    }
+  ],
+  "paired_fixed": [
+    {
+      "case": "N10x4",
+      "sketch_seed": 107,
+      "round_seed": 20261018,
+      "ell1_prefix_seconds": 0.4934258000000007,
+      "selective_prefix_seconds": 0.7107651999999991,
+      "prefix_ratio": 1.4404702794219477,
+      "ell1_orth_seconds": 0.20031150000000064,
+      "selective_orth_seconds": 0.38810019999999845,
+      "orth_ratio": 1.9374833696517535,
+      "ell1_inner_seconds": 0.005447700000000388,
+      "selective_inner_seconds": 0.06678629999998797,
+      "selective_screen_seconds": 0.04658280000000303,
+      "ell1_round_seconds": 0.1677131999999979,
+      "selective_round_seconds": 0.28133910000000384
+    },
+    {
+      "case": "N10x4",
+      "sketch_seed": 131,
+      "round_seed": 20261019,
+      "ell1_prefix_seconds": 0.49849809999999994,
+      "selective_prefix_seconds": 0.7866233,
+      "prefix_ratio": 1.577986556016964,
+      "ell1_orth_seconds": 0.20892089999999985,
+      "selective_orth_seconds": 0.4278693999999996,
+      "orth_ratio": 2.047997112782876,
+      "ell1_inner_seconds": 0.005684099999999859,
+      "selective_inner_seconds": 0.07435370000000097,
+      "selective_screen_seconds": 0.051997300000001356,
+      "ell1_round_seconds": 0.1675911999999995,
+      "selective_round_seconds": 0.3094584999999963
+    },
+    {
+      "case": "N10x4",
+      "sketch_seed": 163,
+      "round_seed": 20261020,
+      "ell1_prefix_seconds": 0.48066999999999993,
+      "selective_prefix_seconds": 0.7215390999999993,
+      "prefix_ratio": 1.5011111573428744,
+      "ell1_orth_seconds": 0.1929672,
+      "selective_orth_seconds": 0.4046639000000045,
+      "orth_ratio": 2.0970605367129984,
+      "ell1_inner_seconds": 0.005376599999996401,
+      "selective_inner_seconds": 0.0696261000000078,
+      "selective_screen_seconds": 0.049398699999992246,
+      "ell1_round_seconds": 0.16052269999999602,
+      "selective_round_seconds": 0.2888886999999958
+    },
+    {
+      "case": "N12x5",
+      "sketch_seed": 107,
+      "round_seed": 20261018,
+      "ell1_prefix_seconds": 1.0823962999999992,
+      "selective_prefix_seconds": 1.5976732999999967,
+      "prefix_ratio": 1.4760520707618807,
+      "ell1_orth_seconds": 0.5371279000000015,
+      "selective_orth_seconds": 0.9898155000000095,
+      "orth_ratio": 1.8427929362820412,
+      "ell1_inner_seconds": 0.009282999999996377,
+      "selective_inner_seconds": 0.12472360000001359,
+      "selective_screen_seconds": 0.08681580000000011,
+      "ell1_round_seconds": 0.4405324999999962,
+      "selective_round_seconds": 0.7360029000000061
+    },
+    {
+      "case": "N12x5",
+      "sketch_seed": 131,
+      "round_seed": 20261019,
+      "ell1_prefix_seconds": 1.1037598000000024,
+      "selective_prefix_seconds": 1.578194100000001,
+      "prefix_ratio": 1.429834733970197,
+      "ell1_orth_seconds": 0.5353805000000058,
+      "selective_orth_seconds": 0.9767469999999889,
+      "orth_ratio": 1.8243977881151412,
+      "ell1_inner_seconds": 0.009613499999989727,
+      "selective_inner_seconds": 0.12357310000002286,
+      "selective_screen_seconds": 0.08601840000000394,
+      "ell1_round_seconds": 0.43576830000000655,
+      "selective_round_seconds": 0.7261918000000058
+    },
+    {
+      "case": "N12x5",
+      "sketch_seed": 163,
+      "round_seed": 20261020,
+      "ell1_prefix_seconds": 1.1181891000000022,
+      "selective_prefix_seconds": 1.5684298000000005,
+      "prefix_ratio": 1.4026516624066516,
+      "ell1_orth_seconds": 0.5394003999999981,
+      "selective_orth_seconds": 0.970772299999993,
+      "orth_ratio": 1.7997248426215413,
+      "ell1_inner_seconds": 0.009761999999994941,
+      "selective_inner_seconds": 0.12285499999998706,
+      "selective_screen_seconds": 0.08527340000000017,
+      "ell1_round_seconds": 0.4390950999999852,
+      "selective_round_seconds": 0.7229604000000034
+    },
+    {
+      "case": "J10x4",
+      "sketch_seed": 107,
+      "round_seed": 20261018,
+      "ell1_prefix_seconds": 0.6505675999999987,
+      "selective_prefix_seconds": 0.8058180000000004,
+      "prefix_ratio": 1.2386383828521463,
+      "ell1_orth_seconds": 0.1371744999999951,
+      "selective_orth_seconds": 0.2977911999999989,
+      "orth_ratio": 2.1708932782697192,
+      "ell1_inner_seconds": 0.005022400000001426,
+      "selective_inner_seconds": 0.06646630000000542,
+      "selective_screen_seconds": 0.04185999999999801,
+      "ell1_round_seconds": 0.11504809999999743,
+      "selective_round_seconds": 0.20247109999999147
+    },
+    {
+      "case": "J10x4",
+      "sketch_seed": 131,
+      "round_seed": 20261019,
+      "ell1_prefix_seconds": 0.6284638999999999,
+      "selective_prefix_seconds": 0.824865,
+      "prefix_ratio": 1.3125097559302932,
+      "ell1_orth_seconds": 0.13621699999999848,
+      "selective_orth_seconds": 0.3007415999999976,
+      "orth_ratio": 2.2078125344120116,
+      "ell1_inner_seconds": 0.01257080000000066,
+      "selective_inner_seconds": 0.06658970000000153,
+      "selective_screen_seconds": 0.0428955999999987,
+      "ell1_round_seconds": 0.1060768999999997,
+      "selective_round_seconds": 0.19834800000000552
+    },
+    {
+      "case": "J10x4",
+      "sketch_seed": 163,
+      "round_seed": 20261020,
+      "ell1_prefix_seconds": 0.6340742000000006,
+      "selective_prefix_seconds": 0.8273522000000018,
+      "prefix_ratio": 1.3048192151644098,
+      "ell1_orth_seconds": 0.13557979999999858,
+      "selective_orth_seconds": 0.3099878999999941,
+      "orth_ratio": 2.286387057659012,
+      "ell1_inner_seconds": 0.00498949999999887,
+      "selective_inner_seconds": 0.06663869999998262,
+      "selective_screen_seconds": 0.04267289999999768,
+      "ell1_round_seconds": 0.11390609999999768,
+      "selective_round_seconds": 0.21389990000000303
+    }
+  ],
+  "errors": [
+    {
+      "key": "N10x4_163_20261020_ell1",
+      "error": "RandomRoundFailure('KRP rank cap at core 2: rank=10, estimated error=3.7413e-12, threshold=2.3123e-12.')",
+      "wall_to_error": 3.2775032,
+      "traceback": "Traceback (most recent call last):\n  File \".\\experiments\\selective_orth_comparison_20261018\\run_comparison.py\", line 61, in run_one\n    result = solver.solve(problem, sketch, seed=round_seed, **settings)\n  File \".\\experiments\\sketch_comparison_20261018\\problem_solver.py\", line 371, in solve\n    solution = final_rounder.sum_round([solution, vi], [1.0, float(yi)], round_eps)\n  File \".\\experiments\\rounding_comparison_20261016\\random_round.py\", line 68, in sum_round\n    return self._timed_sum(list(tensors), list(weights), eps)\n  File \".\\experiments\\rounding_comparison_20261016\\random_round.py\", line 74, in _timed_sum\n    answer = self._sum_round(tensors, weights, float(eps))\n  File \".\\experiments\\rounding_comparison_20261016\\random_round.py\", line 229, in _sum_round\n    raise RandomRoundFailure(\nsketch_comparison_random_round.RandomRoundFailure: KRP rank cap at core 2: rank=10, estimated error=3.7413e-12, threshold=2.3123e-12.\n"
+    },
+    {
+      "key": "J10x4_131_20261019_ell1",
+      "error": "RandomRoundFailure('KRP rank cap at core 2: rank=10, estimated error=6.0851e-12, threshold=2.9484e-12.')",
+      "wall_to_error": 4.9337242,
+      "traceback": "Traceback (most recent call last):\n  File \".\\experiments\\selective_orth_comparison_20261018\\run_comparison.py\", line 61, in run_one\n    result = solver.solve(problem, sketch, seed=round_seed, **settings)\n  File \".\\experiments\\sketch_comparison_20261018\\problem_solver.py\", line 371, in solve\n    solution = final_rounder.sum_round([solution, vi], [1.0, float(yi)], round_eps)\n  File \".\\experiments\\rounding_comparison_20261016\\random_round.py\", line 68, in sum_round\n    return self._timed_sum(list(tensors), list(weights), eps)\n  File \".\\experiments\\rounding_comparison_20261016\\random_round.py\", line 74, in _timed_sum\n    answer = self._sum_round(tensors, weights, float(eps))\n  File \".\\experiments\\rounding_comparison_20261016\\random_round.py\", line 229, in _sum_round\n    raise RandomRoundFailure(\nsketch_comparison_random_round.RandomRoundFailure: KRP rank cap at core 2: rank=10, estimated error=6.0851e-12, threshold=2.9484e-12.\n"
+    },
+    {
+      "key": "J10x4_107_20261018_ell1",
+      "error": "RandomRoundFailure('KRP rank cap at core 2: rank=10, estimated error=8.0732e-12, threshold=2.7134e-12.')",
+      "wall_to_error": 4.813526699999997,
+      "traceback": "Traceback (most recent call last):\n  File \".\\experiments\\selective_orth_comparison_20261018\\run_comparison.py\", line 61, in run_one\n    result = solver.solve(problem, sketch, seed=round_seed, **settings)\n  File \".\\experiments\\sketch_comparison_20261018\\problem_solver.py\", line 371, in solve\n    solution = final_rounder.sum_round([solution, vi], [1.0, float(yi)], round_eps)\n  File \".\\experiments\\rounding_comparison_20261016\\random_round.py\", line 68, in sum_round\n    return self._timed_sum(list(tensors), list(weights), eps)\n  File \".\\experiments\\rounding_comparison_20261016\\random_round.py\", line 74, in _timed_sum\n    answer = self._sum_round(tensors, weights, float(eps))\n  File \".\\experiments\\rounding_comparison_20261016\\random_round.py\", line 229, in _sum_round\n    raise RandomRoundFailure(\nsketch_comparison_random_round.RandomRoundFailure: KRP rank cap at core 2: rank=10, estimated error=8.0732e-12, threshold=2.7134e-12.\n"
+    },
+    {
+      "key": "N10x4_131_20261019_ell1",
+      "error": "RandomRoundFailure('KRP rank cap at core 1: rank=32, estimated error=3.2442e-12, threshold=1.3107e-12.')",
+      "wall_to_error": 2.8947517000000005,
+      "traceback": "Traceback (most recent call last):\n  File \".\\experiments\\selective_orth_comparison_20261018\\run_comparison.py\", line 61, in run_one\n    result = solver.solve(problem, sketch, seed=round_seed, **settings)\n  File \".\\experiments\\sketch_comparison_20261018\\problem_solver.py\", line 371, in solve\n    solution = final_rounder.sum_round([solution, vi], [1.0, float(yi)], round_eps)\n  File \".\\experiments\\rounding_comparison_20261016\\random_round.py\", line 68, in sum_round\n    return self._timed_sum(list(tensors), list(weights), eps)\n  File \".\\experiments\\rounding_comparison_20261016\\random_round.py\", line 74, in _timed_sum\n    answer = self._sum_round(tensors, weights, float(eps))\n  File \".\\experiments\\rounding_comparison_20261016\\random_round.py\", line 229, in _sum_round\n    raise RandomRoundFailure(\nsketch_comparison_random_round.RandomRoundFailure: KRP rank cap at core 1: rank=32, estimated error=3.2442e-12, threshold=1.3107e-12.\n"
+    }
+  ],
+  "verification": {
+    "expected_full": 18,
+    "observed_full": 18,
+    "expected_fixed": 18,
+    "observed_fixed": 18,
+    "source_hashes_match": true,
+    "no_solver_physical_residual_checks": true,
+    "correction_cap": 4
+  },
+  "aggregation": "medians of paired ratios; full only matched converged and accuracy-eligible pairs; all failures retained"
+}

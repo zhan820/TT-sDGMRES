@@ -1,0 +1,124 @@
+{
+ "method": "amen",
+ "trace": [
+  {
+   "step": 0,
+   "seconds": 0.005493099999999362,
+   "rank": 2,
+   "ranks": [
+    2,
+    2
+   ],
+   "eta": 0.9630938417559582
+  },
+  {
+   "step": 1,
+   "seconds": 0.01677959999999956,
+   "rank": 6,
+   "ranks": [
+    4,
+    6
+   ],
+   "eta": 1.6588746560423444e-15,
+   "local_residual": 0.9534602084492191,
+   "max_change": 0.9510920715157566,
+   "native_last": false
+  },
+  {
+   "step": 1,
+   "seconds": 0.018343699999999075,
+   "rank": 7,
+   "kind": "projected",
+   "eta": 2.203046238898478e-15,
+   "centered_rel": 5.367513413865787e-16,
+   "null_rel": 4.063652550338508e-16
+  }
+ ],
+ "seconds": 0.018343699999999075,
+ "peak_rank": 7,
+ "status": "converged",
+ "converged": true,
+ "steps": 1,
+ "residual": 1.6588746560423444e-15,
+ "solution_rank": 6,
+ "gamma": 1.0000000000000013,
+ "seed": 20261114,
+ "setup_s": 0.002439599999999764,
+ "local_tol": 1e-07,
+ "initial_guess": "normalized_centered",
+ "iteration_unit": "sweep",
+ "gauge": "A + gamma e e^T, e = ones / sqrt(N)",
+ "online": 0.016814399999999452,
+ "rhs_setup_s": 0.0026610999999996388,
+ "eta": 2.203046238898478e-15,
+ "centered_rel": 5.367513413865787e-16,
+ "null_rel": 4.063652550338508e-16,
+ "success": true,
+ "rank": 7,
+ "ranks": [
+  5,
+  7
+ ],
+ "projection_s": 0.00027099999999968816,
+ "output_check_s": 0.0012582999999999345,
+ "solution_rel": 8.394336936404811e-16,
+ "projection_count": 1,
+ "entry_count": 188,
+ "initial_eta": 0.9630938417559582,
+ "pre_projection_eta": 1.6588746560423444e-15,
+ "pre_projection_rank": 6,
+ "audit_eta": 1.3413657298437834e-15,
+ "ref_check": 2.754881837930436e-16,
+ "reference": "analytical",
+ "dense_solution_rel": 6.787156462878132e-16,
+ "dense_eta": 2.9779270983464095e-15,
+ "audit_s": 0.004727099999999762,
+ "pre_projection_null": 1.652512087953908,
+ "case": "repair",
+ "config": {
+  "device": "cpu",
+  "smoke": true,
+  "d": 3,
+  "n": 4,
+  "cases": [
+   "repair"
+  ],
+  "strategy": "hist",
+  "sample_seed": 20261214,
+  "variants": [
+   "select_history",
+   "recent_history",
+   "select_fixed",
+   "recent_fixed"
+  ],
+  "seeds": [
+   20261114
+  ],
+  "maxit": 80,
+  "period": 10,
+  "seconds": 1000.0,
+  "tol": 1e-06,
+  "round_eps": 1e-10,
+  "solution_eps": 1e-10,
+  "rank_cap": 600,
+  "restart": null,
+  "invariant_filter": "constant+linear+adjacent",
+  "filter_stage": "after_krp",
+  "full_span_qr": true,
+  "history": true,
+  "nswp": 40,
+  "case": "repair",
+  "methods": [
+   "amen",
+   "tt_sdgmres"
+  ],
+  "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "retry_failed": false,
+  "source_sha256": "465b4962b0bf17ebe2e10df33e89091f62439886dc35cd1edbbe55d3a8e79fe9",
+  "seed": 20261114,
+  "replay": true
+ },
+ "torch_version": "2.7.0+cpu",
+ "cpu_threads": 1,
+ "size": "64"
+}

@@ -1,0 +1,35 @@
+{
+  "attempts": 60,
+  "completed": 56,
+  "errors": 4,
+  "protocol_match": true,
+  "all_unique": true,
+  "physical_residual_checks": 0,
+  "deterministic_fallbacks": 0,
+  "accuracy_met": 56,
+  "all_completed_accuracy_met": true,
+  "max_transformed_residual": 2.3075725175861023e-09,
+  "max_forward_error": 0.00034429182826182,
+  "errors_preserved": [
+    {
+      "key": "J8x4_KR_TTS_71",
+      "error": "RandomRoundFailure('TTStack rank cap at core 2: rank=8, estimated error=2.2051e-12, threshold=1.2398e-12.')",
+      "seconds": 2.3782118
+    },
+    {
+      "key": "J8x4_TTS_TTS_71",
+      "error": "RandomRoundFailure('TTStack rank cap at core 2: rank=8, estimated error=2.2051e-12, threshold=1.2398e-12.')",
+      "seconds": 1.9817409000000001
+    },
+    {
+      "key": "J8x4_TTS_KRP_59",
+      "error": "RandomRoundFailure('KRP rank cap at core 2: rank=8, estimated error=1.9118e-11, threshold=3.1959e-12.')",
+      "seconds": 2.1967472000000043
+    },
+    {
+      "key": "J8x4_KR_KRP_59",
+      "error": "RandomRoundFailure('KRP rank cap at core 2: rank=8, estimated error=2.7931e-11, threshold=3.1873e-12.')",
+      "seconds": 2.19224939999998
+    }
+  ]
+}

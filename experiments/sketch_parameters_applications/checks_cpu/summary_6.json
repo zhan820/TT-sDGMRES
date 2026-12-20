@@ -1,0 +1,15 @@
+{
+  "experiment": 6,
+  "planned_runs": 2,
+  "recorded_cases": 2,
+  "status_counts": {
+    "converged": 2
+  },
+  "environment": {
+    "device": "cpu",
+    "torch": "2.7.0+cpu",
+    "cuda": null,
+    "python": "3.9.13",
+    "threads": 2
+  }
+}

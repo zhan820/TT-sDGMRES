@@ -1,0 +1,244 @@
+{
+  "summary": {
+    "method": "sketched_TT_DGMRES",
+    "config": {
+      "index": 1,
+      "maxit": 60,
+      "sketch_rows": 120,
+      "local_window": 1,
+      "round_eps": 3e-08,
+      "projected_tol": 3e-06,
+      "target_eta": 1e-07,
+      "stta_rank": 20,
+      "oversampling": 20,
+      "seed": 17,
+      "max_seconds": 90.0,
+      "check_every": 0
+    },
+    "status": "true_transformed_target_met",
+    "iterations": 15,
+    "target_met": true,
+    "eta": 1.2555661350820812e-14,
+    "transformed_relative_residual": 1.4436159368747538e-13,
+    "transformed_residual_norm": 1.375169728912909e-14,
+    "solution_norm": 1.0000000000002054,
+    "ordinary_relative_residual": 0.09950371902099882,
+    "forward_error": 4.0601439774085057e-13,
+    "relative_target_space_leakage": 5.61018696175132e-16,
+    "total_seconds": 0.07694329999999994,
+    "solution_ranks": [
+      5,
+      5
+    ],
+    "peak_basis_rank": 4,
+    "peak_unrounded_image_rank": 16,
+    "peak_basis_bytes": 768,
+    "peak_sketch_and_sample_bytes": 698560,
+    "timings": {
+      "initial_A": 0.00022650000000012938,
+      "norm": 0.0011288000000000409,
+      "sketch_setup": 0.0018393999999997135,
+      "stta_setup": 0.0003212000000001325,
+      "residual_sketch": 0.004631499999998567,
+      "initial_round": 0.0007888999999998703,
+      "stta_capture": 0.01665770000000144,
+      "arnoldi_A": 0.003424699999994729,
+      "objective_A": 0.00294130000000159,
+      "least_squares": 0.007979100000007122,
+      "orthogonalization_rounding": 0.02431580000000544,
+      "reconstruction": 0.007111399999999435,
+      "true_verification": 0.0015582999999992353,
+      "terminal_reference_diagnostics": 0.001402699999999868
+    },
+    "counts": {
+      "initial_A": 1,
+      "norm": 4,
+      "sketch_setup": 1,
+      "stta_setup": 1,
+      "residual_sketch": 16,
+      "initial_round": 1,
+      "stta_capture": 15,
+      "arnoldi_A": 15,
+      "objective_A": 15,
+      "least_squares": 15,
+      "orthogonalization_projection": 14,
+      "reconstruction": 1,
+      "true_verification": 1
+    },
+    "memory_note": "Component counters, not process RSS; TT basis and STTA samples reported separately",
+    "variant": "sketched",
+    "problem": {
+      "n_mode": 4,
+      "d": 3,
+      "shape": [
+        4,
+        4,
+        4
+      ],
+      "unknowns": 64,
+      "index": 1,
+      "operator_norm_scaled": 1.0,
+      "lambda_min_positive_scaled": 0.05719095841793663,
+      "kappa_on_range": 17.48528137423857,
+      "cp_rank": 3,
+      "null_ratio": 0.1,
+      "seed": 20260906
+    },
+    "problem_seed": 20260906,
+    "measurement_wall_seconds": 0.07716220000000007
+  },
+  "history": [
+    {
+      "iteration": 1,
+      "projected_relative_residual": 0.5624651914871931,
+      "basis_max_rank": 4,
+      "basis_bytes": 768,
+      "sketch_and_sample_bytes": 120640,
+      "coefficient_norm": 0.22633479982796598,
+      "true_eta": null,
+      "elapsed_seconds": 0.01359309999999958
+    },
+    {
+      "iteration": 2,
+      "projected_relative_residual": 0.2848440878364977,
+      "basis_max_rank": 4,
+      "basis_bytes": 768,
+      "sketch_and_sample_bytes": 161920,
+      "coefficient_norm": 0.44051771522987,
+      "true_eta": null,
+      "elapsed_seconds": 0.01671879999999959
+    },
+    {
+      "iteration": 3,
+      "projected_relative_residual": 0.1436947750672854,
+      "basis_max_rank": 4,
+      "basis_bytes": 768,
+      "sketch_and_sample_bytes": 203200,
+      "coefficient_norm": 0.5596715505690653,
+      "true_eta": null,
+      "elapsed_seconds": 0.01965900000000076
+    },
+    {
+      "iteration": 4,
+      "projected_relative_residual": 0.06635031465016289,
+      "basis_max_rank": 4,
+      "basis_bytes": 768,
+      "sketch_and_sample_bytes": 244480,
+      "coefficient_norm": 0.5624638688805589,
+      "true_eta": null,
+      "elapsed_seconds": 0.022167400000000725
+    },
+    {
+      "iteration": 5,
+      "projected_relative_residual": 0.03699907068808853,
+      "basis_max_rank": 4,
+      "basis_bytes": 768,
+      "sketch_and_sample_bytes": 285760,
+      "coefficient_norm": 0.5533668859436088,
+      "true_eta": null,
+      "elapsed_seconds": 0.024878700000000364
+    },
+    {
+      "iteration": 6,
+      "projected_relative_residual": 0.026736237492544754,
+      "basis_max_rank": 4,
+      "basis_bytes": 768,
+      "sketch_and_sample_bytes": 327040,
+      "coefficient_norm": 0.5509966427575196,
+      "true_eta": null,
+      "elapsed_seconds": 0.027765699999999782
+    },
+    {
+      "iteration": 7,
+      "projected_relative_residual": 0.020586446429219456,
+      "basis_max_rank": 4,
+      "basis_bytes": 768,
+      "sketch_and_sample_bytes": 368320,
+      "coefficient_norm": 0.5673068406138484,
+      "true_eta": null,
+      "elapsed_seconds": 0.030525300000000755
+    },
+    {
+      "iteration": 8,
+      "projected_relative_residual": 0.014156467101080518,
+      "basis_max_rank": 4,
+      "basis_bytes": 768,
+      "sketch_and_sample_bytes": 409600,
+      "coefficient_norm": 0.6441848951490755,
+      "true_eta": null,
+      "elapsed_seconds": 0.03918690000000069
+    },
+    {
+      "iteration": 9,
+      "projected_relative_residual": 0.009730319047101947,
+      "basis_max_rank": 4,
+      "basis_bytes": 768,
+      "sketch_and_sample_bytes": 450880,
+      "coefficient_norm": 0.7628526317767902,
+      "true_eta": null,
+      "elapsed_seconds": 0.04282520000000112
+    },
+    {
+      "iteration": 10,
+      "projected_relative_residual": 0.008022377905249876,
+      "basis_max_rank": 4,
+      "basis_bytes": 768,
+      "sketch_and_sample_bytes": 492160,
+      "coefficient_norm": 1.0282853195581625,
+      "true_eta": null,
+      "elapsed_seconds": 0.05279710000000115
+    },
+    {
+      "iteration": 11,
+      "projected_relative_residual": 0.00543074487226798,
+      "basis_max_rank": 4,
+      "basis_bytes": 768,
+      "sketch_and_sample_bytes": 533440,
+      "coefficient_norm": 2.2135875091613966,
+      "true_eta": null,
+      "elapsed_seconds": 0.05540249999999958
+    },
+    {
+      "iteration": 12,
+      "projected_relative_residual": 0.0030252939171178557,
+      "basis_max_rank": 4,
+      "basis_bytes": 768,
+      "sketch_and_sample_bytes": 574720,
+      "coefficient_norm": 5.251982204553052,
+      "true_eta": null,
+      "elapsed_seconds": 0.05880810000000025
+    },
+    {
+      "iteration": 13,
+      "projected_relative_residual": 0.00037002315083671804,
+      "basis_max_rank": 4,
+      "basis_bytes": 768,
+      "sketch_and_sample_bytes": 616000,
+      "coefficient_norm": 11.665983577302958,
+      "true_eta": null,
+      "elapsed_seconds": 0.061587400000000514
+    },
+    {
+      "iteration": 14,
+      "projected_relative_residual": 0.00012009936405091682,
+      "basis_max_rank": 4,
+      "basis_bytes": 768,
+      "sketch_and_sample_bytes": 657280,
+      "coefficient_norm": 25.295249932068916,
+      "true_eta": null,
+      "elapsed_seconds": 0.0641569999999998
+    },
+    {
+      "iteration": 15,
+      "projected_relative_residual": 1.6137348225410658e-13,
+      "basis_max_rank": 4,
+      "basis_bytes": 768,
+      "sketch_and_sample_bytes": 698560,
+      "coefficient_norm": 63.868494924619,
+      "true_eta": 1.2555661350820812e-14,
+      "elapsed_seconds": 0.06685150000000029,
+      "true_transformed_relative_residual": 1.4436159368747538e-13,
+      "solution_max_rank": 5
+    }
+  ]
+}

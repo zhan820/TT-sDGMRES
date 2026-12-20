@@ -1,0 +1,258 @@
+{
+  "purpose": "Single-station equivalence and contraction-only timing; no solver run",
+  "source_solution": ".\\output\\experiments\\src_neumann_20261117\\paired_formal\\baseline_r1\\solution_cores.npz",
+  "source_solution_sha256": "435f86d8840107e83ea26588f987f5478681ef77dd2731259f29edbc21b8ba78",
+  "input_role": "saved final solution TT, NOT a Krylov basis vector of rank 144",
+  "input_core_shapes": [
+    [
+      1,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      64
+    ],
+    [
+      64,
+      12,
+      96
+    ],
+    [
+      96,
+      12,
+      64
+    ],
+    [
+      64,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      1
+    ]
+  ],
+  "input_internal_ranks": [
+    12,
+    64,
+    96,
+    64,
+    12
+  ],
+  "max_input_rank": 96,
+  "terms": [
+    "1.0 * A * x (rank-2 Neumann MPO)",
+    "-0.3 * x (identity)"
+  ],
+  "station_zero_based": 2,
+  "station_one_based": 3,
+  "local_input_core_shape": [
+    64,
+    12,
+    96
+  ],
+  "local_mpo_core_shape": [
+    2,
+    12,
+    12,
+    2
+  ],
+  "right_environment_shapes": [
+    [
+      96,
+      2,
+      64
+    ],
+    [
+      96,
+      1,
+      64
+    ]
+  ],
+  "right_environment_policy": "shared random row-orthonormal suffix, contracted with original networks",
+  "suffix_core_shapes": [
+    {
+      "site_zero_based": 5,
+      "shape": [
+        12,
+        12,
+        1
+      ]
+    },
+    {
+      "site_zero_based": 4,
+      "shape": [
+        64,
+        12,
+        12
+      ]
+    },
+    {
+      "site_zero_based": 3,
+      "shape": [
+        64,
+        12,
+        64
+      ]
+    }
+  ],
+  "max_suffix_row_orthogonality_error": 6.182074379310756e-15,
+  "prefix_shapes": [
+    [
+      16,
+      2,
+      64
+    ],
+    [
+      16,
+      1,
+      64
+    ]
+  ],
+  "local_cache_shapes": [
+    [
+      64,
+      2,
+      12,
+      64
+    ],
+    [
+      64,
+      1,
+      12,
+      64
+    ]
+  ],
+  "local_cache_storage_mib": 1.125,
+  "dtype": "torch.float64",
+  "device": "CPU",
+  "threads": 1,
+  "threadpools": [
+    {
+      "filepath": ".\\Library\\bin\\mkl_rt.1.dll",
+      "prefix": "mkl_rt",
+      "user_api": "blas",
+      "internal_api": "mkl",
+      "version": "2021.4-Product",
+      "num_threads": 1,
+      "threading_layer": "sequential"
+    },
+    {
+      "filepath": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\lib\\libiomp5md.dll",
+      "prefix": "libiomp",
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "version": null,
+      "num_threads": 1
+    },
+    {
+      "filepath": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\lib\\libiompstubs5md.dll",
+      "prefix": "libiomp",
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "version": null,
+      "num_threads": 1
+    }
+  ],
+  "seed": 20261117,
+  "validation_width": 16,
+  "independent_probe_blocks": 32,
+  "repeats": 5,
+  "timing_order": "alternating paired paths",
+  "timing_exclusions": [
+    "imports/setup",
+    "left KRP generation/prefix contraction",
+    "suffix construction",
+    "QR/SVD/adaptation",
+    "complete solve"
+  ],
+  "current_path": "SRCRounder._sample unchanged",
+  "cached_path": "once Z_i=H_i X_i S_right; each fresh C_i contracts Z_i",
+  "equivalence": {
+    "max_relative_frobenius": 2.751312430374958e-15,
+    "max_absolute": 6.938893903907228e-17,
+    "accepted_Q_right_update": [
+      {
+        "relative_frobenius": 0.0,
+        "max_absolute": 0.0
+      },
+      {
+        "relative_frobenius": 0.0,
+        "max_absolute": 0.0
+      }
+    ],
+    "pass_tolerance": 2e-12
+  },
+  "seconds_per_local_call_or_cache_build": {
+    "current_sample_seconds": [
+      0.0008317218749999966,
+      0.0008360218750000092,
+      0.0013042343749999907,
+      0.0007963343750000129,
+      0.0008418937500000029
+    ],
+    "cached_sample_seconds": [
+      0.00039104062500000536,
+      0.00039722812499999594,
+      0.00032868125000000414,
+      0.00040229999999999433,
+      0.0003909937499999988
+    ],
+    "cache_build_seconds": [
+      0.0011441156249999973,
+      0.0011377374999999995,
+      0.0010105374999999917,
+      0.0011919968750000037,
+      0.0011777812499999957
+    ]
+  },
+  "median_seconds_per_local_call_or_cache_build": {
+    "current_sample_seconds": 0.0008360218750000092,
+    "cached_sample_seconds": 0.00039104062500000536,
+    "cache_build_seconds": 0.0011441156249999973
+  },
+  "cached_call_speedup_excluding_build": 2.1379412305307097,
+  "estimated_calls_to_amortize_cache": 2.5711546834838264,
+  "local_reuse_cost_estimates": [
+    {
+      "local_sample_calls": 1,
+      "current_seconds": 0.0008360218750000092,
+      "cached_including_one_build_seconds": 0.0015351562500000027,
+      "ratio_current_over_cached": 0.5445842239185802
+    },
+    {
+      "local_sample_calls": 2,
+      "current_seconds": 0.0016720437500000185,
+      "cached_including_one_build_seconds": 0.001926196875000008,
+      "ratio_current_over_cached": 0.8680544401776228
+    },
+    {
+      "local_sample_calls": 4,
+      "current_seconds": 0.003344087500000037,
+      "cached_including_one_build_seconds": 0.0027082781250000187,
+      "ratio_current_over_cached": 1.2347651702130902
+    },
+    {
+      "local_sample_calls": 7,
+      "current_seconds": 0.005852153125000065,
+      "cached_including_one_build_seconds": 0.003881400000000035,
+      "ratio_current_over_cached": 1.5077428569588325
+    },
+    {
+      "local_sample_calls": 16,
+      "current_seconds": 0.013376350000000148,
+      "cached_including_one_build_seconds": 0.007400765625000083,
+      "ratio_current_over_cached": 1.8074278632489456
+    }
+  ],
+  "limitations": [
+    "Solution TT ranks differ from the rank-144 Krylov basis",
+    "Two constructed terms, not the full five-term solver history",
+    "Random legal suffix, not the actual saved SRC compression state",
+    "No timing claim about prefix cost or end-to-end solver speedup"
+  ],
+  "modified_existing_source_files": false
+}

@@ -1,0 +1,22 @@
+{
+  "n": 12,
+  "d": 6,
+  "indices": [
+    1,
+    2,
+    3
+  ],
+  "runs": {
+    "1": ".\\output\\notebook_three_method_runs\\20261027_111628_jordan_a1_overlay",
+    "2": ".\\output\\notebook_three_method_runs\\20261027_101707_jordan_formal_6d51e9",
+    "3": ".\\output\\notebook_three_method_runs\\20261027_111628_jordan_a3_overlay"
+  },
+  "reused_indices": [
+    2
+  ],
+  "new_indices": [
+    1,
+    3
+  ],
+  "comparison": "same construction family and solver settings, index-dependent operator and RHS, no claim that only the index changes"
+}

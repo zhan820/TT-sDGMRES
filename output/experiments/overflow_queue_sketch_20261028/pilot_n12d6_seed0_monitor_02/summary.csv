@@ -1,0 +1,5 @@
+﻿seed,method,status,target_met,returned_correction_dimension,algorithm_seconds,representation_setup_seconds,total_seconds,first_target_seconds,last_verified_seconds,transformed_relative_residual,backward_error_upper_bound,error
+0,kr_fixed,resource_limit,False,16,23.3876574,0.12139539999999993,23.5090528,,17.2235261,1.7001620314953933e-05,1.021866427681355e-05,MemoryError: actual_transformed_TT_monitor: needs 263.4 MiB; budget 229.3 MiB
+0,otts_fixed,resource_limit,False,1,1.5701402,0.10197579999999995,1.672116,,0.9816130999999997,0.31759767378714826,0.2165920568511062,MemoryError: actual_transformed_TT_monitor: needs 184.8 MiB; budget 144.0 MiB
+0,kr_adaptive,resource_limit,False,1,0.7969237000000002,0.05525149999999979,0.8521752,,0.4746075000000003,0.34029397327985045,0.22062763058758064,MemoryError: actual_transformed_TT_monitor: needs 184.8 MiB; budget 140.9 MiB
+0,otts_adaptive,iteration_limit,False,200,131.435456,0.058144100000000254,131.49360009999998,,131.23889079999998,1.0729577810401195e-05,6.44820552546475e-06,

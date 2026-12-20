@@ -1,0 +1,1809 @@
+{
+  "status": "complete",
+  "runs": [
+    {
+      "method": "restart_only",
+      "seed": 0,
+      "exit_code": 0,
+      "summary": {
+        "method": "restart_only",
+        "status": "iteration_limit",
+        "error": null,
+        "iterations": 120,
+        "attempted_iterations": 120,
+        "returned_iteration": 120,
+        "algorithm_seconds": 8.395509899999999,
+        "wall_seconds": 9.021860799999999,
+        "diagnostic_seconds": 0.03311090000000627,
+        "diagnostic_failures": 0,
+        "diagnostic_reconstruction_failures": 0,
+        "diagnostic_reconstruction_seconds": 0.5932394999999953,
+        "actual_update_seconds": 0.2879329999999989,
+        "setup_seconds": 0.01828300000000027,
+        "power_setup_seconds": 0.0,
+        "power_cache_status": "not_requested",
+        "power_cache_decision": null,
+        "power_cache_probe_seconds": 0.0,
+        "power_cache_core_bytes": 0,
+        "completed_restarts": 6,
+        "whitening_activations": 0,
+        "peak_basis_rank": 64,
+        "peak_basis_bytes": 1153024,
+        "final_rank": 60,
+        "events": [
+          {
+            "iteration": 20,
+            "cycle": 0,
+            "event": "restart_condition"
+          },
+          {
+            "iteration": 38,
+            "cycle": 1,
+            "event": "restart_condition"
+          },
+          {
+            "iteration": 55,
+            "cycle": 2,
+            "event": "restart_condition"
+          },
+          {
+            "iteration": 72,
+            "cycle": 3,
+            "event": "restart_condition"
+          },
+          {
+            "iteration": 90,
+            "cycle": 4,
+            "event": "restart_condition"
+          },
+          {
+            "iteration": 106,
+            "cycle": 5,
+            "event": "restart_condition"
+          }
+        ],
+        "seeds": {
+          "sketch": 1000,
+          "auxiliary": 7001000,
+          "basis_round": 307,
+          "update_round": 401
+        },
+        "rounder_stats": {
+          "method": "deterministic_TT_SVD",
+          "calls": 113,
+          "single_calls": 0,
+          "sum_calls": 113,
+          "failures": 0,
+          "seconds": 0.4070607999999969,
+          "max_output_rank": 64,
+          "rank_cap": 64,
+          "rank_cap_hits": 0,
+          "rank_cap_hit_calls": 0,
+          "forced_rank_cap_acceptances": 0,
+          "forced_rank_cap_acceptance_calls": 0,
+          "tolerance_unmet_calls": 0,
+          "cap_policy": "accept_user_cap_and_report_error",
+          "natural_cap_policy": "strict_validation"
+        },
+        "image_rounder_stats": null,
+        "max_tt_rank": 64,
+        "rank_cap_policy": "accept_at_user_cap_and_report_tolerance_gap",
+        "rank_cap_scope": "rounded vector outputs and generated basis; exact products, RHS, operator and input x0 are not capped",
+        "seed_rounding_audits": [],
+        "actual_update_rounding": {
+          "calls": 120,
+          "rank_cap_hits": 0,
+          "forced_rank_cap_acceptances": 0,
+          "tolerance_unmet_calls": 0
+        },
+        "diagnostic_update_rounding": {
+          "calls": 219,
+          "rank_cap_hits": 0,
+          "forced_rank_cap_acceptances": 0,
+          "tolerance_unmet_calls": 0
+        },
+        "actual_update_audits": [
+          {
+            "stats": {
+              "method": "deterministic_TT_SVD",
+              "calls": 20,
+              "single_calls": 0,
+              "sum_calls": 20,
+              "failures": 0,
+              "seconds": 0.047847799999998664,
+              "max_output_rank": 50,
+              "rank_cap": 64,
+              "rank_cap_hits": 0,
+              "rank_cap_hit_calls": 0,
+              "forced_rank_cap_acceptances": 0,
+              "forced_rank_cap_acceptance_calls": 0,
+              "tolerance_unmet_calls": 0,
+              "cap_policy": "accept_user_cap_and_report_error",
+              "natural_cap_policy": "strict_validation"
+            },
+            "last_info": {
+              "status": "completed",
+              "requested_tolerance": 1e-12,
+              "rank_cap": 64,
+              "rank_cap_hit": false,
+              "forced_rank_cap_acceptance": false,
+              "error_estimate_kind": "discarded_SVD_energy_exact_arithmetic",
+              "local_errors": [
+                {
+                  "bond": 3,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.804157896901522e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 2,
+                  "natural_cap": 64,
+                  "epsilon_rank": 50,
+                  "retained_rank": 50,
+                  "discarded_svd_tail_norm": 3.353031901334255e-13,
+                  "local_tolerance": 5.804157896901522e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 1,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.804157896901522e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                }
+              ],
+              "ranks": [
+                8,
+                50,
+                8
+              ],
+              "tolerance_met": true,
+              "empirical_tolerance_met": null,
+              "input_norm": 1.0053096372585557,
+              "local_threshold": 5.804157896901522e-13,
+              "absolute_error": 3.353031901334255e-13,
+              "relative_error": 3.335322548461642e-13,
+              "error_note": "Discarded orthogonal SVD energy; QR/SVD floating-point errors are additional"
+            },
+            "purpose": "restart",
+            "source_iteration": 20,
+            "applied_at_iteration": 20,
+            "assembly": "sequential_TT_round",
+            "output_rank": 50
+          },
+          {
+            "stats": {
+              "method": "deterministic_TT_SVD",
+              "calls": 18,
+              "single_calls": 0,
+              "sum_calls": 18,
+              "failures": 0,
+              "seconds": 0.04121279999999672,
+              "max_output_rank": 58,
+              "rank_cap": 64,
+              "rank_cap_hits": 0,
+              "rank_cap_hit_calls": 0,
+              "forced_rank_cap_acceptances": 0,
+              "forced_rank_cap_acceptance_calls": 0,
+              "tolerance_unmet_calls": 0,
+              "cap_policy": "accept_user_cap_and_report_error",
+              "natural_cap_policy": "strict_validation"
+            },
+            "last_info": {
+              "status": "completed",
+              "requested_tolerance": 1e-12,
+              "rank_cap": 64,
+              "rank_cap_hit": false,
+              "forced_rank_cap_acceptance": false,
+              "error_estimate_kind": "discarded_SVD_energy_exact_arithmetic",
+              "local_errors": [
+                {
+                  "bond": 3,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.820448812084089e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 2,
+                  "natural_cap": 64,
+                  "epsilon_rank": 58,
+                  "retained_rank": 58,
+                  "discarded_svd_tail_norm": 1.6300069256429262e-13,
+                  "local_tolerance": 5.820448812084089e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 1,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.820448812084089e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                }
+              ],
+              "ranks": [
+                8,
+                58,
+                8
+              ],
+              "tolerance_met": true,
+              "empirical_tolerance_met": null,
+              "input_norm": 1.008131306538356,
+              "local_threshold": 5.820448812084089e-13,
+              "absolute_error": 1.6300069256429262e-13,
+              "relative_error": 1.616859743439492e-13,
+              "error_note": "Discarded orthogonal SVD energy; QR/SVD floating-point errors are additional"
+            },
+            "purpose": "restart",
+            "source_iteration": 38,
+            "applied_at_iteration": 38,
+            "assembly": "sequential_TT_round",
+            "output_rank": 58
+          },
+          {
+            "stats": {
+              "method": "deterministic_TT_SVD",
+              "calls": 17,
+              "single_calls": 0,
+              "sum_calls": 17,
+              "failures": 0,
+              "seconds": 0.04036069999999814,
+              "max_output_rank": 60,
+              "rank_cap": 64,
+              "rank_cap_hits": 0,
+              "rank_cap_hit_calls": 0,
+              "forced_rank_cap_acceptances": 0,
+              "forced_rank_cap_acceptance_calls": 0,
+              "tolerance_unmet_calls": 0,
+              "cap_policy": "accept_user_cap_and_report_error",
+              "natural_cap_policy": "strict_validation"
+            },
+            "last_info": {
+              "status": "completed",
+              "requested_tolerance": 1e-12,
+              "rank_cap": 64,
+              "rank_cap_hit": false,
+              "forced_rank_cap_acceptance": false,
+              "error_estimate_kind": "discarded_SVD_energy_exact_arithmetic",
+              "local_errors": [
+                {
+                  "bond": 3,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.834669588816379e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 2,
+                  "natural_cap": 64,
+                  "epsilon_rank": 59,
+                  "retained_rank": 59,
+                  "discarded_svd_tail_norm": 4.559669884249161e-13,
+                  "local_tolerance": 5.834669588816379e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 1,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.834669588816379e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                }
+              ],
+              "ranks": [
+                8,
+                59,
+                8
+              ],
+              "tolerance_met": true,
+              "empirical_tolerance_met": null,
+              "input_norm": 1.0105944173206978,
+              "local_threshold": 5.834669588816379e-13,
+              "absolute_error": 4.559669884249161e-13,
+              "relative_error": 4.511869258428937e-13,
+              "error_note": "Discarded orthogonal SVD energy; QR/SVD floating-point errors are additional"
+            },
+            "purpose": "restart",
+            "source_iteration": 55,
+            "applied_at_iteration": 55,
+            "assembly": "sequential_TT_round",
+            "output_rank": 59
+          },
+          {
+            "stats": {
+              "method": "deterministic_TT_SVD",
+              "calls": 17,
+              "single_calls": 0,
+              "sum_calls": 17,
+              "failures": 0,
+              "seconds": 0.039922200000003016,
+              "max_output_rank": 60,
+              "rank_cap": 64,
+              "rank_cap_hits": 0,
+              "rank_cap_hit_calls": 0,
+              "forced_rank_cap_acceptances": 0,
+              "forced_rank_cap_acceptance_calls": 0,
+              "tolerance_unmet_calls": 0,
+              "cap_policy": "accept_user_cap_and_report_error",
+              "natural_cap_policy": "strict_validation"
+            },
+            "last_info": {
+              "status": "completed",
+              "requested_tolerance": 1e-12,
+              "rank_cap": 64,
+              "rank_cap_hit": false,
+              "forced_rank_cap_acceptance": false,
+              "error_estimate_kind": "discarded_SVD_energy_exact_arithmetic",
+              "local_errors": [
+                {
+                  "bond": 3,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.874658530094704e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 2,
+                  "natural_cap": 64,
+                  "epsilon_rank": 60,
+                  "retained_rank": 60,
+                  "discarded_svd_tail_norm": 3.2259523933137075e-15,
+                  "local_tolerance": 5.874658530094704e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 1,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.874658530094704e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                }
+              ],
+              "ranks": [
+                8,
+                60,
+                8
+              ],
+              "tolerance_met": true,
+              "empirical_tolerance_met": null,
+              "input_norm": 1.0175207051241926,
+              "local_threshold": 5.874658530094704e-13,
+              "absolute_error": 3.2259523933137075e-15,
+              "relative_error": 3.170404668001293e-15,
+              "error_note": "Discarded orthogonal SVD energy; QR/SVD floating-point errors are additional"
+            },
+            "purpose": "restart",
+            "source_iteration": 72,
+            "applied_at_iteration": 72,
+            "assembly": "sequential_TT_round",
+            "output_rank": 60
+          },
+          {
+            "stats": {
+              "method": "deterministic_TT_SVD",
+              "calls": 18,
+              "single_calls": 0,
+              "sum_calls": 18,
+              "failures": 0,
+              "seconds": 0.043470299999999185,
+              "max_output_rank": 60,
+              "rank_cap": 64,
+              "rank_cap_hits": 0,
+              "rank_cap_hit_calls": 0,
+              "forced_rank_cap_acceptances": 0,
+              "forced_rank_cap_acceptance_calls": 0,
+              "tolerance_unmet_calls": 0,
+              "cap_policy": "accept_user_cap_and_report_error",
+              "natural_cap_policy": "strict_validation"
+            },
+            "last_info": {
+              "status": "completed",
+              "requested_tolerance": 1e-12,
+              "rank_cap": 64,
+              "rank_cap_hit": false,
+              "forced_rank_cap_acceptance": false,
+              "error_estimate_kind": "discarded_SVD_energy_exact_arithmetic",
+              "local_errors": [
+                {
+                  "bond": 3,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.881622741278014e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 2,
+                  "natural_cap": 64,
+                  "epsilon_rank": 60,
+                  "retained_rank": 60,
+                  "discarded_svd_tail_norm": 3.2455508965465175e-15,
+                  "local_tolerance": 5.881622741278014e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 1,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.881622741278014e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                }
+              ],
+              "ranks": [
+                8,
+                60,
+                8
+              ],
+              "tolerance_met": true,
+              "empirical_tolerance_met": null,
+              "input_norm": 1.0187269418846059,
+              "local_threshold": 5.881622741278014e-13,
+              "absolute_error": 3.2455508965465175e-15,
+              "relative_error": 3.18588893952522e-15,
+              "error_note": "Discarded orthogonal SVD energy; QR/SVD floating-point errors are additional"
+            },
+            "purpose": "restart",
+            "source_iteration": 90,
+            "applied_at_iteration": 90,
+            "assembly": "sequential_TT_round",
+            "output_rank": 60
+          },
+          {
+            "stats": {
+              "method": "deterministic_TT_SVD",
+              "calls": 16,
+              "single_calls": 0,
+              "sum_calls": 16,
+              "failures": 0,
+              "seconds": 0.03799880000000044,
+              "max_output_rank": 61,
+              "rank_cap": 64,
+              "rank_cap_hits": 0,
+              "rank_cap_hit_calls": 0,
+              "forced_rank_cap_acceptances": 0,
+              "forced_rank_cap_acceptance_calls": 0,
+              "tolerance_unmet_calls": 0,
+              "cap_policy": "accept_user_cap_and_report_error",
+              "natural_cap_policy": "strict_validation"
+            },
+            "last_info": {
+              "status": "completed",
+              "requested_tolerance": 1e-12,
+              "rank_cap": 64,
+              "rank_cap_hit": false,
+              "forced_rank_cap_acceptance": false,
+              "error_estimate_kind": "discarded_SVD_energy_exact_arithmetic",
+              "local_errors": [
+                {
+                  "bond": 3,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.879541696351473e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 2,
+                  "natural_cap": 64,
+                  "epsilon_rank": 60,
+                  "retained_rank": 60,
+                  "discarded_svd_tail_norm": 1.841219055931411e-14,
+                  "local_tolerance": 5.879541696351473e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 1,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.879541696351473e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                }
+              ],
+              "ranks": [
+                8,
+                60,
+                8
+              ],
+              "tolerance_met": true,
+              "empirical_tolerance_met": null,
+              "input_norm": 1.0183664943300454,
+              "local_threshold": 5.879541696351473e-13,
+              "absolute_error": 1.841219055931411e-14,
+              "relative_error": 1.8080122099290953e-14,
+              "error_note": "Discarded orthogonal SVD energy; QR/SVD floating-point errors are additional"
+            },
+            "purpose": "restart",
+            "source_iteration": 106,
+            "applied_at_iteration": 106,
+            "assembly": "sequential_TT_round",
+            "output_rank": 60
+          },
+          {
+            "stats": {
+              "method": "deterministic_TT_SVD",
+              "calls": 14,
+              "single_calls": 0,
+              "sum_calls": 14,
+              "failures": 0,
+              "seconds": 0.03403030000000129,
+              "max_output_rank": 61,
+              "rank_cap": 64,
+              "rank_cap_hits": 0,
+              "rank_cap_hit_calls": 0,
+              "forced_rank_cap_acceptances": 0,
+              "forced_rank_cap_acceptance_calls": 0,
+              "tolerance_unmet_calls": 0,
+              "cap_policy": "accept_user_cap_and_report_error",
+              "natural_cap_policy": "strict_validation"
+            },
+            "last_info": {
+              "status": "completed",
+              "requested_tolerance": 1e-12,
+              "rank_cap": 64,
+              "rank_cap_hit": false,
+              "forced_rank_cap_acceptance": false,
+              "error_estimate_kind": "discarded_SVD_energy_exact_arithmetic",
+              "local_errors": [
+                {
+                  "bond": 3,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.87981800427531e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 2,
+                  "natural_cap": 64,
+                  "epsilon_rank": 60,
+                  "retained_rank": 60,
+                  "discarded_svd_tail_norm": 7.904415788055412e-14,
+                  "local_tolerance": 5.87981800427531e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 1,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.87981800427531e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                }
+              ],
+              "ranks": [
+                8,
+                60,
+                8
+              ],
+              "tolerance_met": true,
+              "empirical_tolerance_met": null,
+              "input_norm": 1.0184143522663074,
+              "local_threshold": 5.87981800427531e-13,
+              "absolute_error": 7.904415788055412e-14,
+              "relative_error": 7.761492923254158e-14,
+              "error_note": "Discarded orthogonal SVD energy; QR/SVD floating-point errors are additional"
+            },
+            "purpose": "final"
+          }
+        ],
+        "image_round_tolerance": null,
+        "image_qr_dropped_column_norms": [],
+        "least_squares": "direct_TTStack_operator_images",
+        "least_squares_has_image_truncation": false,
+        "solution_assembly": "sequential_TT_round",
+        "restart_assembly": "sequential_TT_round",
+        "auxiliary_qr": "incremental_two_pass_MGS",
+        "truncation_tolerance_policy": "fixed_per_call_as_Algorithm_3_1",
+        "stopping_criterion": "direct_small_transformed_residual",
+        "observer_affects_stopping": false,
+        "algorithm_profile": "controlled_restart_operator_reuse",
+        "orthogonalization_window": 1,
+        "rounding_kind": "deterministic",
+        "condition_monitoring": true,
+        "restarting_enabled": true,
+        "whitening_enabled": false,
+        "direction_rescue_enabled": false,
+        "operator_reuse_requested": false,
+        "operator_reuse_enabled": false,
+        "effective_cycle_length": 60,
+        "monitor_every": 8,
+        "timing_policy": "all setup/cache probes, monitored QR, restarts, final updates charged; diagnostic-only checkpoint reconstruction and observer excluded",
+        "final_metrics": {
+          "backward_error": 8.63094307347657e-08,
+          "transformed_relative_residual": 5.016893367873563e-07,
+          "transformed_residual_norm": 5.326446759530771e-07,
+          "solution_norm": 1.018414352266309,
+          "generalized_nullspace_component": 2.2077421697344464e-13,
+          "relative_generalized_nullspace_component": 2.1678231113117069e-13
+        },
+        "worker_wall_seconds": 9.0220834,
+        "actual_accuracy_target_met": false,
+        "seed": 0,
+        "target": 1e-08
+      }
+    },
+    {
+      "method": "reuse_only",
+      "seed": 0,
+      "exit_code": 0,
+      "summary": {
+        "method": "reuse_only",
+        "status": "iteration_limit",
+        "error": null,
+        "iterations": 120,
+        "attempted_iterations": 120,
+        "returned_iteration": 120,
+        "algorithm_seconds": 1.7682490000000017,
+        "wall_seconds": 3.4314932000000002,
+        "diagnostic_seconds": 0.02062670000000022,
+        "diagnostic_failures": 0,
+        "diagnostic_reconstruction_failures": 0,
+        "diagnostic_reconstruction_seconds": 1.642617099999998,
+        "actual_update_seconds": 0.20876759999999983,
+        "setup_seconds": 0.16022610000000004,
+        "power_setup_seconds": 0.0011545000000001693,
+        "power_cache_status": "exact_cached_kronsum_MPO",
+        "power_cache_decision": {
+          "use_cache": true,
+          "reason": "projected_time_saving",
+          "memory_allowed": true,
+          "time_criterion_met": true,
+          "preparation_seconds": 0.0011545000000001693,
+          "cached_apply_seconds": 0.0074830000000001284,
+          "chain_apply_seconds": 0.04012729999999998,
+          "expected_uses": 120,
+          "projected_cached_seconds": 0.8991145000000156,
+          "projected_chain_seconds": 4.815275999999997,
+          "projected_saving_seconds": 3.9161614999999816,
+          "first_profitable_integer_uses": 1,
+          "cache_bytes": 20480,
+          "memory_budget_bytes": 67108864,
+          "cached_apply_samples": [
+            0.0075656999999997865,
+            0.006961900000000298,
+            0.0074830000000001284
+          ],
+          "chain_apply_samples": [
+            0.040624299999999725,
+            0.04012729999999998,
+            0.03951490000000035
+          ],
+          "sample_aggregation": "median",
+          "expected_uses_is_guaranteed": false,
+          "criterion": "Tprep + L*Tcache < L*Tchain and cache_bytes <= memory_budget_bytes",
+          "probe_seconds_in_criterion": false,
+          "expected_uses_source": "iteration_limit",
+          "probe_seconds": 0.14228489999999994
+        },
+        "power_cache_probe_seconds": 0.14228489999999994,
+        "power_cache_core_bytes": 20480,
+        "completed_restarts": 0,
+        "whitening_activations": 0,
+        "peak_basis_rank": 48,
+        "peak_basis_bytes": 2841536,
+        "final_rank": 26,
+        "events": [],
+        "seeds": {
+          "sketch": 1000,
+          "auxiliary": 7001000,
+          "basis_round": 307,
+          "update_round": 401
+        },
+        "rounder_stats": {
+          "method": "deterministic_TT_SVD",
+          "calls": 119,
+          "single_calls": 0,
+          "sum_calls": 119,
+          "failures": 0,
+          "seconds": 0.33005130000000404,
+          "max_output_rank": 48,
+          "rank_cap": 64,
+          "rank_cap_hits": 0,
+          "rank_cap_hit_calls": 0,
+          "forced_rank_cap_acceptances": 0,
+          "forced_rank_cap_acceptance_calls": 0,
+          "tolerance_unmet_calls": 0,
+          "cap_policy": "accept_user_cap_and_report_error",
+          "natural_cap_policy": "strict_validation"
+        },
+        "image_rounder_stats": null,
+        "max_tt_rank": 64,
+        "rank_cap_policy": "accept_at_user_cap_and_report_tolerance_gap",
+        "rank_cap_scope": "rounded vector outputs and generated basis; exact products, RHS, operator and input x0 are not capped",
+        "seed_rounding_audits": [],
+        "actual_update_rounding": {
+          "calls": 120,
+          "rank_cap_hits": 0,
+          "forced_rank_cap_acceptances": 0,
+          "tolerance_unmet_calls": 0
+        },
+        "diagnostic_update_rounding": {
+          "calls": 841,
+          "rank_cap_hits": 0,
+          "forced_rank_cap_acceptances": 0,
+          "tolerance_unmet_calls": 0
+        },
+        "actual_update_audits": [
+          {
+            "stats": {
+              "method": "deterministic_TT_SVD",
+              "calls": 120,
+              "single_calls": 0,
+              "sum_calls": 120,
+              "failures": 0,
+              "seconds": 0.2063019000000006,
+              "max_output_rank": 48,
+              "rank_cap": 64,
+              "rank_cap_hits": 0,
+              "rank_cap_hit_calls": 0,
+              "forced_rank_cap_acceptances": 0,
+              "forced_rank_cap_acceptance_calls": 0,
+              "tolerance_unmet_calls": 0,
+              "cap_policy": "accept_user_cap_and_report_error",
+              "natural_cap_policy": "strict_validation"
+            },
+            "last_info": {
+              "status": "completed",
+              "requested_tolerance": 1e-12,
+              "rank_cap": 64,
+              "rank_cap_hit": false,
+              "forced_rank_cap_acceptance": false,
+              "error_estimate_kind": "discarded_SVD_energy_exact_arithmetic",
+              "local_errors": [
+                {
+                  "bond": 3,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.788901940277559e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 2,
+                  "natural_cap": 28,
+                  "epsilon_rank": 26,
+                  "retained_rank": 26,
+                  "discarded_svd_tail_norm": 5.210113005679865e-14,
+                  "local_tolerance": 5.788901940277559e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 1,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.788901940277559e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                }
+              ],
+              "ranks": [
+                8,
+                26,
+                8
+              ],
+              "tolerance_met": true,
+              "empirical_tolerance_met": null,
+              "input_norm": 1.0026672280594786,
+              "local_threshold": 5.788901940277559e-13,
+              "absolute_error": 5.210113005679865e-14,
+              "relative_error": 5.1962534127731555e-14,
+              "error_note": "Discarded orthogonal SVD energy; QR/SVD floating-point errors are additional"
+            },
+            "purpose": "final"
+          }
+        ],
+        "image_round_tolerance": null,
+        "image_qr_dropped_column_norms": [],
+        "least_squares": "direct_TTStack_operator_images",
+        "least_squares_has_image_truncation": false,
+        "solution_assembly": "sequential_TT_round",
+        "restart_assembly": null,
+        "auxiliary_qr": null,
+        "truncation_tolerance_policy": "fixed_per_call_as_Algorithm_3_1",
+        "stopping_criterion": "direct_small_transformed_residual",
+        "observer_affects_stopping": false,
+        "algorithm_profile": "controlled_restart_operator_reuse",
+        "orthogonalization_window": 1,
+        "rounding_kind": "deterministic",
+        "condition_monitoring": false,
+        "restarting_enabled": false,
+        "whitening_enabled": false,
+        "direction_rescue_enabled": false,
+        "operator_reuse_requested": true,
+        "operator_reuse_enabled": true,
+        "effective_cycle_length": 120,
+        "monitor_every": 8,
+        "timing_policy": "all setup/cache probes, monitored QR, restarts, final updates charged; diagnostic-only checkpoint reconstruction and observer excluded",
+        "final_metrics": {
+          "backward_error": 2.218386516285081e-09,
+          "transformed_relative_residual": 1.27296944159375e-08,
+          "transformed_residual_norm": 1.3515144652222566e-08,
+          "solution_norm": 1.0026672280594782,
+          "generalized_nullspace_component": 1.5645075911112499e-10,
+          "relative_generalized_nullspace_component": 1.5603457930295926e-10
+        },
+        "worker_wall_seconds": 3.4319808999999997,
+        "actual_accuracy_target_met": true,
+        "seed": 0,
+        "target": 1e-08
+      }
+    },
+    {
+      "method": "plain",
+      "seed": 0,
+      "exit_code": 0,
+      "summary": {
+        "method": "plain",
+        "status": "iteration_limit",
+        "error": null,
+        "iterations": 120,
+        "attempted_iterations": 120,
+        "returned_iteration": 120,
+        "algorithm_seconds": 4.385307999999993,
+        "wall_seconds": 6.0548074000000005,
+        "diagnostic_seconds": 0.017982400000000176,
+        "diagnostic_failures": 0,
+        "diagnostic_reconstruction_failures": 0,
+        "diagnostic_reconstruction_seconds": 1.6515163000000062,
+        "actual_update_seconds": 0.21687490000000054,
+        "setup_seconds": 0.014531599999999756,
+        "power_setup_seconds": 0.0,
+        "power_cache_status": "not_requested",
+        "power_cache_decision": null,
+        "power_cache_probe_seconds": 0.0,
+        "power_cache_core_bytes": 0,
+        "completed_restarts": 0,
+        "whitening_activations": 0,
+        "peak_basis_rank": 48,
+        "peak_basis_bytes": 2841536,
+        "final_rank": 25,
+        "events": [],
+        "seeds": {
+          "sketch": 1000,
+          "auxiliary": 7001000,
+          "basis_round": 307,
+          "update_round": 401
+        },
+        "rounder_stats": {
+          "method": "deterministic_TT_SVD",
+          "calls": 119,
+          "single_calls": 0,
+          "sum_calls": 119,
+          "failures": 0,
+          "seconds": 0.30755120000000513,
+          "max_output_rank": 48,
+          "rank_cap": 64,
+          "rank_cap_hits": 0,
+          "rank_cap_hit_calls": 0,
+          "forced_rank_cap_acceptances": 0,
+          "forced_rank_cap_acceptance_calls": 0,
+          "tolerance_unmet_calls": 0,
+          "cap_policy": "accept_user_cap_and_report_error",
+          "natural_cap_policy": "strict_validation"
+        },
+        "image_rounder_stats": null,
+        "max_tt_rank": 64,
+        "rank_cap_policy": "accept_at_user_cap_and_report_tolerance_gap",
+        "rank_cap_scope": "rounded vector outputs and generated basis; exact products, RHS, operator and input x0 are not capped",
+        "seed_rounding_audits": [],
+        "actual_update_rounding": {
+          "calls": 120,
+          "rank_cap_hits": 0,
+          "forced_rank_cap_acceptances": 0,
+          "tolerance_unmet_calls": 0
+        },
+        "diagnostic_update_rounding": {
+          "calls": 841,
+          "rank_cap_hits": 0,
+          "forced_rank_cap_acceptances": 0,
+          "tolerance_unmet_calls": 0
+        },
+        "actual_update_audits": [
+          {
+            "stats": {
+              "method": "deterministic_TT_SVD",
+              "calls": 120,
+              "single_calls": 0,
+              "sum_calls": 120,
+              "failures": 0,
+              "seconds": 0.21417369999998925,
+              "max_output_rank": 48,
+              "rank_cap": 64,
+              "rank_cap_hits": 0,
+              "rank_cap_hit_calls": 0,
+              "forced_rank_cap_acceptances": 0,
+              "forced_rank_cap_acceptance_calls": 0,
+              "tolerance_unmet_calls": 0,
+              "cap_policy": "accept_user_cap_and_report_error",
+              "natural_cap_policy": "strict_validation"
+            },
+            "last_info": {
+              "status": "completed",
+              "requested_tolerance": 1e-12,
+              "rank_cap": 64,
+              "rank_cap_hit": false,
+              "forced_rank_cap_acceptance": false,
+              "error_estimate_kind": "discarded_SVD_energy_exact_arithmetic",
+              "local_errors": [
+                {
+                  "bond": 3,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.788882320787685e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 2,
+                  "natural_cap": 27,
+                  "epsilon_rank": 25,
+                  "retained_rank": 25,
+                  "discarded_svd_tail_norm": 9.220943916839903e-14,
+                  "local_tolerance": 5.788882320787685e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 1,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.788882320787685e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                }
+              ],
+              "ranks": [
+                8,
+                25,
+                8
+              ],
+              "tolerance_met": true,
+              "empirical_tolerance_met": null,
+              "input_norm": 1.0026638298641506,
+              "local_threshold": 5.788882320787685e-13,
+              "absolute_error": 9.220943916839903e-14,
+              "relative_error": 9.196446148944292e-14,
+              "error_note": "Discarded orthogonal SVD energy; QR/SVD floating-point errors are additional"
+            },
+            "purpose": "final"
+          }
+        ],
+        "image_round_tolerance": null,
+        "image_qr_dropped_column_norms": [],
+        "least_squares": "direct_TTStack_operator_images",
+        "least_squares_has_image_truncation": false,
+        "solution_assembly": "sequential_TT_round",
+        "restart_assembly": null,
+        "auxiliary_qr": null,
+        "truncation_tolerance_policy": "fixed_per_call_as_Algorithm_3_1",
+        "stopping_criterion": "direct_small_transformed_residual",
+        "observer_affects_stopping": false,
+        "algorithm_profile": "controlled_restart_operator_reuse",
+        "orthogonalization_window": 1,
+        "rounding_kind": "deterministic",
+        "condition_monitoring": false,
+        "restarting_enabled": false,
+        "whitening_enabled": false,
+        "direction_rescue_enabled": false,
+        "operator_reuse_requested": false,
+        "operator_reuse_enabled": false,
+        "effective_cycle_length": 120,
+        "monitor_every": 8,
+        "timing_policy": "all setup/cache probes, monitored QR, restarts, final updates charged; diagnostic-only checkpoint reconstruction and observer excluded",
+        "final_metrics": {
+          "backward_error": 2.182808614637561e-09,
+          "transformed_relative_residual": 1.252550385943007e-08,
+          "transformed_residual_norm": 1.3298355087788037e-08,
+          "solution_norm": 1.0026638298641513,
+          "generalized_nullspace_component": 6.909255322902237e-11,
+          "relative_generalized_nullspace_component": 6.890899139982299e-11
+        },
+        "worker_wall_seconds": 6.0553214,
+        "actual_accuracy_target_met": true,
+        "seed": 0,
+        "target": 1e-08
+      }
+    },
+    {
+      "method": "restart_reuse",
+      "seed": 0,
+      "exit_code": 0,
+      "summary": {
+        "method": "restart_reuse",
+        "status": "iteration_limit",
+        "error": null,
+        "iterations": 120,
+        "attempted_iterations": 120,
+        "returned_iteration": 120,
+        "algorithm_seconds": 2.9125531000000056,
+        "wall_seconds": 3.4631136999999996,
+        "diagnostic_seconds": 0.02370309999999698,
+        "diagnostic_failures": 0,
+        "diagnostic_reconstruction_failures": 0,
+        "diagnostic_reconstruction_seconds": 0.5268570999999977,
+        "actual_update_seconds": 0.3408836000000006,
+        "setup_seconds": 0.15699670000000054,
+        "power_setup_seconds": 0.0012216000000000449,
+        "power_cache_status": "exact_cached_kronsum_MPO",
+        "power_cache_decision": {
+          "use_cache": true,
+          "reason": "projected_time_saving",
+          "memory_allowed": true,
+          "time_criterion_met": true,
+          "preparation_seconds": 0.0012216000000000449,
+          "cached_apply_seconds": 0.007397300000000051,
+          "chain_apply_seconds": 0.037845499999999976,
+          "expected_uses": 120,
+          "projected_cached_seconds": 0.8888976000000062,
+          "projected_chain_seconds": 4.541459999999997,
+          "projected_saving_seconds": 3.652562399999991,
+          "first_profitable_integer_uses": 1,
+          "cache_bytes": 20480,
+          "memory_budget_bytes": 67108864,
+          "cached_apply_samples": [
+            0.007397300000000051,
+            0.007412299999999927,
+            0.007032499999999775
+          ],
+          "chain_apply_samples": [
+            0.040518000000000054,
+            0.03719399999999995,
+            0.037845499999999976
+          ],
+          "sample_aggregation": "median",
+          "expected_uses_is_guaranteed": false,
+          "criterion": "Tprep + L*Tcache < L*Tchain and cache_bytes <= memory_budget_bytes",
+          "probe_seconds_in_criterion": false,
+          "expected_uses_source": "iteration_limit",
+          "probe_seconds": 0.1374076999999998
+        },
+        "power_cache_probe_seconds": 0.1374076999999998,
+        "power_cache_core_bytes": 20480,
+        "completed_restarts": 6,
+        "whitening_activations": 0,
+        "peak_basis_rank": 64,
+        "peak_basis_bytes": 1150976,
+        "final_rank": 60,
+        "events": [
+          {
+            "iteration": 20,
+            "cycle": 0,
+            "event": "restart_condition"
+          },
+          {
+            "iteration": 38,
+            "cycle": 1,
+            "event": "restart_condition"
+          },
+          {
+            "iteration": 55,
+            "cycle": 2,
+            "event": "restart_condition"
+          },
+          {
+            "iteration": 72,
+            "cycle": 3,
+            "event": "restart_condition"
+          },
+          {
+            "iteration": 90,
+            "cycle": 4,
+            "event": "restart_condition"
+          },
+          {
+            "iteration": 106,
+            "cycle": 5,
+            "event": "restart_condition"
+          }
+        ],
+        "seeds": {
+          "sketch": 1000,
+          "auxiliary": 7001000,
+          "basis_round": 307,
+          "update_round": 401
+        },
+        "rounder_stats": {
+          "method": "deterministic_TT_SVD",
+          "calls": 113,
+          "single_calls": 0,
+          "sum_calls": 113,
+          "failures": 0,
+          "seconds": 0.38637060000000467,
+          "max_output_rank": 64,
+          "rank_cap": 64,
+          "rank_cap_hits": 0,
+          "rank_cap_hit_calls": 0,
+          "forced_rank_cap_acceptances": 0,
+          "forced_rank_cap_acceptance_calls": 0,
+          "tolerance_unmet_calls": 0,
+          "cap_policy": "accept_user_cap_and_report_error",
+          "natural_cap_policy": "strict_validation"
+        },
+        "image_rounder_stats": null,
+        "max_tt_rank": 64,
+        "rank_cap_policy": "accept_at_user_cap_and_report_tolerance_gap",
+        "rank_cap_scope": "rounded vector outputs and generated basis; exact products, RHS, operator and input x0 are not capped",
+        "seed_rounding_audits": [],
+        "actual_update_rounding": {
+          "calls": 120,
+          "rank_cap_hits": 0,
+          "forced_rank_cap_acceptances": 0,
+          "tolerance_unmet_calls": 0
+        },
+        "diagnostic_update_rounding": {
+          "calls": 219,
+          "rank_cap_hits": 0,
+          "forced_rank_cap_acceptances": 0,
+          "tolerance_unmet_calls": 0
+        },
+        "actual_update_audits": [
+          {
+            "stats": {
+              "method": "deterministic_TT_SVD",
+              "calls": 20,
+              "single_calls": 0,
+              "sum_calls": 20,
+              "failures": 0,
+              "seconds": 0.040750100000000344,
+              "max_output_rank": 50,
+              "rank_cap": 64,
+              "rank_cap_hits": 0,
+              "rank_cap_hit_calls": 0,
+              "forced_rank_cap_acceptances": 0,
+              "forced_rank_cap_acceptance_calls": 0,
+              "tolerance_unmet_calls": 0,
+              "cap_policy": "accept_user_cap_and_report_error",
+              "natural_cap_policy": "strict_validation"
+            },
+            "last_info": {
+              "status": "completed",
+              "requested_tolerance": 1e-12,
+              "rank_cap": 64,
+              "rank_cap_hit": false,
+              "forced_rank_cap_acceptance": false,
+              "error_estimate_kind": "discarded_SVD_energy_exact_arithmetic",
+              "local_errors": [
+                {
+                  "bond": 3,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.804157896901517e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 2,
+                  "natural_cap": 64,
+                  "epsilon_rank": 50,
+                  "retained_rank": 50,
+                  "discarded_svd_tail_norm": 3.3530229050614676e-13,
+                  "local_tolerance": 5.804157896901517e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 1,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.804157896901517e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                }
+              ],
+              "ranks": [
+                8,
+                50,
+                8
+              ],
+              "tolerance_met": true,
+              "empirical_tolerance_met": null,
+              "input_norm": 1.0053096372585548,
+              "local_threshold": 5.804157896901517e-13,
+              "absolute_error": 3.3530229050614676e-13,
+              "relative_error": 3.335313599703517e-13,
+              "error_note": "Discarded orthogonal SVD energy; QR/SVD floating-point errors are additional"
+            },
+            "purpose": "restart",
+            "source_iteration": 20,
+            "applied_at_iteration": 20,
+            "assembly": "sequential_TT_round",
+            "output_rank": 50
+          },
+          {
+            "stats": {
+              "method": "deterministic_TT_SVD",
+              "calls": 18,
+              "single_calls": 0,
+              "sum_calls": 18,
+              "failures": 0,
+              "seconds": 0.04352070000000152,
+              "max_output_rank": 58,
+              "rank_cap": 64,
+              "rank_cap_hits": 0,
+              "rank_cap_hit_calls": 0,
+              "forced_rank_cap_acceptances": 0,
+              "forced_rank_cap_acceptance_calls": 0,
+              "tolerance_unmet_calls": 0,
+              "cap_policy": "accept_user_cap_and_report_error",
+              "natural_cap_policy": "strict_validation"
+            },
+            "last_info": {
+              "status": "completed",
+              "requested_tolerance": 1e-12,
+              "rank_cap": 64,
+              "rank_cap_hit": false,
+              "forced_rank_cap_acceptance": false,
+              "error_estimate_kind": "discarded_SVD_energy_exact_arithmetic",
+              "local_errors": [
+                {
+                  "bond": 3,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.820448812083917e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 2,
+                  "natural_cap": 64,
+                  "epsilon_rank": 58,
+                  "retained_rank": 58,
+                  "discarded_svd_tail_norm": 1.6299992359917137e-13,
+                  "local_tolerance": 5.820448812083917e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 1,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.820448812083917e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                }
+              ],
+              "ranks": [
+                8,
+                58,
+                8
+              ],
+              "tolerance_met": true,
+              "empirical_tolerance_met": null,
+              "input_norm": 1.008131306538326,
+              "local_threshold": 5.820448812083917e-13,
+              "absolute_error": 1.6299992359917137e-13,
+              "relative_error": 1.6168521158109143e-13,
+              "error_note": "Discarded orthogonal SVD energy; QR/SVD floating-point errors are additional"
+            },
+            "purpose": "restart",
+            "source_iteration": 38,
+            "applied_at_iteration": 38,
+            "assembly": "sequential_TT_round",
+            "output_rank": 58
+          },
+          {
+            "stats": {
+              "method": "deterministic_TT_SVD",
+              "calls": 17,
+              "single_calls": 0,
+              "sum_calls": 17,
+              "failures": 0,
+              "seconds": 0.04253079999999976,
+              "max_output_rank": 60,
+              "rank_cap": 64,
+              "rank_cap_hits": 0,
+              "rank_cap_hit_calls": 0,
+              "forced_rank_cap_acceptances": 0,
+              "forced_rank_cap_acceptance_calls": 0,
+              "tolerance_unmet_calls": 0,
+              "cap_policy": "accept_user_cap_and_report_error",
+              "natural_cap_policy": "strict_validation"
+            },
+            "last_info": {
+              "status": "completed",
+              "requested_tolerance": 1e-12,
+              "rank_cap": 64,
+              "rank_cap_hit": false,
+              "forced_rank_cap_acceptance": false,
+              "error_estimate_kind": "discarded_SVD_energy_exact_arithmetic",
+              "local_errors": [
+                {
+                  "bond": 3,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.83466958880391e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 2,
+                  "natural_cap": 64,
+                  "epsilon_rank": 59,
+                  "retained_rank": 59,
+                  "discarded_svd_tail_norm": 4.559496701352829e-13,
+                  "local_tolerance": 5.83466958880391e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 1,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.83466958880391e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                }
+              ],
+              "ranks": [
+                8,
+                59,
+                8
+              ],
+              "tolerance_met": true,
+              "empirical_tolerance_met": null,
+              "input_norm": 1.0105944173185382,
+              "local_threshold": 5.83466958880391e-13,
+              "absolute_error": 4.559496701352829e-13,
+              "relative_error": 4.5116978910795633e-13,
+              "error_note": "Discarded orthogonal SVD energy; QR/SVD floating-point errors are additional"
+            },
+            "purpose": "restart",
+            "source_iteration": 55,
+            "applied_at_iteration": 55,
+            "assembly": "sequential_TT_round",
+            "output_rank": 59
+          },
+          {
+            "stats": {
+              "method": "deterministic_TT_SVD",
+              "calls": 17,
+              "single_calls": 0,
+              "sum_calls": 17,
+              "failures": 0,
+              "seconds": 0.08884040000000049,
+              "max_output_rank": 60,
+              "rank_cap": 64,
+              "rank_cap_hits": 0,
+              "rank_cap_hit_calls": 0,
+              "forced_rank_cap_acceptances": 0,
+              "forced_rank_cap_acceptance_calls": 0,
+              "tolerance_unmet_calls": 0,
+              "cap_policy": "accept_user_cap_and_report_error",
+              "natural_cap_policy": "strict_validation"
+            },
+            "last_info": {
+              "status": "completed",
+              "requested_tolerance": 1e-12,
+              "rank_cap": 64,
+              "rank_cap_hit": false,
+              "forced_rank_cap_acceptance": false,
+              "error_estimate_kind": "discarded_SVD_energy_exact_arithmetic",
+              "local_errors": [
+                {
+                  "bond": 3,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.874658530055231e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 2,
+                  "natural_cap": 64,
+                  "epsilon_rank": 60,
+                  "retained_rank": 60,
+                  "discarded_svd_tail_norm": 4.16988334772917e-15,
+                  "local_tolerance": 5.874658530055231e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 1,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.874658530055231e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                }
+              ],
+              "ranks": [
+                8,
+                60,
+                8
+              ],
+              "tolerance_met": true,
+              "empirical_tolerance_met": null,
+              "input_norm": 1.0175207051173556,
+              "local_threshold": 5.874658530055231e-13,
+              "absolute_error": 4.16988334772917e-15,
+              "relative_error": 4.098082060402139e-15,
+              "error_note": "Discarded orthogonal SVD energy; QR/SVD floating-point errors are additional"
+            },
+            "purpose": "restart",
+            "source_iteration": 72,
+            "applied_at_iteration": 72,
+            "assembly": "sequential_TT_round",
+            "output_rank": 60
+          },
+          {
+            "stats": {
+              "method": "deterministic_TT_SVD",
+              "calls": 18,
+              "single_calls": 0,
+              "sum_calls": 18,
+              "failures": 0,
+              "seconds": 0.04433879999999846,
+              "max_output_rank": 60,
+              "rank_cap": 64,
+              "rank_cap_hits": 0,
+              "rank_cap_hit_calls": 0,
+              "forced_rank_cap_acceptances": 0,
+              "forced_rank_cap_acceptance_calls": 0,
+              "tolerance_unmet_calls": 0,
+              "cap_policy": "accept_user_cap_and_report_error",
+              "natural_cap_policy": "strict_validation"
+            },
+            "last_info": {
+              "status": "completed",
+              "requested_tolerance": 1e-12,
+              "rank_cap": 64,
+              "rank_cap_hit": false,
+              "forced_rank_cap_acceptance": false,
+              "error_estimate_kind": "discarded_SVD_energy_exact_arithmetic",
+              "local_errors": [
+                {
+                  "bond": 3,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.881622741272295e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 2,
+                  "natural_cap": 64,
+                  "epsilon_rank": 60,
+                  "retained_rank": 60,
+                  "discarded_svd_tail_norm": 4.1675848543623634e-15,
+                  "local_tolerance": 5.881622741272295e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 1,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.881622741272295e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                }
+              ],
+              "ranks": [
+                8,
+                60,
+                8
+              ],
+              "tolerance_met": true,
+              "empirical_tolerance_met": null,
+              "input_norm": 1.0187269418836153,
+              "local_threshold": 5.881622741272295e-13,
+              "absolute_error": 4.1675848543623634e-15,
+              "relative_error": 4.090973432641865e-15,
+              "error_note": "Discarded orthogonal SVD energy; QR/SVD floating-point errors are additional"
+            },
+            "purpose": "restart",
+            "source_iteration": 90,
+            "applied_at_iteration": 90,
+            "assembly": "sequential_TT_round",
+            "output_rank": 60
+          },
+          {
+            "stats": {
+              "method": "deterministic_TT_SVD",
+              "calls": 16,
+              "single_calls": 0,
+              "sum_calls": 16,
+              "failures": 0,
+              "seconds": 0.03895899999999752,
+              "max_output_rank": 61,
+              "rank_cap": 64,
+              "rank_cap_hits": 0,
+              "rank_cap_hit_calls": 0,
+              "forced_rank_cap_acceptances": 0,
+              "forced_rank_cap_acceptance_calls": 0,
+              "tolerance_unmet_calls": 0,
+              "cap_policy": "accept_user_cap_and_report_error",
+              "natural_cap_policy": "strict_validation"
+            },
+            "last_info": {
+              "status": "completed",
+              "requested_tolerance": 1e-12,
+              "rank_cap": 64,
+              "rank_cap_hit": false,
+              "forced_rank_cap_acceptance": false,
+              "error_estimate_kind": "discarded_SVD_energy_exact_arithmetic",
+              "local_errors": [
+                {
+                  "bond": 3,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.879541696367611e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 2,
+                  "natural_cap": 64,
+                  "epsilon_rank": 60,
+                  "retained_rank": 60,
+                  "discarded_svd_tail_norm": 2.0880551763324222e-14,
+                  "local_tolerance": 5.879541696367611e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 1,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.879541696367611e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                }
+              ],
+              "ranks": [
+                8,
+                60,
+                8
+              ],
+              "tolerance_met": true,
+              "empirical_tolerance_met": null,
+              "input_norm": 1.0183664943328408,
+              "local_threshold": 5.879541696367611e-13,
+              "absolute_error": 2.0880551763324222e-14,
+              "relative_error": 2.0503965791808216e-14,
+              "error_note": "Discarded orthogonal SVD energy; QR/SVD floating-point errors are additional"
+            },
+            "purpose": "restart",
+            "source_iteration": 106,
+            "applied_at_iteration": 106,
+            "assembly": "sequential_TT_round",
+            "output_rank": 60
+          },
+          {
+            "stats": {
+              "method": "deterministic_TT_SVD",
+              "calls": 14,
+              "single_calls": 0,
+              "sum_calls": 14,
+              "failures": 0,
+              "seconds": 0.03884190000000132,
+              "max_output_rank": 61,
+              "rank_cap": 64,
+              "rank_cap_hits": 0,
+              "rank_cap_hit_calls": 0,
+              "forced_rank_cap_acceptances": 0,
+              "forced_rank_cap_acceptance_calls": 0,
+              "tolerance_unmet_calls": 0,
+              "cap_policy": "accept_user_cap_and_report_error",
+              "natural_cap_policy": "strict_validation"
+            },
+            "last_info": {
+              "status": "completed",
+              "requested_tolerance": 1e-12,
+              "rank_cap": 64,
+              "rank_cap_hit": false,
+              "forced_rank_cap_acceptance": false,
+              "error_estimate_kind": "discarded_SVD_energy_exact_arithmetic",
+              "local_errors": [
+                {
+                  "bond": 3,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.879818005806923e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 2,
+                  "natural_cap": 64,
+                  "epsilon_rank": 60,
+                  "retained_rank": 60,
+                  "discarded_svd_tail_norm": 3.749040344270668e-14,
+                  "local_tolerance": 5.879818005806923e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                },
+                {
+                  "bond": 1,
+                  "natural_cap": 8,
+                  "epsilon_rank": 8,
+                  "retained_rank": 8,
+                  "discarded_svd_tail_norm": 0.0,
+                  "local_tolerance": 5.879818005806923e-13,
+                  "local_tolerance_met": true,
+                  "rank_cap_hit": false,
+                  "forced_rank_cap_acceptance": false
+                }
+              ],
+              "ranks": [
+                8,
+                60,
+                8
+              ],
+              "tolerance_met": true,
+              "empirical_tolerance_met": null,
+              "input_norm": 1.0184143525315907,
+              "local_threshold": 5.879818005806923e-13,
+              "absolute_error": 3.749040344270668e-14,
+              "relative_error": 3.68125246364728e-14,
+              "error_note": "Discarded orthogonal SVD energy; QR/SVD floating-point errors are additional"
+            },
+            "purpose": "final"
+          }
+        ],
+        "image_round_tolerance": null,
+        "image_qr_dropped_column_norms": [],
+        "least_squares": "direct_TTStack_operator_images",
+        "least_squares_has_image_truncation": false,
+        "solution_assembly": "sequential_TT_round",
+        "restart_assembly": "sequential_TT_round",
+        "auxiliary_qr": "incremental_two_pass_MGS",
+        "truncation_tolerance_policy": "fixed_per_call_as_Algorithm_3_1",
+        "stopping_criterion": "direct_small_transformed_residual",
+        "observer_affects_stopping": false,
+        "algorithm_profile": "controlled_restart_operator_reuse",
+        "orthogonalization_window": 1,
+        "rounding_kind": "deterministic",
+        "condition_monitoring": true,
+        "restarting_enabled": true,
+        "whitening_enabled": false,
+        "direction_rescue_enabled": false,
+        "operator_reuse_requested": true,
+        "operator_reuse_enabled": true,
+        "effective_cycle_length": 60,
+        "monitor_every": 8,
+        "timing_policy": "all setup/cache probes, monitored QR, restarts, final updates charged; diagnostic-only checkpoint reconstruction and observer excluded",
+        "final_metrics": {
+          "backward_error": 8.630942949764696e-08,
+          "transformed_relative_residual": 5.016893297045781e-07,
+          "transformed_residual_norm": 5.326446684332759e-07,
+          "solution_norm": 1.0184143525315914,
+          "generalized_nullspace_component": 4.753451959461724e-14,
+          "relative_generalized_nullspace_component": 4.6675029153364874e-14
+        },
+        "worker_wall_seconds": 3.4633283,
+        "actual_accuracy_target_met": false,
+        "seed": 0,
+        "target": 1e-08
+      }
+    }
+  ]
+}

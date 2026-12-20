@@ -1,0 +1,2 @@
+﻿case,method,gpu,status,directions,attempted,round_eps,rank_cap,solution_eps,online,extra,wall,verification_seconds,residual,dense_check,sketch_residual,peak_basis_MiB,gpu_peak_allocated_GiB,peak_rank,basis_rank,solution_rank,expansions,failure_phase,reason
+overflow,sync1728,NVIDIA A100-SXM4-80GB,iteration_limit,300,300,1e-06,1728,1e-06,154.7158605720001,9.919756753999877,164.6356342539999,0.039122179999935724,0.0003350447403004291,0.00033504474030089556,0.00015426045605744523,43436.1591796875,57.22135591506958,1646,1646,718,33,,

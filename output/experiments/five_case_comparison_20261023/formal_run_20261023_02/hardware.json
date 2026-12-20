@@ -1,0 +1,11 @@
+{
+  "recorded_at": "2026-10-23T13:56:03.0032641+08:00",
+  "processor": {
+    "Name": "AMD Ryzen 5 6600H with Radeon Graphics         ",
+    "NumberOfCores": 6,
+    "NumberOfLogicalProcessors": 12
+  },
+  "physical_memory_bytes": 16361480192,
+  "solver_threads": 1,
+  "note": "Hardware metadata only; algorithm timings exclude offline diagnostic evaluation as documented in README."
+}

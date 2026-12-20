@@ -1,0 +1,48 @@
+{
+  "family": "neumann",
+  "shape": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+  ],
+  "N": 61917364224,
+  "n": 12,
+  "d": 10,
+  "index": 1,
+  "problem_seed": 2026,
+  "parameters": {
+    "n": 12,
+    "d": 10,
+    "seed": 2026,
+    "reference_terms": 3,
+    "null_component": 0.1,
+    "diffusion": 1.0
+  },
+  "operator": "diffusion * Neumann Kronecker sum / (4*d)",
+  "operator_ranks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "reference_max_rank": 3,
+  "rhs": "b = A*x_star + null_component*q; A^index*q = 0",
+  "reference": "x_star = A^D*b is manufactured, and is never used by the solver",
+  "null_basis_kind": "orthonormal nullspace basis",
+  "dense_global_objects": false,
+  "boundary": "homogeneous Neumann",
+  "symmetric": true,
+  "core_input_sha256": "b6f8a8beb889d7d16c26e1240f6e0b13eebb3ee9d8b4f3e8a3c8cd37d251923a"
+}

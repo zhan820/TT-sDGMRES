@@ -1,0 +1,126 @@
+{
+  "sha256_verified": true,
+  "source_count": 24,
+  "files": [
+    {
+      "source": ".\\experiments\\five_case_comparison_20261023\\backend.py",
+      "snapshot": "workspace\\experiments\\five_case_comparison_20261023\\backend.py",
+      "sha256": "94145c59dab57b073d7ae797ed89c67cb8e9a6d69e64d28e23f39a0e41cf1505"
+    },
+    {
+      "source": ".\\experiments\\five_case_comparison_20261023\\config.py",
+      "snapshot": "workspace\\experiments\\five_case_comparison_20261023\\config.py",
+      "sha256": "1a71e51eaa457e953e442fbc47f31ddd939d2a0adf1a8f7e472053afc6a656ef"
+    },
+    {
+      "source": ".\\experiments\\five_case_comparison_20261023\\metrics.py",
+      "snapshot": "workspace\\experiments\\five_case_comparison_20261023\\metrics.py",
+      "sha256": "000774fe3e56f251f428540788faf69dae4d83c2dabf78bed24856faff95bf39"
+    },
+    {
+      "source": ".\\experiments\\five_case_comparison_20261023\\plotting.py",
+      "snapshot": "workspace\\experiments\\five_case_comparison_20261023\\plotting.py",
+      "sha256": "ddca146587443d64e73c5ec5e7f40c5a1a83eea6926366c9b3e7cb5bb71a3515"
+    },
+    {
+      "source": ".\\experiments\\five_case_comparison_20261023\\run.py",
+      "snapshot": "workspace\\experiments\\five_case_comparison_20261023\\run.py",
+      "sha256": "20642c09a56b113644ec97a1d452f8c4e2de60283c2541688315dcade4c37c5c"
+    },
+    {
+      "source": ".\\experiments\\five_case_comparison_20261023\\solvers.py",
+      "snapshot": "workspace\\experiments\\five_case_comparison_20261023\\solvers.py",
+      "sha256": "1e2c45fc9b84682875e4bd9d2c493174b905d0579aa0c75bc2bf91d2e3f3db89"
+    },
+    {
+      "source": ".\\experiments\\five_case_comparison_20261023\\__init__.py",
+      "snapshot": "workspace\\experiments\\five_case_comparison_20261023\\__init__.py",
+      "sha256": "9d1f10f755e24d0ca7202c72d811d6c076c47d991c6918f88bfa65f5367d34ff"
+    },
+    {
+      "source": ".\\experiments\\five_case_comparison_20261023\\cases\\convection_diffusion.py",
+      "snapshot": "workspace\\experiments\\five_case_comparison_20261023\\cases\\convection_diffusion.py",
+      "sha256": "77ae161cc480aa4fe7fc8643562cbb783df90c3e7fef9132be22add21a424bd2"
+    },
+    {
+      "source": ".\\experiments\\five_case_comparison_20261023\\cases\\coupled_diffusion.py",
+      "snapshot": "workspace\\experiments\\five_case_comparison_20261023\\cases\\coupled_diffusion.py",
+      "sha256": "8e2b0d3fbf05d1c865204302cbda4003d6bbc6fd233efa9c34e1b90dc5fd8581"
+    },
+    {
+      "source": ".\\experiments\\five_case_comparison_20261023\\cases\\jordan.py",
+      "snapshot": "workspace\\experiments\\five_case_comparison_20261023\\cases\\jordan.py",
+      "sha256": "d4155af8374ba3c78a583b66fa72fb97d3e79295c023c6d6692684ef964dcad9"
+    },
+    {
+      "source": ".\\experiments\\five_case_comparison_20261023\\cases\\markov.py",
+      "snapshot": "workspace\\experiments\\five_case_comparison_20261023\\cases\\markov.py",
+      "sha256": "967645b5a2185c35ae5818f7e97698cb5a0d9c657a0516975910df64d04edaac"
+    },
+    {
+      "source": ".\\experiments\\five_case_comparison_20261023\\cases\\neumann.py",
+      "snapshot": "workspace\\experiments\\five_case_comparison_20261023\\cases\\neumann.py",
+      "sha256": "cf3697ed440e05202fa44d8e2740d1d94e0c86424cce57f6a74734af5246bc5e"
+    },
+    {
+      "source": ".\\experiments\\five_case_comparison_20261023\\cases\\_common.py",
+      "snapshot": "workspace\\experiments\\five_case_comparison_20261023\\cases\\_common.py",
+      "sha256": "0659c22099f33982152b7e4f2cbf2821b2d23f527872e5678f5e33a81a49dbd5"
+    },
+    {
+      "source": ".\\experiments\\five_case_comparison_20261023\\cases\\__init__.py",
+      "snapshot": "workspace\\experiments\\five_case_comparison_20261023\\cases\\__init__.py",
+      "sha256": "d68cb3b0d909d8a892eb22db534dbdc5aaaaa6060b1bfc278088cf725a3aa696"
+    },
+    {
+      "source": ".\\experiments\\five_case_comparison_20261023\\tests\\test_cases.py",
+      "snapshot": "workspace\\experiments\\five_case_comparison_20261023\\tests\\test_cases.py",
+      "sha256": "75e2ff9d0f6a67e47e1b85c1677943e79e8a8cb2e13d5ef74c7a2610566f5d3e"
+    },
+    {
+      "source": ".\\experiments\\five_case_comparison_20261023\\tests\\test_metrics.py",
+      "snapshot": "workspace\\experiments\\five_case_comparison_20261023\\tests\\test_metrics.py",
+      "sha256": "d6f5b92722a383fabf1079a47add09cb9188bd6e123dfc9e01ba58316956967d"
+    },
+    {
+      "source": ".\\experiments\\five_case_comparison_20261023\\tests\\test_solvers.py",
+      "snapshot": "workspace\\experiments\\five_case_comparison_20261023\\tests\\test_solvers.py",
+      "sha256": "13ac01a4eb59ed010b7b2df3282b90bb17862af3afae626cacf9187d96d9c2ae"
+    },
+    {
+      "source": ".\\experiments\\five_case_comparison_20261023\\tests\\__init__.py",
+      "snapshot": "workspace\\experiments\\five_case_comparison_20261023\\tests\\__init__.py",
+      "sha256": "5faebe16733fbe46d08088bdbd104ace807c77d2d838209daadb62595c21a816"
+    },
+    {
+      "source": "pytorch_version\\tt_core.py",
+      "snapshot": "external\\a6fec3beb53c\\tt_core.py",
+      "sha256": "a6fec3beb53c7210e649e6d7b477bc2d88b4babf9751de5d8df4f4aca5d901f0"
+    },
+    {
+      "source": ".\\experiments\\preventive_stability_20261021\\oversampled_round.py",
+      "snapshot": "workspace\\experiments\\preventive_stability_20261021\\oversampled_round.py",
+      "sha256": "3487c29172d0fed02a68ad290aab5c14addd5e4819ca1614826dd45944fe0b46"
+    },
+    {
+      "source": ".\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "snapshot": "workspace\\experiments\\rounding_comparison_20261016\\random_round.py",
+      "sha256": "378d5270d3763a4303307bebddfd3c36e6a862ab2f2b29c718f80f9c819093ba"
+    },
+    {
+      "source": ".\\experiments\\ttstack_paper_sync_20261018\\fused_sketch.py",
+      "snapshot": "workspace\\experiments\\ttstack_paper_sync_20261018\\fused_sketch.py",
+      "sha256": "61d74569d57f3adca92d3a48317975b47225fc5c5dbb70aad703eee42b11c670"
+    },
+    {
+      "source": ".\\experiments\\sketch_scaling_20261018\\bounded_sketches.py",
+      "snapshot": "workspace\\experiments\\sketch_scaling_20261018\\bounded_sketches.py",
+      "sha256": "86c45ef62dbefb4a860fab4205eb2e8a96de86dae3984e966c7f12c1f9d34e16"
+    },
+    {
+      "source": ".\\experiments\\sketch_comparison_20261018\\sketches.py",
+      "snapshot": "workspace\\experiments\\sketch_comparison_20261018\\sketches.py",
+      "sha256": "a7c3cb4aaca9cf5735ecee8ed6b58ab19d1e64df83ac664418f2891a07e9d041"
+    }
+  ]
+}

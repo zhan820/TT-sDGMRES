@@ -1,0 +1,2 @@
+﻿case,seed,method,iterations,status,reconstruction,seconds,sketch_residual,actual_residual,forward_error,null_leakage,final_condition,peak_condition,restarts,white_activations,rescue,peak_rank
+N8x4,107,rescue,86,sketch_tolerance_met,ok,1.8084698999999986,6.810759514936792e-10,7.634120926765854e-10,4.185901207707999e-08,9.624883758835284e-14,242.9691562919563,2114414.028899198,2,2,True,64

@@ -1,0 +1,15 @@
+{
+  "planned_runs": 3,
+  "recorded_cases": 3,
+  "completed_solves": 3,
+  "converged": 3,
+  "all_cases_recorded": true,
+  "environment": {
+    "device": "cpu",
+    "torch": "2.7.0+cpu",
+    "python": "3.9.13 (main, Aug 25 2022, 23:51:50) [MSC v.1916 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "dtype": "float64",
+    "cpu_threads": 2
+  }
+}

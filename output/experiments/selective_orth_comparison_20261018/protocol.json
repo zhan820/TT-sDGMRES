@@ -1,0 +1,106 @@
+{
+  "cases": [
+    {
+      "name": "N10x4",
+      "n": 10,
+      "d": 4,
+      "seed": 102,
+      "family": "neumann"
+    },
+    {
+      "name": "N12x5",
+      "n": 12,
+      "d": 5,
+      "seed": 105,
+      "family": "neumann"
+    },
+    {
+      "name": "J10x4",
+      "n": 10,
+      "d": 4,
+      "seed": 109,
+      "family": "jordan_neumann"
+    }
+  ],
+  "seed_pairs": [
+    [
+      107,
+      20261018
+    ],
+    [
+      131,
+      20261019
+    ],
+    [
+      163,
+      20261020
+    ]
+  ],
+  "settings": {
+    "maxit": 160,
+    "tol": 1e-09,
+    "round_eps": 1e-11,
+    "window": 1,
+    "rounding": "randomized",
+    "max_seconds": 240.0,
+    "max_basis_bytes": 536870912,
+    "image_contraction": "fused"
+  },
+  "threshold": 0.1,
+  "sketch": "orthogonal TTStack R=8, P=48, s=384; unrounded fused S A^(a+1) v",
+  "inner_round": "unchanged adaptive KRP, initial=8 increment=8 validation=16 safety=0.5",
+  "selective": "latest1 + top2 old exact TT correlations >0.1 + atmost1 selected repair",
+  "timing": "setup + entire solver + final reconstruction; excludes problem generation, warmup, diagnostics",
+  "orth_timing": "entire next_basis call incl initial Av rounding, screening, corrections, norm, normalization",
+  "prefix": "first20 LS steps: excludes final reconstruction and includes19 next_basis calls",
+  "randomness": "same initial sketch and round seeds per pair; extra rounding consumes additional draws, so later streams diverge",
+  "scheduling": "sequential runs, shuffled pairs and arm order; three paired seeds per case",
+  "stopping": "only direct sketch LS residual; no physical residual test in solver",
+  "diagnostics": "post-run transformed residual and known Drazin forward error only",
+  "hardware": {
+    "platform": "Windows-10-10.0.26200-SP0",
+    "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+    "cpu_count": 12,
+    "torch": "2.7.0+cpu",
+    "numpy": "1.21.5",
+    "python": "3.9.13 (main, Aug 25 2022, 23:51:50) [MSC v.1916 64 bit (AMD64)]",
+    "torch_threads": 1,
+    "blas": [
+      {
+        "filepath": ".\\Library\\bin\\mkl_rt.1.dll",
+        "prefix": "mkl_rt",
+        "user_api": "blas",
+        "internal_api": "mkl",
+        "version": "2021.4-Product",
+        "num_threads": 1,
+        "threading_layer": "sequential"
+      },
+      {
+        "filepath": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\lib\\libiomp5md.dll",
+        "prefix": "libiomp",
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "version": null,
+        "num_threads": 1
+      },
+      {
+        "filepath": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\lib\\libiompstubs5md.dll",
+        "prefix": "libiomp",
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "version": null,
+        "num_threads": 1
+      }
+    ]
+  },
+  "source_hashes": {
+    ".\\experiments\\selective_orth_comparison_20261018\\run_comparison.py": "2ce73843ce9e6c2026199712288445ce19dd94abc44695a0f18e1df3fbdb7ad2",
+    ".\\experiments\\selective_orth_comparison_20261018\\orthogonalization.py": "913bb9d66deffeb418720510119513f28a52d1ecf63c6fa549ab910589a565b6",
+    ".\\experiments\\sketch_comparison_20261018\\problem_solver.py": "8ff32a6f017199db5770db9a5966a15514b2d2aec1fe150d47afaa1067709e33",
+    ".\\experiments\\sketch_scaling_20261018\\bounded_sketches.py": "86c45ef62dbefb4a860fab4205eb2e8a96de86dae3984e966c7f12c1f9d34e16",
+    ".\\experiments\\sketch_comparison_20261018\\sketches.py": "a7c3cb4aaca9cf5735ecee8ed6b58ab19d1e64df83ac664418f2891a07e9d041",
+    ".\\experiments\\ttstack_paper_sync_20261018\\fused_sketch.py": "61d74569d57f3adca92d3a48317975b47225fc5c5dbb70aad703eee42b11c670",
+    ".\\experiments\\rounding_comparison_20261016\\random_round.py": "378d5270d3763a4303307bebddfd3c36e6a862ab2f2b29c718f80f9c819093ba",
+    "pytorch_version\\tt_core.py": "a6fec3beb53c7210e649e6d7b477bc2d88b4babf9751de5d8df4f4aca5d901f0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "executed_sources": "executed_sources/ contains files matching protocol source_hashes",
+  "post_benchmark_change": "Custom apply-only sketches without metadata remain compatible with auto mode; explicit contraction modes measured in the benchmark are unaffected. Added public-entry and compatibility tests.",
+  "current_source_hashes": {
+    "experiments\\ttstack_paper_sync_20261018\\run_comparison.py": "15bf5958b99052e27bf58ba7d3d2d5cd88a03b47850d222e59036a99128acf8c",
+    "experiments\\ttstack_paper_sync_20261018\\fused_sketch.py": "61d74569d57f3adca92d3a48317975b47225fc5c5dbb70aad703eee42b11c670",
+    "experiments\\sketch_comparison_20261018\\problem_solver.py": "8ff32a6f017199db5770db9a5966a15514b2d2aec1fe150d47afaa1067709e33",
+    "experiments\\sketch_comparison_20261018\\sketches.py": "a7c3cb4aaca9cf5735ecee8ed6b58ab19d1e64df83ac664418f2891a07e9d041",
+    "experiments\\sketch_scaling_20261018\\bounded_sketches.py": "86c45ef62dbefb4a860fab4205eb2e8a96de86dae3984e966c7f12c1f9d34e16",
+    "experiments\\rounding_comparison_20261016\\random_round.py": "378d5270d3763a4303307bebddfd3c36e6a862ab2f2b29c718f80f9c819093ba"
+  },
+  "new_tests_passed": 18,
+  "legacy_tests_passed": 12,
+  "formal_runs": 26,
+  "eligible_runs": 26
+}

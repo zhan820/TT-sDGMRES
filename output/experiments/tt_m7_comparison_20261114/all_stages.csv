@@ -1,0 +1,9 @@
+﻿stage,N,method,runs,completed,median_online_seconds,median_projection_seconds,median_drazin_error,max_null_error,statuses
+pilot_20,35831808,随机化 TT-DGMRES,1,0,4.361791700000001,0,0.12847526686121255,5.0089254239607936e-14,iteration_limit
+pilot_20,35831808,随机化 TT-DGMRES + 每10步 M7,1,0,56.0700794,52.198995800000006,0.12847526443954346,2.1546406717168297e-15,iteration_limit
+formal,35831808,随机化 TT-DGMRES,3,0,88.47675240000001,0,0.00034335808019747614,3.1908447375230866e-13,basis_storage_limit/failed/failed
+formal,35831808,随机化 TT-DGMRES + 每10步 M7,3,0,57.931243300000006,53.85658040000001,0.127992129220911,5.041967412616081e-14,failed/failed/failed
+formal_extended,35831808,随机化 TT-DGMRES,3,3,104.96730539999987,0,3.958066829798543e-06,5.978463949528776e-13,converged_transformed_residual/converged_transformed_residual/converged_transformed_residual
+formal_extended,35831808,随机化 TT-DGMRES + 每10步 M7,3,0,378.3732322000001,342.3472881,0.0014626183557075682,6.43164955424644e-14,failed/failed/failed
+small_tt_control,1296,随机化 TT-DGMRES,3,3,1.1445085999999964,0,2.2791784127297796e-07,4.7452751557221566e-11,converged_transformed_residual/converged_transformed_residual/converged_transformed_residual
+small_tt_control,1296,随机化 TT-DGMRES + 每10步 M7,3,3,5.292084900000004,4.1138209,1.9924402596765885e-07,6.344966177748472e-11,converged_transformed_residual/converged_transformed_residual/converged_transformed_residual

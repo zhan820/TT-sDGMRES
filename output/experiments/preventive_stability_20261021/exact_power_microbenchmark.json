@@ -1,0 +1,198 @@
+{
+  "validation": [
+    {
+      "family": "neumann",
+      "old_oracle": 5.566927728880953e-16,
+      "new_oracle": 5.552628979966179e-16,
+      "new_old": 3.0228148170042413e-16
+    },
+    {
+      "family": "jordan_neumann",
+      "old_oracle": 6.175217787742956e-16,
+      "new_oracle": 7.422883495295957e-16,
+      "new_old": 4.552137451518858e-16
+    },
+    {
+      "family": "jordan3_neumann",
+      "old_oracle": 5.851570618409467e-16,
+      "new_oracle": 5.277982418769597e-16,
+      "new_old": 4.960476817349195e-16
+    }
+  ],
+  "benchmark": [
+    {
+      "case": "N8x4",
+      "shape": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "input_tt_ranks": [
+        8,
+        8,
+        8
+      ],
+      "relative_difference": 3.540788215493583e-16,
+      "sketch_setup_seconds": 0.003386999999999585,
+      "power_setup_seconds": 0.0009649000000000463,
+      "seconds": {
+        "layered": [
+          0.005196199999999873,
+          0.005428199999999883,
+          0.004652799999999679,
+          0.004491099999999637,
+          0.005455400000000221
+        ],
+        "exact_power": [
+          0.001981900000000092,
+          0.0018978000000000605,
+          0.0017583000000001014,
+          0.0019008999999998721,
+          0.002432099999999604
+        ]
+      },
+      "median_seconds": {
+        "layered": 0.005196199999999873,
+        "exact_power": 0.0019008999999998721
+      },
+      "kernel_speed_ratio": 2.73354726708413,
+      "workspace_prediction_bytes": {
+        "layered": 3450880,
+        "exact_power": 2658304
+      },
+      "sketch_core_bytes": 768000,
+      "input_core_bytes": 9216,
+      "original_operator_bytes": 6144,
+      "specialization": "exact canonical Kronecker-sum power",
+      "exponent": 2,
+      "power_bond": 3,
+      "power_core_bytes": 12288,
+      "local_matrix_bytes": 2048,
+      "truncation": false,
+      "global_dense_operator": false
+    },
+    {
+      "case": "J2_10x4",
+      "shape": [
+        2,
+        10,
+        10,
+        10
+      ],
+      "input_tt_ranks": [
+        8,
+        8,
+        8
+      ],
+      "relative_difference": 4.654118389723846e-16,
+      "sketch_setup_seconds": 0.004317799999999927,
+      "power_setup_seconds": 0.0012631000000000725,
+      "seconds": {
+        "layered": [
+          0.014026599999999778,
+          0.012757899999999989,
+          0.013586399999999887,
+          0.013547099999999812,
+          0.01432689999999992
+        ],
+        "exact_power": [
+          0.002889199999999814,
+          0.0028176000000001977,
+          0.0024888000000000687,
+          0.0028554000000000634,
+          0.002803300000000064
+        ]
+      },
+      "median_seconds": {
+        "layered": 0.013586399999999887,
+        "exact_power": 0.0028176000000001977
+      },
+      "kernel_speed_ratio": 4.821976149914443,
+      "workspace_prediction_bytes": {
+        "layered": 8184704,
+        "exact_power": 4273408
+      },
+      "sketch_core_bytes": 714240,
+      "input_core_bytes": 11008,
+      "original_operator_bytes": 8064,
+      "specialization": "exact canonical Kronecker-sum power",
+      "exponent": 3,
+      "power_bond": 4,
+      "power_core_bytes": 28928,
+      "local_matrix_bytes": 2432,
+      "truncation": false,
+      "global_dense_operator": false
+    },
+    {
+      "case": "J3_8x4",
+      "shape": [
+        3,
+        8,
+        8,
+        8
+      ],
+      "input_tt_ranks": [
+        8,
+        8,
+        8
+      ],
+      "relative_difference": 4.688060063552467e-16,
+      "sketch_setup_seconds": 0.003490999999999911,
+      "power_setup_seconds": 0.001829900000000162,
+      "seconds": {
+        "layered": [
+          0.03138810000000003,
+          0.030953800000000253,
+          0.03050050000000004,
+          0.04282089999999972,
+          0.02844210000000036
+        ],
+        "exact_power": [
+          0.002763799999999872,
+          0.0032658000000003184,
+          0.003000899999999973,
+          0.0029476999999999975,
+          0.003489700000000262
+        ]
+      },
+      "median_seconds": {
+        "layered": 0.030953800000000253,
+        "exact_power": 0.003000899999999973
+      },
+      "kernel_speed_ratio": 10.31483888166901,
+      "workspace_prediction_bytes": {
+        "layered": 13034640,
+        "exact_power": 4271976
+      },
+      "sketch_core_bytes": 614400,
+      "input_core_bytes": 8896,
+      "original_operator_bytes": 5264,
+      "specialization": "exact canonical Kronecker-sum power",
+      "exponent": 4,
+      "power_bond": 5,
+      "power_core_bytes": 28520,
+      "local_matrix_bytes": 1608,
+      "truncation": false,
+      "global_dense_operator": false
+    }
+  ],
+  "configuration": {
+    "repeats": 5,
+    "input_seed": 43,
+    "input_rank": 8,
+    "sketch_seed": 107,
+    "sketch_rows": 480,
+    "sketch": "otts_r8",
+    "validation_rows": 64,
+    "workspace_budget_bytes": 268435456
+  },
+  "timing": "Single CPU thread; one warm-up each; paired shuffled order; preparation separate",
+  "memory": "Explicit tensor workspace estimate only; excludes BLAS packing and persistent input/sketch",
+  "specialization": "Canonical rank-two Kronecker sums only; no truncation; not a general MPO speed guarantee",
+  "source_hashes": {
+    "experiments\\preventive_stability_20261021\\benchmark_exact_power.py": "c6039d1ace6fc9f3494faf0e873f12b023f652e7583c5896a96d98fd44f399cb",
+    "experiments\\preventive_stability_20261021\\exact_power_sketch.py": "86d4235e96a7be4f8d6c9dc136d4eaf33f359957b0f3750a90d04795df8ed764",
+    "experiments\\ttstack_paper_sync_20261018\\fused_sketch.py": "61d74569d57f3adca92d3a48317975b47225fc5c5dbb70aad703eee42b11c670"
+  }
+}

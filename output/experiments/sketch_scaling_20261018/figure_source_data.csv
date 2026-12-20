@@ -1,0 +1,14 @@
+﻿case,seed,N,n,d,baseline_key,ttstack_key,pair_complete,pair_accurate,baseline_status,ttstack_status,baseline_accuracy,ttstack_accuracy,total_ratio,sketch_ratio
+N10x4,107,10000,10,4,N10x4_kr_107,N10x4_ttstack_r8_107,True,True,completed,completed,True,True,0.8758622152084482,0.507406241029151
+N10x4,131,10000,10,4,N10x4_kr_131,N10x4_ttstack_r8_131,True,True,completed,completed,True,True,0.8540448328633362,0.518272784836621
+N10x4,163,10000,10,4,N10x4_kr_163,N10x4_ttstack_r8_163,True,True,completed,completed,True,True,0.8702014187358708,0.5036701308043845
+N10x4,197,10000,10,4,N10x4_kr_197,N10x4_ttstack_r8_197,True,True,completed,completed,True,True,0.8735867947378625,0.5281538318534175
+N10x4,229,10000,10,4,N10x4_kr_229,N10x4_ttstack_r8_229,True,True,completed,completed,True,True,0.8568328196289713,0.5152363074489389
+N12x5,107,248832,12,5,N12x5_kr_107,N12x5_ttstack_r8_107,True,True,completed,completed,True,True,0.7404627937615569,0.3531155054155725
+N12x5,131,248832,12,5,N12x5_kr_131,N12x5_ttstack_r8_131,True,True,completed,completed,True,True,0.7868716628845059,0.3862735814133881
+N12x5,163,248832,12,5,N12x5_kr_163,N12x5_ttstack_r8_163,True,True,completed,completed,True,True,0.7875384605072127,0.39729449262118094
+N12x5,197,248832,12,5,N12x5_kr_197,N12x5_ttstack_r8_197,True,True,completed,completed,True,True,0.744495570659575,0.3670287575813377
+N12x5,229,248832,12,5,N12x5_kr_229,N12x5_ttstack_r8_229,True,True,completed,completed,True,True,0.7483422866780115,0.3533992880713236
+N16x5,107,1048576,16,5,N16x5_kr_107,N16x5_ttstack_r8_107,True,True,completed,completed,True,True,0.923231187146067,0.7533896117235176
+N16x5,131,1048576,16,5,N16x5_kr_131,N16x5_ttstack_r8_131,True,True,completed,completed,True,True,0.9213487171467089,0.7572718944404673
+N16x5,163,1048576,16,5,N16x5_kr_163,N16x5_ttstack_r8_163,True,True,completed,completed,True,True,0.9265400097134117,0.7673709322057751

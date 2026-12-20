@@ -1,0 +1,18 @@
+[
+  {
+    "iteration": 1,
+    "sketched_residual": 0.21336491720656947,
+    "basis_rank": 33,
+    "next_basis_rank": 55,
+    "condition": 1.0,
+    "condition_nonfinite": false,
+    "next_norm": 2.7425619167368045,
+    "elapsed_seconds": 0.49488639999999995,
+    "cached_directions": 1,
+    "cumulative_sample_bytes": 2297154,
+    "orthogonalization": "ell=1",
+    "sketch_rows": 400,
+    "sketch_R": 1,
+    "sketch_P": 400
+  }
+]

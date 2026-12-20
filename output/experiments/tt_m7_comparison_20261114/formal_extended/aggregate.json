@@ -1,0 +1,20 @@
+[
+  {
+    "method": "m7_every10",
+    "runs": 3,
+    "converged": 0,
+    "median_online_seconds": 378.3732322000001,
+    "median_projection_seconds": 342.3472881,
+    "median_drazin_error": 0.0014626183557075682,
+    "max_null_error": 6.43164955424644e-14
+  },
+  {
+    "method": "plain",
+    "runs": 3,
+    "converged": 3,
+    "median_online_seconds": 104.96730539999987,
+    "median_projection_seconds": 0.0,
+    "median_drazin_error": 3.958066829798543e-06,
+    "max_null_error": 5.978463949528776e-13
+  }
+]

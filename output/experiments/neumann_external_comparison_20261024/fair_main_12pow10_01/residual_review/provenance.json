@@ -1,0 +1,56 @@
+{
+  "raw_results_sha256": "2dbae93408aae2ce82336c8b67e3d71c8cb6f11b98dd80910f20952b3e71c349",
+  "source_sha256": "08f76d94f837a220fdd713dbe4072f651d44b35c48a33fc2002d0b11336977b7",
+  "no_solver_reruns": true,
+  "original_results_unchanged": true,
+  "terminal_sidecar": {
+    "available": true,
+    "path": ".\\output\\experiments\\neumann_external_comparison_20261024\\fair_main_12pow10_01\\streaming_terminal_diagnostics.json",
+    "sha256": "2cdeec51ba9bb24e939e6661d6bec2c1943889806940a6a8fc168825d4820726",
+    "source_sha256": "5ac9f93536f02c810fa1e795f610499c72cabd3d84bee34a51dab4a252bb708d",
+    "source_settings_sha256": "cbf11c3d1cc51c807d775b9bbb89aa4925d51df741ed3863563f3258f4d31394",
+    "source_results_sha256": "2dbae93408aae2ce82336c8b67e3d71c8cb6f11b98dd80910f20952b3e71c349",
+    "source_results_match_plotted_results": true,
+    "evaluation_scope": "actual saved terminal solutions only; no iteration histories reconstructed",
+    "checks": {
+      "results_hash_matches": true,
+      "settings_hash_matches": true,
+      "problem_parameters_match": true,
+      "no_solver_rerun": true
+    },
+    "solution_checks": {
+      "amen": {
+        "file": ".\\output\\experiments\\neumann_external_comparison_20261024\\fair_main_12pow10_01\\amen_solution.pt",
+        "sidecar_solution_sha256": "e08ade111f0ab5afb1bb8e0ffe82c102854e0a792d9aafae1fa4c3f92c7d62e8",
+        "matches": true
+      },
+      "mals": {
+        "file": ".\\output\\experiments\\neumann_external_comparison_20261024\\fair_main_12pow10_01\\mals_solution.pt",
+        "sidecar_solution_sha256": "7a30e2a314bdf12f95e4f03b87b37190ba1eb61935220046421951bd1d4aa7d9",
+        "matches": true
+      },
+      "ours": {
+        "file": ".\\output\\experiments\\neumann_external_comparison_20261024\\fair_main_12pow10_01\\ours_solution.pt",
+        "sidecar_solution_sha256": "1f0267c5a32032a5ce6b28cf9f6d173255037d03cee83bb8c8183666979f4dba",
+        "matches": true
+      },
+      "paper_sgmres": {
+        "file": ".\\output\\experiments\\neumann_external_comparison_20261024\\fair_main_12pow10_01\\paper_sgmres_solution.pt",
+        "sidecar_solution_sha256": "61cbb4694be1bd60f97169b447a0f49640cad1e5b92c12f51e8b0a1dcaf44915",
+        "matches": true
+      },
+      "tt_dgmres": {
+        "file": ".\\output\\experiments\\neumann_external_comparison_20261024\\fair_main_12pow10_01\\tt_dgmres_solution.pt",
+        "sidecar_solution_sha256": "a3f7f62d11d8dc3c4e961cea3d5390dde7fa286da0a97e914b7adab7db0af370",
+        "matches": true
+      }
+    }
+  },
+  "plots": [
+    ".\\output\\experiments\\neumann_external_comparison_20261024\\fair_main_12pow10_01\\residual_review\\neumann_residual_vs_candidate_time.png",
+    ".\\output\\experiments\\neumann_external_comparison_20261024\\fair_main_12pow10_01\\residual_review\\neumann_residual_vs_algorithm_time.png",
+    ".\\output\\experiments\\neumann_external_comparison_20261024\\fair_main_12pow10_01\\residual_review\\neumann_residual_vs_krylov_steps.png",
+    ".\\output\\experiments\\neumann_external_comparison_20261024\\fair_main_12pow10_01\\residual_review\\neumann_residual_vs_als_sweeps.png",
+    ".\\output\\experiments\\neumann_external_comparison_20261024\\fair_main_12pow10_01\\residual_review\\neumann_solution_error_vs_algorithm_time.png"
+  ]
+}

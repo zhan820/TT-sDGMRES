@@ -1,0 +1,2814 @@
+{
+  "metadata": {
+    "purpose": "per-step true transformed residual diagnostic; not timing data",
+    "selection": {
+      "N": 1024,
+      "dims": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "zero_amplitude": 1.0,
+      "methods": [
+        "dgmres",
+        "tt_dgmres",
+        "tt_sdgmres"
+      ],
+      "seed": 0
+    },
+    "planned_runs": 12,
+    "requested_gpu": "NVIDIA T4",
+    "formal_reference_gpu": "Tesla T4",
+    "archived_source_hashes": {
+      "tt_ops.py": "93201ded63ec91b22b2f5345c2d4ce45c44776f2902b08e3cbead0ad721a3061",
+      "solvers.py": "3bb32d09dff6983273ef82458f92e341c444923aa1ff9307b5fd1c93642abdf8",
+      "problems.py": "b7b9339c21b74b7c044f865885db6c9beb1571e42bd910ea9cc475956a5eacf5",
+      "run_experiment.py": "436dfc542afbef76a23a6b3a621e2871945f0209c482c10f0266e784007d5e90",
+      "plot_results.py": "86825618a4ccd4356f283a41c88676dc6d634dc5e91f85a9332ef6463f2d4030"
+    },
+    "instrumented_solver_sha256": "ba59dfb292b81579cda372cde0f873b89f1273a0aacdd4a9d8f049821768c492",
+    "diagnostic_script_sha256": "b92535b19c4ebc71b5f5680e7597702f7770ae0ad078a6b82a0707e2de210995",
+    "instrumentation_ast_restore_passed": true,
+    "reference_file_hashes": {
+      "manifest.json": "b2a63db43d165c906f4951ffd68cbdaa9f70d05e1911e78d63784f03921dc213",
+      "results.jsonl": "2eba0f466ac12cdf6074fbb7cc632b4aa201a58137c6d53ad440c451554350a9",
+      "results.csv": "6db189cddece1bfef36a8796f07f887a6f902dae84bc599455bd7ff6c1e29a56",
+      "environment.json": "db00df37e9f2666f0af2e02bb948085a7f9275adb9decfbb4d3d8ea8f3fe1c22",
+      "histories/a83fadcebb7bffd3.json": "935651930887519ebe9ef5630571043d944f8f3b4d264530a55669209644a1e2",
+      "solutions/a83fadcebb7bffd3.npy": "4ced0d34d803436ff54c7cea586760e9e30b35dd7e7540aa666865a8fc2a05ab",
+      "histories/3ed9a9d2f303fa4c.json": "11f2de0fe3cdb6a7bf3bd003651fed38870d9e5156170b8bd30d40fde7565cc7",
+      "solutions/3ed9a9d2f303fa4c.npy": "4b081ee17c227a653bfaf776cc6dc66de8a54d2fdd7a04cd3daf1efc43ce88eb",
+      "histories/71361ec7feea838f.json": "a3b7826b2cf586ea93044b591f67253edbf95acaf40d4c4b6234d9f6af087981",
+      "solutions/71361ec7feea838f.npy": "ca1cb4fb70be55984d0c92f4942835d4c4f66e4439f323982ba26243708245ba",
+      "histories/a5ab4c7dad71a644.json": "cc89e1b90a7ca801985fe6ac03b1979ab35b5706775f0bf45a503f6cc43a6cda",
+      "solutions/a5ab4c7dad71a644.npy": "13c7966cb1d944facecfd68a1e818433c7707524d8f801509a345c70b52b3d41",
+      "histories/2dee066ea07d24d4.json": "2a7910b70b0184b56df25a66548f5810eb39e748935c07f7f0194c1211a8fae6",
+      "solutions/2dee066ea07d24d4.npy": "9f959faaab443bc156ca95971b01d3cc374c033594877609ccd034630647fb47",
+      "histories/4ca7c2a3136f37b8.json": "0ae899f6291a20577b01f2f4c6577cf936b16691c7fea7c4bc492f31b40bcd1b",
+      "solutions/4ca7c2a3136f37b8.npy": "5f7d7b18d3da1fc63935d7df431d522654c743896ac944a8d785cef0faa041a7",
+      "histories/e36bde962ce03156.json": "508c1ab09eef27f78b8b430aea036c10bda6ee8a04558802b8a3bfbf87ba4487",
+      "solutions/e36bde962ce03156.npy": "15f8d39ba660dc53558c2bba39898178d967e6cada04e67a0c6b3e6224a60846",
+      "histories/d73763eae9f390f5.json": "7866504340ab47123d7774871a19141c79f2787040ba68c0242afca9e934ca02",
+      "solutions/d73763eae9f390f5.npy": "5d8e4f04fd1475a59431b6d0b6a38a1ee68ffa68d0f9856e6e5890cf73de49fb",
+      "histories/c9c3eb83098eceeb.json": "b81a2c076f9b408ac2504cd4ecbe5814066a2c31beab74582c3a8ad4787e41c8",
+      "solutions/c9c3eb83098eceeb.npy": "5d0b3d98374d88f9976c892d8b665875ffdc01777acc7842536e609ac515ad10",
+      "histories/fa9088c030aa6c7e.json": "643bedd141bc672c01b06d5b84f844a02ce25d3bd7fa4e7775bdfa7ed1576fef",
+      "solutions/fa9088c030aa6c7e.npy": "36626e58aa35c37d9b0c490f789d45e3c76087ec66b9c3d4ed6e18eece3b24c4",
+      "histories/063d2c023a01064e.json": "a3ba073219603fc2eec5d8439285b1599bcfde484065e9fca49cf50aab6d1fb4",
+      "solutions/063d2c023a01064e.npy": "9462ef13ce304bb2f5fb80757998e71447571c92a38ba2654d7bb8efeebbcd4f",
+      "histories/c12954e4c346bd38.json": "7554ffe8fe5c9116b0a700cf2afb905027e59fcd07044112e9b04c8f42161c07",
+      "solutions/c12954e4c346bd38.npy": "116b8279767cdbdd4886d27e8ec2d2dd3fc786e450fc4b91e694461acb1813d8"
+    },
+    "verification_tolerances": {
+      "history_rtol": 5e-10,
+      "history_atol": 5e-14,
+      "solution_relative_difference": 5e-12
+    },
+    "trace_definition": "norm(A^a(b-A*x_k))/norm(A^a*b), including sequential TT reconstruction rounding",
+    "iteration_axis": "cumulative Arnoldi steps; initial and every solved least-squares step",
+    "diagnostic_policy": "extra candidates never alter x, basis, model stopping, counters or sketch generators"
+  },
+  "environment": {
+    "gpu": "Tesla T4",
+    "dtype": "float64",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "cpu_threads": 2
+  },
+  "complete": true,
+  "records": [
+    {
+      "run_key": "a83fadcebb7bffd3",
+      "method": "dgmres",
+      "index": 1,
+      "N": 1024,
+      "dims": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "zero_amplitude": 1.0,
+      "seed": 0,
+      "iterations": 20,
+      "cycles": 1,
+      "status": "converged",
+      "true_relative_residual": 5.105479333940141e-09,
+      "relative_solution_error": 2.3509899532572956e-08,
+      "trace": [
+        {
+          "cycle": 0,
+          "arnoldi_step": 0,
+          "correction_dim": 0,
+          "total_arnoldi_steps": 0,
+          "true_relative_residual": 1.0,
+          "record_kind": "initial"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 2,
+          "correction_dim": 1,
+          "total_arnoldi_steps": 2,
+          "true_relative_residual": 0.3265148718285636,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 3,
+          "correction_dim": 2,
+          "total_arnoldi_steps": 3,
+          "true_relative_residual": 0.09532400928227869,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 4,
+          "correction_dim": 3,
+          "total_arnoldi_steps": 4,
+          "true_relative_residual": 0.032818582165047766,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 5,
+          "correction_dim": 4,
+          "total_arnoldi_steps": 5,
+          "true_relative_residual": 0.012038466479454793,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 6,
+          "correction_dim": 5,
+          "total_arnoldi_steps": 6,
+          "true_relative_residual": 0.005239400049480272,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 7,
+          "correction_dim": 6,
+          "total_arnoldi_steps": 7,
+          "true_relative_residual": 0.0020913543964996965,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 8,
+          "correction_dim": 7,
+          "total_arnoldi_steps": 8,
+          "true_relative_residual": 0.0007777956651689457,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 9,
+          "correction_dim": 8,
+          "total_arnoldi_steps": 9,
+          "true_relative_residual": 0.0002242189107261077,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 10,
+          "correction_dim": 9,
+          "total_arnoldi_steps": 10,
+          "true_relative_residual": 8.044371061510971e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 11,
+          "correction_dim": 10,
+          "total_arnoldi_steps": 11,
+          "true_relative_residual": 3.178757923776881e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 12,
+          "correction_dim": 11,
+          "total_arnoldi_steps": 12,
+          "true_relative_residual": 1.182069505447136e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 13,
+          "correction_dim": 12,
+          "total_arnoldi_steps": 13,
+          "true_relative_residual": 4.027040580885762e-06,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 14,
+          "correction_dim": 13,
+          "total_arnoldi_steps": 14,
+          "true_relative_residual": 1.3031197567028874e-06,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 15,
+          "correction_dim": 14,
+          "total_arnoldi_steps": 15,
+          "true_relative_residual": 5.243729339163529e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 16,
+          "correction_dim": 15,
+          "total_arnoldi_steps": 16,
+          "true_relative_residual": 2.208469936804997e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 17,
+          "correction_dim": 16,
+          "total_arnoldi_steps": 17,
+          "true_relative_residual": 8.538485286786761e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 18,
+          "correction_dim": 17,
+          "total_arnoldi_steps": 18,
+          "true_relative_residual": 3.207225558500995e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 19,
+          "correction_dim": 18,
+          "total_arnoldi_steps": 19,
+          "true_relative_residual": 1.29272118810356e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 20,
+          "correction_dim": 19,
+          "total_arnoldi_steps": 20,
+          "true_relative_residual": 5.105479333940141e-09,
+          "record_kind": "solver_check"
+        }
+      ],
+      "verification": {
+        "passed": true,
+        "errors": [],
+        "all_least_squares_steps_recorded": true,
+        "solution_relative_difference": 0.0,
+        "final_residual_absolute_difference": 0.0,
+        "maximum_history_field_differences": {
+          "history": 0.0,
+          "model_history": 0.0
+        },
+        "input_mpo_error": 3.5520344219777994e-13,
+        "input_tt_error": 7.983319937510684e-15
+      }
+    },
+    {
+      "run_key": "3ed9a9d2f303fa4c",
+      "method": "tt_dgmres",
+      "index": 1,
+      "N": 1024,
+      "dims": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "zero_amplitude": 1.0,
+      "seed": 0,
+      "iterations": 20,
+      "cycles": 1,
+      "status": "converged",
+      "true_relative_residual": 5.105482178985532e-09,
+      "relative_solution_error": 2.3509896181154453e-08,
+      "trace": [
+        {
+          "cycle": 0,
+          "arnoldi_step": 0,
+          "correction_dim": 0,
+          "total_arnoldi_steps": 0,
+          "true_relative_residual": 1.0,
+          "record_kind": "initial"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 2,
+          "correction_dim": 1,
+          "total_arnoldi_steps": 2,
+          "true_relative_residual": 0.3265148718285625,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 3,
+          "correction_dim": 2,
+          "total_arnoldi_steps": 3,
+          "true_relative_residual": 0.09532400928227841,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 4,
+          "correction_dim": 3,
+          "total_arnoldi_steps": 4,
+          "true_relative_residual": 0.03281858216504542,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 5,
+          "correction_dim": 4,
+          "total_arnoldi_steps": 5,
+          "true_relative_residual": 0.012038466479455768,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 6,
+          "correction_dim": 5,
+          "total_arnoldi_steps": 6,
+          "true_relative_residual": 0.005239400049478003,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 7,
+          "correction_dim": 6,
+          "total_arnoldi_steps": 7,
+          "true_relative_residual": 0.0020913543965028246,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 8,
+          "correction_dim": 7,
+          "total_arnoldi_steps": 8,
+          "true_relative_residual": 0.0007777956651684842,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 9,
+          "correction_dim": 8,
+          "total_arnoldi_steps": 9,
+          "true_relative_residual": 0.0002242189107214422,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 10,
+          "correction_dim": 9,
+          "total_arnoldi_steps": 10,
+          "true_relative_residual": 8.044371061475853e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 11,
+          "correction_dim": 10,
+          "total_arnoldi_steps": 11,
+          "true_relative_residual": 3.1787579239011186e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 12,
+          "correction_dim": 11,
+          "total_arnoldi_steps": 12,
+          "true_relative_residual": 1.182069505860595e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 13,
+          "correction_dim": 12,
+          "total_arnoldi_steps": 13,
+          "true_relative_residual": 4.027040575553828e-06,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 14,
+          "correction_dim": 13,
+          "total_arnoldi_steps": 14,
+          "true_relative_residual": 1.3031197562574349e-06,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 15,
+          "correction_dim": 14,
+          "total_arnoldi_steps": 15,
+          "true_relative_residual": 5.243729365536745e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 16,
+          "correction_dim": 15,
+          "total_arnoldi_steps": 16,
+          "true_relative_residual": 2.2084699184382535e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 17,
+          "correction_dim": 16,
+          "total_arnoldi_steps": 17,
+          "true_relative_residual": 8.538485620020835e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 18,
+          "correction_dim": 17,
+          "total_arnoldi_steps": 18,
+          "true_relative_residual": 3.207225497978627e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 19,
+          "correction_dim": 18,
+          "total_arnoldi_steps": 19,
+          "true_relative_residual": 1.2927209114195699e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 20,
+          "correction_dim": 19,
+          "total_arnoldi_steps": 20,
+          "true_relative_residual": 5.105482178985532e-09,
+          "record_kind": "solver_check"
+        }
+      ],
+      "verification": {
+        "passed": true,
+        "errors": [],
+        "all_least_squares_steps_recorded": true,
+        "solution_relative_difference": 0.0,
+        "final_residual_absolute_difference": 0.0,
+        "maximum_history_field_differences": {
+          "history": 0.0,
+          "model_history": 0.0
+        },
+        "input_mpo_error": 3.5520344219777994e-13,
+        "input_tt_error": 7.983319937510684e-15
+      }
+    },
+    {
+      "run_key": "71361ec7feea838f",
+      "method": "tt_sdgmres",
+      "index": 1,
+      "N": 1024,
+      "dims": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "zero_amplitude": 1.0,
+      "seed": 0,
+      "iterations": 22,
+      "cycles": 2,
+      "status": "converged",
+      "true_relative_residual": 6.1814702629662474e-09,
+      "relative_solution_error": 3.1229339990614846e-08,
+      "trace": [
+        {
+          "cycle": 0,
+          "arnoldi_step": 0,
+          "correction_dim": 0,
+          "total_arnoldi_steps": 0,
+          "true_relative_residual": 1.0,
+          "record_kind": "initial"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 2,
+          "correction_dim": 1,
+          "total_arnoldi_steps": 2,
+          "true_relative_residual": 0.3269579491741317,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 3,
+          "correction_dim": 2,
+          "total_arnoldi_steps": 3,
+          "true_relative_residual": 0.09644656277608957,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 4,
+          "correction_dim": 3,
+          "total_arnoldi_steps": 4,
+          "true_relative_residual": 0.035288240123017,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 5,
+          "correction_dim": 4,
+          "total_arnoldi_steps": 5,
+          "true_relative_residual": 0.012897219105874144,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 6,
+          "correction_dim": 5,
+          "total_arnoldi_steps": 6,
+          "true_relative_residual": 0.005432026544111933,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 7,
+          "correction_dim": 6,
+          "total_arnoldi_steps": 7,
+          "true_relative_residual": 0.002222636247502422,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 8,
+          "correction_dim": 7,
+          "total_arnoldi_steps": 8,
+          "true_relative_residual": 0.0008052799445964312,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 9,
+          "correction_dim": 8,
+          "total_arnoldi_steps": 9,
+          "true_relative_residual": 0.00024594998570873916,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 10,
+          "correction_dim": 9,
+          "total_arnoldi_steps": 10,
+          "true_relative_residual": 8.644876190353699e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 11,
+          "correction_dim": 10,
+          "total_arnoldi_steps": 11,
+          "true_relative_residual": 3.4652809880691434e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 12,
+          "correction_dim": 11,
+          "total_arnoldi_steps": 12,
+          "true_relative_residual": 1.3268022013547564e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 13,
+          "correction_dim": 12,
+          "total_arnoldi_steps": 13,
+          "true_relative_residual": 4.333185768772082e-06,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 14,
+          "correction_dim": 13,
+          "total_arnoldi_steps": 14,
+          "true_relative_residual": 1.4032624434538754e-06,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 15,
+          "correction_dim": 14,
+          "total_arnoldi_steps": 15,
+          "true_relative_residual": 5.789332841899987e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 16,
+          "correction_dim": 15,
+          "total_arnoldi_steps": 16,
+          "true_relative_residual": 2.591554882726324e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 17,
+          "correction_dim": 16,
+          "total_arnoldi_steps": 17,
+          "true_relative_residual": 1.0856157630310649e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 18,
+          "correction_dim": 17,
+          "total_arnoldi_steps": 18,
+          "true_relative_residual": 3.950946803078746e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 19,
+          "correction_dim": 18,
+          "total_arnoldi_steps": 19,
+          "true_relative_residual": 1.4821667491769907e-08,
+          "record_kind": "solver_check"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 2,
+          "correction_dim": 1,
+          "total_arnoldi_steps": 21,
+          "true_relative_residual": 1.1490823441091446e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 3,
+          "correction_dim": 2,
+          "total_arnoldi_steps": 22,
+          "true_relative_residual": 6.1814702629662474e-09,
+          "record_kind": "solver_check"
+        }
+      ],
+      "verification": {
+        "passed": true,
+        "errors": [],
+        "all_least_squares_steps_recorded": true,
+        "solution_relative_difference": 0.0,
+        "final_residual_absolute_difference": 0.0,
+        "maximum_history_field_differences": {
+          "history": 0.0,
+          "model_history": 0.0
+        },
+        "input_mpo_error": 3.5520344219777994e-13,
+        "input_tt_error": 7.983319937510684e-15
+      }
+    },
+    {
+      "run_key": "a5ab4c7dad71a644",
+      "method": "dgmres",
+      "index": 2,
+      "N": 1024,
+      "dims": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "zero_amplitude": 1.0,
+      "seed": 0,
+      "iterations": 22,
+      "cycles": 1,
+      "status": "converged",
+      "true_relative_residual": 9.436623169634484e-09,
+      "relative_solution_error": 1.2181352645819105e-07,
+      "trace": [
+        {
+          "cycle": 0,
+          "arnoldi_step": 0,
+          "correction_dim": 0,
+          "total_arnoldi_steps": 0,
+          "true_relative_residual": 1.0,
+          "record_kind": "initial"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 3,
+          "correction_dim": 1,
+          "total_arnoldi_steps": 3,
+          "true_relative_residual": 0.39247149439096196,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 4,
+          "correction_dim": 2,
+          "total_arnoldi_steps": 4,
+          "true_relative_residual": 0.13101376219049002,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 5,
+          "correction_dim": 3,
+          "total_arnoldi_steps": 5,
+          "true_relative_residual": 0.05192023782554504,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 6,
+          "correction_dim": 4,
+          "total_arnoldi_steps": 6,
+          "true_relative_residual": 0.018126902803187878,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 7,
+          "correction_dim": 5,
+          "total_arnoldi_steps": 7,
+          "true_relative_residual": 0.007206371524303071,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 8,
+          "correction_dim": 6,
+          "total_arnoldi_steps": 8,
+          "true_relative_residual": 0.003379289274025262,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 9,
+          "correction_dim": 7,
+          "total_arnoldi_steps": 9,
+          "true_relative_residual": 0.0015254414863393284,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 10,
+          "correction_dim": 8,
+          "total_arnoldi_steps": 10,
+          "true_relative_residual": 0.0006867432188186339,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 11,
+          "correction_dim": 9,
+          "total_arnoldi_steps": 11,
+          "true_relative_residual": 0.0002322261077612084,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 12,
+          "correction_dim": 10,
+          "total_arnoldi_steps": 12,
+          "true_relative_residual": 8.271082892453196e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 13,
+          "correction_dim": 11,
+          "total_arnoldi_steps": 13,
+          "true_relative_residual": 3.510163483117856e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 14,
+          "correction_dim": 12,
+          "total_arnoldi_steps": 14,
+          "true_relative_residual": 1.4748821675539576e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 15,
+          "correction_dim": 13,
+          "total_arnoldi_steps": 15,
+          "true_relative_residual": 5.581739928253041e-06,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 16,
+          "correction_dim": 14,
+          "total_arnoldi_steps": 16,
+          "true_relative_residual": 1.8944645268948356e-06,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 17,
+          "correction_dim": 15,
+          "total_arnoldi_steps": 17,
+          "true_relative_residual": 7.096215227968871e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 18,
+          "correction_dim": 16,
+          "total_arnoldi_steps": 18,
+          "true_relative_residual": 3.095729316701246e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 19,
+          "correction_dim": 17,
+          "total_arnoldi_steps": 19,
+          "true_relative_residual": 1.3424585687565867e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 20,
+          "correction_dim": 18,
+          "total_arnoldi_steps": 20,
+          "true_relative_residual": 5.351515725941e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 21,
+          "correction_dim": 19,
+          "total_arnoldi_steps": 21,
+          "true_relative_residual": 2.2249018166249657e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 22,
+          "correction_dim": 20,
+          "total_arnoldi_steps": 22,
+          "true_relative_residual": 9.436623169634484e-09,
+          "record_kind": "solver_check"
+        }
+      ],
+      "verification": {
+        "passed": true,
+        "errors": [],
+        "all_least_squares_steps_recorded": true,
+        "solution_relative_difference": 0.0,
+        "final_residual_absolute_difference": 0.0,
+        "maximum_history_field_differences": {
+          "history": 0.0,
+          "model_history": 0.0
+        },
+        "input_mpo_error": 3.5799356642099914e-13,
+        "input_tt_error": 1.2498120483307679e-14
+      }
+    },
+    {
+      "run_key": "2dee066ea07d24d4",
+      "method": "tt_dgmres",
+      "index": 2,
+      "N": 1024,
+      "dims": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "zero_amplitude": 1.0,
+      "seed": 0,
+      "iterations": 22,
+      "cycles": 1,
+      "status": "converged",
+      "true_relative_residual": 9.43662646537085e-09,
+      "relative_solution_error": 1.21813569998242e-07,
+      "trace": [
+        {
+          "cycle": 0,
+          "arnoldi_step": 0,
+          "correction_dim": 0,
+          "total_arnoldi_steps": 0,
+          "true_relative_residual": 1.0,
+          "record_kind": "initial"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 3,
+          "correction_dim": 1,
+          "total_arnoldi_steps": 3,
+          "true_relative_residual": 0.3924714943909611,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 4,
+          "correction_dim": 2,
+          "total_arnoldi_steps": 4,
+          "true_relative_residual": 0.131013762190505,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 5,
+          "correction_dim": 3,
+          "total_arnoldi_steps": 5,
+          "true_relative_residual": 0.0519202378255433,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 6,
+          "correction_dim": 4,
+          "total_arnoldi_steps": 6,
+          "true_relative_residual": 0.018126902803190657,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 7,
+          "correction_dim": 5,
+          "total_arnoldi_steps": 7,
+          "true_relative_residual": 0.007206371524304124,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 8,
+          "correction_dim": 6,
+          "total_arnoldi_steps": 8,
+          "true_relative_residual": 0.0033792892740280764,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 9,
+          "correction_dim": 7,
+          "total_arnoldi_steps": 9,
+          "true_relative_residual": 0.0015254414863324773,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 10,
+          "correction_dim": 8,
+          "total_arnoldi_steps": 10,
+          "true_relative_residual": 0.0006867432188222105,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 11,
+          "correction_dim": 9,
+          "total_arnoldi_steps": 11,
+          "true_relative_residual": 0.0002322261077696653,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 12,
+          "correction_dim": 10,
+          "total_arnoldi_steps": 12,
+          "true_relative_residual": 8.271082892268151e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 13,
+          "correction_dim": 11,
+          "total_arnoldi_steps": 13,
+          "true_relative_residual": 3.51016348291089e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 14,
+          "correction_dim": 12,
+          "total_arnoldi_steps": 14,
+          "true_relative_residual": 1.4748821677262572e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 15,
+          "correction_dim": 13,
+          "total_arnoldi_steps": 15,
+          "true_relative_residual": 5.581739929598787e-06,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 16,
+          "correction_dim": 14,
+          "total_arnoldi_steps": 16,
+          "true_relative_residual": 1.8944645281632327e-06,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 17,
+          "correction_dim": 15,
+          "total_arnoldi_steps": 17,
+          "true_relative_residual": 7.096215198189895e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 18,
+          "correction_dim": 16,
+          "total_arnoldi_steps": 18,
+          "true_relative_residual": 3.0957293470996236e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 19,
+          "correction_dim": 17,
+          "total_arnoldi_steps": 19,
+          "true_relative_residual": 1.3424585898865073e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 20,
+          "correction_dim": 18,
+          "total_arnoldi_steps": 20,
+          "true_relative_residual": 5.351515560063504e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 21,
+          "correction_dim": 19,
+          "total_arnoldi_steps": 21,
+          "true_relative_residual": 2.2249018736675243e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 22,
+          "correction_dim": 20,
+          "total_arnoldi_steps": 22,
+          "true_relative_residual": 9.43662646537085e-09,
+          "record_kind": "solver_check"
+        }
+      ],
+      "verification": {
+        "passed": true,
+        "errors": [],
+        "all_least_squares_steps_recorded": true,
+        "solution_relative_difference": 0.0,
+        "final_residual_absolute_difference": 0.0,
+        "maximum_history_field_differences": {
+          "history": 0.0,
+          "model_history": 0.0
+        },
+        "input_mpo_error": 3.5799356642099914e-13,
+        "input_tt_error": 1.2498120483307679e-14
+      }
+    },
+    {
+      "run_key": "4ca7c2a3136f37b8",
+      "method": "tt_sdgmres",
+      "index": 2,
+      "N": 1024,
+      "dims": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "zero_amplitude": 1.0,
+      "seed": 0,
+      "iterations": 25,
+      "cycles": 2,
+      "status": "converged",
+      "true_relative_residual": 9.402226675767775e-09,
+      "relative_solution_error": 1.3375197544351601e-07,
+      "trace": [
+        {
+          "cycle": 0,
+          "arnoldi_step": 0,
+          "correction_dim": 0,
+          "total_arnoldi_steps": 0,
+          "true_relative_residual": 1.0,
+          "record_kind": "initial"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 3,
+          "correction_dim": 1,
+          "total_arnoldi_steps": 3,
+          "true_relative_residual": 0.39250923652376546,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 4,
+          "correction_dim": 2,
+          "total_arnoldi_steps": 4,
+          "true_relative_residual": 0.13271863149756977,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 5,
+          "correction_dim": 3,
+          "total_arnoldi_steps": 5,
+          "true_relative_residual": 0.05307851147378829,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 6,
+          "correction_dim": 4,
+          "total_arnoldi_steps": 6,
+          "true_relative_residual": 0.019277381838611857,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 7,
+          "correction_dim": 5,
+          "total_arnoldi_steps": 7,
+          "true_relative_residual": 0.007627212712611208,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 8,
+          "correction_dim": 6,
+          "total_arnoldi_steps": 8,
+          "true_relative_residual": 0.0037056856963383353,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 9,
+          "correction_dim": 7,
+          "total_arnoldi_steps": 9,
+          "true_relative_residual": 0.0015887355604229522,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 10,
+          "correction_dim": 8,
+          "total_arnoldi_steps": 10,
+          "true_relative_residual": 0.0007017823618206488,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 11,
+          "correction_dim": 9,
+          "total_arnoldi_steps": 11,
+          "true_relative_residual": 0.00026688283487601584,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 12,
+          "correction_dim": 10,
+          "total_arnoldi_steps": 12,
+          "true_relative_residual": 8.836281534114276e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 13,
+          "correction_dim": 11,
+          "total_arnoldi_steps": 13,
+          "true_relative_residual": 3.6567156125934545e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 14,
+          "correction_dim": 12,
+          "total_arnoldi_steps": 14,
+          "true_relative_residual": 1.6539416087193406e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 15,
+          "correction_dim": 13,
+          "total_arnoldi_steps": 15,
+          "true_relative_residual": 6.110378508294581e-06,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 16,
+          "correction_dim": 14,
+          "total_arnoldi_steps": 16,
+          "true_relative_residual": 2.0328760099151473e-06,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 17,
+          "correction_dim": 15,
+          "total_arnoldi_steps": 17,
+          "true_relative_residual": 7.509355050624466e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 18,
+          "correction_dim": 16,
+          "total_arnoldi_steps": 18,
+          "true_relative_residual": 3.5145843744243167e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 19,
+          "correction_dim": 17,
+          "total_arnoldi_steps": 19,
+          "true_relative_residual": 1.6842440738151867e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 20,
+          "correction_dim": 18,
+          "total_arnoldi_steps": 20,
+          "true_relative_residual": 6.464796402257099e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 21,
+          "correction_dim": 19,
+          "total_arnoldi_steps": 21,
+          "true_relative_residual": 2.7576567520218814e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 22,
+          "correction_dim": 20,
+          "total_arnoldi_steps": 22,
+          "true_relative_residual": 1.1552312814358817e-08,
+          "record_kind": "solver_check"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 3,
+          "correction_dim": 1,
+          "total_arnoldi_steps": 25,
+          "true_relative_residual": 9.402226675767775e-09,
+          "record_kind": "solver_check"
+        }
+      ],
+      "verification": {
+        "passed": true,
+        "errors": [],
+        "all_least_squares_steps_recorded": true,
+        "solution_relative_difference": 0.0,
+        "final_residual_absolute_difference": 0.0,
+        "maximum_history_field_differences": {
+          "history": 0.0,
+          "model_history": 0.0
+        },
+        "input_mpo_error": 3.5799356642099914e-13,
+        "input_tt_error": 1.2498120483307679e-14
+      }
+    },
+    {
+      "run_key": "e36bde962ce03156",
+      "method": "dgmres",
+      "index": 3,
+      "N": 1024,
+      "dims": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "zero_amplitude": 1.0,
+      "seed": 0,
+      "iterations": 31,
+      "cycles": 2,
+      "status": "converged",
+      "true_relative_residual": 6.985167105906789e-09,
+      "relative_solution_error": 2.812378407725291e-07,
+      "trace": [
+        {
+          "cycle": 0,
+          "arnoldi_step": 0,
+          "correction_dim": 0,
+          "total_arnoldi_steps": 0,
+          "true_relative_residual": 1.0,
+          "record_kind": "initial"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 4,
+          "correction_dim": 1,
+          "total_arnoldi_steps": 4,
+          "true_relative_residual": 0.42044690743621327,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 5,
+          "correction_dim": 2,
+          "total_arnoldi_steps": 5,
+          "true_relative_residual": 0.1656184410128803,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 6,
+          "correction_dim": 3,
+          "total_arnoldi_steps": 6,
+          "true_relative_residual": 0.06154521045970687,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 7,
+          "correction_dim": 4,
+          "total_arnoldi_steps": 7,
+          "true_relative_residual": 0.025001061174774627,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 8,
+          "correction_dim": 5,
+          "total_arnoldi_steps": 8,
+          "true_relative_residual": 0.009667460136716448,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 9,
+          "correction_dim": 6,
+          "total_arnoldi_steps": 9,
+          "true_relative_residual": 0.0038557735096333475,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 10,
+          "correction_dim": 7,
+          "total_arnoldi_steps": 10,
+          "true_relative_residual": 0.0017749461453928413,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 11,
+          "correction_dim": 8,
+          "total_arnoldi_steps": 11,
+          "true_relative_residual": 0.0009076180486005638,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 12,
+          "correction_dim": 9,
+          "total_arnoldi_steps": 12,
+          "true_relative_residual": 0.0004644904816480206,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 13,
+          "correction_dim": 10,
+          "total_arnoldi_steps": 13,
+          "true_relative_residual": 0.00018834335473091386,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 14,
+          "correction_dim": 11,
+          "total_arnoldi_steps": 14,
+          "true_relative_residual": 7.031573487760238e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 15,
+          "correction_dim": 12,
+          "total_arnoldi_steps": 15,
+          "true_relative_residual": 2.9342559518301406e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 16,
+          "correction_dim": 13,
+          "total_arnoldi_steps": 16,
+          "true_relative_residual": 1.3142299233642434e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 17,
+          "correction_dim": 14,
+          "total_arnoldi_steps": 17,
+          "true_relative_residual": 5.5457440205373045e-06,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 18,
+          "correction_dim": 15,
+          "total_arnoldi_steps": 18,
+          "true_relative_residual": 2.0541458423794246e-06,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 19,
+          "correction_dim": 16,
+          "total_arnoldi_steps": 19,
+          "true_relative_residual": 7.475069052200165e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 20,
+          "correction_dim": 17,
+          "total_arnoldi_steps": 20,
+          "true_relative_residual": 3.0988321780345325e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 21,
+          "correction_dim": 18,
+          "total_arnoldi_steps": 21,
+          "true_relative_residual": 1.4420945182738346e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 22,
+          "correction_dim": 19,
+          "total_arnoldi_steps": 22,
+          "true_relative_residual": 6.26307479637021e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 23,
+          "correction_dim": 20,
+          "total_arnoldi_steps": 23,
+          "true_relative_residual": 2.6627414934928207e-08,
+          "record_kind": "solver_check"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 4,
+          "correction_dim": 1,
+          "total_arnoldi_steps": 27,
+          "true_relative_residual": 2.3415831232392275e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 5,
+          "correction_dim": 2,
+          "total_arnoldi_steps": 28,
+          "true_relative_residual": 2.058160320057017e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 6,
+          "correction_dim": 3,
+          "total_arnoldi_steps": 29,
+          "true_relative_residual": 1.687929902133299e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 7,
+          "correction_dim": 4,
+          "total_arnoldi_steps": 30,
+          "true_relative_residual": 1.1917989825521286e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 8,
+          "correction_dim": 5,
+          "total_arnoldi_steps": 31,
+          "true_relative_residual": 6.985167105906789e-09,
+          "record_kind": "solver_check"
+        }
+      ],
+      "verification": {
+        "passed": true,
+        "errors": [],
+        "all_least_squares_steps_recorded": true,
+        "solution_relative_difference": 0.0,
+        "final_residual_absolute_difference": 0.0,
+        "maximum_history_field_differences": {
+          "history": 0.0,
+          "model_history": 0.0
+        },
+        "input_mpo_error": 3.7624208453060044e-13,
+        "input_tt_error": 9.741212802382916e-15
+      }
+    },
+    {
+      "run_key": "d73763eae9f390f5",
+      "method": "tt_dgmres",
+      "index": 3,
+      "N": 1024,
+      "dims": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "zero_amplitude": 1.0,
+      "seed": 0,
+      "iterations": 31,
+      "cycles": 2,
+      "status": "converged",
+      "true_relative_residual": 6.985172574200281e-09,
+      "relative_solution_error": 2.8123816183788636e-07,
+      "trace": [
+        {
+          "cycle": 0,
+          "arnoldi_step": 0,
+          "correction_dim": 0,
+          "total_arnoldi_steps": 0,
+          "true_relative_residual": 1.0,
+          "record_kind": "initial"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 4,
+          "correction_dim": 1,
+          "total_arnoldi_steps": 4,
+          "true_relative_residual": 0.4204469074362137,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 5,
+          "correction_dim": 2,
+          "total_arnoldi_steps": 5,
+          "true_relative_residual": 0.16561844101290324,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 6,
+          "correction_dim": 3,
+          "total_arnoldi_steps": 6,
+          "true_relative_residual": 0.061545210459710994,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 7,
+          "correction_dim": 4,
+          "total_arnoldi_steps": 7,
+          "true_relative_residual": 0.025001061174776202,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 8,
+          "correction_dim": 5,
+          "total_arnoldi_steps": 8,
+          "true_relative_residual": 0.009667460136718957,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 9,
+          "correction_dim": 6,
+          "total_arnoldi_steps": 9,
+          "true_relative_residual": 0.003855773509629879,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 10,
+          "correction_dim": 7,
+          "total_arnoldi_steps": 10,
+          "true_relative_residual": 0.001774946145392877,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 11,
+          "correction_dim": 8,
+          "total_arnoldi_steps": 11,
+          "true_relative_residual": 0.0009076180486011137,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 12,
+          "correction_dim": 9,
+          "total_arnoldi_steps": 12,
+          "true_relative_residual": 0.00046449048165166985,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 13,
+          "correction_dim": 10,
+          "total_arnoldi_steps": 13,
+          "true_relative_residual": 0.0001883433547235634,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 14,
+          "correction_dim": 11,
+          "total_arnoldi_steps": 14,
+          "true_relative_residual": 7.031573488075414e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 15,
+          "correction_dim": 12,
+          "total_arnoldi_steps": 15,
+          "true_relative_residual": 2.9342559521499995e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 16,
+          "correction_dim": 13,
+          "total_arnoldi_steps": 16,
+          "true_relative_residual": 1.3142299231318521e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 17,
+          "correction_dim": 14,
+          "total_arnoldi_steps": 17,
+          "true_relative_residual": 5.545744020711743e-06,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 18,
+          "correction_dim": 15,
+          "total_arnoldi_steps": 18,
+          "true_relative_residual": 2.0541458435557433e-06,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 19,
+          "correction_dim": 16,
+          "total_arnoldi_steps": 19,
+          "true_relative_residual": 7.475069036254625e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 20,
+          "correction_dim": 17,
+          "total_arnoldi_steps": 20,
+          "true_relative_residual": 3.0988321924117955e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 21,
+          "correction_dim": 18,
+          "total_arnoldi_steps": 21,
+          "true_relative_residual": 1.4420945484496902e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 22,
+          "correction_dim": 19,
+          "total_arnoldi_steps": 22,
+          "true_relative_residual": 6.263074562623535e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 23,
+          "correction_dim": 20,
+          "total_arnoldi_steps": 23,
+          "true_relative_residual": 2.6627420119758437e-08,
+          "record_kind": "solver_check"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 4,
+          "correction_dim": 1,
+          "total_arnoldi_steps": 27,
+          "true_relative_residual": 2.3415833917866904e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 5,
+          "correction_dim": 2,
+          "total_arnoldi_steps": 28,
+          "true_relative_residual": 2.0581600633975475e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 6,
+          "correction_dim": 3,
+          "total_arnoldi_steps": 29,
+          "true_relative_residual": 1.6879300257942117e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 7,
+          "correction_dim": 4,
+          "total_arnoldi_steps": 30,
+          "true_relative_residual": 1.1917993845957436e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 8,
+          "correction_dim": 5,
+          "total_arnoldi_steps": 31,
+          "true_relative_residual": 6.985172574200281e-09,
+          "record_kind": "solver_check"
+        }
+      ],
+      "verification": {
+        "passed": true,
+        "errors": [],
+        "all_least_squares_steps_recorded": true,
+        "solution_relative_difference": 0.0,
+        "final_residual_absolute_difference": 0.0,
+        "maximum_history_field_differences": {
+          "history": 0.0,
+          "model_history": 0.0
+        },
+        "input_mpo_error": 3.7624208453060044e-13,
+        "input_tt_error": 9.741212802382916e-15
+      }
+    },
+    {
+      "run_key": "c9c3eb83098eceeb",
+      "method": "tt_sdgmres",
+      "index": 3,
+      "N": 1024,
+      "dims": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "zero_amplitude": 1.0,
+      "seed": 0,
+      "iterations": 31,
+      "cycles": 2,
+      "status": "converged",
+      "true_relative_residual": 7.959372191134333e-09,
+      "relative_solution_error": 2.78201866123572e-07,
+      "trace": [
+        {
+          "cycle": 0,
+          "arnoldi_step": 0,
+          "correction_dim": 0,
+          "total_arnoldi_steps": 0,
+          "true_relative_residual": 1.0,
+          "record_kind": "initial"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 4,
+          "correction_dim": 1,
+          "total_arnoldi_steps": 4,
+          "true_relative_residual": 0.4210878303836961,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 5,
+          "correction_dim": 2,
+          "total_arnoldi_steps": 5,
+          "true_relative_residual": 0.16817202948488297,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 6,
+          "correction_dim": 3,
+          "total_arnoldi_steps": 6,
+          "true_relative_residual": 0.06508834309550406,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 7,
+          "correction_dim": 4,
+          "total_arnoldi_steps": 7,
+          "true_relative_residual": 0.026246641599547364,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 8,
+          "correction_dim": 5,
+          "total_arnoldi_steps": 8,
+          "true_relative_residual": 0.010255248708004011,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 9,
+          "correction_dim": 6,
+          "total_arnoldi_steps": 9,
+          "true_relative_residual": 0.004202339811793065,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 10,
+          "correction_dim": 7,
+          "total_arnoldi_steps": 10,
+          "true_relative_residual": 0.001962991771484454,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 11,
+          "correction_dim": 8,
+          "total_arnoldi_steps": 11,
+          "true_relative_residual": 0.0009942393421358382,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 12,
+          "correction_dim": 9,
+          "total_arnoldi_steps": 12,
+          "true_relative_residual": 0.0005459327492235793,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 13,
+          "correction_dim": 10,
+          "total_arnoldi_steps": 13,
+          "true_relative_residual": 0.00020577388710113454,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 14,
+          "correction_dim": 11,
+          "total_arnoldi_steps": 14,
+          "true_relative_residual": 7.465058160131179e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 15,
+          "correction_dim": 12,
+          "total_arnoldi_steps": 15,
+          "true_relative_residual": 3.064582276463431e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 16,
+          "correction_dim": 13,
+          "total_arnoldi_steps": 16,
+          "true_relative_residual": 1.412639308083874e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 17,
+          "correction_dim": 14,
+          "total_arnoldi_steps": 17,
+          "true_relative_residual": 6.108992576006654e-06,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 18,
+          "correction_dim": 15,
+          "total_arnoldi_steps": 18,
+          "true_relative_residual": 2.2159681914486636e-06,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 19,
+          "correction_dim": 16,
+          "total_arnoldi_steps": 19,
+          "true_relative_residual": 8.801991753077777e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 20,
+          "correction_dim": 17,
+          "total_arnoldi_steps": 20,
+          "true_relative_residual": 3.451365527943564e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 21,
+          "correction_dim": 18,
+          "total_arnoldi_steps": 21,
+          "true_relative_residual": 1.7792327338198887e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 22,
+          "correction_dim": 19,
+          "total_arnoldi_steps": 22,
+          "true_relative_residual": 8.268952538029079e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 23,
+          "correction_dim": 20,
+          "total_arnoldi_steps": 23,
+          "true_relative_residual": 3.168411502020229e-08,
+          "record_kind": "solver_check"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 4,
+          "correction_dim": 1,
+          "total_arnoldi_steps": 27,
+          "true_relative_residual": 2.6889072943093994e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 5,
+          "correction_dim": 2,
+          "total_arnoldi_steps": 28,
+          "true_relative_residual": 2.354353190369943e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 6,
+          "correction_dim": 3,
+          "total_arnoldi_steps": 29,
+          "true_relative_residual": 1.9045966427487182e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 7,
+          "correction_dim": 4,
+          "total_arnoldi_steps": 30,
+          "true_relative_residual": 1.4623055198713303e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 8,
+          "correction_dim": 5,
+          "total_arnoldi_steps": 31,
+          "true_relative_residual": 7.959372191134333e-09,
+          "record_kind": "solver_check"
+        }
+      ],
+      "verification": {
+        "passed": true,
+        "errors": [],
+        "all_least_squares_steps_recorded": true,
+        "solution_relative_difference": 0.0,
+        "final_residual_absolute_difference": 0.0,
+        "maximum_history_field_differences": {
+          "history": 0.0,
+          "model_history": 0.0
+        },
+        "input_mpo_error": 3.7624208453060044e-13,
+        "input_tt_error": 9.741212802382916e-15
+      }
+    },
+    {
+      "run_key": "fa9088c030aa6c7e",
+      "method": "dgmres",
+      "index": 4,
+      "N": 1024,
+      "dims": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "zero_amplitude": 1.0,
+      "seed": 0,
+      "iterations": 35,
+      "cycles": 2,
+      "status": "converged",
+      "true_relative_residual": 9.473214221351482e-09,
+      "relative_solution_error": 1.2651089954726345e-06,
+      "trace": [
+        {
+          "cycle": 0,
+          "arnoldi_step": 0,
+          "correction_dim": 0,
+          "total_arnoldi_steps": 0,
+          "true_relative_residual": 1.0,
+          "record_kind": "initial"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 5,
+          "correction_dim": 1,
+          "total_arnoldi_steps": 5,
+          "true_relative_residual": 0.4303240152442061,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 6,
+          "correction_dim": 2,
+          "total_arnoldi_steps": 6,
+          "true_relative_residual": 0.19503522602365217,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 7,
+          "correction_dim": 3,
+          "total_arnoldi_steps": 7,
+          "true_relative_residual": 0.06634613699503177,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 8,
+          "correction_dim": 4,
+          "total_arnoldi_steps": 8,
+          "true_relative_residual": 0.029134756652566318,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 9,
+          "correction_dim": 5,
+          "total_arnoldi_steps": 9,
+          "true_relative_residual": 0.012076273426777532,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 10,
+          "correction_dim": 6,
+          "total_arnoldi_steps": 10,
+          "true_relative_residual": 0.004677017584713367,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 11,
+          "correction_dim": 7,
+          "total_arnoldi_steps": 11,
+          "true_relative_residual": 0.002002566541475988,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 12,
+          "correction_dim": 8,
+          "total_arnoldi_steps": 12,
+          "true_relative_residual": 0.0009134806081645721,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 13,
+          "correction_dim": 9,
+          "total_arnoldi_steps": 13,
+          "true_relative_residual": 0.0004744727480560929,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 14,
+          "correction_dim": 10,
+          "total_arnoldi_steps": 14,
+          "true_relative_residual": 0.0002647733998540241,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 15,
+          "correction_dim": 11,
+          "total_arnoldi_steps": 15,
+          "true_relative_residual": 0.00012478539701808592,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 16,
+          "correction_dim": 12,
+          "total_arnoldi_steps": 16,
+          "true_relative_residual": 5.2428906762699696e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 17,
+          "correction_dim": 13,
+          "total_arnoldi_steps": 17,
+          "true_relative_residual": 2.0715064563914366e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 18,
+          "correction_dim": 14,
+          "total_arnoldi_steps": 18,
+          "true_relative_residual": 9.240875161611474e-06,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 19,
+          "correction_dim": 15,
+          "total_arnoldi_steps": 19,
+          "true_relative_residual": 4.381360572492757e-06,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 20,
+          "correction_dim": 16,
+          "total_arnoldi_steps": 20,
+          "true_relative_residual": 1.8140008523476617e-06,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 21,
+          "correction_dim": 17,
+          "total_arnoldi_steps": 21,
+          "true_relative_residual": 6.927577917144074e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 22,
+          "correction_dim": 18,
+          "total_arnoldi_steps": 22,
+          "true_relative_residual": 2.659532753739207e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 23,
+          "correction_dim": 19,
+          "total_arnoldi_steps": 23,
+          "true_relative_residual": 1.2114876439138453e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 24,
+          "correction_dim": 20,
+          "total_arnoldi_steps": 24,
+          "true_relative_residual": 5.7016848158145596e-08,
+          "record_kind": "solver_check"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 5,
+          "correction_dim": 1,
+          "total_arnoldi_steps": 29,
+          "true_relative_residual": 5.130269577469773e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 6,
+          "correction_dim": 2,
+          "total_arnoldi_steps": 30,
+          "true_relative_residual": 4.7012229553372806e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 7,
+          "correction_dim": 3,
+          "total_arnoldi_steps": 31,
+          "true_relative_residual": 4.2371677834321296e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 8,
+          "correction_dim": 4,
+          "total_arnoldi_steps": 32,
+          "true_relative_residual": 3.5402935545031005e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 9,
+          "correction_dim": 5,
+          "total_arnoldi_steps": 33,
+          "true_relative_residual": 2.573968250746794e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 10,
+          "correction_dim": 6,
+          "total_arnoldi_steps": 34,
+          "true_relative_residual": 1.626108255318467e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 11,
+          "correction_dim": 7,
+          "total_arnoldi_steps": 35,
+          "true_relative_residual": 9.473214221351482e-09,
+          "record_kind": "solver_check"
+        }
+      ],
+      "verification": {
+        "passed": true,
+        "errors": [],
+        "all_least_squares_steps_recorded": true,
+        "solution_relative_difference": 0.0,
+        "final_residual_absolute_difference": 0.0,
+        "maximum_history_field_differences": {
+          "history": 0.0,
+          "model_history": 0.0
+        },
+        "input_mpo_error": 3.470487475998067e-13,
+        "input_tt_error": 7.599310754802142e-15
+      }
+    },
+    {
+      "run_key": "063d2c023a01064e",
+      "method": "tt_dgmres",
+      "index": 4,
+      "N": 1024,
+      "dims": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "zero_amplitude": 1.0,
+      "seed": 0,
+      "iterations": 35,
+      "cycles": 2,
+      "status": "converged",
+      "true_relative_residual": 9.473217340694574e-09,
+      "relative_solution_error": 1.2651088515808706e-06,
+      "trace": [
+        {
+          "cycle": 0,
+          "arnoldi_step": 0,
+          "correction_dim": 0,
+          "total_arnoldi_steps": 0,
+          "true_relative_residual": 1.0,
+          "record_kind": "initial"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 5,
+          "correction_dim": 1,
+          "total_arnoldi_steps": 5,
+          "true_relative_residual": 0.43032401524420594,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 6,
+          "correction_dim": 2,
+          "total_arnoldi_steps": 6,
+          "true_relative_residual": 0.19503522602368653,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 7,
+          "correction_dim": 3,
+          "total_arnoldi_steps": 7,
+          "true_relative_residual": 0.06634613699503403,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 8,
+          "correction_dim": 4,
+          "total_arnoldi_steps": 8,
+          "true_relative_residual": 0.029134756652566627,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 9,
+          "correction_dim": 5,
+          "total_arnoldi_steps": 9,
+          "true_relative_residual": 0.012076273426780137,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 10,
+          "correction_dim": 6,
+          "total_arnoldi_steps": 10,
+          "true_relative_residual": 0.004677017584714816,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 11,
+          "correction_dim": 7,
+          "total_arnoldi_steps": 11,
+          "true_relative_residual": 0.0020025665414878913,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 12,
+          "correction_dim": 8,
+          "total_arnoldi_steps": 12,
+          "true_relative_residual": 0.0009134806081428462,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 13,
+          "correction_dim": 9,
+          "total_arnoldi_steps": 13,
+          "true_relative_residual": 0.0004744727480596566,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 14,
+          "correction_dim": 10,
+          "total_arnoldi_steps": 14,
+          "true_relative_residual": 0.00026477339985646206,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 15,
+          "correction_dim": 11,
+          "total_arnoldi_steps": 15,
+          "true_relative_residual": 0.00012478539700675303,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 16,
+          "correction_dim": 12,
+          "total_arnoldi_steps": 16,
+          "true_relative_residual": 5.2428906781244425e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 17,
+          "correction_dim": 13,
+          "total_arnoldi_steps": 17,
+          "true_relative_residual": 2.0715064547444715e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 18,
+          "correction_dim": 14,
+          "total_arnoldi_steps": 18,
+          "true_relative_residual": 9.240875161870574e-06,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 19,
+          "correction_dim": 15,
+          "total_arnoldi_steps": 19,
+          "true_relative_residual": 4.381360578227719e-06,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 20,
+          "correction_dim": 16,
+          "total_arnoldi_steps": 20,
+          "true_relative_residual": 1.8140008461356333e-06,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 21,
+          "correction_dim": 17,
+          "total_arnoldi_steps": 21,
+          "true_relative_residual": 6.927577956357202e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 22,
+          "correction_dim": 18,
+          "total_arnoldi_steps": 22,
+          "true_relative_residual": 2.659532820076791e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 23,
+          "correction_dim": 19,
+          "total_arnoldi_steps": 23,
+          "true_relative_residual": 1.211487587812677e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 24,
+          "correction_dim": 20,
+          "total_arnoldi_steps": 24,
+          "true_relative_residual": 5.70168594459185e-08,
+          "record_kind": "solver_check"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 5,
+          "correction_dim": 1,
+          "total_arnoldi_steps": 29,
+          "true_relative_residual": 5.130270176742459e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 6,
+          "correction_dim": 2,
+          "total_arnoldi_steps": 30,
+          "true_relative_residual": 4.701222295670581e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 7,
+          "correction_dim": 3,
+          "total_arnoldi_steps": 31,
+          "true_relative_residual": 4.2371675791425204e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 8,
+          "correction_dim": 4,
+          "total_arnoldi_steps": 32,
+          "true_relative_residual": 3.540294306024841e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 9,
+          "correction_dim": 5,
+          "total_arnoldi_steps": 33,
+          "true_relative_residual": 2.5739678038739754e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 10,
+          "correction_dim": 6,
+          "total_arnoldi_steps": 34,
+          "true_relative_residual": 1.6261082595678506e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 11,
+          "correction_dim": 7,
+          "total_arnoldi_steps": 35,
+          "true_relative_residual": 9.473217340694574e-09,
+          "record_kind": "solver_check"
+        }
+      ],
+      "verification": {
+        "passed": true,
+        "errors": [],
+        "all_least_squares_steps_recorded": true,
+        "solution_relative_difference": 0.0,
+        "final_residual_absolute_difference": 0.0,
+        "maximum_history_field_differences": {
+          "history": 0.0,
+          "model_history": 0.0
+        },
+        "input_mpo_error": 3.470487475998067e-13,
+        "input_tt_error": 7.599310754802142e-15
+      }
+    },
+    {
+      "run_key": "c12954e4c346bd38",
+      "method": "tt_sdgmres",
+      "index": 4,
+      "N": 1024,
+      "dims": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "zero_amplitude": 1.0,
+      "seed": 0,
+      "iterations": 36,
+      "cycles": 2,
+      "status": "converged",
+      "true_relative_residual": 7.471944436451315e-09,
+      "relative_solution_error": 9.644809481467262e-07,
+      "trace": [
+        {
+          "cycle": 0,
+          "arnoldi_step": 0,
+          "correction_dim": 0,
+          "total_arnoldi_steps": 0,
+          "true_relative_residual": 1.0,
+          "record_kind": "initial"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 5,
+          "correction_dim": 1,
+          "total_arnoldi_steps": 5,
+          "true_relative_residual": 0.43116481474229873,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 6,
+          "correction_dim": 2,
+          "total_arnoldi_steps": 6,
+          "true_relative_residual": 0.1981373695762963,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 7,
+          "correction_dim": 3,
+          "total_arnoldi_steps": 7,
+          "true_relative_residual": 0.06897484554261017,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 8,
+          "correction_dim": 4,
+          "total_arnoldi_steps": 8,
+          "true_relative_residual": 0.030835027315511382,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 9,
+          "correction_dim": 5,
+          "total_arnoldi_steps": 9,
+          "true_relative_residual": 0.012830714821864944,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 10,
+          "correction_dim": 6,
+          "total_arnoldi_steps": 10,
+          "true_relative_residual": 0.004933270520335287,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 11,
+          "correction_dim": 7,
+          "total_arnoldi_steps": 11,
+          "true_relative_residual": 0.0022162913332689793,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 12,
+          "correction_dim": 8,
+          "total_arnoldi_steps": 12,
+          "true_relative_residual": 0.0010127865337580162,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 13,
+          "correction_dim": 9,
+          "total_arnoldi_steps": 13,
+          "true_relative_residual": 0.0005504684708966014,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 14,
+          "correction_dim": 10,
+          "total_arnoldi_steps": 14,
+          "true_relative_residual": 0.0003070825113537859,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 15,
+          "correction_dim": 11,
+          "total_arnoldi_steps": 15,
+          "true_relative_residual": 0.00013662149719689584,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 16,
+          "correction_dim": 12,
+          "total_arnoldi_steps": 16,
+          "true_relative_residual": 5.6461095371901444e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 17,
+          "correction_dim": 13,
+          "total_arnoldi_steps": 17,
+          "true_relative_residual": 2.2081003553746436e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 18,
+          "correction_dim": 14,
+          "total_arnoldi_steps": 18,
+          "true_relative_residual": 1.023288236436116e-05,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 19,
+          "correction_dim": 15,
+          "total_arnoldi_steps": 19,
+          "true_relative_residual": 4.864627784791499e-06,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 20,
+          "correction_dim": 16,
+          "total_arnoldi_steps": 20,
+          "true_relative_residual": 2.1266243598468454e-06,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 21,
+          "correction_dim": 17,
+          "total_arnoldi_steps": 21,
+          "true_relative_residual": 8.740796484404264e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 22,
+          "correction_dim": 18,
+          "total_arnoldi_steps": 22,
+          "true_relative_residual": 3.070153477261362e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 23,
+          "correction_dim": 19,
+          "total_arnoldi_steps": 23,
+          "true_relative_residual": 1.44034372799578e-07,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 1,
+          "arnoldi_step": 24,
+          "correction_dim": 20,
+          "total_arnoldi_steps": 24,
+          "true_relative_residual": 7.546026044067169e-08,
+          "record_kind": "solver_check"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 5,
+          "correction_dim": 1,
+          "total_arnoldi_steps": 29,
+          "true_relative_residual": 6.945232429369827e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 6,
+          "correction_dim": 2,
+          "total_arnoldi_steps": 30,
+          "true_relative_residual": 6.503287502204364e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 7,
+          "correction_dim": 3,
+          "total_arnoldi_steps": 31,
+          "true_relative_residual": 5.966103940455072e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 8,
+          "correction_dim": 4,
+          "total_arnoldi_steps": 32,
+          "true_relative_residual": 4.774620783114504e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 9,
+          "correction_dim": 5,
+          "total_arnoldi_steps": 33,
+          "true_relative_residual": 3.23500964546726e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 10,
+          "correction_dim": 6,
+          "total_arnoldi_steps": 34,
+          "true_relative_residual": 2.2301285914100037e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 11,
+          "correction_dim": 7,
+          "total_arnoldi_steps": 35,
+          "true_relative_residual": 1.4218337046788098e-08,
+          "record_kind": "diagnostic"
+        },
+        {
+          "cycle": 2,
+          "arnoldi_step": 12,
+          "correction_dim": 8,
+          "total_arnoldi_steps": 36,
+          "true_relative_residual": 7.471944436451315e-09,
+          "record_kind": "solver_check"
+        }
+      ],
+      "verification": {
+        "passed": true,
+        "errors": [],
+        "all_least_squares_steps_recorded": true,
+        "solution_relative_difference": 0.0,
+        "final_residual_absolute_difference": 0.0,
+        "maximum_history_field_differences": {
+          "history": 0.0,
+          "model_history": 0.0
+        },
+        "input_mpo_error": 3.470487475998067e-13,
+        "input_tt_error": 7.599310754802142e-15
+      }
+    }
+  ]
+}

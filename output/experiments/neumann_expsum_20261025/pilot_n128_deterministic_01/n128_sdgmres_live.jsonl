@@ -1,0 +1,1 @@
+{"iteration": 1, "sketched_residual": 0.0014528717469914347, "basis_rank": 30, "preconditioned_direction_rank": 207, "next_basis_rank": 30, "condition": 1.0, "condition_nonfinite": false, "next_norm": 0.0011757428639387892, "elapsed_seconds": 66.74398240000001, "cached_directions": 1, "cumulative_sample_bytes": 4741065, "orthogonalization": "ell=1"}

@@ -1,0 +1,109 @@
+{
+  "passed": true,
+  "tests": [
+    {
+      "check": "Hessenberg_power_relation",
+      "index": 1,
+      "error": 4.758125459264675e-16
+    },
+    {
+      "check": "Hessenberg_power_relation",
+      "index": 2,
+      "error": 4.743979105782133e-16
+    },
+    {
+      "check": "Hessenberg_power_relation",
+      "index": 3,
+      "error": 4.056556011647779e-16
+    },
+    {
+      "check": "fused_chain_vs_explicit_TT_chain",
+      "index": 1,
+      "exponent": 1,
+      "error": 3.2193482716717915e-16
+    },
+    {
+      "check": "fused_chain_vs_explicit_TT_chain",
+      "index": 1,
+      "exponent": 2,
+      "error": 3.202665465667203e-16
+    },
+    {
+      "check": "fused_chain_vs_explicit_TT_chain",
+      "index": 1,
+      "exponent": 3,
+      "error": 3.6875506780443444e-16
+    },
+    {
+      "check": "fused_chain_vs_explicit_TT_chain",
+      "index": 1,
+      "exponent": 4,
+      "error": 4.1197548006689996e-16
+    },
+    {
+      "check": "solver_dense_reference",
+      "method": "full",
+      "index": 1,
+      "eta": 3.5877530928747796e-14,
+      "solution_error": 6.146532579784689e-14,
+      "status": "actual_accuracy_target",
+      "steps": 17
+    },
+    {
+      "check": "solver_dense_reference",
+      "method": "sketched",
+      "index": 1,
+      "eta": 3.644168693385477e-14,
+      "solution_error": 2.3336817580396822e-12,
+      "status": "actual_accuracy_target",
+      "steps": 16
+    },
+    {
+      "check": "fused_chain_vs_explicit_TT_chain",
+      "index": 2,
+      "exponent": 1,
+      "error": 3.1654490110664323e-16
+    },
+    {
+      "check": "fused_chain_vs_explicit_TT_chain",
+      "index": 2,
+      "exponent": 2,
+      "error": 2.643069737214839e-16
+    },
+    {
+      "check": "fused_chain_vs_explicit_TT_chain",
+      "index": 2,
+      "exponent": 3,
+      "error": 3.0788891650941677e-16
+    },
+    {
+      "check": "fused_chain_vs_explicit_TT_chain",
+      "index": 2,
+      "exponent": 4,
+      "error": 4.312782398568571e-16
+    },
+    {
+      "check": "solver_dense_reference",
+      "method": "full",
+      "index": 2,
+      "eta": 8.659816061246724e-12,
+      "solution_error": 1.7947148894569878e-11,
+      "status": "actual_accuracy_target",
+      "steps": 27
+    },
+    {
+      "check": "solver_dense_reference",
+      "method": "sketched",
+      "index": 2,
+      "eta": 2.0475129827599714e-11,
+      "solution_error": 2.4347600986536285e-08,
+      "status": "actual_accuracy_target",
+      "steps": 27
+    },
+    {
+      "check": "early_invariant_breakdown_index2",
+      "steps": 1,
+      "solution_error": 2.724307054185046e-15
+    }
+  ]
+}

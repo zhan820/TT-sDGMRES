@@ -1,0 +1,30 @@
+{
+  "parameters": {
+    "n": 3,
+    "d": 2,
+    "maxit": 15,
+    "original_maxit": 20,
+    "stta_rank": 5,
+    "max_seconds": 20
+  },
+  "threads": 4,
+  "target_eta": 1e-07,
+  "problem_seed": 20260906,
+  "original_seeds": [
+    17
+  ],
+  "sketched_seeds": [
+    17
+  ],
+  "restart": 25,
+  "round_eps": 3e-08,
+  "projected_tol": 3e-06,
+  "sketch_rows": 30,
+  "local_window": 1,
+  "stta_oversampling": 20,
+  "preconditioner": false,
+  "original_delta": 1e-05,
+  "original_combine": "budgeted",
+  "original_orth_round_every": 2,
+  "original_fast_kernels": true
+}

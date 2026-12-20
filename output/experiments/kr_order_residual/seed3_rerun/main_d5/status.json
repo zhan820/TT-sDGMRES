@@ -1,0 +1,22 @@
+{
+  "label": "main_d5",
+  "iteration": 5,
+  "status": "iteration_limit",
+  "pid": 9288,
+  "elapsed_seconds": 26.800656,
+  "seeds": [
+    {
+      "seed": 3,
+      "first_crossing": null,
+      "status": "iteration_limit",
+      "diagnostics": 18.1458321,
+      "recovery_seconds": 0.1018256000000024,
+      "label": "main_d5",
+      "d": 5,
+      "n": 34,
+      "rows": 400,
+      "round_eps": 1e-05,
+      "target": 1e-05
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "seed": 3,
+  "history": [
+    {
+      "iteration": 0,
+      "rho_alg": 1.0,
+      "rho_true": 1.0,
+      "rho_sketch_recovered": 1.0,
+      "basis_rank": 33,
+      "solution_rank": 1,
+      "diagnostic_seconds": 0.0,
+      "diagnostic_rounding_bound": 0.0
+    },
+    {
+      "iteration": 1,
+      "rho_alg": 0.3895811369429705,
+      "basis_rank": 33,
+      "next_basis_rank": 44,
+      "ls_rank": 1,
+      "condition": 1.0,
+      "elapsed_seconds": 1.7233456999999994
+    },
+    {
+      "iteration": 2,
+      "rho_alg": 0.18127833118576928,
+      "basis_rank": 44,
+      "next_basis_rank": 60,
+      "ls_rank": 2,
+      "condition": 2.864925900762027,
+      "elapsed_seconds": 3.7112238999999967
+    },
+    {
+      "iteration": 3,
+      "rho_alg": 0.10077599779439289,
+      "basis_rank": 60,
+      "next_basis_rank": 75,
+      "ls_rank": 3,
+      "condition": 5.358566608510753,
+      "elapsed_seconds": 6.576029500000001
+    },
+    {
+      "iteration": 4,
+      "rho_alg": 0.05545459198316223,
+      "basis_rank": 75,
+      "next_basis_rank": 90,
+      "ls_rank": 4,
+      "condition": 9.478294109925146,
+      "elapsed_seconds": 10.757129199999998
+    },
+    {
+      "iteration": 5,
+      "rho_alg": 0.02710406570916768,
+      "basis_rank": 90,
+      "next_basis_rank": 100,
+      "ls_rank": 5,
+      "condition": 14.921066057870219,
+      "elapsed_seconds": 16.375524199999997,
+      "rho_true": 0.03838875803928374,
+      "rho_sketch_recovered": 0.027092183395950833,
+      "diagnostic_rounding_bound": 3.706224593464603e-11,
+      "solution_rank": 51,
+      "diagnostic_seconds": 49.70391310000001,
+      "embedding_ratio": 0.7057322190060703,
+      "recovery_ratio": 0.9995616040285489,
+      "false_stop": false
+    }
+  ],
+  "first_crossing": null,
+  "status": "iteration_limit",
+  "diagnostics": 49.70391310000001,
+  "recovery_seconds": 0.16064049999999952,
+  "label": "main_d7",
+  "d": 7,
+  "n": 34,
+  "rows": 400,
+  "round_eps": 1e-05,
+  "target": 1e-05
+}

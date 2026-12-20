@@ -1,0 +1,43 @@
+{
+  "stage": "scale_check_rank128_j2",
+  "target": 1e-08,
+  "problem": {
+    "n": 12,
+    "d": 6,
+    "seed": 2026,
+    "reference_terms": 3,
+    "null_component": 0.1,
+    "jordan_index": 2,
+    "jordan_strength": 0.2,
+    "tail_min": 0.25,
+    "tail_max": 0.75
+  },
+  "solver": {
+    "max_iterations": 240,
+    "cycle_length": 120,
+    "tolerance": 1e-12,
+    "actual_target": 1e-08,
+    "basis_round_tolerance": 1e-12,
+    "update_round_tolerance": 1e-12,
+    "max_tt_rank": 128,
+    "max_seconds": 180.0,
+    "sketch_rows": 400,
+    "auxiliary_rows": 400,
+    "sketch_block_rank": 8,
+    "max_basis_bytes": 536870912,
+    "sketch_workspace_bytes": 33554432,
+    "power_cache_bytes": 67108864,
+    "restart_threshold": 10000000000.0,
+    "max_restarts": 20,
+    "monitor_every": 8,
+    "power_cache_probe_repeats": 3
+  },
+  "seeds": [
+    0
+  ],
+  "methods": [
+    "plain",
+    "restart_reuse"
+  ],
+  "timing": "algorithm time includes sketches, monitoring, cache setup/probes, restarts and final update; diagnostic-only recovery/evaluation excluded; worker wall time also reported"
+}

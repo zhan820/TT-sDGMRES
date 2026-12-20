@@ -1,0 +1,852 @@
+{
+  "generated_at": "2026-10-18T19:36:42",
+  "complete": true,
+  "expected_runs": 26,
+  "recorded_runs": 26,
+  "completed_runs": 26,
+  "eligible_runs": 26,
+  "missing_keys": [],
+  "unexpected_keys": [],
+  "duplicate_keys": [],
+  "warnings": [],
+  "failures": [],
+  "physical_residual_checks_in_solver": 0,
+  "aggregation": "time medians use eligible completed runs; each speed ratio is paired by case and seed before its median",
+  "eligibility": "completed; solver status sketch_tolerance_met; accuracy_met true; positive finite total_seconds",
+  "accuracy_ranges": "all completed runs, including any run ineligible for timing comparison",
+  "protocol": {
+    "cases": [
+      {
+        "name": "N10x4",
+        "n": 10,
+        "d": 4,
+        "seed": 102,
+        "family": "neumann"
+      },
+      {
+        "name": "N12x5",
+        "n": 12,
+        "d": 5,
+        "seed": 105,
+        "family": "neumann"
+      },
+      {
+        "name": "N16x5",
+        "n": 16,
+        "d": 5,
+        "seed": 106,
+        "family": "neumann"
+      }
+    ],
+    "arms": {
+      "gaussian_assembled": [
+        "ttstack_r8",
+        "assembled"
+      ],
+      "orthogonal_assembled": [
+        "otts_r8",
+        "assembled"
+      ],
+      "gaussian_fused": [
+        "ttstack_r8",
+        "fused"
+      ],
+      "orthogonal_fused": [
+        "otts_r8",
+        "fused"
+      ]
+    },
+    "rows": 384,
+    "block_rank": 8,
+    "blocks": 48,
+    "settings": {
+      "maxit": 160,
+      "tol": 1e-09,
+      "round_eps": 1e-11,
+      "window": 4,
+      "seed": 20261018,
+      "rounding": "randomized",
+      "max_seconds": 180.0,
+      "max_basis_bytes": 536870912
+    },
+    "workspace_bytes": 268435456,
+    "seeds": {
+      "N10x4": [
+        107,
+        131,
+        163
+      ],
+      "N12x5": [
+        107,
+        131,
+        163
+      ],
+      "N16x5": [
+        107
+      ]
+    },
+    "case_arms": {
+      "N10x4": [
+        "gaussian_assembled",
+        "orthogonal_assembled",
+        "gaussian_fused",
+        "orthogonal_fused"
+      ],
+      "N12x5": [
+        "gaussian_assembled",
+        "orthogonal_assembled",
+        "gaussian_fused",
+        "orthogonal_fused"
+      ],
+      "N16x5": [
+        "gaussian_assembled",
+        "orthogonal_fused"
+      ]
+    },
+    "dtype": "float64",
+    "device": "CPU",
+    "torch_threads": 1,
+    "blas": [
+      {
+        "filepath": ".\\Library\\bin\\mkl_rt.1.dll",
+        "prefix": "mkl_rt",
+        "user_api": "blas",
+        "internal_api": "mkl",
+        "version": "2021.4-Product",
+        "num_threads": 1,
+        "threading_layer": "sequential"
+      },
+      {
+        "filepath": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\lib\\libiomp5md.dll",
+        "prefix": "libiomp",
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "version": null,
+        "num_threads": 1
+      },
+      {
+        "filepath": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\lib\\libiompstubs5md.dll",
+        "prefix": "libiomp",
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "version": null,
+        "num_threads": 1
+      }
+    ],
+    "design": "2x2 three paired seeds at small/medium sizes; one exploratory baseline-vs-both pair at largest prior size",
+    "timing": "sketch setup + complete solver incl final reconstruction; excludes problem generation, warmup, post-run diagnostics",
+    "stopping": "only sketched LS residual; no physical residual checks in solver",
+    "inner_rounding": "original KRP adaptive 8/8/16, safety .5; unchanged independent RNG",
+    "orthogonalization": "original true-TT-inner-product window MGS, window4",
+    "quality": "post-run transformed residual<=1e-5 and known Drazin forward error<=1e-3, same as previous benchmark",
+    "source": "TTSTAK.pdf Definition3.4 p5 and Fig4/section5.2.2 p16; generalized exact chain contraction for A^(a+1)",
+    "source_hashes": {
+      "experiments\\ttstack_paper_sync_20261018\\run_comparison.py": "15bf5958b99052e27bf58ba7d3d2d5cd88a03b47850d222e59036a99128acf8c",
+      "experiments\\ttstack_paper_sync_20261018\\fused_sketch.py": "61d74569d57f3adca92d3a48317975b47225fc5c5dbb70aad703eee42b11c670",
+      "experiments\\sketch_comparison_20261018\\problem_solver.py": "889c91eee0dd3805981480307833df7d0122af5014fe54430391500cac9d4341",
+      "experiments\\sketch_comparison_20261018\\sketches.py": "a7c3cb4aaca9cf5735ecee8ed6b58ab19d1e64df83ac664418f2891a07e9d041",
+      "experiments\\sketch_scaling_20261018\\bounded_sketches.py": "86c45ef62dbefb4a860fab4205eb2e8a96de86dae3984e966c7f12c1f9d34e16",
+      "experiments\\rounding_comparison_20261016\\random_round.py": "378d5270d3763a4303307bebddfd3c36e6a862ab2f2b29c718f80f9c819093ba"
+    }
+  },
+  "rows": [
+    {
+      "case": "N10x4",
+      "n": 10,
+      "d": 4,
+      "N": 10000,
+      "arm": "gaussian_assembled",
+      "label": "原版：高斯 TTStack＋组装算子像",
+      "exploratory": false,
+      "expected": 3,
+      "recorded": 3,
+      "completed": 3,
+      "eligible": 3,
+      "pending": 0,
+      "failures": 0,
+      "statuses": {
+        "completed/sketch_tolerance_met": 3
+      },
+      "median_total_seconds": 4.58471209999999,
+      "median_setup_seconds": 0.002113800000017818,
+      "median_solver_seconds": 4.581980199999975,
+      "median_iterations": 75,
+      "median_sketch_matvec_seconds": 0.7725826000000211,
+      "median_round_seconds": 2.8776535000005197,
+      "median_reconstruction_seconds": 0.5632061000000022,
+      "peak_materialized_image_rank": 256,
+      "peak_equivalent_image_rank": 256,
+      "transformed_rel_residual_range": [
+        7.618706523604298e-10,
+        1.2398397343745595e-09
+      ],
+      "drazin_forward_error_range": [
+        1.9322241433860486e-07,
+        4.132064551379165e-07
+      ],
+      "sketched_relative_residual_range": [
+        6.779300282158194e-10,
+        9.490026733050417e-10
+      ],
+      "ordinary_rel_residual_range": [
+        0.3198045589566762,
+        0.3198045589566763
+      ],
+      "paired_count": 3,
+      "paired_arm_over_baseline": 1.0,
+      "paired_speedup": 1.0,
+      "paired_time_reduction_percent": 0.0,
+      "pairs": [
+        {
+          "seed": 107,
+          "arm_total_seconds": 4.7960357000000045,
+          "baseline_total_seconds": 4.7960357000000045,
+          "arm_over_baseline": 1.0,
+          "speedup": 1.0,
+          "time_reduction_percent": 0.0
+        },
+        {
+          "seed": 131,
+          "arm_total_seconds": 3.9957303000000195,
+          "baseline_total_seconds": 3.9957303000000195,
+          "arm_over_baseline": 1.0,
+          "speedup": 1.0,
+          "time_reduction_percent": 0.0
+        },
+        {
+          "seed": 163,
+          "arm_total_seconds": 4.58471209999999,
+          "baseline_total_seconds": 4.58471209999999,
+          "arm_over_baseline": 1.0,
+          "speedup": 1.0,
+          "time_reduction_percent": 0.0
+        }
+      ]
+    },
+    {
+      "case": "N10x4",
+      "n": 10,
+      "d": 4,
+      "N": 10000,
+      "arm": "orthogonal_assembled",
+      "label": "仅改①：正交 TTStack＋组装算子像",
+      "exploratory": false,
+      "expected": 3,
+      "recorded": 3,
+      "completed": 3,
+      "eligible": 3,
+      "pending": 0,
+      "failures": 0,
+      "statuses": {
+        "completed/sketch_tolerance_met": 3
+      },
+      "median_total_seconds": 3.971865799999989,
+      "median_setup_seconds": 0.0031554000000255655,
+      "median_solver_seconds": 3.9684738999999922,
+      "median_iterations": 75,
+      "median_sketch_matvec_seconds": 0.6905581000000325,
+      "median_round_seconds": 2.4929765000002817,
+      "median_reconstruction_seconds": 0.49079500000001985,
+      "peak_materialized_image_rank": 256,
+      "peak_equivalent_image_rank": 256,
+      "transformed_rel_residual_range": [
+        1.1868344997587593e-09,
+        1.2561376978899204e-09
+      ],
+      "drazin_forward_error_range": [
+        1.0973697276283143e-07,
+        4.142970815244533e-07
+      ],
+      "sketched_relative_residual_range": [
+        8.623150870381689e-10,
+        9.54208615499732e-10
+      ],
+      "ordinary_rel_residual_range": [
+        0.3198045589566762,
+        0.3198045589566763
+      ],
+      "paired_count": 3,
+      "paired_arm_over_baseline": 0.9831277110802127,
+      "paired_speedup": 1.0171618485875542,
+      "paired_time_reduction_percent": 1.6872288919787315,
+      "pairs": [
+        {
+          "seed": 107,
+          "arm_total_seconds": 4.71511559999999,
+          "baseline_total_seconds": 4.7960357000000045,
+          "arm_over_baseline": 0.9831277110802127,
+          "speedup": 1.0171618485875542,
+          "time_reduction_percent": 1.6872288919787315
+        },
+        {
+          "seed": 131,
+          "arm_total_seconds": 3.971865799999989,
+          "baseline_total_seconds": 3.9957303000000195,
+          "arm_over_baseline": 0.9940274998039706,
+          "speedup": 1.0060083852782817,
+          "time_reduction_percent": 0.5972500196029351
+        },
+        {
+          "seed": 163,
+          "arm_total_seconds": 3.83515349999999,
+          "baseline_total_seconds": 4.58471209999999,
+          "arm_over_baseline": 0.8365091234409241,
+          "speedup": 1.1954442240708234,
+          "time_reduction_percent": 16.34908765590759
+        }
+      ]
+    },
+    {
+      "case": "N10x4",
+      "n": 10,
+      "d": 4,
+      "N": 10000,
+      "arm": "gaussian_fused",
+      "label": "仅改②：高斯 TTStack＋直接收缩",
+      "exploratory": false,
+      "expected": 3,
+      "recorded": 3,
+      "completed": 3,
+      "eligible": 3,
+      "pending": 0,
+      "failures": 0,
+      "statuses": {
+        "completed/sketch_tolerance_met": 3
+      },
+      "median_total_seconds": 4.981533400000046,
+      "median_setup_seconds": 0.0021181000000183303,
+      "median_solver_seconds": 4.979415300000028,
+      "median_iterations": 75,
+      "median_sketch_matvec_seconds": 1.629392999999709,
+      "median_round_seconds": 2.530562000000657,
+      "median_reconstruction_seconds": 0.4767366000000379,
+      "peak_materialized_image_rank": 0,
+      "peak_equivalent_image_rank": 256,
+      "transformed_rel_residual_range": [
+        7.618737769614372e-10,
+        1.239840059372062e-09
+      ],
+      "drazin_forward_error_range": [
+        1.9322155566629905e-07,
+        4.132068320303902e-07
+      ],
+      "sketched_relative_residual_range": [
+        6.779299800488591e-10,
+        9.490027170753413e-10
+      ],
+      "ordinary_rel_residual_range": [
+        0.3198045589566762,
+        0.3198045589566763
+      ],
+      "paired_count": 3,
+      "paired_arm_over_baseline": 1.0865531556496333,
+      "paired_speedup": 0.9203415358009941,
+      "paired_time_reduction_percent": -8.655315564963328,
+      "pairs": [
+        {
+          "seed": 107,
+          "arm_total_seconds": 5.052822399999968,
+          "baseline_total_seconds": 4.7960357000000045,
+          "arm_over_baseline": 1.0535414488261552,
+          "speedup": 0.9491795516106077,
+          "time_reduction_percent": -5.354144882615519
+        },
+        {
+          "seed": 131,
+          "arm_total_seconds": 4.840119600000008,
+          "baseline_total_seconds": 3.9957303000000195,
+          "arm_over_baseline": 1.2113228963426248,
+          "speedup": 0.8255437117710919,
+          "time_reduction_percent": -21.13228963426248
+        },
+        {
+          "seed": 163,
+          "arm_total_seconds": 4.981533400000046,
+          "baseline_total_seconds": 4.58471209999999,
+          "arm_over_baseline": 1.0865531556496333,
+          "speedup": 0.9203415358009941,
+          "time_reduction_percent": -8.655315564963328
+        }
+      ]
+    },
+    {
+      "case": "N10x4",
+      "n": 10,
+      "d": 4,
+      "N": 10000,
+      "arm": "orthogonal_fused",
+      "label": "同时改①②：正交 TTStack＋直接收缩",
+      "exploratory": false,
+      "expected": 3,
+      "recorded": 3,
+      "completed": 3,
+      "eligible": 3,
+      "pending": 0,
+      "failures": 0,
+      "statuses": {
+        "completed/sketch_tolerance_met": 3
+      },
+      "median_total_seconds": 4.986472300000003,
+      "median_setup_seconds": 0.004567599999973027,
+      "median_solver_seconds": 4.9813820999999905,
+      "median_iterations": 75,
+      "median_sketch_matvec_seconds": 1.598078800000195,
+      "median_round_seconds": 2.587835799999908,
+      "median_reconstruction_seconds": 0.4785953999999606,
+      "peak_materialized_image_rank": 0,
+      "peak_equivalent_image_rank": 256,
+      "transformed_rel_residual_range": [
+        1.186834281843379e-09,
+        1.2561406559042243e-09
+      ],
+      "drazin_forward_error_range": [
+        1.0973653848586394e-07,
+        4.142951557602388e-07
+      ],
+      "sketched_relative_residual_range": [
+        8.623149813927288e-10,
+        9.542087326374793e-10
+      ],
+      "ordinary_rel_residual_range": [
+        0.3198045589566762,
+        0.3198045589566763
+      ],
+      "paired_count": 3,
+      "paired_arm_over_baseline": 1.1487521871448825,
+      "paired_speedup": 0.8705097680687841,
+      "paired_time_reduction_percent": -14.875218714488248,
+      "pairs": [
+        {
+          "seed": 107,
+          "arm_total_seconds": 5.509456499999942,
+          "baseline_total_seconds": 4.7960357000000045,
+          "arm_over_baseline": 1.1487521871448825,
+          "speedup": 0.8705097680687841,
+          "time_reduction_percent": -14.875218714488248
+        },
+        {
+          "seed": 131,
+          "arm_total_seconds": 4.986472300000003,
+          "baseline_total_seconds": 3.9957303000000195,
+          "arm_over_baseline": 1.2479501682082943,
+          "speedup": 0.8013140472072847,
+          "time_reduction_percent": -24.79501682082943
+        },
+        {
+          "seed": 163,
+          "arm_total_seconds": 4.701936400000022,
+          "baseline_total_seconds": 4.58471209999999,
+          "arm_over_baseline": 1.0255685193406217,
+          "speedup": 0.9750689311748173,
+          "time_reduction_percent": -2.5568519340621654
+        }
+      ]
+    },
+    {
+      "case": "N12x5",
+      "n": 12,
+      "d": 5,
+      "N": 248832,
+      "arm": "gaussian_assembled",
+      "label": "原版：高斯 TTStack＋组装算子像",
+      "exploratory": false,
+      "expected": 3,
+      "recorded": 3,
+      "completed": 3,
+      "eligible": 3,
+      "pending": 0,
+      "failures": 0,
+      "statuses": {
+        "completed/sketch_tolerance_met": 3
+      },
+      "median_total_seconds": 19.61414959999999,
+      "median_setup_seconds": 0.003532499999948868,
+      "median_solver_seconds": 19.6103808,
+      "median_iterations": 73,
+      "median_sketch_matvec_seconds": 3.9513153999992596,
+      "median_round_seconds": 12.398024400000224,
+      "median_reconstruction_seconds": 1.8394732999999803,
+      "peak_materialized_image_rank": 512,
+      "peak_equivalent_image_rank": 512,
+      "transformed_rel_residual_range": [
+        1.0869087668979931e-09,
+        1.1225838781418692e-09
+      ],
+      "drazin_forward_error_range": [
+        1.5902297118836375e-07,
+        1.8188728072140404e-07
+      ],
+      "sketched_relative_residual_range": [
+        8.187466340747949e-10,
+        8.610271345753182e-10
+      ],
+      "ordinary_rel_residual_range": [
+        0.2678321492913012,
+        0.2678321492913013
+      ],
+      "paired_count": 3,
+      "paired_arm_over_baseline": 1.0,
+      "paired_speedup": 1.0,
+      "paired_time_reduction_percent": 0.0,
+      "pairs": [
+        {
+          "seed": 107,
+          "arm_total_seconds": 21.864253500000018,
+          "baseline_total_seconds": 21.864253500000018,
+          "arm_over_baseline": 1.0,
+          "speedup": 1.0,
+          "time_reduction_percent": 0.0
+        },
+        {
+          "seed": 131,
+          "arm_total_seconds": 19.61414959999999,
+          "baseline_total_seconds": 19.61414959999999,
+          "arm_over_baseline": 1.0,
+          "speedup": 1.0,
+          "time_reduction_percent": 0.0
+        },
+        {
+          "seed": 163,
+          "arm_total_seconds": 19.09417709999991,
+          "baseline_total_seconds": 19.09417709999991,
+          "arm_over_baseline": 1.0,
+          "speedup": 1.0,
+          "time_reduction_percent": 0.0
+        }
+      ]
+    },
+    {
+      "case": "N12x5",
+      "n": 12,
+      "d": 5,
+      "N": 248832,
+      "arm": "orthogonal_assembled",
+      "label": "仅改①：正交 TTStack＋组装算子像",
+      "exploratory": false,
+      "expected": 3,
+      "recorded": 3,
+      "completed": 3,
+      "eligible": 3,
+      "pending": 0,
+      "failures": 0,
+      "statuses": {
+        "completed/sketch_tolerance_met": 3
+      },
+      "median_total_seconds": 20.07630259999999,
+      "median_setup_seconds": 0.004700700000000779,
+      "median_solver_seconds": 20.07142590000001,
+      "median_iterations": 73,
+      "median_sketch_matvec_seconds": 3.9755623000000355,
+      "median_round_seconds": 12.510938499999952,
+      "median_reconstruction_seconds": 1.8883193000000347,
+      "peak_materialized_image_rank": 512,
+      "peak_equivalent_image_rank": 512,
+      "transformed_rel_residual_range": [
+        1.0785717136145387e-09,
+        1.095583458739777e-09
+      ],
+      "drazin_forward_error_range": [
+        1.4549081801365226e-07,
+        1.6458191648486265e-07
+      ],
+      "sketched_relative_residual_range": [
+        7.882699618991503e-10,
+        8.925296455147635e-10
+      ],
+      "ordinary_rel_residual_range": [
+        0.26783214929130117,
+        0.2678321492913013
+      ],
+      "paired_count": 3,
+      "paired_arm_over_baseline": 1.0235622246910976,
+      "paired_speedup": 0.9769801736301783,
+      "paired_time_reduction_percent": -2.356222469109759,
+      "pairs": [
+        {
+          "seed": 107,
+          "arm_total_seconds": 22.676219200000048,
+          "baseline_total_seconds": 21.864253500000018,
+          "arm_over_baseline": 1.0371366760818077,
+          "speedup": 0.9641930741258654,
+          "time_reduction_percent": -3.7136676081807707
+        },
+        {
+          "seed": 131,
+          "arm_total_seconds": 20.07630259999999,
+          "baseline_total_seconds": 19.61414959999999,
+          "arm_over_baseline": 1.0235622246910976,
+          "speedup": 0.9769801736301783,
+          "time_reduction_percent": -2.356222469109759
+        },
+        {
+          "seed": 163,
+          "arm_total_seconds": 19.29932439999999,
+          "baseline_total_seconds": 19.09417709999991,
+          "arm_over_baseline": 1.0107439717839466,
+          "speedup": 0.9893702341207302,
+          "time_reduction_percent": -1.0743971783946593
+        }
+      ]
+    },
+    {
+      "case": "N12x5",
+      "n": 12,
+      "d": 5,
+      "N": 248832,
+      "arm": "gaussian_fused",
+      "label": "仅改②：高斯 TTStack＋直接收缩",
+      "exploratory": false,
+      "expected": 3,
+      "recorded": 3,
+      "completed": 3,
+      "eligible": 3,
+      "pending": 0,
+      "failures": 0,
+      "statuses": {
+        "completed/sketch_tolerance_met": 3
+      },
+      "median_total_seconds": 19.525933500000008,
+      "median_setup_seconds": 0.004203200000006291,
+      "median_solver_seconds": 19.521631500000012,
+      "median_iterations": 73,
+      "median_sketch_matvec_seconds": 3.7736264000000688,
+      "median_round_seconds": 12.35539110000002,
+      "median_reconstruction_seconds": 1.899798599999997,
+      "peak_materialized_image_rank": 0,
+      "peak_equivalent_image_rank": 512,
+      "transformed_rel_residual_range": [
+        1.086908754547976e-09,
+        1.1225843305750912e-09
+      ],
+      "drazin_forward_error_range": [
+        1.5902291536867553e-07,
+        1.8188738626909894e-07
+      ],
+      "sketched_relative_residual_range": [
+        8.187465970943777e-10,
+        8.610272878830234e-10
+      ],
+      "ordinary_rel_residual_range": [
+        0.26783214929130117,
+        0.2678321492913013
+      ],
+      "paired_count": 3,
+      "paired_arm_over_baseline": 0.9955024254531034,
+      "paired_speedup": 1.0045178941124624,
+      "paired_time_reduction_percent": 0.4497574546896588,
+      "pairs": [
+        {
+          "seed": 107,
+          "arm_total_seconds": 23.21652660000001,
+          "baseline_total_seconds": 21.864253500000018,
+          "arm_over_baseline": 1.0618485831222177,
+          "speedup": 0.9417538582192571,
+          "time_reduction_percent": -6.184858312221775
+        },
+        {
+          "seed": 131,
+          "arm_total_seconds": 19.525933500000008,
+          "baseline_total_seconds": 19.61414959999999,
+          "arm_over_baseline": 0.9955024254531034,
+          "speedup": 1.0045178941124624,
+          "time_reduction_percent": 0.4497574546896588
+        },
+        {
+          "seed": 163,
+          "arm_total_seconds": 18.97643260000001,
+          "baseline_total_seconds": 19.09417709999991,
+          "arm_over_baseline": 0.9938334865449686,
+          "speedup": 1.0062047752853136,
+          "time_reduction_percent": 0.6166513455031386
+        }
+      ]
+    },
+    {
+      "case": "N12x5",
+      "n": 12,
+      "d": 5,
+      "N": 248832,
+      "arm": "orthogonal_fused",
+      "label": "同时改①②：正交 TTStack＋直接收缩",
+      "exploratory": false,
+      "expected": 3,
+      "recorded": 3,
+      "completed": 3,
+      "eligible": 3,
+      "pending": 0,
+      "failures": 0,
+      "statuses": {
+        "completed/sketch_tolerance_met": 3
+      },
+      "median_total_seconds": 19.800970000000007,
+      "median_setup_seconds": 0.0050510000000087985,
+      "median_solver_seconds": 19.795918999999998,
+      "median_iterations": 73,
+      "median_sketch_matvec_seconds": 3.7298788000001366,
+      "median_round_seconds": 12.501189800000077,
+      "median_reconstruction_seconds": 2.002221300000002,
+      "peak_materialized_image_rank": 0,
+      "peak_equivalent_image_rank": 512,
+      "transformed_rel_residual_range": [
+        1.0785720594783313e-09,
+        1.0955838802212631e-09
+      ],
+      "drazin_forward_error_range": [
+        1.4549078479223148e-07,
+        1.6458229405334335e-07
+      ],
+      "sketched_relative_residual_range": [
+        7.882699222025486e-10,
+        8.925296940535907e-10
+      ],
+      "ordinary_rel_residual_range": [
+        0.2678321492913012,
+        0.2678321492913013
+      ],
+      "paired_count": 3,
+      "paired_arm_over_baseline": 1.0095247769498004,
+      "paired_speedup": 0.9905650884779879,
+      "paired_time_reduction_percent": -0.9524776949800362,
+      "pairs": [
+        {
+          "seed": 107,
+          "arm_total_seconds": 22.703676200000018,
+          "baseline_total_seconds": 21.864253500000018,
+          "arm_over_baseline": 1.0383924701568246,
+          "speedup": 0.9630270141009146,
+          "time_reduction_percent": -3.8392470156824565
+        },
+        {
+          "seed": 131,
+          "arm_total_seconds": 19.800970000000007,
+          "baseline_total_seconds": 19.61414959999999,
+          "arm_over_baseline": 1.0095247769498004,
+          "speedup": 0.9905650884779879,
+          "time_reduction_percent": -0.9524776949800362
+        },
+        {
+          "seed": 163,
+          "arm_total_seconds": 18.932154500000024,
+          "baseline_total_seconds": 19.09417709999991,
+          "arm_over_baseline": 0.9915145544554582,
+          "speedup": 1.0085580645351213,
+          "time_reduction_percent": 0.8485445544541781
+        }
+      ]
+    },
+    {
+      "case": "N16x5",
+      "n": 16,
+      "d": 5,
+      "N": 1048576,
+      "arm": "gaussian_assembled",
+      "label": "原版：高斯 TTStack＋组装算子像",
+      "exploratory": true,
+      "expected": 1,
+      "recorded": 1,
+      "completed": 1,
+      "eligible": 1,
+      "pending": 0,
+      "failures": 0,
+      "statuses": {
+        "completed/sketch_tolerance_met": 1
+      },
+      "median_total_seconds": 88.1543577,
+      "median_setup_seconds": 0.0068909000000019205,
+      "median_solver_seconds": 88.1474668,
+      "median_iterations": 121,
+      "median_sketch_matvec_seconds": 25.23493950000021,
+      "median_round_seconds": 50.04841289999973,
+      "median_reconstruction_seconds": 6.111133099999989,
+      "peak_materialized_image_rank": 800,
+      "peak_equivalent_image_rank": 800,
+      "transformed_rel_residual_range": [
+        1.3266888266760746e-09,
+        1.3266888266760746e-09
+      ],
+      "drazin_forward_error_range": [
+        1.7365752840111984e-06,
+        1.7365752840111984e-06
+      ],
+      "sketched_relative_residual_range": [
+        9.321806926451614e-10,
+        9.321806926451614e-10
+      ],
+      "ordinary_rel_residual_range": [
+        0.5336221146525153,
+        0.5336221146525153
+      ],
+      "paired_count": 1,
+      "paired_arm_over_baseline": 1.0,
+      "paired_speedup": 1.0,
+      "paired_time_reduction_percent": 0.0,
+      "pairs": [
+        {
+          "seed": 107,
+          "arm_total_seconds": 88.1543577,
+          "baseline_total_seconds": 88.1543577,
+          "arm_over_baseline": 1.0,
+          "speedup": 1.0,
+          "time_reduction_percent": 0.0
+        }
+      ]
+    },
+    {
+      "case": "N16x5",
+      "n": 16,
+      "d": 5,
+      "N": 1048576,
+      "arm": "orthogonal_fused",
+      "label": "同时改①②：正交 TTStack＋直接收缩",
+      "exploratory": true,
+      "expected": 1,
+      "recorded": 1,
+      "completed": 1,
+      "eligible": 1,
+      "pending": 0,
+      "failures": 0,
+      "statuses": {
+        "completed/sketch_tolerance_met": 1
+      },
+      "median_total_seconds": 75.8783022,
+      "median_setup_seconds": 0.007136700000000218,
+      "median_solver_seconds": 75.87116549999999,
+      "median_iterations": 121,
+      "median_sketch_matvec_seconds": 14.409073700000036,
+      "median_round_seconds": 48.78955249999999,
+      "median_reconstruction_seconds": 6.052017599999999,
+      "peak_materialized_image_rank": 0,
+      "peak_equivalent_image_rank": 800,
+      "transformed_rel_residual_range": [
+        1.2915090479167596e-09,
+        1.2915090479167596e-09
+      ],
+      "drazin_forward_error_range": [
+        3.5968326116445047e-07,
+        3.5968326116445047e-07
+      ],
+      "sketched_relative_residual_range": [
+        8.198867730991023e-10,
+        8.198867730991023e-10
+      ],
+      "ordinary_rel_residual_range": [
+        0.533622114652515,
+        0.533622114652515
+      ],
+      "paired_count": 1,
+      "paired_arm_over_baseline": 0.860743634004153,
+      "paired_speedup": 1.1617861120250528,
+      "paired_time_reduction_percent": 13.925636599584701,
+      "pairs": [
+        {
+          "seed": 107,
+          "arm_total_seconds": 75.8783022,
+          "baseline_total_seconds": 88.1543577,
+          "arm_over_baseline": 0.860743634004153,
+          "speedup": 1.1617861120250528,
+          "time_reduction_percent": 13.925636599584701
+        }
+      ]
+    }
+  ]
+}

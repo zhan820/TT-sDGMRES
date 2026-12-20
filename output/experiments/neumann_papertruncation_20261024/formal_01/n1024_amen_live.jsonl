@@ -1,0 +1,6 @@
+{"sweep": 1, "iteration": 1, "iteration_kind": "AMEn sweep", "native_local_residual": 2099145.5414076145, "max_rank": 6, "elapsed_seconds": 0.22574349999968035}
+{"sweep": 2, "iteration": 2, "iteration_kind": "AMEn sweep", "native_local_residual": 0.16943947735969955, "max_rank": 10, "elapsed_seconds": 0.9879127999997763}
+{"sweep": 3, "iteration": 3, "iteration_kind": "AMEn sweep", "native_local_residual": 0.0012392964505531195, "max_rank": 14, "elapsed_seconds": 2.8680068999997275}
+{"sweep": 4, "iteration": 4, "iteration_kind": "AMEn sweep", "native_local_residual": 1.5637089075859724e-07, "max_rank": 12, "elapsed_seconds": 3.2196596999997382}
+{"sweep": 5, "iteration": 5, "iteration_kind": "AMEn sweep", "native_local_residual": 4.545232810139012e-09, "max_rank": 10, "elapsed_seconds": 3.420177799999692}
+{"sweep": 6, "iteration": 6, "iteration_kind": "AMEn sweep", "native_local_residual": 1.946243806739706e-09, "max_rank": 6, "elapsed_seconds": 3.504327999999987}

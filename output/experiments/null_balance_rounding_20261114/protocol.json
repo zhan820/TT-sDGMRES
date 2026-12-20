@@ -1,0 +1,22 @@
+{
+  "tiny_dense_verification": "passed",
+  "dense_dimension": 27,
+  "deliberately_infeasible_budget": "correctly_rejected",
+  "n": 4,
+  "d": 5,
+  "N": 1024,
+  "steps": 120,
+  "round_tolerance": 0.001,
+  "null_band": 1e-05,
+  "max_rank": 16,
+  "exact_monitor_supplied": true,
+  "operator_index": 1,
+  "spectrum": [
+    -341,
+    682
+  ],
+  "zero_multiplicity": 1,
+  "is_dgmres_experiment": false,
+  "large_dense_allocations": false,
+  "timing_scope": "rounding + monitor + correction + TT accuracy checks; data generation excluded"
+}

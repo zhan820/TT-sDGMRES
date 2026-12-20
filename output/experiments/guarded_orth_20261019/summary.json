@@ -1,0 +1,114 @@
+[
+  {
+    "case": "N8x4",
+    "baseline_n": 3,
+    "new_n": 3,
+    "baseline_steps": 88,
+    "new_steps": 61,
+    "baseline_time": 2.3590336999999977,
+    "new_time": 3.91953060000003,
+    "baseline_reconstruction_ok": 0,
+    "new_reconstruction_ok": 3,
+    "condition_range": [
+      10.990694785921159,
+      10.991023026218635
+    ],
+    "forward_error_range": [
+      7.182830501499373e-08,
+      1.641841045950567e-07
+    ],
+    "true_residual_range": [
+      9.529939083359747e-10,
+      9.655723524162946e-10
+    ],
+    "full_fallback_steps": 0,
+    "extensions": 180,
+    "median_selected_terms": 2.0,
+    "multi_round_steps": 0,
+    "time_ratio": 1.661498349938805
+  },
+  {
+    "case": "N12x5",
+    "baseline_n": 3,
+    "new_n": 3,
+    "baseline_steps": 118,
+    "new_steps": 73,
+    "baseline_time": 8.397866900000011,
+    "new_time": 23.06904929999999,
+    "baseline_reconstruction_ok": 0,
+    "new_reconstruction_ok": 3,
+    "condition_range": [
+      8.701079416370193,
+      8.701079416379958
+    ],
+    "forward_error_range": [
+      1.381994673668264e-07,
+      1.7384538879139962e-07
+    ],
+    "true_residual_range": [
+      1.0281479397764738e-09,
+      1.0912936576249879e-09
+    ],
+    "full_fallback_steps": 0,
+    "extensions": 216,
+    "median_selected_terms": 2.0,
+    "multi_round_steps": 0,
+    "time_ratio": 2.7470129706390036
+  },
+  {
+    "case": "J2_10x4",
+    "baseline_n": 3,
+    "new_n": 3,
+    "baseline_steps": 187,
+    "new_steps": 92,
+    "baseline_time": 7.90980140000001,
+    "new_time": 9.640828099999936,
+    "baseline_reconstruction_ok": 0,
+    "new_reconstruction_ok": 3,
+    "condition_range": [
+      13.449433435816015,
+      14.98848719396044
+    ],
+    "forward_error_range": [
+      0.0013834918335185636,
+      0.002575470355201671
+    ],
+    "true_residual_range": [
+      1.1194852621538112e-09,
+      1.1591302641058088e-09
+    ],
+    "full_fallback_steps": 74,
+    "extensions": 273,
+    "median_selected_terms": 4,
+    "multi_round_steps": 0,
+    "time_ratio": 1.2188457854327321
+  },
+  {
+    "case": "J3_8x4",
+    "baseline_n": 3,
+    "new_n": 3,
+    "baseline_steps": 164,
+    "new_steps": 89,
+    "baseline_time": 14.324652999999984,
+    "new_time": 13.39003310000001,
+    "baseline_reconstruction_ok": 0,
+    "new_reconstruction_ok": 3,
+    "condition_range": [
+      21.95733776114312,
+      25.771491114441837
+    ],
+    "forward_error_range": [
+      0.0588892222154154,
+      0.06051082523959052
+    ],
+    "true_residual_range": [
+      1.0198432069575707e-09,
+      1.0484421964027239e-09
+    ],
+    "full_fallback_steps": 66,
+    "extensions": 264,
+    "median_selected_terms": 3.0,
+    "multi_round_steps": 0,
+    "time_ratio": 0.9347544474550292
+  }
+]

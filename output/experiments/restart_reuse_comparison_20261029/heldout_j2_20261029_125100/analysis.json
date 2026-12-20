@@ -1,0 +1,167 @@
+{
+  "per_method": [
+    {
+      "method": "plain",
+      "median_seconds": 6.195885899999999,
+      "successes": 3,
+      "iterations": [
+        120,
+        104,
+        120
+      ],
+      "errors": [
+        3.2609149637734005e-09,
+        5.618667393629949e-09,
+        2.2536398199574437e-09
+      ],
+      "relative_nullspace_drift": [
+        3.0525653764460174e-10,
+        1.5935051707151933e-10,
+        1.5403158166486856e-10
+      ]
+    },
+    {
+      "method": "reuse_only",
+      "median_seconds": 3.4180137999999998,
+      "successes": 3,
+      "iterations": [
+        120,
+        104,
+        120
+      ],
+      "errors": [
+        2.1146906065243e-09,
+        5.665865208600263e-09,
+        2.2593924029631776e-09
+      ],
+      "relative_nullspace_drift": [
+        2.8964889731208615e-10,
+        1.0150493066878455e-10,
+        1.1662864183928808e-10
+      ]
+    },
+    {
+      "method": "restart_only",
+      "median_seconds": 12.3761918,
+      "successes": 3,
+      "iterations": [
+        152,
+        152,
+        168
+      ],
+      "errors": [
+        6.730883791290328e-09,
+        7.507228402971933e-09,
+        9.924158858045197e-09
+      ],
+      "relative_nullspace_drift": [
+        1.7683973784845055e-12,
+        9.262391519868363e-14,
+        1.1916393283289748e-12
+      ]
+    },
+    {
+      "method": "restart_reuse",
+      "median_seconds": 4.250306599999998,
+      "successes": 3,
+      "iterations": [
+        152,
+        152,
+        168
+      ],
+      "errors": [
+        6.730878092187738e-09,
+        7.507162094927448e-09,
+        9.924149110292459e-09
+      ],
+      "relative_nullspace_drift": [
+        5.270507373068005e-13,
+        1.2720982875089496e-13,
+        1.7535783228074121e-12
+      ]
+    }
+  ],
+  "paired": [
+    {
+      "seed": 3,
+      "plain_seconds": 6.293293200000004,
+      "restart_reuse_seconds": 4.221517699999996,
+      "speedup": 1.4907655604523486,
+      "time_reduction_percent": 32.92037148372503,
+      "both_successful": true
+    },
+    {
+      "seed": 4,
+      "plain_seconds": 5.331268800000004,
+      "restart_reuse_seconds": 4.250306599999998,
+      "speedup": 1.2543256997036416,
+      "time_reduction_percent": 20.275890047037294,
+      "both_successful": true
+    },
+    {
+      "seed": 5,
+      "plain_seconds": 6.195885899999999,
+      "restart_reuse_seconds": 4.815352400000002,
+      "speedup": 1.286694178394918,
+      "time_reduction_percent": 22.28145453743745,
+      "both_successful": true
+    }
+  ],
+  "paired_median_time_reduction_percent": 22.28145453743745,
+  "paired_median_speedup": 1.286694178394918,
+  "large_scale_checks": [
+    {
+      "stage": "scale_check_j2_20261029_123040",
+      "rank_cap": 64,
+      "restart_threshold": 100000000.0,
+      "cycle_length": 60,
+      "method": "plain",
+      "status": "iteration_limit",
+      "seconds": 128.03801190000001,
+      "iterations": 240,
+      "error": 3.8999785610570676e-08,
+      "success": false
+    },
+    {
+      "stage": "scale_check_j2_20261029_123040",
+      "rank_cap": 64,
+      "restart_threshold": 100000000.0,
+      "cycle_length": 60,
+      "method": "restart_reuse",
+      "status": "iteration_limit",
+      "seconds": 88.63323549999996,
+      "iterations": 240,
+      "error": 8.878137311272476e-05,
+      "success": false
+    },
+    {
+      "stage": "scale_check_rank128_j2_20261029_124218",
+      "rank_cap": 128,
+      "restart_threshold": 10000000000.0,
+      "cycle_length": 120,
+      "method": "plain",
+      "status": "iteration_limit",
+      "seconds": 130.91548570000012,
+      "iterations": 240,
+      "error": 3.900138584219031e-08,
+      "success": false
+    },
+    {
+      "stage": "scale_check_rank128_j2_20261029_124218",
+      "rank_cap": 128,
+      "restart_threshold": 10000000000.0,
+      "cycle_length": 120,
+      "method": "restart_reuse",
+      "status": "time_limit",
+      "seconds": 182.25117229999995,
+      "iterations": 145,
+      "error": 6.569390357672893e-06,
+      "success": false
+    }
+  ],
+  "conclusions": [
+    "Small-scale combined method is faster in all three paired held-out seeds.",
+    "Operator reuse drives the timing benefit; restarting alone is slower.",
+    "Large-scale checks failed the accuracy target; no large-scale superiority claim is supported."
+  ]
+}

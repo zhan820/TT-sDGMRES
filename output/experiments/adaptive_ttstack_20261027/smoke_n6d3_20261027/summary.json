@@ -1,0 +1,54 @@
+[
+  {
+    "seed": 0,
+    "method": "kr_fixed",
+    "status": "not_started",
+    "target_met": false,
+    "returned_solution": false,
+    "metrics": {},
+    "algorithm_seconds": null,
+    "total_seconds": null,
+    "error": "Worker did not write a complete summary",
+    "process_returncode": null,
+    "process_seconds": null
+  },
+  {
+    "seed": 0,
+    "method": "otts_fixed",
+    "status": "not_started",
+    "target_met": false,
+    "returned_solution": false,
+    "metrics": {},
+    "algorithm_seconds": null,
+    "total_seconds": null,
+    "error": "Worker did not write a complete summary",
+    "process_returncode": null,
+    "process_seconds": null
+  },
+  {
+    "seed": 0,
+    "method": "kr_adaptive",
+    "status": "not_started",
+    "target_met": false,
+    "returned_solution": false,
+    "metrics": {},
+    "algorithm_seconds": null,
+    "total_seconds": null,
+    "error": "Worker did not write a complete summary",
+    "process_returncode": null,
+    "process_seconds": null
+  },
+  {
+    "seed": 0,
+    "method": "otts_adaptive",
+    "status": "not_started",
+    "target_met": false,
+    "returned_solution": false,
+    "metrics": {},
+    "algorithm_seconds": null,
+    "total_seconds": null,
+    "error": "Worker did not write a complete summary",
+    "process_returncode": null,
+    "process_seconds": null
+  }
+]

@@ -1,0 +1,398 @@
+{
+  "original_solver_summary": {
+    "method": "rescue",
+    "iteration_status": "iteration_error",
+    "iterations": 64,
+    "sketched_relative_residual": 2.6448538074155176e-06,
+    "iteration_seconds": 1.9114511999999997,
+    "iteration_error": "RandomRoundFailure('KRP rank cap at core 2: rank=8, estimated error=1.9639e-12, threshold=6.2696e-13.')",
+    "iteration_error_phase": "basis_generation",
+    "iteration_traceback": "Traceback (most recent call last):\n  File \".\\experiments\\triggered_stability_20261019\\stability_solver.py\", line 343, in solve\n    w = timer.call(\"round\", local.sum_round,\n  File \".\\experiments\\sketch_comparison_20261018\\problem_solver.py\", line 173, in call\n    return fn(*args, **kwargs)\n  File \".\\experiments\\preventive_stability_20261021\\replay_failure.py\", line 159, in capturing_call\n    return original_call(tensors, weights, eps)\n  File \".\\experiments\\rounding_comparison_20261016\\random_round.py\", line 68, in sum_round\n    return self._timed_sum(list(tensors), list(weights), eps)\n  File \".\\experiments\\rounding_comparison_20261016\\random_round.py\", line 74, in _timed_sum\n    answer = self._sum_round(tensors, weights, float(eps))\n  File \".\\experiments\\rounding_comparison_20261016\\random_round.py\", line 229, in _sum_round\n    raise RandomRoundFailure(\nsketch_comparison_random_round.RandomRoundFailure: KRP rank cap at core 2: rank=8, estimated error=1.9639e-12, threshold=6.2696e-13.\n",
+    "timings": {
+      "matvec": 0.027134400000001335,
+      "norm": 0.0797737000000005,
+      "sketch": 1.0750811000000016,
+      "monitor_sketch": 0.20379699999999845,
+      "monitor_small": 0.016306799999997956,
+      "ls": 0.01780080000000206,
+      "inner": 0.012416799999999117,
+      "round": 0.4059698999999988,
+      "restart_round": 0.03863070000000057,
+      "restart_matvec": 0.0007930000000007098,
+      "restart_residual_assembly": 0.00041959999999896525,
+      "restart_canonical_qr": 0.006974299999999545,
+      "restart_sketch": 0.004690300000000036,
+      "selection_small": 0.004043600000000147
+    },
+    "counts": {
+      "matvec": 65,
+      "norm": 125,
+      "sketch": 65,
+      "monitor_sketch": 88,
+      "monitor_small": 128,
+      "ls": 66,
+      "inner": 38,
+      "round": 62,
+      "restart_round": 2,
+      "restart_matvec": 2,
+      "restart_residual_assembly": 2,
+      "restart_canonical_qr": 2,
+      "restart_sketch": 2,
+      "selection_small": 24
+    },
+    "peak_basis_rank": 64,
+    "basis_bytes": 1597440,
+    "peak_active_basis_bytes": 1597440,
+    "archived_diagnostic_basis_bytes": 3518720,
+    "local_round_stats": {
+      "calls": 62,
+      "single_calls": 0,
+      "sum_calls": 62,
+      "summands": 190,
+      "gaussian_columns": 20096,
+      "validation_tests": 535,
+      "failed_validation_tests": 350,
+      "basis_expansions": 349,
+      "failures": 1,
+      "zero_returns": 0,
+      "max_output_rank": 64,
+      "max_summands": 5,
+      "max_sample_entries": 8192,
+      "seconds": 0.4038742000000015,
+      "norm_policy": "shared_KRP_estimate",
+      "validation_policy": "fresh_independent_KRP_empirical",
+      "safety_factor": 0.5,
+      "deterministic_rounding_fallbacks": 0
+    },
+    "restart_round_stats": [
+      {
+        "calls": 1,
+        "single_calls": 0,
+        "sum_calls": 1,
+        "summands": 21,
+        "gaussian_columns": 304,
+        "validation_tests": 8,
+        "failed_validation_tests": 5,
+        "basis_expansions": 5,
+        "failures": 0,
+        "zero_returns": 0,
+        "max_output_rank": 48,
+        "max_summands": 21,
+        "max_sample_entries": 6144,
+        "seconds": 0.016705599999999876,
+        "norm_policy": "shared_KRP_estimate",
+        "validation_policy": "fresh_independent_KRP_empirical",
+        "safety_factor": 0.5,
+        "deterministic_rounding_fallbacks": 0
+      },
+      {
+        "calls": 1,
+        "single_calls": 0,
+        "sum_calls": 1,
+        "summands": 20,
+        "gaussian_columns": 336,
+        "validation_tests": 9,
+        "failed_validation_tests": 6,
+        "basis_expansions": 6,
+        "failures": 0,
+        "zero_returns": 0,
+        "max_output_rank": 56,
+        "max_summands": 20,
+        "max_sample_entries": 7168,
+        "seconds": 0.021859400000000306,
+        "norm_policy": "shared_KRP_estimate",
+        "validation_policy": "fresh_independent_KRP_empirical",
+        "safety_factor": 0.5,
+        "deterministic_rounding_fallbacks": 0
+      }
+    ],
+    "physical_residual_checks_in_solver": 0,
+    "basis_style": "pure_rr",
+    "maxit": 240,
+    "tol": 1e-09,
+    "round_eps": 1e-11,
+    "completed_restarts": 2,
+    "restart_attempts": 2,
+    "whitening_activations": 2,
+    "selective_rescue_activated": true,
+    "guard_triggers": 0,
+    "guard_attempts": 0,
+    "guard_accepted_repairs": 0,
+    "orthogonalization": "ell1_then_conditional_pinv_top_q",
+    "monitor_sketch_applies": 88,
+    "fixed_stopping_normalizer": 0.14386289245429934,
+    "configuration": {
+      "check_every": 1,
+      "white_threshold": 10000.0,
+      "restart_threshold": 1000000.0,
+      "stagnation_window": 10,
+      "stagnation_ratio": 0.9,
+      "white_wait": 0,
+      "max_restarts": 6,
+      "fallback_budget": 4,
+      "restart_requires_stagnation": false,
+      "guard_innovation": 0.1,
+      "guard_budgets": [
+        4,
+        8
+      ],
+      "restart_canonicalize": true
+    },
+    "diagnostic_note": "Auxiliary condition is a proxy; stored basis is not changed by implicit whitening."
+  },
+  "original_events": [
+    {
+      "event": "whitening_activated",
+      "iteration": 15,
+      "cycle": 0,
+      "auxiliary_condition": 10280.036658605573,
+      "auxiliary_numerical_rank": 15,
+      "auxiliary_rank_deficient": false,
+      "auxiliary_sigma_max": 2.6454428497688176,
+      "auxiliary_sigma_min": 0.0002573378809456168,
+      "auxiliary_rank_cutoff": 1.0658141036401503e-13
+    },
+    {
+      "event": "restart_attempt",
+      "iteration": 21,
+      "cycle": 0,
+      "reason": "condition_threshold",
+      "selected_iteration": 21,
+      "selected_sketched_relative_residual": 0.00011944396824447464,
+      "success": true,
+      "restart_qr_input_ranks": [
+        46,
+        206,
+        46
+      ],
+      "restart_qr_output_ranks": [
+        8,
+        64,
+        8
+      ],
+      "restarted_sketched_relative_residual": 0.00011944396832600804
+    },
+    {
+      "event": "whitening_activated",
+      "iteration": 35,
+      "cycle": 1,
+      "auxiliary_condition": 17815.642539200984,
+      "auxiliary_numerical_rank": 14,
+      "auxiliary_rank_deficient": false,
+      "auxiliary_sigma_max": 2.772407539534458,
+      "auxiliary_sigma_min": 0.0001556164776787668,
+      "auxiliary_rank_cutoff": 1.0658141036401503e-13
+    },
+    {
+      "event": "restart_attempt",
+      "iteration": 40,
+      "cycle": 1,
+      "reason": "condition_threshold",
+      "selected_iteration": 40,
+      "selected_sketched_relative_residual": 2.692643763076494e-05,
+      "success": true,
+      "restart_qr_input_ranks": [
+        46,
+        238,
+        46
+      ],
+      "restart_qr_output_ranks": [
+        8,
+        64,
+        8
+      ],
+      "restarted_sketched_relative_residual": 2.6926437631382667e-05
+    },
+    {
+      "event": "selective_rescue_activated",
+      "iteration": 40,
+      "cycle": 2,
+      "budget": 4
+    }
+  ],
+  "captured_failures": 1,
+  "captured_call": {
+    "factory_seed": 20261022,
+    "eps": 1e-11,
+    "weights": [
+      1.0,
+      -0.43707753753026196,
+      -0.1958814601182762,
+      -0.06574947779443456,
+      -0.053918467562021684
+    ],
+    "original_exception": "RandomRoundFailure('KRP rank cap at core 2: rank=8, estimated error=1.9639e-12, threshold=6.2696e-13.')",
+    "input_ranks": [
+      [
+        16,
+        128,
+        16
+      ],
+      [
+        8,
+        64,
+        8
+      ],
+      [
+        8,
+        64,
+        8
+      ],
+      [
+        8,
+        64,
+        8
+      ],
+      [
+        8,
+        64,
+        8
+      ]
+    ],
+    "input_core_hashes": [
+      [
+        "d980032c16575af5d12f330ed21cde2e065cffa73c678ce58c6953e65f103d93",
+        "2dd8279691cd269e0d18b8daad7d02b3063e1aa6d7d109e385bcc2ff73399f50",
+        "2076e606313a564ba9c0371d873f1c5a06ba1911df86e69e1edb2358a6ab0879",
+        "c16e5936bafc222905196451bc8ebdc82d1918b7a660d3aa38f98868089bb63d"
+      ],
+      [
+        "e62f7098a548537237512bc608a20b29cbda1f17551c741b2447adc413b8f745",
+        "c9fa22e40a3ff0e0905fe295de3d94e2948e28f92fe9beb5232a7c6ea41c6af3",
+        "366b2094dc2d6fff83bd4728a5ff011f624b112d7acbd186c2153fd00b50eab0",
+        "0af818be8048e4f23b689a1bf988e008ae03fd2a70916ff173605cd981fe9703"
+      ],
+      [
+        "a929280ad0f2de2e48dc3b548a992940c0c8aa7c94de58692097e8a937272cff",
+        "73d5410c56883da01c9f636745dbed39ad6a4a0f68daf6c704e512747f041b60",
+        "bc5fcfe506833b3a6ab1f9d2dcfc8b5ed34c47a382418301d24c49b6f615e59d",
+        "8ab372301c28feb8182e82202b88e214832fd76ae063c2f9baef40e83be189e5"
+      ],
+      [
+        "2431002eca12dce8ab36c545ec026ba57a3204aca70360b138556afc3759c262",
+        "057282c3e8dc1816942ba62755ae984e310d3cb48de51c9ce987ca84835d1e3a",
+        "a2dddd3b0c6370a237521134cebffbe1b7e949dd7fd25f094bfdfec43eb181bb",
+        "2de2702d06bf9190adaf5982fb91304f0b0791fdf2601f536f868b9066c6f4ec"
+      ],
+      [
+        "7d68f18ad87db93cf42215432e69aea707669031b783faf1ad0f19fefad7acd8",
+        "71c0ede0db5f8384dedf819ead507ae0274f7c50d94219cf97615eb552bba982",
+        "a78c0b2ef2ddd4140f378258fe63dcce6b3cff878c716df6f18368e28f31759c",
+        "f3a4f55474760d7d2cf5a2a6ecb82179e2eba423ea0936a1fe385cdaeae8c889"
+      ]
+    ],
+    "rng_sha256": "2333774cfe35ee481da3ab78ad2aac2ee78682834c75703a87e11239a392c5e3",
+    "rounder_options": {
+      "initial_block": 8,
+      "increment": 8,
+      "validation_samples": 16,
+      "max_rank": null,
+      "safety_factor": 0.5
+    }
+  },
+  "captured_artifact_sha256": "55cf56ff5668678a8ce2becd4ab5541d6e31222d78f18797af59e5ce628f310d",
+  "dense_reference_norm": 0.20828612050610737,
+  "dense_reference_note": "Independent full weighted sum of captured TT inputs, evaluated in the recorded floating-point precision; no TT truncation or random sketch in this reference.",
+  "original_replay": {
+    "method": "original",
+    "starting_rng_sha256": "2333774cfe35ee481da3ab78ad2aac2ee78682834c75703a87e11239a392c5e3",
+    "eps": 1e-11,
+    "rounder_options": {
+      "initial_block": 8,
+      "increment": 8,
+      "validation_samples": 16,
+      "max_rank": null,
+      "safety_factor": 0.5
+    },
+    "status": "error",
+    "error": "RandomRoundFailure('KRP rank cap at core 2: rank=8, estimated error=1.9639e-12, threshold=6.2696e-13.')",
+    "round_stats": {
+      "calls": 1,
+      "single_calls": 0,
+      "sum_calls": 1,
+      "summands": 5,
+      "gaussian_columns": 368,
+      "validation_tests": 10,
+      "failed_validation_tests": 8,
+      "basis_expansions": 7,
+      "failures": 1,
+      "zero_returns": 0,
+      "max_output_rank": 1,
+      "max_summands": 5,
+      "max_sample_entries": 8192,
+      "seconds": 0.008630500000000652,
+      "norm_policy": "shared_KRP_estimate",
+      "validation_policy": "fresh_independent_KRP_empirical",
+      "safety_factor": 0.5,
+      "deterministic_rounding_fallbacks": 0
+    },
+    "ending_rng_sha256": "c3a92e4c36bb1ce60d3aa4a65b7525ca237bd1b250fc286e663da2496831a6c8"
+  },
+  "oversampled_replay": {
+    "method": "oversampled",
+    "starting_rng_sha256": "2333774cfe35ee481da3ab78ad2aac2ee78682834c75703a87e11239a392c5e3",
+    "eps": 1e-11,
+    "rounder_options": {
+      "initial_block": 8,
+      "increment": 8,
+      "validation_samples": 16,
+      "max_rank": null,
+      "safety_factor": 0.5
+    },
+    "status": "ok",
+    "output_ranks": [
+      8,
+      64,
+      8
+    ],
+    "output_core_hashes": [
+      "a621367db9140faf7ad8be3e379505522fffcd8625cfa3169fb0e62baccddf02",
+      "e0b005492f4735d4c32d2411183ced69d49eb49204f04611a469fc4c422e446d",
+      "a856cddb579a96815a8d3a8c84f6111b06c56192ac4709472199b3cff5a390b2",
+      "1b53469fbe77fc4b356954c38356ec70af3624b8d853d28a7a5ffc1f80eceb0f"
+    ],
+    "last_info": {
+      "input_norm_estimate": 0.2171857651400185,
+      "local_threshold": 6.269612998387225e-13,
+      "local_residual_estimates": [
+        3.7617728943761767e-31,
+        3.1371622248781796e-31,
+        2.0196426413262505e-16
+      ],
+      "ranks": [
+        8,
+        64,
+        8
+      ],
+      "certified_probability_bound": false
+    },
+    "round_stats": {
+      "calls": 1,
+      "single_calls": 0,
+      "sum_calls": 1,
+      "summands": 5,
+      "gaussian_columns": 368,
+      "validation_tests": 10,
+      "failed_validation_tests": 7,
+      "basis_expansions": 7,
+      "failures": 0,
+      "zero_returns": 0,
+      "max_output_rank": 64,
+      "max_summands": 5,
+      "max_sample_entries": 8192,
+      "seconds": 0.008017800000000186,
+      "norm_policy": "shared_KRP_estimate",
+      "validation_policy": "fresh_independent_KRP_empirical",
+      "safety_factor": 0.5,
+      "deterministic_rounding_fallbacks": 0,
+      "oversampled_cap_initializations": 2,
+      "reused_extra_initial_columns": 16
+    },
+    "ending_rng_sha256": "c3a92e4c36bb1ce60d3aa4a65b7525ca237bd1b250fc286e663da2496831a6c8",
+    "dense_absolute_error": 6.179172725837485e-16,
+    "dense_relative_error": 2.966675221000287e-15
+  },
+  "original_exception_exactly_reproduced": true,
+  "same_replay_starting_rng": true,
+  "historical_failure_reproduced": true
+}

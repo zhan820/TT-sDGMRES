@@ -1,0 +1,56 @@
+[
+  {
+    "case": "J3_8x4",
+    "mode": "layered",
+    "power_metadata": null
+  },
+  {
+    "case": "J2_10x4",
+    "mode": "layered",
+    "power_metadata": null
+  },
+  {
+    "case": "N8x4",
+    "mode": "layered",
+    "power_metadata": null
+  },
+  {
+    "case": "J3_8x4",
+    "mode": "prepared",
+    "power_metadata": {
+      "specialization": "exact canonical Kronecker-sum power",
+      "exponent": 4,
+      "power_bond": 5,
+      "power_core_bytes": 28520,
+      "local_matrix_bytes": 1608,
+      "truncation": false,
+      "global_dense_operator": false
+    }
+  },
+  {
+    "case": "N8x4",
+    "mode": "prepared",
+    "power_metadata": {
+      "specialization": "exact canonical Kronecker-sum power",
+      "exponent": 2,
+      "power_bond": 3,
+      "power_core_bytes": 12288,
+      "local_matrix_bytes": 2048,
+      "truncation": false,
+      "global_dense_operator": false
+    }
+  },
+  {
+    "case": "J2_10x4",
+    "mode": "prepared",
+    "power_metadata": {
+      "specialization": "exact canonical Kronecker-sum power",
+      "exponent": 3,
+      "power_bond": 4,
+      "power_core_bytes": 28928,
+      "local_matrix_bytes": 2432,
+      "truncation": false,
+      "global_dense_operator": false
+    }
+  }
+]

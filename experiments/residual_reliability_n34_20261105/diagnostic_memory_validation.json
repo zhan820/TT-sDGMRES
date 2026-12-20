@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "rounding_cases": 6,
+  "rounding_equal": "bitwise on tested inputs",
+  "diagnostic_equal": "bitwise on tested input",
+  "eps_unchanged": 1e-11,
+  "limitation": "No universal bitwise claim across BLAS implementations"
+}

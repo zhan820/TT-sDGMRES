@@ -1,0 +1,672 @@
+{
+  "validation": {
+    "independent_dense_matrix_size": 8,
+    "product_error": 3.676076406434733e-16,
+    "powers": [
+      {
+        "p": 2,
+        "power_dense_error": 1.9618519349484246e-16,
+        "rounded_dense_error": 5.499338702208438e-16,
+        "sketch_error": 6.621782121298036e-16
+      },
+      {
+        "p": 3,
+        "power_dense_error": 2.062090843321108e-16,
+        "rounded_dense_error": 2.6064634919255337e-15,
+        "sketch_error": 7.317059738831872e-16
+      },
+      {
+        "p": 4,
+        "power_dense_error": 2.9245329882167003e-16,
+        "rounded_dense_error": 6.449496841201556e-16,
+        "sketch_error": 1.6950653507031435e-15
+      }
+    ]
+  },
+  "runs": [
+    {
+      "n": 4,
+      "d": 8,
+      "N": "65536",
+      "input_bond": 2,
+      "p": 2,
+      "seed": 103,
+      "raw_power_bonds": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "compressed_power_bonds": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "input_core_bytes": 3584,
+      "raw_power_core_bytes": 13312,
+      "compressed_power_core_bytes": 13312,
+      "raw_setup_seconds": 0.001232099999999292,
+      "compression_extra_seconds": 0.003014799999999873,
+      "compression_tolerance": 1e-10,
+      "compression_policy": "one operator-only TT-SVD after exact power; peak construction is not reduced",
+      "power_relative_Frobenius_error": 3.3630864030361665e-15,
+      "sketch_relative_errors": {
+        "layered": 0.0,
+        "cached_exact": 8.689075138545362e-16,
+        "cached_compressed": 2.784744456740005e-15
+      },
+      "timings": {
+        "layered": [
+          0.0038149999999994577,
+          0.0042815999999996635,
+          0.002614499999999964,
+          0.004881800000000602,
+          0.004497200000000312
+        ],
+        "cached_exact": [
+          0.0012169999999995795,
+          0.0027026000000001105,
+          0.002048800000000739,
+          0.0020482999999993368,
+          0.002941199999999533
+        ],
+        "cached_compressed": [
+          0.0012194000000000926,
+          0.0016417999999998045,
+          0.00266190000000055,
+          0.002189699999999739,
+          0.0021646999999997973
+        ]
+      },
+      "median_seconds": {
+        "layered": 0.0042815999999996635,
+        "cached_exact": 0.002048800000000739,
+        "cached_compressed": 0.0021646999999997973
+      },
+      "break_even_calls": {
+        "cached_exact": 1,
+        "cached_compressed": 3
+      },
+      "one_hundred_call_seconds": {
+        "layered": 0.42815999999996635,
+        "cached_exact": 0.20611210000007318,
+        "cached_compressed": 0.2207168999999789
+      },
+      "global_dense_operator": false,
+      "original_A_replaced_by_kronsum": false,
+      "full_dgmres_test": false
+    },
+    {
+      "n": 4,
+      "d": 8,
+      "N": "65536",
+      "input_bond": 2,
+      "p": 2,
+      "seed": 211,
+      "raw_power_bonds": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "compressed_power_bonds": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "input_core_bytes": 3584,
+      "raw_power_core_bytes": 13312,
+      "compressed_power_core_bytes": 13312,
+      "raw_setup_seconds": 0.0019252999999999076,
+      "compression_extra_seconds": 0.003236600000000145,
+      "compression_tolerance": 1e-10,
+      "compression_policy": "one operator-only TT-SVD after exact power; peak construction is not reduced",
+      "power_relative_Frobenius_error": 2.2170819110760558e-15,
+      "sketch_relative_errors": {
+        "layered": 0.0,
+        "cached_exact": 8.607380380954739e-16,
+        "cached_compressed": 2.604379034607535e-15
+      },
+      "timings": {
+        "layered": [
+          0.0034042999999996937,
+          0.0028344000000002367,
+          0.002879599999999982,
+          0.0030007999999996926,
+          0.0029368000000005168
+        ],
+        "cached_exact": [
+          0.0031391000000002833,
+          0.0018345000000001832,
+          0.0019830999999994603,
+          0.0021124999999999616,
+          0.0019495999999996627
+        ],
+        "cached_compressed": [
+          0.0030302999999998192,
+          0.0023892999999999276,
+          0.002024899999999441,
+          0.001973900000000306,
+          0.0014827999999997843
+        ]
+      },
+      "median_seconds": {
+        "layered": 0.0029368000000005168,
+        "cached_exact": 0.0019830999999994603,
+        "cached_compressed": 0.002024899999999441
+      },
+      "break_even_calls": {
+        "cached_exact": 3,
+        "cached_compressed": 6
+      },
+      "one_hundred_call_seconds": {
+        "layered": 0.2936800000000517,
+        "cached_exact": 0.20023529999994594,
+        "cached_compressed": 0.20765189999994416
+      },
+      "global_dense_operator": false,
+      "original_A_replaced_by_kronsum": false,
+      "full_dgmres_test": false
+    },
+    {
+      "n": 4,
+      "d": 8,
+      "N": "65536",
+      "input_bond": 2,
+      "p": 4,
+      "seed": 103,
+      "raw_power_bonds": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "compressed_power_bonds": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "input_core_bytes": 3584,
+      "raw_power_core_bytes": 200704,
+      "compressed_power_core_bytes": 200704,
+      "raw_setup_seconds": 0.0038056000000006307,
+      "compression_extra_seconds": 0.008978100000000211,
+      "compression_tolerance": 1e-10,
+      "compression_policy": "one operator-only TT-SVD after exact power; peak construction is not reduced",
+      "power_relative_Frobenius_error": 7.215140708072039e-15,
+      "sketch_relative_errors": {
+        "layered": 0.0,
+        "cached_exact": 1.390099767778453e-15,
+        "cached_compressed": 5.488523507768582e-15
+      },
+      "timings": {
+        "layered": [
+          0.014188800000000334,
+          0.014838600000000035,
+          0.013282900000000097,
+          0.013258899999999407,
+          0.01648760000000049
+        ],
+        "cached_exact": [
+          0.005495699999999992,
+          0.004343800000000009,
+          0.004257499999999581,
+          0.004007900000000397,
+          0.003909499999999788
+        ],
+        "cached_compressed": [
+          0.005905199999999944,
+          0.005357000000000056,
+          0.003786499999999471,
+          0.004123900000000624,
+          0.003493900000000494
+        ]
+      },
+      "median_seconds": {
+        "layered": 0.014188800000000334,
+        "cached_exact": 0.004257499999999581,
+        "cached_compressed": 0.004123900000000624
+      },
+      "break_even_calls": {
+        "cached_exact": 1,
+        "cached_compressed": 2
+      },
+      "one_hundred_call_seconds": {
+        "layered": 1.4188800000000334,
+        "cached_exact": 0.42955559999995874,
+        "cached_compressed": 0.42517370000006327
+      },
+      "global_dense_operator": false,
+      "original_A_replaced_by_kronsum": false,
+      "full_dgmres_test": false
+    },
+    {
+      "n": 4,
+      "d": 8,
+      "N": "65536",
+      "input_bond": 2,
+      "p": 4,
+      "seed": 211,
+      "raw_power_bonds": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "compressed_power_bonds": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "input_core_bytes": 3584,
+      "raw_power_core_bytes": 200704,
+      "compressed_power_core_bytes": 200704,
+      "raw_setup_seconds": 0.0040991999999997475,
+      "compression_extra_seconds": 0.004385899999999943,
+      "compression_tolerance": 1e-10,
+      "compression_policy": "one operator-only TT-SVD after exact power; peak construction is not reduced",
+      "power_relative_Frobenius_error": 1.1211698460296909e-14,
+      "sketch_relative_errors": {
+        "layered": 0.0,
+        "cached_exact": 1.307212109647986e-15,
+        "cached_compressed": 1.2336364119043608e-14
+      },
+      "timings": {
+        "layered": [
+          0.014749300000000076,
+          0.015058500000000308,
+          0.013929700000000267,
+          0.012473899999999816,
+          0.011802999999999564
+        ],
+        "cached_exact": [
+          0.0040704999999992,
+          0.004968700000000048,
+          0.004300599999999655,
+          0.005283699999999669,
+          0.004056199999999954
+        ],
+        "cached_compressed": [
+          0.0037605000000002775,
+          0.0033810000000000784,
+          0.0037409999999997723,
+          0.0055809,
+          0.003997000000000028
+        ]
+      },
+      "median_seconds": {
+        "layered": 0.013929700000000267,
+        "cached_exact": 0.004300599999999655,
+        "cached_compressed": 0.0037605000000002775
+      },
+      "break_even_calls": {
+        "cached_exact": 1,
+        "cached_compressed": 1
+      },
+      "one_hundred_call_seconds": {
+        "layered": 1.3929700000000267,
+        "cached_exact": 0.4341591999999652,
+        "cached_compressed": 0.38453510000002744
+      },
+      "global_dense_operator": false,
+      "original_A_replaced_by_kronsum": false,
+      "full_dgmres_test": false
+    },
+    {
+      "n": 6,
+      "d": 6,
+      "N": "46656",
+      "input_bond": 3,
+      "p": 3,
+      "seed": 103,
+      "raw_power_bonds": [
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "compressed_power_bonds": [
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "input_core_bytes": 12096,
+      "raw_power_core_bytes": 855360,
+      "compressed_power_core_bytes": 855360,
+      "raw_setup_seconds": 0.0036949000000001675,
+      "compression_extra_seconds": 0.01956440000000015,
+      "compression_tolerance": 1e-10,
+      "compression_policy": "one operator-only TT-SVD after exact power; peak construction is not reduced",
+      "power_relative_Frobenius_error": 6.009129710379026e-15,
+      "sketch_relative_errors": {
+        "layered": 0.0,
+        "cached_exact": 1.4404857920808508e-15,
+        "cached_compressed": 5.520974379459106e-15
+      },
+      "timings": {
+        "layered": [
+          0.017438600000000193,
+          0.01883530000000011,
+          0.015009300000000003,
+          0.01593210000000056,
+          0.0142458999999997
+        ],
+        "cached_exact": [
+          0.009741099999999392,
+          0.009146699999999619,
+          0.008745799999999804,
+          0.008689999999999642,
+          0.009504999999999875
+        ],
+        "cached_compressed": [
+          0.009232899999999766,
+          0.008274400000000348,
+          0.01049509999999998,
+          0.009638500000000327,
+          0.00877820000000007
+        ]
+      },
+      "median_seconds": {
+        "layered": 0.01593210000000056,
+        "cached_exact": 0.009146699999999619,
+        "cached_compressed": 0.009232899999999766
+      },
+      "break_even_calls": {
+        "cached_exact": 1,
+        "cached_compressed": 4
+      },
+      "one_hundred_call_seconds": {
+        "layered": 1.593210000000056,
+        "cached_exact": 0.9183648999999621,
+        "cached_compressed": 0.946549299999977
+      },
+      "global_dense_operator": false,
+      "original_A_replaced_by_kronsum": false,
+      "full_dgmres_test": false
+    },
+    {
+      "n": 6,
+      "d": 6,
+      "N": "46656",
+      "input_bond": 3,
+      "p": 3,
+      "seed": 211,
+      "raw_power_bonds": [
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "compressed_power_bonds": [
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "input_core_bytes": 12096,
+      "raw_power_core_bytes": 855360,
+      "compressed_power_core_bytes": 855360,
+      "raw_setup_seconds": 0.002838999999999814,
+      "compression_extra_seconds": 0.012470800000000004,
+      "compression_tolerance": 1e-10,
+      "compression_policy": "one operator-only TT-SVD after exact power; peak construction is not reduced",
+      "power_relative_Frobenius_error": 5.218646510027917e-15,
+      "sketch_relative_errors": {
+        "layered": 0.0,
+        "cached_exact": 1.2902704510524514e-15,
+        "cached_compressed": 4.005896009236758e-15
+      },
+      "timings": {
+        "layered": [
+          0.014451300000000167,
+          0.011048900000000472,
+          0.015654299999999566,
+          0.015017700000000467,
+          0.012548300000000623
+        ],
+        "cached_exact": [
+          0.008604100000000336,
+          0.007270300000000063,
+          0.008632799999999996,
+          0.00633989999999951,
+          0.007213000000000136
+        ],
+        "cached_compressed": [
+          0.007985800000000154,
+          0.009611699999999779,
+          0.009554800000000085,
+          0.007661299999999649,
+          0.009395399999999832
+        ]
+      },
+      "median_seconds": {
+        "layered": 0.014451300000000167,
+        "cached_exact": 0.007270300000000063,
+        "cached_compressed": 0.009395399999999832
+      },
+      "break_even_calls": {
+        "cached_exact": 1,
+        "cached_compressed": 4
+      },
+      "one_hundred_call_seconds": {
+        "layered": 1.4451300000000167,
+        "cached_exact": 0.7298690000000061,
+        "cached_compressed": 0.954849799999983
+      },
+      "global_dense_operator": false,
+      "original_A_replaced_by_kronsum": false,
+      "full_dgmres_test": false
+    },
+    {
+      "n": 4,
+      "d": 8,
+      "N": "65536",
+      "input_bond": 4,
+      "p": 3,
+      "seed": 103,
+      "raw_power_bonds": [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "compressed_power_bonds": [
+        16,
+        64,
+        64,
+        64,
+        64,
+        64,
+        16
+      ],
+      "input_core_bytes": 13312,
+      "raw_power_core_bytes": 3162112,
+      "compressed_power_core_bytes": 2363392,
+      "raw_setup_seconds": 0.004695500000000408,
+      "compression_extra_seconds": 0.058204299999999876,
+      "compression_tolerance": 1e-10,
+      "compression_policy": "one operator-only TT-SVD after exact power; peak construction is not reduced",
+      "power_relative_Frobenius_error": 9.203102628197091e-15,
+      "sketch_relative_errors": {
+        "layered": 0.0,
+        "cached_exact": 1.9691751319784804e-15,
+        "cached_compressed": 8.576419523580838e-15
+      },
+      "timings": {
+        "layered": [
+          0.02597330000000042,
+          0.028924700000000136,
+          0.028220300000000087,
+          0.03187410000000046,
+          0.02676579999999973
+        ],
+        "cached_exact": [
+          0.022245799999999427,
+          0.02337480000000003,
+          0.023702499999999738,
+          0.024218799999999874,
+          0.02336399999999994
+        ],
+        "cached_compressed": [
+          0.01739529999999956,
+          0.018423300000000253,
+          0.018760099999999724,
+          0.018519899999999367,
+          0.01760830000000002
+        ]
+      },
+      "median_seconds": {
+        "layered": 0.028220300000000087,
+        "cached_exact": 0.02337480000000003,
+        "cached_compressed": 0.018423300000000253
+      },
+      "break_even_calls": {
+        "cached_exact": 1,
+        "cached_compressed": 7
+      },
+      "one_hundred_call_seconds": {
+        "layered": 2.8220300000000087,
+        "cached_exact": 2.3421755000000033,
+        "cached_compressed": 1.9052298000000256
+      },
+      "global_dense_operator": false,
+      "original_A_replaced_by_kronsum": false,
+      "full_dgmres_test": false
+    },
+    {
+      "n": 4,
+      "d": 8,
+      "N": "65536",
+      "input_bond": 4,
+      "p": 3,
+      "seed": 211,
+      "raw_power_bonds": [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "compressed_power_bonds": [
+        16,
+        64,
+        64,
+        64,
+        64,
+        64,
+        16
+      ],
+      "input_core_bytes": 13312,
+      "raw_power_core_bytes": 3162112,
+      "compressed_power_core_bytes": 2363392,
+      "raw_setup_seconds": 0.0038087999999998345,
+      "compression_extra_seconds": 0.056388000000000105,
+      "compression_tolerance": 1e-10,
+      "compression_policy": "one operator-only TT-SVD after exact power; peak construction is not reduced",
+      "power_relative_Frobenius_error": 8.489056297539969e-15,
+      "sketch_relative_errors": {
+        "layered": 0.0,
+        "cached_exact": 1.8460075280236433e-15,
+        "cached_compressed": 8.038286026636954e-15
+      },
+      "timings": {
+        "layered": [
+          0.0258282000000003,
+          0.02831220000000023,
+          0.02751619999999999,
+          0.02913750000000004,
+          0.02458410000000022
+        ],
+        "cached_exact": [
+          0.026558800000000105,
+          0.022655799999999893,
+          0.022356100000000545,
+          0.023728300000000146,
+          0.027513899999999758
+        ],
+        "cached_compressed": [
+          0.01489269999999987,
+          0.019048300000000573,
+          0.01919010000000032,
+          0.018941200000000435,
+          0.024266800000000366
+        ]
+      },
+      "median_seconds": {
+        "layered": 0.02751619999999999,
+        "cached_exact": 0.023728300000000146,
+        "cached_compressed": 0.019048300000000573
+      },
+      "break_even_calls": {
+        "cached_exact": 2,
+        "cached_compressed": 8
+      },
+      "one_hundred_call_seconds": {
+        "layered": 2.751619999999999,
+        "cached_exact": 2.3766388000000145,
+        "cached_compressed": 1.9650268000000572
+      },
+      "global_dense_operator": false,
+      "original_A_replaced_by_kronsum": false,
+      "full_dgmres_test": false
+    }
+  ],
+  "source_hashes": {
+    ".\\experiments\\general_power_cache_20261022\\benchmark.py": "8f2d930b10cd6770a3a69b6b7fc38f48c920b32222883d905ccd5dca5ede8b68",
+    ".\\experiments\\kronsum_projection_20261022\\projection.py": "90d421fdb83cb20cec9871a627b2ad4c8ecf573fca3752b3429fabc57a9a1a1a",
+    "pytorch_version\\tt_core.py": "a6fec3beb53c7210e649e6d7b477bc2d88b4babf9751de5d8df4f4aca5d901f0",
+    ".\\experiments\\ttstack_paper_sync_20261018\\fused_sketch.py": "61d74569d57f3adca92d3a48317975b47225fc5c5dbb70aad703eee42b11c670",
+    ".\\experiments\\sketch_scaling_20261018\\bounded_sketches.py": "86c45ef62dbefb4a860fab4205eb2e8a96de86dae3984e966c7f12c1f9d34e16"
+  },
+  "configuration": {
+    "seeds": [
+      103,
+      211
+    ],
+    "repeats": 5,
+    "sketch_rows": 128,
+    "sketch": "OTTS R8",
+    "input_vector_rank": 4,
+    "output_core_storage_limit_bytes": 67108864,
+    "threads": 1
+  },
+  "scope": "general random MPO; exact A powers plus independent operator-only compression; not a solver benchmark"
+}

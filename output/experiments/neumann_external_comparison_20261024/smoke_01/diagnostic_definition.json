@@ -1,0 +1,19 @@
+{
+  "metric": "transformed_normwise_backward_error_frobenius",
+  "definition": "norm(A^a b - A^(a+1) x)/(norm(A^(a+1),'fro')*norm(x)+norm(A^a b))",
+  "norm_evaluation": "dense vectors; matrix-free original MPO actions without truncation",
+  "diagnostic_backend_requested": "auto",
+  "diagnostic_backend": "dense_matrix_free",
+  "diagnostic_backend_selection_reason": "within_entry_and_memory_limits",
+  "diagnostic_dense_max_entries": 4000000,
+  "diagnostic_dense_budget_bytes": 536870912,
+  "diagnostic_dense_predicted_bytes": 1792,
+  "diagnostic_dense_memory_scope": "explicit dense vectors, contractions, GEMM outputs and permutation copies; excludes stored TT/MPO cores, allocator overhead and BLAS-internal packing",
+  "diagnostic_dense_operator_policy": "repeated original A actions; no global matrix or powered dense operator",
+  "diagnostic_power_budget_bytes": 268435456,
+  "operator_frobenius_norm": 1.7677669529663689,
+  "transformed_operator_frobenius_norm": 1.1110243021644486,
+  "b_norm": 0.5138357197571599,
+  "transformed_rhs_norm": 0.3285990725889382,
+  "setup_seconds": 0.002489399999999975
+}

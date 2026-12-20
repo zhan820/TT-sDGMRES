@@ -1,0 +1,63 @@
+{
+  "grid": [
+    16
+  ],
+  "d": 3,
+  "methods": [
+    "dca"
+  ],
+  "config": {
+    "maxit": 2000,
+    "max_seconds": 60.0,
+    "round_eps": 1e-10,
+    "rank_cap": 30,
+    "basis_cap": 30,
+    "check_every": 20,
+    "stop_tol": 1e-09,
+    "target": 1e-08,
+    "workspace_mib": 1536,
+    "index": 1
+  },
+  "problem_seed": 2026,
+  "reference_terms": 3,
+  "null_component": 0.1,
+  "diffusion": 1.0,
+  "dtype": "float64",
+  "threads": 1,
+  "preconditioner": null,
+  "method": "Sidi-Kanevsky Drazin-Chebyshev Acceleration, Algorithm4.1, a=1",
+  "paper": {
+    "title": "Orthogonal polynomials and semi-iterative methods for the Drazin-inverse solution of singular linear systems",
+    "authors": [
+      "Avram Sidi",
+      "Yuliya Kanevsky"
+    ],
+    "year": 2003,
+    "doi": "10.1007/s002110100379",
+    "algorithm": "4.1",
+    "printed_page": 575,
+    "pdf_sha256": "d0886536b93615daa0688b46b973b867ba3bbf883214ff0056f5a8fb381c2ff6"
+  },
+  "problem_definition": "original inconsistent Neumann A,b; x0=0; no SPD reformulation or known-nullspace projection",
+  "spectral_information": "exact smallest positive and largest eigenvalue formulas for the original path-Neumann operator; no reference used",
+  "primary_comparison": "previous unpreconditioned TT-sDGMRES ell1, maxit200, rows400, eps1e-10, cap30",
+  "supplementary_comparison": "previous exponential-preconditioned TT-sDGMRES, separately labeled",
+  "target_definition": "rho_G=norm((A+q*qT)x-(b-q*(qT*b)))/norm(b-q*(qT*b)) <= 1e-8",
+  "diagnostic_policy": "rho_G, reference error and null component only after solve; DCA internal stop uses actual A-transformed relative residual at configured checks",
+  "timing": "includes recurrence, TT-round, all native convergence checks and logging; excludes shared assembly, final independent diagnostics and saving returned solution",
+  "truncation": "ordinary deterministic source TT-round after recurrence expressions and solution updates; configured rank cap, no STTA",
+  "native_stops_differ": "DCA true transformed residual checks; TT-sDGMRES sketched transformed residual; common final rho_G target",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "torch": "2.7.0+cpu",
+  "numpy": "1.21.5",
+  "source_sha256": {
+    "experiments/neumann_dca_comparison_20261025/run.py": "d811b43b8be2baef82068f4d5dad4fd356be2e8fb882503a12eb72128b09ce13",
+    "experiments/neumann_dca_comparison_20261025/dca_solver.py": "0593d3554af0e9cd4ca5336bd98c833ed012fb384266a3d805a2412932c8f7a6",
+    "experiments/neumann_papertruncation_20261024/shared.py": "db3a1ff0c6178c8548e08bc3b3de244de9248c07e9e72960a78dcebe86511dd0",
+    "experiments/neumann_papertruncation_20261024/problem.py": "b7a5840728033649f74f80b28a05c583c4c46ebe25364376e2c3f6bbeb9ca28c",
+    "experiments/neumann_papertruncation_20261024/neumann_kernels.py": "2af9ff0f77839c72a8bd59efb9c6d42f49eab039a6a7068a98cf31c1a1b8591c",
+    "experiments/paper_figure5_python_sourceport_20261024/source_tt.py": "a36593308ddae68515e30f6e2bd45b33773b72b125fb66cffe182917597edc61",
+    "experiments/paper_figure5_python_sourceport_20261024/source_algorithms.py": "c308553d8c0d765de63f69c260f765cf58e8046e89e1286ac362f54cfb7d7196",
+    "experiments/paper_figure5_python_sourceport_20261024/amen_source.py": "4bcc27cb990179b015fb9ed7107fe3f15530dd9c16d4a28320b6b4ad1c186105"
+  }
+}

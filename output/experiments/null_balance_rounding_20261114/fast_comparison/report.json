@@ -1,0 +1,50 @@
+{
+  "repeats_per_configuration": 3,
+  "seed_count": 3,
+  "all_runs_completed": true,
+  "all_steps": 3240,
+  "fast_fallbacks": 0,
+  "fast_max_null": 9.87501309613302e-06,
+  "max_ranks": {
+    "plain": 12,
+    "original": 12,
+    "fast": 15
+  },
+  "exact_known_monitor": true,
+  "index": 1,
+  "is_dgmres": false,
+  "rounding_tolerance": 0.001,
+  "null_band": 1e-05,
+  "reserved_round_tolerance": 0.00075,
+  "timing_scope": "TT addition and algorithm including monitor/correction/fallback; shared independent audit excluded",
+  "monitor_construction_timed": false,
+  "aggregate": [
+    {
+      "seed": 13,
+      "plain_seconds": 0.05835180000000095,
+      "original_seconds": 0.469574300000001,
+      "fast_seconds": 0.06805919999999954,
+      "original_over_plain": 8.047297598360176,
+      "fast_over_plain": 1.166359906635244,
+      "original_over_fast": 6.8994977901592165
+    },
+    {
+      "seed": 27,
+      "plain_seconds": 0.059837400000003704,
+      "original_seconds": 0.3395878000000021,
+      "fast_seconds": 0.0724114999999923,
+      "original_over_plain": 5.675176394695978,
+      "fast_over_plain": 1.2101378067895299,
+      "original_over_fast": 4.6896943165110265
+    },
+    {
+      "seed": 41,
+      "plain_seconds": 0.057261800000001806,
+      "original_seconds": 0.31809929999999387,
+      "fast_seconds": 0.07013230000000537,
+      "original_over_plain": 5.555174653957504,
+      "fast_over_plain": 1.2247658997796638,
+      "original_over_fast": 4.535703235170806
+    }
+  ]
+}

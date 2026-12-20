@@ -1,0 +1,42 @@
+{
+  "1": {
+    "identical_python_files": 38,
+    "different_files": [
+      "experiments\\jordan_index2_comparison_20261027\\problem.py",
+      "experiments\\jordan_index2_comparison_20261027\\runtime.py",
+      "notebook_benchmark_runtime.py",
+      "publication_plot.py"
+    ],
+    "numerical_solvers_and_metrics_identical": true,
+    "config_differences": {
+      "jordan_index": [
+        2,
+        1
+      ],
+      "index": [
+        2,
+        1
+      ]
+    }
+  },
+  "3": {
+    "identical_python_files": 38,
+    "different_files": [
+      "experiments\\jordan_index2_comparison_20261027\\problem.py",
+      "experiments\\jordan_index2_comparison_20261027\\runtime.py",
+      "notebook_benchmark_runtime.py",
+      "publication_plot.py"
+    ],
+    "numerical_solvers_and_metrics_identical": true,
+    "config_differences": {
+      "jordan_index": [
+        2,
+        3
+      ],
+      "index": [
+        2,
+        3
+      ]
+    }
+  }
+}

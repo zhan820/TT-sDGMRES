@@ -1,0 +1,473 @@
+{
+  "passed": true,
+  "count": 7,
+  "checks": [
+    {
+      "source": ".\\results\\sketched_dgmres_20261016\\final_awake\\sketched__seed17.json",
+      "solution": ".\\results\\sketched_dgmres_20261016\\final_awake\\sketched__seed17_solution.pt",
+      "unknowns": 2985984,
+      "shape": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "method": "sketched_TT_DGMRES",
+      "target_eta": 1e-07,
+      "passed": true,
+      "independent": {
+        "eta": 2.5147847966254408e-08,
+        "transformed_relative_residual": 8.295794876787036e-06,
+        "ordinary_relative_residual": 0.09950372694361122,
+        "forward_error": 9.9062345176952e-05,
+        "relative_target_space_leakage": 1.241426027699125e-16,
+        "transformed_residual_norm": 2.5224017433646882e-08,
+        "solution_norm": 0.9999882874992967,
+        "transformed_rhs_norm": 0.003040578727932115,
+        "target_met": true
+      },
+      "comparisons": {
+        "eta": {
+          "independent": 2.5147847966254408e-08,
+          "reported": 2.5147847966451082e-08,
+          "absolute_difference": 1.9667377116305807e-19,
+          "allowed_difference": 1.025147847966451e-12,
+          "consistent": true
+        },
+        "transformed_relative_residual": {
+          "independent": 8.295794876787036e-06,
+          "reported": 8.295794876851837e-06,
+          "absolute_difference": 6.480140859674299e-17,
+          "allowed_difference": 9.295794876851837e-12,
+          "consistent": true
+        },
+        "ordinary_relative_residual": {
+          "independent": 0.09950372694361122,
+          "reported": 0.09950372694361129,
+          "absolute_difference": 6.938893903907228e-17,
+          "allowed_difference": 9.950472694361129e-08,
+          "consistent": true
+        },
+        "forward_error": {
+          "independent": 9.9062345176952e-05,
+          "reported": 9.90623451774417e-05,
+          "absolute_difference": 4.897070162573902e-16,
+          "allowed_difference": 1.000623451774417e-10,
+          "consistent": true
+        },
+        "relative_target_space_leakage": {
+          "independent": 1.241426027699125e-16,
+          "reported": 3.4259801205047496e-15,
+          "absolute_difference": 3.301837517734837e-15,
+          "allowed_difference": 1e-11,
+          "consistent": true
+        }
+      },
+      "source_sha256": "18ca4b0fb919220f41fc33fdd2130b6f9b58042e7bbac102d6a4e205ddcf13cb",
+      "solution_sha256": "d30401d5b4123e18eb1ca08bf9004fbfd2efcaa28b0e63c7876a2bd585a39e49"
+    },
+    {
+      "source": ".\\results\\sketched_dgmres_20261016\\final_awake\\sketched__seed29.json",
+      "solution": ".\\results\\sketched_dgmres_20261016\\final_awake\\sketched__seed29_solution.pt",
+      "unknowns": 2985984,
+      "shape": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "method": "sketched_TT_DGMRES",
+      "target_eta": 1e-07,
+      "passed": true,
+      "independent": {
+        "eta": 1.6243918101690775e-08,
+        "transformed_relative_residual": 5.3587694302659325e-06,
+        "ordinary_relative_residual": 0.09950372484263643,
+        "forward_error": 0.00017619079471370202,
+        "relative_target_space_leakage": 7.442038030429022e-16,
+        "transformed_residual_norm": 1.6293760337559494e-08,
+        "solution_norm": 1.0000277841852945,
+        "transformed_rhs_norm": 0.003040578727932115,
+        "target_met": true
+      },
+      "comparisons": {
+        "eta": {
+          "independent": 1.6243918101690775e-08,
+          "reported": 1.624391810157075e-08,
+          "absolute_difference": 1.2002390688144432e-19,
+          "allowed_difference": 1.0162439181016907e-12,
+          "consistent": true
+        },
+        "transformed_relative_residual": {
+          "independent": 5.3587694302659325e-06,
+          "reported": 5.3587694302263345e-06,
+          "absolute_difference": 3.9597943251191287e-17,
+          "allowed_difference": 6.358769430265932e-12,
+          "consistent": true
+        },
+        "ordinary_relative_residual": {
+          "independent": 0.09950372484263643,
+          "reported": 0.09950372484263646,
+          "absolute_difference": 2.7755575615628914e-17,
+          "allowed_difference": 9.950472484263646e-08,
+          "consistent": true
+        },
+        "forward_error": {
+          "independent": 0.00017619079471370202,
+          "reported": 0.00017619079471356552,
+          "absolute_difference": 1.36501053515925e-16,
+          "allowed_difference": 1.7719079471370202e-10,
+          "consistent": true
+        },
+        "relative_target_space_leakage": {
+          "independent": 7.442038030429022e-16,
+          "reported": 2.174205433723143e-15,
+          "absolute_difference": 1.4300016306802407e-15,
+          "allowed_difference": 1e-11,
+          "consistent": true
+        }
+      },
+      "source_sha256": "755d2214ea5795ab4ed78c6be721b5d5f1e756c44bab0f841be842b518e1d3f7",
+      "solution_sha256": "2c35131a3eaf9adfa5cc1077d90ef2b4b69a47f9cc69f99813810fa72a0631ab"
+    },
+    {
+      "source": ".\\results\\sketched_dgmres_20261016\\final_awake\\sketched__seed43.json",
+      "solution": ".\\results\\sketched_dgmres_20261016\\final_awake\\sketched__seed43_solution.pt",
+      "unknowns": 2985984,
+      "shape": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "method": "sketched_TT_DGMRES",
+      "target_eta": 1e-07,
+      "passed": true,
+      "independent": {
+        "eta": 2.2084902760187017e-08,
+        "transformed_relative_residual": 7.283737201821536e-06,
+        "ordinary_relative_residual": 0.09950374012883449,
+        "forward_error": 0.0005190858305903494,
+        "relative_target_space_leakage": 3.084689941573168e-17,
+        "transformed_residual_norm": 2.214677639570635e-08,
+        "solution_norm": 0.9997610471696867,
+        "transformed_rhs_norm": 0.003040578727932115,
+        "target_met": true
+      },
+      "comparisons": {
+        "eta": {
+          "independent": 2.2084902760187017e-08,
+          "reported": 2.2084902760217464e-08,
+          "absolute_difference": 3.044686398685184e-20,
+          "allowed_difference": 1.0220849027602175e-12,
+          "consistent": true
+        },
+        "transformed_relative_residual": {
+          "independent": 7.283737201821536e-06,
+          "reported": 7.2837372018315365e-06,
+          "absolute_difference": 1.000007097528427e-17,
+          "allowed_difference": 8.283737201831536e-12,
+          "consistent": true
+        },
+        "ordinary_relative_residual": {
+          "independent": 0.09950374012883449,
+          "reported": 0.09950374012883487,
+          "absolute_difference": 3.7470027081099033e-16,
+          "allowed_difference": 9.950474012883486e-08,
+          "consistent": true
+        },
+        "forward_error": {
+          "independent": 0.0005190858305903494,
+          "reported": 0.0005190858305931486,
+          "absolute_difference": 2.7991931689230753e-15,
+          "allowed_difference": 5.200858305931485e-10,
+          "consistent": true
+        },
+        "relative_target_space_leakage": {
+          "independent": 3.084689941573168e-17,
+          "reported": 2.623202571179458e-15,
+          "absolute_difference": 2.5923556717637263e-15,
+          "allowed_difference": 1e-11,
+          "consistent": true
+        }
+      },
+      "source_sha256": "6833cdf9929a4fdc294db07c0b1f709b474ce117b2c5ef91360327c69aca2548",
+      "solution_sha256": "515007da71468f28290b0afdf571fc849f0e5687970cf990a1a7f4a67092b2da"
+    },
+    {
+      "source": ".\\results\\sketched_dgmres_20261016\\formal\\original__seed17.json",
+      "solution": ".\\results\\sketched_dgmres_20261016\\formal\\original__seed17_solution.pt",
+      "unknowns": 2985984,
+      "shape": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "method": "original_TT_DGMRES",
+      "target_eta": 1e-07,
+      "passed": true,
+      "independent": {
+        "eta": 9.794792098569821e-08,
+        "transformed_relative_residual": 3.211784848743589e-05,
+        "ordinary_relative_residual": 0.09950983610708455,
+        "forward_error": 0.01066754534061091,
+        "relative_target_space_leakage": 4.082917240098391e-16,
+        "transformed_residual_norm": 9.765684689784421e-08,
+        "solution_norm": 0.9939876982898467,
+        "transformed_rhs_norm": 0.003040578727932115,
+        "target_met": true
+      },
+      "comparisons": {
+        "eta": {
+          "independent": 9.794792098569821e-08,
+          "reported": 9.794792098586981e-08,
+          "absolute_difference": 1.716035811578009e-19,
+          "allowed_difference": 1.0979479209858698e-12,
+          "consistent": true
+        },
+        "transformed_relative_residual": {
+          "independent": 3.211784848743589e-05,
+          "reported": 3.211784848749217e-05,
+          "absolute_difference": 5.628364527915375e-17,
+          "allowed_difference": 3.3117848487492176e-11,
+          "consistent": true
+        },
+        "ordinary_relative_residual": {
+          "independent": 0.09950983610708455,
+          "reported": 0.09950983610708475,
+          "absolute_difference": 1.942890293094024e-16,
+          "allowed_difference": 9.951083610708475e-08,
+          "consistent": true
+        },
+        "forward_error": {
+          "independent": 0.01066754534061091,
+          "reported": 0.010667545340610853,
+          "absolute_difference": 5.724587470723463e-17,
+          "allowed_difference": 1.0668545340610909e-08,
+          "consistent": true
+        },
+        "relative_target_space_leakage": {
+          "independent": 4.082917240098391e-16,
+          "reported": 1.142830746771486e-28,
+          "absolute_difference": 4.082917240097248e-16,
+          "allowed_difference": 1e-11,
+          "consistent": true
+        }
+      },
+      "source_sha256": "a4a3c14cd766a220396067be87265a2f0544d9ce66c0ac42dfce339436a6b9d9",
+      "solution_sha256": "e09ae4fa77880fa9bb98ade0b04d2e5ece2f2b538e629e3e503df8947830657f"
+    },
+    {
+      "source": ".\\results\\sketched_dgmres_20261016\\formal\\sketched__seed17.json",
+      "solution": ".\\results\\sketched_dgmres_20261016\\formal\\sketched__seed17_solution.pt",
+      "unknowns": 2985984,
+      "shape": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "method": "sketched_TT_DGMRES",
+      "target_eta": 1e-07,
+      "passed": true,
+      "independent": {
+        "eta": 9.311934769892901e-08,
+        "transformed_relative_residual": 3.0748761851788955e-05,
+        "ordinary_relative_residual": 0.09950402688128691,
+        "forward_error": 0.0016991840346865827,
+        "relative_target_space_leakage": 5.025997893044363e-16,
+        "transformed_residual_norm": 9.349403119680002e-08,
+        "solution_norm": 1.0009831124504298,
+        "transformed_rhs_norm": 0.003040578727932115,
+        "target_met": true
+      },
+      "comparisons": {
+        "eta": {
+          "independent": 9.311934769892901e-08,
+          "reported": 9.311934769898181e-08,
+          "absolute_difference": 5.279397541558444e-20,
+          "allowed_difference": 1.0931193476989818e-12,
+          "consistent": true
+        },
+        "transformed_relative_residual": {
+          "independent": 3.0748761851788955e-05,
+          "reported": 3.074876185180624e-05,
+          "absolute_difference": 1.728624838756576e-17,
+          "allowed_difference": 3.174876185180624e-11,
+          "consistent": true
+        },
+        "ordinary_relative_residual": {
+          "independent": 0.09950402688128691,
+          "reported": 0.09950402688128684,
+          "absolute_difference": 6.938893903907228e-17,
+          "allowed_difference": 9.950502688128691e-08,
+          "consistent": true
+        },
+        "forward_error": {
+          "independent": 0.0016991840346865827,
+          "reported": 0.0016991840346834589,
+          "absolute_difference": 3.1238032993652354e-15,
+          "allowed_difference": 1.7001840346865826e-09,
+          "consistent": true
+        },
+        "relative_target_space_leakage": {
+          "independent": 5.025997893044363e-16,
+          "reported": 1.8476000349760193e-15,
+          "absolute_difference": 1.345000245671583e-15,
+          "allowed_difference": 1e-11,
+          "consistent": true
+        }
+      },
+      "source_sha256": "890477fa68d9f8f68cabbd7059e071efee4e2fcaf566394fbb30dffa26e923eb",
+      "solution_sha256": "9453b8bbcf94f5afa5750fbec118b1c2dae58fdec2000420e2c1ea2d8e9e99f3"
+    },
+    {
+      "source": ".\\results\\sketched_dgmres_20261016\\formal_repeats\\sketched__seed29.json",
+      "solution": ".\\results\\sketched_dgmres_20261016\\formal_repeats\\sketched__seed29_solution.pt",
+      "unknowns": 2985984,
+      "shape": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "method": "sketched_TT_DGMRES",
+      "target_eta": 1e-07,
+      "passed": true,
+      "independent": {
+        "eta": 9.06161512032164e-08,
+        "transformed_relative_residual": 2.984319770712966e-05,
+        "ordinary_relative_residual": 0.09950446184143961,
+        "forward_error": 0.00320729911687958,
+        "relative_target_space_leakage": 6.453651683649604e-16,
+        "transformed_residual_norm": 9.074059212177092e-08,
+        "solution_norm": 0.998332696531524,
+        "transformed_rhs_norm": 0.003040578727932115,
+        "target_met": true
+      },
+      "comparisons": {
+        "eta": {
+          "independent": 9.06161512032164e-08,
+          "reported": 9.061615120383248e-08,
+          "absolute_difference": 6.16084120229495e-19,
+          "allowed_difference": 1.0906161512038324e-12,
+          "consistent": true
+        },
+        "transformed_relative_residual": {
+          "independent": 2.984319770712966e-05,
+          "reported": 2.98431977073324e-05,
+          "absolute_difference": 2.027390299912113e-16,
+          "allowed_difference": 3.08431977073324e-11,
+          "consistent": true
+        },
+        "ordinary_relative_residual": {
+          "independent": 0.09950446184143961,
+          "reported": 0.09950446184143964,
+          "absolute_difference": 2.7755575615628914e-17,
+          "allowed_difference": 9.950546184143964e-08,
+          "consistent": true
+        },
+        "forward_error": {
+          "independent": 0.00320729911687958,
+          "reported": 0.0032072991168813516,
+          "absolute_difference": 1.7715863498413142e-15,
+          "allowed_difference": 3.2082991168813512e-09,
+          "consistent": true
+        },
+        "relative_target_space_leakage": {
+          "independent": 6.453651683649604e-16,
+          "reported": 2.4809484450139136e-15,
+          "absolute_difference": 1.835583276648953e-15,
+          "allowed_difference": 1e-11,
+          "consistent": true
+        }
+      },
+      "source_sha256": "1644a289f3d96d7a593a12e7d908467bd0e2405c8573e86912fc721e4d45b837",
+      "solution_sha256": "69750e379809d1b351a440b2bee75f3e3c5dbfd00be911d3ce4a79899f51fe47"
+    },
+    {
+      "source": ".\\results\\sketched_dgmres_20261016\\formal_repeats\\sketched__seed43.json",
+      "solution": ".\\results\\sketched_dgmres_20261016\\formal_repeats\\sketched__seed43_solution.pt",
+      "unknowns": 2985984,
+      "shape": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "method": "sketched_TT_DGMRES",
+      "target_eta": 1e-07,
+      "passed": true,
+      "independent": {
+        "eta": 1.0521947148340025e-07,
+        "transformed_relative_residual": 3.4667104208839554e-05,
+        "ordinary_relative_residual": 0.099504230767038,
+        "forward_error": 0.0023352552184564257,
+        "relative_target_space_leakage": 6.985038013678927e-16,
+        "transformed_residual_norm": 1.0540805961640344e-07,
+        "solution_norm": 0.9987517523904859,
+        "transformed_rhs_norm": 0.003040578727932115,
+        "target_met": false
+      },
+      "comparisons": {
+        "eta": {
+          "independent": 1.0521947148340025e-07,
+          "reported": 1.0521947148342411e-07,
+          "absolute_difference": 2.3862506310929742e-20,
+          "allowed_difference": 1.105219471483424e-12,
+          "consistent": true
+        },
+        "transformed_relative_residual": {
+          "independent": 3.4667104208839554e-05,
+          "reported": 3.466710420884733e-05,
+          "absolute_difference": 7.779150587583494e-18,
+          "allowed_difference": 3.5667104208847337e-11,
+          "consistent": true
+        },
+        "ordinary_relative_residual": {
+          "independent": 0.099504230767038,
+          "reported": 0.09950423076703832,
+          "absolute_difference": 3.191891195797325e-16,
+          "allowed_difference": 9.950523076703831e-08,
+          "consistent": true
+        },
+        "forward_error": {
+          "independent": 0.0023352552184564257,
+          "reported": 0.002335255218459508,
+          "absolute_difference": 3.082169935941792e-15,
+          "allowed_difference": 2.336255218459508e-09,
+          "consistent": true
+        },
+        "relative_target_space_leakage": {
+          "independent": 6.985038013678927e-16,
+          "reported": 3.4431621081535154e-15,
+          "absolute_difference": 2.7446583067856228e-15,
+          "allowed_difference": 1e-11,
+          "consistent": true
+        }
+      },
+      "source_sha256": "fd9eff0db6767af9a8128763f5e1347f905239b287d5522e9640384a6f03fdc8",
+      "solution_sha256": "91dec612d8de704247406fef66ec349e7ad1f1375518d88f92e6c1493eb73464"
+    }
+  ],
+  "method": "Dense tensor vectors with independently constructed 1D scipy.sparse Neumann actions on each mode; no full operator and no TT operator/norm calls.",
+  "scope": "Post-solve verification only; none of this time or dense memory belongs to the TT solve.",
+  "verifier_sha256": "c66b10747ee0df01d436e8014172615045ffa6a9b79c035aaf4e7ca64473d4da",
+  "python": "3.9.13 (main, Aug 25 2022, 23:51:50) [MSC v.1916 64 bit (AMD64)]",
+  "threads": 1
+}

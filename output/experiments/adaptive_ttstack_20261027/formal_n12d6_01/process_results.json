@@ -1,0 +1,110 @@
+[
+  {
+    "returncode": 0,
+    "seconds": 31.358268999999996,
+    "status": "process_completed",
+    "seed": 0,
+    "method": "kr_fixed",
+    "position": 0,
+    "directory": "seed_0000/kr_fixed"
+  },
+  {
+    "returncode": 0,
+    "seconds": 28.8682192,
+    "status": "process_completed",
+    "seed": 0,
+    "method": "otts_fixed",
+    "position": 1,
+    "directory": "seed_0000/otts_fixed"
+  },
+  {
+    "returncode": 0,
+    "seconds": 31.645111999999997,
+    "status": "process_completed",
+    "seed": 0,
+    "method": "kr_adaptive",
+    "position": 2,
+    "directory": "seed_0000/kr_adaptive"
+  },
+  {
+    "returncode": 0,
+    "seconds": 25.6394612,
+    "status": "process_completed",
+    "seed": 0,
+    "method": "otts_adaptive",
+    "position": 3,
+    "directory": "seed_0000/otts_adaptive"
+  },
+  {
+    "returncode": 0,
+    "seconds": 26.891260200000005,
+    "status": "process_completed",
+    "seed": 1,
+    "method": "otts_fixed",
+    "position": 0,
+    "directory": "seed_0001/otts_fixed"
+  },
+  {
+    "returncode": 0,
+    "seconds": 30.180460100000005,
+    "status": "process_completed",
+    "seed": 1,
+    "method": "kr_adaptive",
+    "position": 1,
+    "directory": "seed_0001/kr_adaptive"
+  },
+  {
+    "returncode": 0,
+    "seconds": 25.236624799999987,
+    "status": "process_completed",
+    "seed": 1,
+    "method": "otts_adaptive",
+    "position": 2,
+    "directory": "seed_0001/otts_adaptive"
+  },
+  {
+    "returncode": 0,
+    "seconds": 27.763588900000002,
+    "status": "process_completed",
+    "seed": 1,
+    "method": "kr_fixed",
+    "position": 3,
+    "directory": "seed_0001/kr_fixed"
+  },
+  {
+    "returncode": 0,
+    "seconds": 24.02154070000003,
+    "status": "process_completed",
+    "seed": 2,
+    "method": "kr_adaptive",
+    "position": 0,
+    "directory": "seed_0002/kr_adaptive"
+  },
+  {
+    "returncode": 0,
+    "seconds": 24.93065260000003,
+    "status": "process_completed",
+    "seed": 2,
+    "method": "otts_adaptive",
+    "position": 1,
+    "directory": "seed_0002/otts_adaptive"
+  },
+  {
+    "returncode": 0,
+    "seconds": 29.3696822,
+    "status": "process_completed",
+    "seed": 2,
+    "method": "kr_fixed",
+    "position": 2,
+    "directory": "seed_0002/kr_fixed"
+  },
+  {
+    "returncode": 0,
+    "seconds": 29.05260910000004,
+    "status": "process_completed",
+    "seed": 2,
+    "method": "otts_fixed",
+    "position": 3,
+    "directory": "seed_0002/otts_fixed"
+  }
+]

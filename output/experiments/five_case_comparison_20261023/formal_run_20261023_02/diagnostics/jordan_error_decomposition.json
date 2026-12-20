@@ -1,0 +1,731 @@
+{
+  "method": "Read saved TT cores; spatial orthonormal DCT-II; exact orthogonal generalized-nullspace projector; local block Drazin inverse",
+  "solver_executed": false,
+  "global_matrix_assembled": false,
+  "shape": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+  ],
+  "N": 2985984,
+  "parameters": {
+    "n": 12,
+    "d": 6,
+    "seed": 2026,
+    "reference_terms": 3,
+    "null_component": 0.1,
+    "jordan_index": 3,
+    "jordan_strength": 0.2,
+    "tail_min": 0.25,
+    "tail_max": 0.75
+  },
+  "settings_sha256": "ffe1b4ef56225a256940e534065c4de69314a4dabf0bcae05aafa598bfa19fdb",
+  "structure": {
+    "orthogonal_block_form": "Direct sum over spatial eigenvalues lambda of B + lambda I_12",
+    "generalized_nullspace": "span{e_1,e_2,e_3} tensor normalized spatial constant",
+    "projector_Q": "Retain first a head coordinates only at the all-zero spatial frequency",
+    "range_A_to_a": "The orthogonal complement of the generalized nullspace (this particular block-diagonal construction)",
+    "index_proof": "lambda=0 contributes exactly the nonzero-weight nilpotent block gamma J_a; all positive-lambda blocks and the positive tail are invertible",
+    "drazin_index": 3,
+    "generalized_zero_space_dimension": 3,
+    "B_power_ranks": {
+      "1": 11,
+      "2": 10,
+      "3": 9,
+      "4": 9
+    },
+    "full_operator_power_nullities_exact": {
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 3
+    },
+    "minimum_positive_spatial_eigenvalue": 0.0034074173710931686,
+    "maximum_spatial_eigenvalue": 0.9829629131445341,
+    "local_neumann_diagonalization_relative_defect": 1.3335351096579139e-15,
+    "local_cosine_orthogonality_defect": 6.681107506170019e-15,
+    "smallest_positive_lambda_head_block_singular_values": [
+      0.20173949801598892,
+      0.1983330694027137,
+      9.887578179720596e-07
+    ],
+    "smallest_positive_lambda_head_power_singular_values": [
+      2.7868778074763205e-06,
+      2.2465403940950714e-10,
+      3.912657548167732e-15
+    ],
+    "smallest_positive_lambda_head_power_condition": 712272355.3410378
+  },
+  "reference_verification": {
+    "reference_norm": 0.999999999999997,
+    "reference_generalized_nullspace_norm": 5.801520670335978e-19,
+    "manufactured_rhs_defect_relative_to_b": 1.0958116313146034e-15,
+    "A_to_a_contamination_norm": 0.0,
+    "A_to_a_minus_one_contamination_norm": 0.004000000000000001,
+    "direct_block_Drazin_of_saved_b_vs_reference_relative_error": 1.0151193684568103e-11,
+    "reference_transformed_relative_residual": 1.0367178633373879e-15
+  },
+  "solutions": [
+    {
+      "method": "tt_dgmres",
+      "solution_sha256": "b80e21861c38fd1c6ced5ee66172d27c4eb2cefd06087cda20441a63e4dade9e",
+      "status": "time_limit",
+      "returned_iteration": 36,
+      "terminal_recorded": {
+        "iteration": 36,
+        "algorithm_seconds": 315.707222,
+        "returned_iteration": 36,
+        "diagnostic_backend": "dense_matrix_free",
+        "diagnostic_backend_selection_reason": "within_entry_and_memory_limits",
+        "diagnostic_dense_predicted_bytes": 334434816,
+        "backward_error": 1.407386593066957e-09,
+        "original_backward_error": 6.385064715136999e-05,
+        "transformed_residual_norm": 3.276844041435612e-06,
+        "original_residual_norm": 0.10154536067768084,
+        "transformed_relative_residual": 3.8983109498391626e-06,
+        "solution_norm": 1.0335210689875538,
+        "relative_solution_error": 0.2668830939258622,
+        "diagnostic_seconds": 0.8236589000002823
+      },
+      "decomposition": {
+        "relative_total_error": 0.26688309392618975,
+        "relative_generalized_nullspace_error": 2.9198164315141464e-10,
+        "relative_complement_error": 0.26688309392618975,
+        "generalized_nullspace_error_coefficients": [
+          -2.2248776445439606e-10,
+          1.8771103573827646e-10,
+          -2.2738550251680306e-11
+        ],
+        "generalized_nullspace_fraction_of_squared_error": 1.1969305976355533e-18,
+        "complement_fraction_of_squared_error": 1.0,
+        "orthogonal_pythagorean_relative_defect": 0.0,
+        "head_positive_spatial_frequency_fraction_of_squared_error": 0.9999999951496774,
+        "positive_tail_fraction_of_squared_error": 4.851334907480754e-09,
+        "spectral_transformed_residual_norm": 3.2768440414354775e-06,
+        "spectral_transformed_relative_residual": 3.8983109498389855e-06,
+        "complement_error_over_transformed_residual": 81445.16203745732,
+        "low_positive_frequency_error_fraction": {
+          "0.005": 0.00016797750065797006,
+          "0.01": 0.0021415903809153163,
+          "0.02": 0.06534780482899076,
+          "0.05": 0.5390276526426228,
+          "0.1": 0.9896302821781613
+        },
+        "top_spatial_error_modes": [
+          {
+            "spatial_frequency": [
+              3,
+              1,
+              0,
+              0,
+              0
+            ],
+            "spatial_eigenvalue": 0.03269673925243841,
+            "fraction_of_total_squared_error": 0.0670403833778932,
+            "head_error_coefficients": [
+              0.06619062324163139,
+              0.019104517822918596,
+              -0.0053736763993357745
+            ],
+            "tail_error_norm": 3.988355139141239e-06
+          },
+          {
+            "spatial_frequency": [
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            "spatial_eigenvalue": 0.029289321881345243,
+            "fraction_of_total_squared_error": 0.02713299934706924,
+            "head_error_coefficients": [
+              0.04314412095769668,
+              0.007959010293815664,
+              -0.0027981930917725497
+            ],
+            "tail_error_norm": 1.9994619137567772e-06
+          },
+          {
+            "spatial_frequency": [
+              3,
+              1,
+              0,
+              1,
+              0
+            ],
+            "spatial_eigenvalue": 0.03610415662353158,
+            "fraction_of_total_squared_error": 0.026060411812504597,
+            "head_error_coefficients": [
+              0.038823035140455917,
+              0.018173080991957684,
+              -0.004324952883410325
+            ],
+            "tail_error_norm": 3.2956124178495477e-06
+          },
+          {
+            "spatial_frequency": [
+              3,
+              1,
+              3,
+              1,
+              0
+            ],
+            "spatial_eigenvalue": 0.06539347850487683,
+            "fraction_of_total_squared_error": 0.025166135178315074,
+            "head_error_coefficients": [
+              0.04002297940057281,
+              -0.01369437928267059,
+              0.0017671948423008347
+            ],
+            "tail_error_norm": 2.3409373127938326e-06
+          },
+          {
+            "spatial_frequency": [
+              3,
+              1,
+              0,
+              0,
+              1
+            ],
+            "spatial_eigenvalue": 0.03610415662353158,
+            "fraction_of_total_squared_error": 0.018173875606407562,
+            "head_error_coefficients": [
+              0.032740728826453507,
+              0.014502877763143364,
+              -0.003489171306672944
+            ],
+            "tail_error_norm": 2.5923232321450444e-06
+          },
+          {
+            "spatial_frequency": [
+              3,
+              1,
+              1,
+              1,
+              0
+            ],
+            "spatial_eigenvalue": 0.039511573994624745,
+            "fraction_of_total_squared_error": 0.01799319938278989,
+            "head_error_coefficients": [
+              0.0315280283647485,
+              0.01653017232307767,
+              -0.003785628199459196
+            ],
+            "tail_error_norm": 3.100988683477956e-06
+          },
+          {
+            "spatial_frequency": [
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            "spatial_eigenvalue": 0.0168048769926493,
+            "fraction_of_total_squared_error": 0.017315100895474562,
+            "head_error_coefficients": [
+              -0.03505558037211221,
+              -0.000726657666954577,
+              0.00196818983486105
+            ],
+            "tail_error_norm": 1.469509548828434e-06
+          },
+          {
+            "spatial_frequency": [
+              3,
+              0,
+              1,
+              1,
+              0
+            ],
+            "spatial_eigenvalue": 0.03610415662353158,
+            "fraction_of_total_squared_error": 0.016713501489572728,
+            "head_error_coefficients": [
+              0.032911688258833956,
+              0.009992767733113115,
+              -0.0027223174178921247
+            ],
+            "tail_error_norm": 2.263138218279185e-06
+          },
+          {
+            "spatial_frequency": [
+              3,
+              1,
+              3,
+              0,
+              0
+            ],
+            "spatial_eigenvalue": 0.06198606113378366,
+            "fraction_of_total_squared_error": 0.016488611268738424,
+            "head_error_coefficients": [
+              0.032288509463414196,
+              -0.011391966890310464,
+              0.0014500793362576475
+            ],
+            "tail_error_norm": 1.601456565201179e-06
+          },
+          {
+            "spatial_frequency": [
+              2,
+              1,
+              0,
+              1,
+              0
+            ],
+            "spatial_eigenvalue": 0.02021229436374247,
+            "fraction_of_total_squared_error": 0.013711773804653842,
+            "head_error_coefficients": [
+              -0.03116438391670183,
+              -0.0016416019736549491,
+              0.0016520140267508303
+            ],
+            "tail_error_norm": 1.182835516960569e-06
+          }
+        ]
+      }
+    },
+    {
+      "method": "sketched_standard",
+      "solution_sha256": "70806d52b63f7755c72ea8063d1039ef701db16583f6c1ceebbf24465c708647",
+      "status": "iteration_limit",
+      "returned_iteration": 60,
+      "terminal_recorded": {
+        "iteration": 60,
+        "algorithm_seconds": 238.89013220000015,
+        "returned_iteration": 60,
+        "diagnostic_backend": "dense_matrix_free",
+        "diagnostic_backend_selection_reason": "within_entry_and_memory_limits",
+        "diagnostic_dense_predicted_bytes": 334434816,
+        "backward_error": 9.2490114828717e-11,
+        "original_backward_error": 5.784668816241354e-05,
+        "transformed_residual_norm": 2.3573266282336526e-07,
+        "original_residual_norm": 0.10070468750695198,
+        "transformed_relative_residual": 2.8044032889537964e-07,
+        "solution_norm": 1.131396886773961,
+        "relative_solution_error": 0.5435326871296651,
+        "diagnostic_seconds": 0.8387104000003092
+      },
+      "decomposition": {
+        "relative_total_error": 0.5435326871297127,
+        "relative_generalized_nullspace_error": 1.4064998620841712e-07,
+        "relative_complement_error": 0.5435326871296945,
+        "generalized_nullspace_error_coefficients": [
+          -1.4012409639524815e-07,
+          1.2145292475159625e-08,
+          -3.848383242869786e-10
+        ],
+        "generalized_nullspace_fraction_of_squared_error": 6.696194409323094e-14,
+        "complement_fraction_of_squared_error": 0.999999999999933,
+        "orthogonal_pythagorean_relative_defect": 0.0,
+        "head_positive_spatial_frequency_fraction_of_squared_error": 0.9999999999987021,
+        "positive_tail_fraction_of_squared_error": 1.4614013658020268e-12,
+        "spectral_transformed_residual_norm": 2.357326628245856e-07,
+        "spectral_transformed_relative_residual": 2.804403288968302e-07,
+        "complement_error_over_transformed_residual": 2305716.4867057423,
+        "low_positive_frequency_error_fraction": {
+          "0.005": 0.0054007803030443535,
+          "0.01": 0.11079530650444781,
+          "0.02": 0.2986757871854733,
+          "0.05": 0.9969393590462557,
+          "0.1": 0.9999902175034925
+        },
+        "top_spatial_error_modes": [
+          {
+            "spatial_frequency": [
+              3,
+              1,
+              0,
+              0,
+              0
+            ],
+            "spatial_eigenvalue": 0.03269673925243841,
+            "fraction_of_total_squared_error": 0.15328284918944152,
+            "head_error_coefficients": [
+              -0.21180406340256963,
+              0.020538488594662445,
+              -0.0011051532731902822
+            ],
+            "tail_error_norm": 1.517933130905884e-07
+          },
+          {
+            "spatial_frequency": [
+              3,
+              1,
+              0,
+              1,
+              0
+            ],
+            "spatial_eigenvalue": 0.03610415662353158,
+            "fraction_of_total_squared_error": 0.0642525029491147,
+            "head_error_coefficients": [
+              -0.13722908481172227,
+              0.012233797516487012,
+              -0.0006977914216580875
+            ],
+            "tail_error_norm": 1.2248196295782128e-07
+          },
+          {
+            "spatial_frequency": [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "spatial_eigenvalue": 0.006814834742186337,
+            "fraction_of_total_squared_error": 0.0627217271698349,
+            "head_error_coefficients": [
+              0.13606901496001436,
+              0.003555195354602381,
+              -0.0015246289510317847
+            ],
+            "tail_error_norm": 7.15982837685674e-08
+          },
+          {
+            "spatial_frequency": [
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            "spatial_eigenvalue": 0.029289321881345243,
+            "fraction_of_total_squared_error": 0.05263833384781576,
+            "head_error_coefficients": [
+              -0.12391128163643021,
+              0.014009232825875656,
+              -0.0007495962531230884
+            ],
+            "tail_error_norm": 7.788744270536178e-08
+          },
+          {
+            "spatial_frequency": [
+              3,
+              1,
+              0,
+              0,
+              1
+            ],
+            "spatial_eigenvalue": 0.03610415662353158,
+            "fraction_of_total_squared_error": 0.0413913037898237,
+            "head_error_coefficients": [
+              -0.11014044445826163,
+              0.009844117953777981,
+              -0.0005629458792788715
+            ],
+            "tail_error_norm": 9.636602029172933e-08
+          },
+          {
+            "spatial_frequency": [
+              1,
+              1,
+              0,
+              1,
+              0
+            ],
+            "spatial_eigenvalue": 0.010222252113279505,
+            "fraction_of_total_squared_error": 0.04061721534084153,
+            "head_error_coefficients": [
+              0.10928926770801818,
+              0.007330362439268224,
+              -0.0012552245361493802
+            ],
+            "tail_error_norm": 6.002525675478545e-08
+          },
+          {
+            "spatial_frequency": [
+              1,
+              0,
+              1,
+              1,
+              0
+            ],
+            "spatial_eigenvalue": 0.010222252113279505,
+            "fraction_of_total_squared_error": 0.0293426182508778,
+            "head_error_coefficients": [
+              0.09297248767998634,
+              0.00487528051307651,
+              -0.000986307157251625
+            ],
+            "tail_error_norm": 4.6977973925799845e-08
+          },
+          {
+            "spatial_frequency": [
+              3,
+              0,
+              0,
+              1,
+              0
+            ],
+            "spatial_eigenvalue": 0.03269673925243841,
+            "fraction_of_total_squared_error": 0.026884950981252567,
+            "head_error_coefficients": [
+              -0.08870088031774623,
+              0.00863124438336206,
+              -0.0004657126134431063
+            ],
+            "tail_error_norm": 6.218472492747895e-08
+          },
+          {
+            "spatial_frequency": [
+              3,
+              1,
+              1,
+              1,
+              0
+            ],
+            "spatial_eigenvalue": 0.039511573994624745,
+            "fraction_of_total_squared_error": 0.025119620431690772,
+            "head_error_coefficients": [
+              -0.0858051973048865,
+              0.007632546522633236,
+              -0.0004960819604768124
+            ],
+            "tail_error_norm": 1.1244764507668382e-07
+          },
+          {
+            "spatial_frequency": [
+              3,
+              1,
+              1,
+              0,
+              0
+            ],
+            "spatial_eigenvalue": 0.03610415662353158,
+            "fraction_of_total_squared_error": 0.0233945712513101,
+            "head_error_coefficients": [
+              -0.08280412404655065,
+              0.00739630691438467,
+              -0.0004218767809836812
+            ],
+            "tail_error_norm": 6.758630827915646e-08
+          }
+        ]
+      }
+    },
+    {
+      "method": "accelerated",
+      "solution_sha256": "3904caa9da7b0b882bc38cbfc138cc6ed01d1040926ce938981cc3225c143d72",
+      "status": "memory_limit",
+      "returned_iteration": 44,
+      "terminal_recorded": {
+        "iteration": 44,
+        "algorithm_seconds": 30.065716400001747,
+        "returned_iteration": 44,
+        "diagnostic_backend": "dense_matrix_free",
+        "diagnostic_backend_selection_reason": "within_entry_and_memory_limits",
+        "diagnostic_dense_predicted_bytes": 334434816,
+        "backward_error": 2.9063979992889928e-09,
+        "original_backward_error": 6.384592700501273e-05,
+        "transformed_residual_norm": 6.8011530235121015e-06,
+        "original_residual_norm": 0.10204993884288643,
+        "transformed_relative_residual": 8.091019580984814e-06,
+        "solution_norm": 1.0387360867120392,
+        "relative_solution_error": 0.27726726500463084,
+        "diagnostic_seconds": 0.8014558999998371
+      },
+      "decomposition": {
+        "relative_total_error": 0.2772672650049558,
+        "relative_generalized_nullspace_error": 7.361777846161394e-11,
+        "relative_complement_error": 0.2772672650049558,
+        "generalized_nullspace_error_coefficients": [
+          -6.564919577381293e-11,
+          3.269444041495175e-11,
+          -6.390145994262528e-12
+        ],
+        "generalized_nullspace_fraction_of_squared_error": 7.049660758004102e-20,
+        "complement_fraction_of_squared_error": 1.0,
+        "orthogonal_pythagorean_relative_defect": 0.0,
+        "head_positive_spatial_frequency_fraction_of_squared_error": 0.9999999939674886,
+        "positive_tail_fraction_of_squared_error": 6.0335858863008964e-09,
+        "spectral_transformed_residual_norm": 6.8011530235099254e-06,
+        "spectral_transformed_relative_residual": 8.09101958098219e-06,
+        "complement_error_over_transformed_residual": 40767.68513316929,
+        "low_positive_frequency_error_fraction": {
+          "0.005": 0.00022817786910370345,
+          "0.01": 0.0005565078764866109,
+          "0.02": 0.010659890741084293,
+          "0.05": 0.6597875454828807,
+          "0.1": 0.9500217075843792
+        },
+        "top_spatial_error_modes": [
+          {
+            "spatial_frequency": [
+              3,
+              1,
+              0,
+              0,
+              0
+            ],
+            "spatial_eigenvalue": 0.03269673925243841,
+            "fraction_of_total_squared_error": 0.079199015731612,
+            "head_error_coefficients": [
+              0.07735089808062327,
+              0.008101547206563217,
+              -0.006308486038740812
+            ],
+            "tail_error_norm": 5.061272407519204e-06
+          },
+          {
+            "spatial_frequency": [
+              3,
+              1,
+              1,
+              1,
+              0
+            ],
+            "spatial_eigenvalue": 0.039511573994624745,
+            "fraction_of_total_squared_error": 0.053311958533612064,
+            "head_error_coefficients": [
+              0.06324198363735484,
+              0.008695469567833493,
+              -0.004828146687701726
+            ],
+            "tail_error_norm": 3.7089894907843933e-06
+          },
+          {
+            "spatial_frequency": [
+              3,
+              1,
+              0,
+              1,
+              0
+            ],
+            "spatial_eigenvalue": 0.03610415662353158,
+            "fraction_of_total_squared_error": 0.053295205910262274,
+            "head_error_coefficients": [
+              0.063106313722707,
+              0.00931877410383737,
+              -0.005285490226445413
+            ],
+            "tail_error_norm": 4.059375780594566e-06
+          },
+          {
+            "spatial_frequency": [
+              3,
+              1,
+              0,
+              0,
+              1
+            ],
+            "spatial_eigenvalue": 0.03610415662353158,
+            "fraction_of_total_squared_error": 0.0363443288802792,
+            "head_error_coefficients": [
+              0.05217487493848471,
+              0.007324471955642712,
+              -0.004264088240598044
+            ],
+            "tail_error_norm": 3.1941226290578234e-06
+          },
+          {
+            "spatial_frequency": [
+              3,
+              0,
+              1,
+              1,
+              0
+            ],
+            "spatial_eigenvalue": 0.03610415662353158,
+            "fraction_of_total_squared_error": 0.027610604769795877,
+            "head_error_coefficients": [
+              0.045768546276929056,
+              0.004098289475684864,
+              -0.0033269222955460086
+            ],
+            "tail_error_norm": 2.785277355550345e-06
+          },
+          {
+            "spatial_frequency": [
+              3,
+              1,
+              0,
+              1,
+              1
+            ],
+            "spatial_eigenvalue": 0.039511573994624745,
+            "fraction_of_total_squared_error": 0.022464227087933285,
+            "head_error_coefficients": [
+              0.04067090800102621,
+              0.007771767513441578,
+              -0.003530200002423529
+            ],
+            "tail_error_norm": 2.5440263982533653e-06
+          },
+          {
+            "spatial_frequency": [
+              3,
+              1,
+              1,
+              0,
+              0
+            ],
+            "spatial_eigenvalue": 0.03610415662353158,
+            "fraction_of_total_squared_error": 0.020713010290407216,
+            "head_error_coefficients": [
+              0.039375276153691095,
+              0.005633206298169471,
+              -0.0031955474813726483
+            ],
+            "tail_error_norm": 2.2410290321054256e-06
+          },
+          {
+            "spatial_frequency": [
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            "spatial_eigenvalue": 0.029289321881345243,
+            "fraction_of_total_squared_error": 0.02002916607700144,
+            "head_error_coefficients": [
+              0.039033305098761725,
+              0.0024827045240208823,
+              -0.0031657848647980956
+            ],
+            "tail_error_norm": 2.616311368157544e-06
+          },
+          {
+            "spatial_frequency": [
+              3,
+              1,
+              1,
+              0,
+              1
+            ],
+            "spatial_eigenvalue": 0.039511573994624745,
+            "fraction_of_total_squared_error": 0.0165235161628835,
+            "head_error_coefficients": [
+              0.03503101593445494,
+              0.0059001279126361834,
+              -0.0028804534429771127
+            ],
+            "tail_error_norm": 2.109540864815491e-06
+          },
+          {
+            "spatial_frequency": [
+              3,
+              0,
+              0,
+              1,
+              0
+            ],
+            "spatial_eigenvalue": 0.03269673925243841,
+            "fraction_of_total_squared_error": 0.014756353260289562,
+            "head_error_coefficients": [
+              0.03341569826763942,
+              0.0032787469799935485,
+              -0.0026584023910885754
+            ],
+            "tail_error_norm": 2.0737103658051446e-06
+          }
+        ]
+      }
+    }
+  ],
+  "elapsed_seconds": 2.0169046999999996
+}

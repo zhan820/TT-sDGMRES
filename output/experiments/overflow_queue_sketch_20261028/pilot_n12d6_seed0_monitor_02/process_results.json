@@ -1,0 +1,38 @@
+[
+  {
+    "returncode": 0,
+    "seconds": 27.080202099999998,
+    "status": "process_completed",
+    "seed": 0,
+    "method": "kr_fixed",
+    "position": 0,
+    "directory": "seed_0000/kr_fixed"
+  },
+  {
+    "returncode": 0,
+    "seconds": 6.3358472000000035,
+    "status": "process_completed",
+    "seed": 0,
+    "method": "otts_fixed",
+    "position": 1,
+    "directory": "seed_0000/otts_fixed"
+  },
+  {
+    "returncode": 0,
+    "seconds": 4.129600700000005,
+    "status": "process_completed",
+    "seed": 0,
+    "method": "kr_adaptive",
+    "position": 2,
+    "directory": "seed_0000/kr_adaptive"
+  },
+  {
+    "returncode": 0,
+    "seconds": 134.8265349,
+    "status": "process_completed",
+    "seed": 0,
+    "method": "otts_adaptive",
+    "position": 3,
+    "directory": "seed_0000/otts_adaptive"
+  }
+]

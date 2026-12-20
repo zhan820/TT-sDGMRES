@@ -1,0 +1,17 @@
+{
+  "completed": [
+    {
+      "label": "main_d3",
+      "status": "all_true_target_met",
+      "iteration": 85,
+      "elapsed_seconds": 56.10733733699999
+    },
+    {
+      "label": "main_d5",
+      "status": "iteration_limit",
+      "iteration": 200,
+      "elapsed_seconds": 3141.441209904
+    }
+  ],
+  "total": 6
+}

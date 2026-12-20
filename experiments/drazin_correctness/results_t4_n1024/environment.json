@@ -1,0 +1,15 @@
+{
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "torch": "2.14.1+cu130",
+  "cuda_version": "13.0",
+  "dtype": "float64",
+  "requested_device": "cuda",
+  "cpu_threads": 2,
+  "gpu_name": "Tesla T4",
+  "gpu_memory_bytes": 15637086208,
+  "gpu_capability": [
+    7,
+    5
+  ]
+}

@@ -1,0 +1,2 @@
+﻿label,n,d,seed,rows,round_eps,target,status,first_alg_crossing,rho_alg,rho_sketch_recovered,rho_true,false_stop,final_iteration,last_checked_true
+main_d5,16,5,3,400,1e-05,1e-05,iteration_limit,,,,,,30,0.00011970815936371477

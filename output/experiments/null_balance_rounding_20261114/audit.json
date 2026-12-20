@@ -1,0 +1,26 @@
+{
+  "records": 720,
+  "all_precision_checks_passed": true,
+  "bounded_max_null": 9.951608332336992e-06,
+  "bounded_max_error_budget_ratio": 0.6623915129637223,
+  "per_seed": [
+    {
+      "seed": 13,
+      "positive_null_increments": 45,
+      "negative_null_increments": 44,
+      "near_zero_null_increments": 31
+    },
+    {
+      "seed": 27,
+      "positive_null_increments": 56,
+      "negative_null_increments": 55,
+      "near_zero_null_increments": 9
+    },
+    {
+      "seed": 41,
+      "positive_null_increments": 59,
+      "negative_null_increments": 54,
+      "near_zero_null_increments": 7
+    }
+  ]
+}

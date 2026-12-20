@@ -1,0 +1,9 @@
+{
+  "experiments\\sketch_scaling_20261018\\make_report.py": "20d85ed149f7aa743e58dd1d692c5b902e7b3ee0f53be3dc6f8dc3d4fceb1cf2",
+  "experiments\\sketch_scaling_20261018\\run_scaling.py": "29d3e03eeadec4b81464e9b4a17f225c1789785d60d27650a2dc0d40659535fe",
+  "experiments\\sketch_scaling_20261018\\bounded_sketches.py": "173f4a52b4b8b3a96c4be79f92e0cda1357eba8b67ef4563404d15f8bbb7193d",
+  "experiments\\sketch_scaling_20261018\\plot_scaling.py": "224b5e0bc12e5cfe50ebf59f7024e12ec4ab2693a1fee2adbd9e3f07cf3085e6",
+  "experiments\\sketch_comparison_20261018\\problem_solver.py": "70c8642ae4a7d0dfb39df2d93f92fa24abc2c2f9d410c0a3f68d23a3eae41af0",
+  "experiments\\sketch_comparison_20261018\\sketches.py": "ea80abbf78aaa8df3d5c16a634f1f74f76f8e387fd9f85aa23f9b1eb262be456",
+  "experiments\\rounding_comparison_20261016\\random_round.py": "378d5270d3763a4303307bebddfd3c36e6a862ab2f2b29c718f80f9c819093ba"
+}

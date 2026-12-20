@@ -1,0 +1,16 @@
+﻿relative_residual_threshold,method,first_saved_step,candidate_available_seconds,actual_transformed_relative_residual,relative_nullspace_component,offline_nullspace_eligibility_tolerance,missing_residual_rows,interpretation,solver_acceptance_unchanged
+0.0001,ours,22,4.928041999999994,8.496981249049432e-05,8.096426891394993e-14,1e-08,35,first saved eligible observation; unavailable diagnostics cannot establish failure to reach target,True
+0.0001,paper_sgmres,26,6.329964899999936,8.018261932088589e-05,1.2390542653761895e-12,1e-08,0,first saved eligible observation; unavailable diagnostics cannot establish failure to reach target,True
+0.0001,amen,3,0.32762089999999944,2.358637943744201e-08,2.2996914870285683e-14,1e-08,0,first saved eligible observation; unavailable diagnostics cannot establish failure to reach target,True
+0.0001,mals,1,0.8038265999999998,6.262722433449947e-11,5.745014903460318e-13,1e-08,0,first saved eligible observation; unavailable diagnostics cannot establish failure to reach target,True
+0.0001,tt_dgmres,23,18.902871300000186,8.103665061438232e-05,7.476121605875543e-14,1e-08,13,first saved eligible observation; unavailable diagnostics cannot establish failure to reach target,True
+1e-06,ours,,,,,1e-08,35,first saved eligible observation; unavailable diagnostics cannot establish failure to reach target,True
+1e-06,paper_sgmres,,,,,1e-08,0,first saved eligible observation; unavailable diagnostics cannot establish failure to reach target,True
+1e-06,amen,3,0.32762089999999944,2.358637943744201e-08,2.2996914870285683e-14,1e-08,0,first saved eligible observation; unavailable diagnostics cannot establish failure to reach target,True
+1e-06,mals,1,0.8038265999999998,6.262722433449947e-11,5.745014903460318e-13,1e-08,0,first saved eligible observation; unavailable diagnostics cannot establish failure to reach target,True
+1e-06,tt_dgmres,,,,,1e-08,13,first saved eligible observation; unavailable diagnostics cannot establish failure to reach target,True
+1e-08,ours,,,,,1e-08,35,first saved eligible observation; unavailable diagnostics cannot establish failure to reach target,True
+1e-08,paper_sgmres,,,,,1e-08,0,first saved eligible observation; unavailable diagnostics cannot establish failure to reach target,True
+1e-08,amen,4,0.4037115999999985,4.0501762178185763e-10,3.329581414446739e-15,1e-08,0,first saved eligible observation; unavailable diagnostics cannot establish failure to reach target,True
+1e-08,mals,1,0.8038265999999998,6.262722433449947e-11,5.745014903460318e-13,1e-08,0,first saved eligible observation; unavailable diagnostics cannot establish failure to reach target,True
+1e-08,tt_dgmres,,,,,1e-08,13,first saved eligible observation; unavailable diagnostics cannot establish failure to reach target,True

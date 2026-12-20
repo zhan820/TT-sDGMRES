@@ -1,0 +1,112 @@
+{
+  "global_matrix_formed": false,
+  "solver_executed": false,
+  "spatial_modes": 5,
+  "local_mode_size": 12,
+  "spatial_multiset_count": 4368,
+  "combinations_formula": "C(n+(d-1)-1,d-1)",
+  "distinct_floating_sums": 1737,
+  "enumeration_scope": "All sorted spatial-frequency multisets; permutations only repeat identical blocks and do not change extremal singular values",
+  "range_restriction": "range(A^a), excluding the entire a-dimensional generalized zero block; includes every positive spatial lambda head block and all positive tail blocks",
+  "lambda_min_positive": 0.0034074173710931686,
+  "lambda_max": 0.9829629131445341,
+  "local_smallest_positive_lambda": {
+    "B_lambda": {
+      "matrix": [
+        [
+          0.0034074173710931686,
+          0.2,
+          0.0
+        ],
+        [
+          0.0,
+          0.0034074173710931686,
+          0.2
+        ],
+        [
+          0.0,
+          0.0,
+          0.0034074173710931686
+        ]
+      ],
+      "singular_values": [
+        0.20173949801598892,
+        0.1983330694027137,
+        9.887578179720596e-07
+      ],
+      "sigma_min": 9.887578179720596e-07,
+      "sigma_max": 0.20173949801598892,
+      "inverse_two_norm_from_svd": 1011370.0057016975,
+      "inverse_two_norm_direct_local_check": 1011370.005701698,
+      "condition_two": 204033.27725868832
+    },
+    "B_lambda_to_a_plus_one": {
+      "matrix": [
+        [
+          1.3480355097320196e-10,
+          3.1649436812010915e-08,
+          2.7865183537985953e-06
+        ],
+        [
+          0.0,
+          1.3480355097320196e-10,
+          3.1649436812010915e-08
+        ],
+        [
+          0.0,
+          0.0,
+          1.3480355097320196e-10
+        ]
+      ],
+      "singular_values": [
+        2.7868778074763205e-06,
+        2.2465403940950714e-10,
+        3.912657548167732e-15
+      ],
+      "sigma_min": 3.912657548167732e-15,
+      "sigma_max": 2.7868778074763205e-06,
+      "inverse_two_norm_from_svd": 255580762611921.5,
+      "inverse_two_norm_direct_local_check": 255580762611929.28,
+      "condition_two": 712272355.3410378
+    }
+  },
+  "global_range_extrema": {
+    "A_restricted_to_range": {
+      "power": 1,
+      "sigma_min": 9.887578179720596e-07,
+      "sigma_max": 1.732962913144534,
+      "inverse_two_norm": 1011370.0057016975,
+      "condition_two": 1752666.711347818,
+      "minimum_attained_in": "head",
+      "head_min_frequency_multiset": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "head_min_spatial_eigenvalue": 0.0034074173710931686,
+      "head_sigma_max": 1.1291979853037122,
+      "tail_sigma_max": 1.732962913144534
+    },
+    "A_to_a_plus_one_restricted_to_range": {
+      "power": 4,
+      "sigma_min": 3.912657548167731e-15,
+      "sigma_max": 9.018972738503223,
+      "inverse_two_norm": 255580762611921.56,
+      "condition_two": 2305075930482784.5,
+      "minimum_attained_in": "head",
+      "head_min_frequency_multiset": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "head_min_spatial_eigenvalue": 0.0034074173710931686,
+      "head_sigma_max": 1.6164577591334226,
+      "tail_sigma_max": 9.018972738503223
+    }
+  },
+  "elapsed_seconds": 0.026100999999999985
+}

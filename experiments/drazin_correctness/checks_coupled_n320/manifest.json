@@ -1,0 +1,88 @@
+{
+  "experiment": "Coupled convection-diffusion Drazin solution",
+  "phase": "cpu_correctness_check",
+  "cases": [
+    {
+      "n": 4,
+      "physical_order": 3,
+      "N": 320,
+      "regular_block_size": 64,
+      "index": 2,
+      "convection": 2.0,
+      "diffusion": 0.05,
+      "coupling": 4.0,
+      "shift": 0.1,
+      "interaction_terms": 12,
+      "zero_amplitude": 1.0,
+      "problem_seed": 1729,
+      "method": "dgmres",
+      "seed": 0
+    },
+    {
+      "n": 4,
+      "physical_order": 3,
+      "N": 320,
+      "regular_block_size": 64,
+      "index": 2,
+      "convection": 2.0,
+      "diffusion": 0.05,
+      "coupling": 4.0,
+      "shift": 0.1,
+      "interaction_terms": 12,
+      "zero_amplitude": 1.0,
+      "problem_seed": 1729,
+      "method": "tt_dgmres",
+      "seed": 0
+    },
+    {
+      "n": 4,
+      "physical_order": 3,
+      "N": 320,
+      "regular_block_size": 64,
+      "index": 2,
+      "convection": 2.0,
+      "diffusion": 0.05,
+      "coupling": 4.0,
+      "shift": 0.1,
+      "interaction_terms": 12,
+      "zero_amplitude": 1.0,
+      "problem_seed": 1729,
+      "method": "tt_sdgmres",
+      "seed": 0
+    }
+  ],
+  "runs": 3,
+  "settings": {
+    "m": 40,
+    "max_cycles": 20,
+    "window": 2,
+    "tol": 1e-08,
+    "eps_basis": 1e-12,
+    "eps_solution": 1e-12,
+    "eps_initial": 1e-14,
+    "sketch_rows": 256,
+    "sketch_rank": 16,
+    "record_true_each_step": true
+  },
+  "formal_execution_started": false,
+  "residual": "norm(A^a(b-Ax))/norm(A^a b)",
+  "solution_error": "norm(x-x_D)/norm(x_D)",
+  "baseline": "ordinary full-vector DGMRES with matrix-free Kronecker-sum/products",
+  "timing_scope": "solve including initialization, restart TT-SVD and actual residual certification; excludes problem construction and exports",
+  "storage_scope": "basis bytes reported separately from total GPU allocation, which includes full-vector certification inputs",
+  "trace_policy": "record every least-squares candidate in a separate diagnostic pass; do not use diagnostic timings as performance evidence",
+  "sources": {
+    "coupled_problem.py": "78d1d86a4d6242abb7b785f19793dd9ce64c3e7264f56f6bbb68db16c212f86e",
+    "solvers.py": "8ada02eb2f6f329a870f8dd54d5907018d43bbc323f3464bb74bb89cebf1fb4a",
+    "tt_ops.py": "93201ded63ec91b22b2f5345c2d4ce45c44776f2902b08e3cbead0ad721a3061",
+    "run_coupled_experiment.py": "c7e355c082dc5ee38e3414a83f63fcd862bae8b6a2de7fd46596ab6c17bd4e1d"
+  },
+  "environment": {
+    "device": "cpu",
+    "torch": "2.7.0+cpu",
+    "python": "3.9.13 (main, Aug 25 2022, 23:51:50) [MSC v.1916 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "dtype": "float64",
+    "cpu_threads": 2
+  }
+}

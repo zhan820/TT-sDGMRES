@@ -1,0 +1,142 @@
+{
+  "summary": {
+    "method": "sketched_TT_DGMRES",
+    "config": {
+      "index": 1,
+      "maxit": 15,
+      "sketch_rows": 30,
+      "local_window": 1,
+      "round_eps": 3e-08,
+      "projected_tol": 3e-06,
+      "target_eta": 1e-07,
+      "stta_rank": 5,
+      "oversampling": 20,
+      "seed": 17,
+      "max_seconds": 20.0,
+      "check_every": 0
+    },
+    "status": "true_transformed_target_met",
+    "iterations": 5,
+    "target_met": true,
+    "eta": 3.179311999394477e-16,
+    "transformed_relative_residual": 3.1378559848175515e-15,
+    "transformed_residual_norm": 3.5377621553595554e-16,
+    "solution_norm": 0.9999999999999976,
+    "ordinary_relative_residual": 0.09950371902099854,
+    "forward_error": 3.1931248844514285e-15,
+    "relative_target_space_leakage": 3.3907640956919816e-16,
+    "total_seconds": 0.047325499999999465,
+    "solution_ranks": [
+      4
+    ],
+    "peak_basis_rank": 3,
+    "peak_unrounded_image_rank": 12,
+    "peak_basis_bytes": 144,
+    "peak_sketch_and_sample_bytes": 12680,
+    "timings": {
+      "initial_A": 0.00031460000000116395,
+      "norm": 0.0013932000000007605,
+      "sketch_setup": 0.0025218999999996328,
+      "stta_setup": 0.0004051000000000471,
+      "residual_sketch": 0.004957299999999165,
+      "initial_round": 0.0010723000000005811,
+      "stta_capture": 0.003573999999998634,
+      "arnoldi_A": 0.001197400000004123,
+      "objective_A": 0.001087700000001135,
+      "least_squares": 0.007734700000000316,
+      "orthogonalization_rounding": 0.007232500000000641,
+      "reconstruction": 0.008952000000000737,
+      "true_verification": 0.002426700000000892,
+      "terminal_reference_diagnostics": 0.0021629000000000786
+    },
+    "counts": {
+      "initial_A": 1,
+      "norm": 4,
+      "sketch_setup": 1,
+      "stta_setup": 1,
+      "residual_sketch": 6,
+      "initial_round": 1,
+      "stta_capture": 5,
+      "arnoldi_A": 5,
+      "objective_A": 5,
+      "least_squares": 5,
+      "orthogonalization_projection": 4,
+      "reconstruction": 1,
+      "true_verification": 1
+    },
+    "memory_note": "Component counters, not process RSS; TT basis and STTA samples reported separately",
+    "variant": "sketched",
+    "problem": {
+      "n_mode": 3,
+      "d": 2,
+      "shape": [
+        3,
+        3
+      ],
+      "unknowns": 9,
+      "index": 1,
+      "operator_norm_scaled": 1.0,
+      "lambda_min_positive_scaled": 0.16666666666666663,
+      "kappa_on_range": 6.000000000000002,
+      "cp_rank": 3,
+      "null_ratio": 0.1,
+      "seed": 20260906
+    },
+    "problem_seed": 20260906,
+    "measurement_wall_seconds": 0.04761039999999994
+  },
+  "history": [
+    {
+      "iteration": 1,
+      "projected_relative_residual": 0.25463304817811344,
+      "basis_max_rank": 3,
+      "basis_bytes": 144,
+      "sketch_and_sample_bytes": 4840,
+      "coefficient_norm": 0.32823628440543673,
+      "true_eta": null,
+      "elapsed_seconds": 0.016691699999999088
+    },
+    {
+      "iteration": 2,
+      "projected_relative_residual": 0.13389492167820694,
+      "basis_max_rank": 3,
+      "basis_bytes": 144,
+      "sketch_and_sample_bytes": 6800,
+      "coefficient_norm": 0.49152352120899806,
+      "true_eta": null,
+      "elapsed_seconds": 0.02116689999999899
+    },
+    {
+      "iteration": 3,
+      "projected_relative_residual": 0.0978397267992028,
+      "basis_max_rank": 3,
+      "basis_bytes": 144,
+      "sketch_and_sample_bytes": 8760,
+      "coefficient_norm": 0.5316728566454856,
+      "true_eta": null,
+      "elapsed_seconds": 0.02457419999999999
+    },
+    {
+      "iteration": 4,
+      "projected_relative_residual": 0.054636937055145836,
+      "basis_max_rank": 3,
+      "basis_bytes": 144,
+      "sketch_and_sample_bytes": 10720,
+      "coefficient_norm": 0.6581409520698352,
+      "true_eta": null,
+      "elapsed_seconds": 0.029908100000000104
+    },
+    {
+      "iteration": 5,
+      "projected_relative_residual": 1.1565006490647987e-15,
+      "basis_max_rank": 3,
+      "basis_bytes": 144,
+      "sketch_and_sample_bytes": 12680,
+      "coefficient_norm": 0.9008685774249466,
+      "true_eta": 3.179311999394477e-16,
+      "elapsed_seconds": 0.03375050000000002,
+      "true_transformed_relative_residual": 3.1378559848175515e-15,
+      "solution_max_rank": 4
+    }
+  ]
+}

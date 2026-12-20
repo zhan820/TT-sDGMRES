@@ -1,0 +1,36 @@
+{
+  "index": 2,
+  "shape": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+  ],
+  "operator_ranks": [
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "operator_spectral_norm": 1.732962913144534,
+  "smallest_positive_eigenvalue": 0.0034074173710931703,
+  "reference_max_rank": 3,
+  "input_tt_max_rank": 7,
+  "reference_jordan_channel_energy_fractions": [
+    0.4685039681650536,
+    0.4929049081799211
+  ],
+  "reference_total_jordan_energy_fraction": 0.9614088763449746,
+  "nilpotent_coupling_norm_over_Ax": 0.18620500415610786,
+  "transformed_rhs_jordan_channel_energy_fractions": [
+    0.30303499103702697,
+    0.11938040649634256
+  ],
+  "transformed_rhs_total_jordan_energy_fraction": 0.42241539753336954,
+  "transformed_rhs_norm": 0.1255250479838348,
+  "formal_solve_executed": false,
+  "global_dense_objects_formed": false
+}

@@ -1,0 +1,175 @@
+{
+  "formal": {
+    "passed": true,
+    "record_count": 6,
+    "N": 35831808,
+    "time_accounting_max_difference": 4.899999964891322e-06,
+    "paired_identical_basis_audit_points": [
+      [
+        1,
+        10
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        20
+      ]
+    ],
+    "current_numerical_source_matches": {
+      "experiments\\tt_m7_comparison_20261114\\engine.py": false,
+      "experiments\\tt_m7_comparison_20261114\\run.py": false
+    },
+    "successful_function_actions": 4,
+    "identity_small_filters": 4,
+    "max_offline_action_error": 5.0757710050258556e-15
+  },
+  "formal_extended": {
+    "passed": true,
+    "record_count": 6,
+    "N": 35831808,
+    "time_accounting_max_difference": 3.3999999899947397e-06,
+    "paired_identical_basis_audit_points": [
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        20
+      ],
+      [
+        1,
+        30
+      ],
+      [
+        1,
+        40
+      ],
+      [
+        1,
+        50
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        20
+      ],
+      [
+        2,
+        30
+      ],
+      [
+        2,
+        40
+      ],
+      [
+        2,
+        50
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        20
+      ],
+      [
+        3,
+        30
+      ],
+      [
+        3,
+        40
+      ],
+      [
+        3,
+        50
+      ],
+      [
+        3,
+        60
+      ]
+    ],
+    "current_numerical_source_matches": {
+      "experiments\\tt_m7_comparison_20261114\\engine.py": true,
+      "experiments\\tt_m7_comparison_20261114\\run.py": true
+    },
+    "successful_function_actions": 16,
+    "identity_small_filters": 13,
+    "max_offline_action_error": 4.180916002786645e-09
+  },
+  "small_tt_control": {
+    "passed": true,
+    "record_count": 6,
+    "N": 1296,
+    "time_accounting_max_difference": 3.500000000489223e-06,
+    "paired_identical_basis_audit_points": [
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        20
+      ],
+      [
+        1,
+        30
+      ],
+      [
+        1,
+        40
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        20
+      ],
+      [
+        2,
+        30
+      ],
+      [
+        2,
+        40
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        20
+      ],
+      [
+        3,
+        30
+      ],
+      [
+        3,
+        40
+      ]
+    ],
+    "current_numerical_source_matches": {
+      "experiments\\tt_m7_comparison_20261114\\engine.py": true,
+      "experiments\\tt_m7_comparison_20261114\\run.py": true
+    },
+    "successful_function_actions": 12,
+    "identity_small_filters": 11,
+    "max_offline_action_error": 1.4198618331949675e-09
+  }
+}

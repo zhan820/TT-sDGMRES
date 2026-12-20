@@ -1,0 +1,136 @@
+{
+  "n": 4,
+  "d": 5,
+  "N": 1024,
+  "steps": 120,
+  "seeds": [
+    13,
+    27,
+    41
+  ],
+  "repeats": 3,
+  "is_dgmres": false,
+  "operator_index": 1,
+  "spectrum": [
+    -0.5,
+    1.0
+  ],
+  "operator_tt_rank": 2,
+  "nonsymmetric": true,
+  "mixed_sign_spectrum": true,
+  "output_absolute_tolerance": 0.001,
+  "latent_absolute_tolerance": 0.001,
+  "rank_cap": 16,
+  "online_null_monitor": false,
+  "exact_left_null_used_offline_only": true,
+  "initial_solution_zero": true,
+  "number_of_runs": 18,
+  "number_of_records": 2160,
+  "all_runs_completed": true,
+  "no_dense_main_experiment": true,
+  "arithmetic_checks": {
+    "dense_check_dimension": 27,
+    "mpo_action_error": 1.4650520308040408e-16,
+    "absolute_round_check": true
+  },
+  "fixture_audits": [
+    {
+      "seed": 13,
+      "projector_norm": 2.2722557349587515,
+      "right_null_defect": 1.754256797745724e-17,
+      "biorthogonality_defect": 0.0
+    },
+    {
+      "seed": 27,
+      "projector_norm": 1.316675363983496,
+      "right_null_defect": 4.294208590332522e-17,
+      "biorthogonality_defect": 0.0
+    },
+    {
+      "seed": 41,
+      "projector_norm": 1.3261679908626567,
+      "right_null_defect": 3.962596449698224e-17,
+      "biorthogonality_defect": 0.0
+    }
+  ],
+  "time_scope": "Output time includes MPO application/addition/TT round; latent updates separately timed; fixture creation and common offline audits excluded",
+  "benchmark_path_storage": "Shared paths retained for reproducible comparison only; online method requires current latent TT, comparator also previous latent TT",
+  "rank_semantics": "Exact MPO contraction multiplies latent TT ranks by two before round",
+  "aggregate": [
+    {
+      "seed": 13,
+      "anchored": {
+        "median_seconds": 0.07548329999999748,
+        "median_combined_seconds": 0.13427089999999797,
+        "max_null": 8.410390806821293e-05,
+        "final_null": 7.791992851446166e-06,
+        "output_max_rank": 14,
+        "intermediate_max_rank": 30,
+        "positive_changes": 61,
+        "negative_changes": 59,
+        "max_represented_error": 0.0007819949693784157
+      },
+      "recursive": {
+        "median_seconds": 0.12789239999999968,
+        "median_combined_seconds": 0.18510999999999878,
+        "max_null": 0.00036219722888191486,
+        "final_null": 0.0001333073705113958,
+        "output_max_rank": 6,
+        "intermediate_max_rank": 66,
+        "positive_changes": 57,
+        "negative_changes": 63,
+        "max_represented_error": 0.008201832566481475
+      }
+    },
+    {
+      "seed": 27,
+      "anchored": {
+        "median_seconds": 0.12016130000000214,
+        "median_combined_seconds": 0.23099980000000153,
+        "max_null": 3.588783168842092e-05,
+        "final_null": 1.0360161503596017e-05,
+        "output_max_rank": 15,
+        "intermediate_max_rank": 30,
+        "positive_changes": 62,
+        "negative_changes": 58,
+        "max_represented_error": 0.0007967429646065333
+      },
+      "recursive": {
+        "median_seconds": 0.20925989999999883,
+        "median_combined_seconds": 0.32009839999999823,
+        "max_null": 0.000535843313310319,
+        "final_null": 0.000535843313310319,
+        "output_max_rank": 5,
+        "intermediate_max_rank": 65,
+        "positive_changes": 114,
+        "negative_changes": 6,
+        "max_represented_error": 0.038283270703016944
+      }
+    },
+    {
+      "seed": 41,
+      "anchored": {
+        "median_seconds": 0.12911209999999507,
+        "median_combined_seconds": 0.2486073000000193,
+        "max_null": 0.00011004831584460804,
+        "final_null": 2.1586548247834832e-06,
+        "output_max_rank": 15,
+        "intermediate_max_rank": 30,
+        "positive_changes": 63,
+        "negative_changes": 57,
+        "max_represented_error": 0.0007541829013016344
+      },
+      "recursive": {
+        "median_seconds": 0.21213730000000286,
+        "median_combined_seconds": 0.3319564000000055,
+        "max_null": 9.711099108386818e-05,
+        "final_null": 8.178688550000479e-05,
+        "output_max_rank": 6,
+        "intermediate_max_rank": 66,
+        "positive_changes": 70,
+        "negative_changes": 50,
+        "max_represented_error": 0.005880052036388915
+      }
+    }
+  ]
+}

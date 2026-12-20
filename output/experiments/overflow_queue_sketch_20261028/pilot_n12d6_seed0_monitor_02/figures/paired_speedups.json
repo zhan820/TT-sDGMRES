@@ -1,0 +1,44 @@
+[
+  {
+    "seed": 0,
+    "baseline": "kr_fixed",
+    "candidate": "otts_fixed",
+    "eligible": false,
+    "speedup": null
+  },
+  {
+    "seed": 0,
+    "baseline": "kr_fixed",
+    "candidate": "kr_adaptive",
+    "eligible": false,
+    "speedup": null
+  },
+  {
+    "seed": 0,
+    "baseline": "kr_fixed",
+    "candidate": "otts_adaptive",
+    "eligible": false,
+    "speedup": null
+  },
+  {
+    "seed": 0,
+    "baseline": "otts_fixed",
+    "candidate": "kr_adaptive",
+    "eligible": false,
+    "speedup": null
+  },
+  {
+    "seed": 0,
+    "baseline": "otts_fixed",
+    "candidate": "otts_adaptive",
+    "eligible": false,
+    "speedup": null
+  },
+  {
+    "seed": 0,
+    "baseline": "kr_adaptive",
+    "candidate": "otts_adaptive",
+    "eligible": false,
+    "speedup": null
+  }
+]

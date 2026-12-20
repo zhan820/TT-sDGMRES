@@ -1,0 +1,251 @@
+{
+  "summary": [
+    {
+      "method": "ours",
+      "label": "Our TT-sDGMRES (ell=1, adaptive)",
+      "status": "iteration_limit",
+      "error": null,
+      "algorithm_seconds": 9.117954499999996,
+      "measured_call_wall_seconds": 120.5588952,
+      "iterations": 60,
+      "final_rank": 120,
+      "backward_error": 1.8105658090596692e-09,
+      "transformed_relative_residual": 8.027092502478047e-06,
+      "relative_solution_error": 0.0028451620269643266,
+      "relative_nullspace_component": 1.6700958940920187e-10,
+      "common_residual_target_met": false,
+      "ineligible_saved_candidates": 0
+    },
+    {
+      "method": "paper_sgmres",
+      "label": "Enhanced TT-sGMRES (zero-mean system)",
+      "status": "iteration_limit",
+      "error": null,
+      "algorithm_seconds": 8.193975400000001,
+      "measured_call_wall_seconds": 35.6132262,
+      "iterations": 60,
+      "final_rank": 50,
+      "backward_error": 5.0905199538144085e-09,
+      "transformed_relative_residual": 2.256938666634598e-05,
+      "relative_solution_error": 0.00034614772033983145,
+      "relative_nullspace_component": 8.75868950572029e-09,
+      "common_residual_target_met": false,
+      "ineligible_saved_candidates": 26
+    },
+    {
+      "method": "amen",
+      "label": "AMEn (zero-mean Neumann formulation)",
+      "status": "converged_local_residual",
+      "error": null,
+      "algorithm_seconds": 0.42015580000006025,
+      "measured_call_wall_seconds": 2.8614761000000044,
+      "iterations": 5,
+      "final_rank": 7,
+      "backward_error": 6.381605248562353e-15,
+      "transformed_relative_residual": 2.8293528719162183e-11,
+      "relative_solution_error": 3.948481027460716e-11,
+      "relative_nullspace_component": 8.870626397095687e-13,
+      "common_residual_target_met": true,
+      "ineligible_saved_candidates": 2
+    },
+    {
+      "method": "mals",
+      "label": "MALS / two-site DMRG (zero-mean)",
+      "status": "iterate_change_tolerance_met",
+      "error": null,
+      "algorithm_seconds": 0.8527508000000239,
+      "measured_call_wall_seconds": 2.0936863999999957,
+      "iterations": 2,
+      "final_rank": 3,
+      "backward_error": 8.937733410227812e-16,
+      "transformed_relative_residual": 3.962639603616716e-12,
+      "relative_solution_error": 4.129154221477906e-12,
+      "relative_nullspace_component": 3.3220043142023836e-14,
+      "common_residual_target_met": true,
+      "ineligible_saved_candidates": 1
+    },
+    {
+      "method": "tt_dgmres",
+      "label": "TT-DGMRES",
+      "status": "iteration_limit",
+      "error": null,
+      "algorithm_seconds": 258.9347389000002,
+      "measured_call_wall_seconds": 395.8289974,
+      "iterations": 61,
+      "final_rank": 122,
+      "backward_error": 7.923704898708397e-11,
+      "transformed_relative_residual": 3.513041906091922e-07,
+      "relative_solution_error": 0.0011481472520364295,
+      "relative_nullspace_component": 1.594111376239132e-13,
+      "common_residual_target_met": false,
+      "ineligible_saved_candidates": 0
+    }
+  ],
+  "same_error": [
+    {
+      "threshold": 1e-06,
+      "method": "ours",
+      "first_saved_step": 10,
+      "candidate_available_seconds": 0.7136108000000005,
+      "actual_backward_error": 8.763870325277284e-07,
+      "relative_nullspace_component": 3.7613415192832976e-16,
+      "raw_backward_error_first_saved_step": 10,
+      "offline_range_eligibility_threshold": 1e-08
+    },
+    {
+      "threshold": 1e-06,
+      "method": "paper_sgmres",
+      "first_saved_step": 10,
+      "candidate_available_seconds": 0.5870687000000014,
+      "actual_backward_error": 7.537062056058616e-07,
+      "relative_nullspace_component": 1.0431943372577182e-13,
+      "raw_backward_error_first_saved_step": 10,
+      "offline_range_eligibility_threshold": 1e-08
+    },
+    {
+      "threshold": 1e-06,
+      "method": "amen",
+      "first_saved_step": 3,
+      "candidate_available_seconds": 0.3145436000000359,
+      "actual_backward_error": 7.41481196766519e-13,
+      "relative_nullspace_component": 2.019498534192721e-11,
+      "raw_backward_error_first_saved_step": 0,
+      "offline_range_eligibility_threshold": 1e-08
+    },
+    {
+      "threshold": 1e-06,
+      "method": "mals",
+      "first_saved_step": 1,
+      "candidate_available_seconds": 0.7043275999999992,
+      "actual_backward_error": 1.4099222683556986e-14,
+      "relative_nullspace_component": 2.061435839236434e-13,
+      "raw_backward_error_first_saved_step": 1,
+      "offline_range_eligibility_threshold": 1e-08
+    },
+    {
+      "threshold": 1e-06,
+      "method": "tt_dgmres",
+      "first_saved_step": 11,
+      "candidate_available_seconds": 1.216003699999959,
+      "actual_backward_error": 8.5502000170317e-07,
+      "relative_nullspace_component": 1.7602417567295385e-14,
+      "raw_backward_error_first_saved_step": 11,
+      "offline_range_eligibility_threshold": 1e-08
+    },
+    {
+      "threshold": 1e-08,
+      "method": "ours",
+      "first_saved_step": 27,
+      "candidate_available_seconds": 3.908931600000013,
+      "actual_backward_error": 9.171235134497879e-09,
+      "relative_nullspace_component": 4.434140315091922e-13,
+      "raw_backward_error_first_saved_step": 27,
+      "offline_range_eligibility_threshold": 1e-08
+    },
+    {
+      "threshold": 1e-08,
+      "method": "paper_sgmres",
+      "first_saved_step": 49,
+      "candidate_available_seconds": 6.960813699999987,
+      "actual_backward_error": 8.319923697831045e-09,
+      "relative_nullspace_component": 6.1564479256314465e-09,
+      "raw_backward_error_first_saved_step": 41,
+      "offline_range_eligibility_threshold": 1e-08
+    },
+    {
+      "threshold": 1e-08,
+      "method": "amen",
+      "first_saved_step": 3,
+      "candidate_available_seconds": 0.3145436000000359,
+      "actual_backward_error": 7.41481196766519e-13,
+      "relative_nullspace_component": 2.019498534192721e-11,
+      "raw_backward_error_first_saved_step": 3,
+      "offline_range_eligibility_threshold": 1e-08
+    },
+    {
+      "threshold": 1e-08,
+      "method": "mals",
+      "first_saved_step": 1,
+      "candidate_available_seconds": 0.7043275999999992,
+      "actual_backward_error": 1.4099222683556986e-14,
+      "relative_nullspace_component": 2.061435839236434e-13,
+      "raw_backward_error_first_saved_step": 1,
+      "offline_range_eligibility_threshold": 1e-08
+    },
+    {
+      "threshold": 1e-08,
+      "method": "tt_dgmres",
+      "first_saved_step": 27,
+      "candidate_available_seconds": 19.14321469999996,
+      "actual_backward_error": 9.979523499409066e-09,
+      "relative_nullspace_component": 2.887266072922235e-13,
+      "raw_backward_error_first_saved_step": 27,
+      "offline_range_eligibility_threshold": 1e-08
+    },
+    {
+      "threshold": 1e-09,
+      "method": "ours",
+      "first_saved_step": 50,
+      "candidate_available_seconds": 7.861155900000043,
+      "actual_backward_error": 9.101640720698115e-10,
+      "relative_nullspace_component": 2.951409590983787e-11,
+      "raw_backward_error_first_saved_step": 50,
+      "offline_range_eligibility_threshold": 1e-08
+    },
+    {
+      "threshold": 1e-09,
+      "method": "paper_sgmres",
+      "first_saved_step": null,
+      "candidate_available_seconds": null,
+      "actual_backward_error": null,
+      "relative_nullspace_component": null,
+      "raw_backward_error_first_saved_step": null,
+      "offline_range_eligibility_threshold": 1e-08
+    },
+    {
+      "threshold": 1e-09,
+      "method": "amen",
+      "first_saved_step": 3,
+      "candidate_available_seconds": 0.3145436000000359,
+      "actual_backward_error": 7.41481196766519e-13,
+      "relative_nullspace_component": 2.019498534192721e-11,
+      "raw_backward_error_first_saved_step": 3,
+      "offline_range_eligibility_threshold": 1e-08
+    },
+    {
+      "threshold": 1e-09,
+      "method": "mals",
+      "first_saved_step": 1,
+      "candidate_available_seconds": 0.7043275999999992,
+      "actual_backward_error": 1.4099222683556986e-14,
+      "relative_nullspace_component": 2.061435839236434e-13,
+      "raw_backward_error_first_saved_step": 1,
+      "offline_range_eligibility_threshold": 1e-08
+    },
+    {
+      "threshold": 1e-09,
+      "method": "tt_dgmres",
+      "first_saved_step": 41,
+      "candidate_available_seconds": 73.03899319999994,
+      "actual_backward_error": 9.685752504702047e-10,
+      "relative_nullspace_component": 2.756026080012767e-13,
+      "raw_backward_error_first_saved_step": 41,
+      "offline_range_eligibility_threshold": 1e-08
+    }
+  ],
+  "audit": {
+    "original_numerical_source_files": 116,
+    "original_source_mismatches": [],
+    "parent_record_copies_unchanged": {
+      "ours": true,
+      "amen": true,
+      "mals": true,
+      "tt_dgmres": true
+    },
+    "all_inputs_unchanged": true,
+    "errors": [],
+    "primary_paper_system": "G=A+qq^T; f=b-q(q^T b)",
+    "raw_data_not_smoothed": true,
+    "offline_eligibility_changes_no_solver_decisions": true
+  }
+}

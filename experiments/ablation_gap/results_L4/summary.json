@@ -1,0 +1,16 @@
+{
+  "planned_runs": 72,
+  "recorded_cases": 72,
+  "converged": 48,
+  "failures": 0,
+  "all_cases_recorded": true,
+  "environment": {
+    "device": "cuda",
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "threads": 2,
+    "actual_gpu": "NVIDIA L4",
+    "gpu_total_bytes": 23659151360
+  }
+}

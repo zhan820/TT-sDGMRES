@@ -1,0 +1,43 @@
+{
+  "kind": "small TT truncation sensitivity audit",
+  "n": 16,
+  "d": 3,
+  "cases": [
+    {
+      "name": "eps0_cap30",
+      "round_eps": 0.0,
+      "rank_cap": 30
+    },
+    {
+      "name": "eps1e-10_cap30",
+      "round_eps": 1e-10,
+      "rank_cap": 30
+    },
+    {
+      "name": "eps1e-10_cap8",
+      "round_eps": 1e-10,
+      "rank_cap": 8
+    }
+  ],
+  "common_configuration": {
+    "maxit": 400,
+    "stop_tol": 1e-30,
+    "check_every": 20,
+    "max_seconds": 120.0,
+    "workspace_mib": 1536,
+    "index": 1
+  },
+  "dtype": "float64",
+  "threads": 1,
+  "source_sha256": {
+    "experiments/neumann_dca_comparison_20261025/dca_solver.py": "0593d3554af0e9cd4ca5336bd98c833ed012fb384266a3d805a2412932c8f7a6",
+    "experiments/neumann_papertruncation_20261024/problem.py": "b7a5840728033649f74f80b28a05c583c4c46ebe25364376e2c3f6bbeb9ca28c",
+    "experiments/neumann_papertruncation_20261024/neumann_kernels.py": "2af9ff0f77839c72a8bd59efb9c6d42f49eab039a6a7068a98cf31c1a1b8591c",
+    "experiments/paper_figure5_python_sourceport_20261024/source_tt.py": "a36593308ddae68515e30f6e2bd45b33773b72b125fb66cffe182917597edc61",
+    "experiments/neumann_dca_audit_20261026/validate_truncation.py": "060135ca3cb30aec082ffeddd105e5ffa1880a6b3d1122264cc383c925c74281"
+  },
+  "solver_reference_and_q_access": "blocked by NoOracle",
+  "original_problem": "same original inconsistent Neumann A,b; no nullspace projection or SPD rewrite",
+  "interpretation": "Differences test TT arithmetic/truncation sensitivity; rank equality alone is not proof of material discarded error.",
+  "timing": "diagnostic measurements only, not production speed comparisons"
+}

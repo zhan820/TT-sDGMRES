@@ -1,0 +1,22 @@
+{
+  "parent_directory": ".\\output\\experiments\\neumann_external_comparison_20261024\\formal_12pow6_01",
+  "parent_source_audit": {
+    "all_source_hashes_match": true,
+    "source_file_count": 113
+  },
+  "unchanged_parent_methods": [
+    "ours",
+    "amen",
+    "mals",
+    "tt_dgmres"
+  ],
+  "supplement_method": "paper_sgmres_neumann_spd",
+  "record_hashes": {
+    "ours": "6e018bb7a304a8806afd39945ab574eb7f3f4c59ee504bdb090e686a2325970d",
+    "paper_sgmres": "700ab3fb2c9c8532567d73f9f16d0923972616ab37806b4aa39d35198fd4a173",
+    "amen": "21b15adb0fa79813ccd64f8e002b82737b6dedf92345ec7fbccd094a08806f42",
+    "mals": "7685ee6dbb486be966ede48e815b4888b2348913cdbb88025967d7c1c1a1441d",
+    "tt_dgmres": "6c10433c3271522e97b1a64f7b0b63923b05558f08a8564a106b0860ef65883a"
+  },
+  "reason": "Avoid squaring the nonzero Neumann spectrum for the primary literature baseline"
+}

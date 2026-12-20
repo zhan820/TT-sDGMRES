@@ -1,0 +1,111 @@
+[
+  {
+    "name": "source_preflight",
+    "exit_code": 0,
+    "summary": {
+      "ready": true,
+      "strict": false,
+      "counts": {
+        "PASS": 19,
+        "WARN": 2,
+        "FAIL": 0
+      }
+    }
+  },
+  {
+    "name": "neumann_backward_error_vs_algorithm_time.fonts",
+    "exit_code": 0,
+    "summary": {
+      "pdf": ".\\output\\experiments\\neumann_external_comparison_20261024\\fair_main_12pow6_01\\neumann_backward_error_vs_algorithm_time.pdf",
+      "auditable": true,
+      "minimum_required_pt": 5.0,
+      "minimum_found_pt": 6.3,
+      "text_run_count": 32,
+      "below_minimum_count": 0,
+      "below_minimum": [],
+      "warnings": []
+    }
+  },
+  {
+    "name": "neumann_backward_error_vs_algorithm_time.collisions",
+    "exit_code": 0,
+    "summary": {
+      "fail": 0,
+      "warn": 0,
+      "contained_fill_overlays": 0,
+      "contained_image_overlays": 0
+    }
+  },
+  {
+    "name": "neumann_backward_error_vs_als_sweeps.fonts",
+    "exit_code": 0,
+    "summary": {
+      "pdf": ".\\output\\experiments\\neumann_external_comparison_20261024\\fair_main_12pow6_01\\neumann_backward_error_vs_als_sweeps.pdf",
+      "auditable": true,
+      "minimum_required_pt": 5.0,
+      "minimum_found_pt": 6.3,
+      "text_run_count": 24,
+      "below_minimum_count": 0,
+      "below_minimum": [],
+      "warnings": []
+    }
+  },
+  {
+    "name": "neumann_backward_error_vs_als_sweeps.collisions",
+    "exit_code": 0,
+    "summary": {
+      "fail": 0,
+      "warn": 0,
+      "contained_fill_overlays": 0,
+      "contained_image_overlays": 0
+    }
+  },
+  {
+    "name": "neumann_backward_error_vs_krylov_steps.fonts",
+    "exit_code": 0,
+    "summary": {
+      "pdf": ".\\output\\experiments\\neumann_external_comparison_20261024\\fair_main_12pow6_01\\neumann_backward_error_vs_krylov_steps.pdf",
+      "auditable": true,
+      "minimum_required_pt": 5.0,
+      "minimum_found_pt": 6.3,
+      "text_run_count": 28,
+      "below_minimum_count": 0,
+      "below_minimum": [],
+      "warnings": []
+    }
+  },
+  {
+    "name": "neumann_backward_error_vs_krylov_steps.collisions",
+    "exit_code": 0,
+    "summary": {
+      "fail": 0,
+      "warn": 0,
+      "contained_fill_overlays": 0,
+      "contained_image_overlays": 0
+    }
+  },
+  {
+    "name": "neumann_backward_error_vs_time.fonts",
+    "exit_code": 0,
+    "summary": {
+      "pdf": ".\\output\\experiments\\neumann_external_comparison_20261024\\fair_main_12pow6_01\\neumann_backward_error_vs_time.pdf",
+      "auditable": true,
+      "minimum_required_pt": 5.0,
+      "minimum_found_pt": 6.3,
+      "text_run_count": 32,
+      "below_minimum_count": 0,
+      "below_minimum": [],
+      "warnings": []
+    }
+  },
+  {
+    "name": "neumann_backward_error_vs_time.collisions",
+    "exit_code": 0,
+    "summary": {
+      "fail": 0,
+      "warn": 0,
+      "contained_fill_overlays": 0,
+      "contained_image_overlays": 0
+    }
+  }
+]

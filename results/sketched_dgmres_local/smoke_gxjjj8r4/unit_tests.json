@@ -1,0 +1,47 @@
+{
+  "passed": 6,
+  "tests": [
+    {
+      "test": "symmetric_incompatible_Neumann",
+      "local_window": 0,
+      "iterations": 5,
+      "relative_solution_error": 1.8188912431101898e-14,
+      "transformed_relative_residual": 9.361933765035846e-15,
+      "ordinary_relative_residual": 0.2073059836821532
+    },
+    {
+      "test": "nonsymmetric_index_two_Drazin",
+      "local_window": 0,
+      "iterations": 4,
+      "relative_solution_error": 5.4959950744347664e-15,
+      "pseudoinverse_relative_difference": 1.7203672239304548,
+      "transformed_relative_residual": 1.785968264701856e-15
+    },
+    {
+      "test": "symmetric_incompatible_Neumann",
+      "local_window": 1,
+      "iterations": 5,
+      "relative_solution_error": 1.5311461313310436e-14,
+      "transformed_relative_residual": 9.236500256447819e-15,
+      "ordinary_relative_residual": 0.2073059836821531
+    },
+    {
+      "test": "nonsymmetric_index_two_Drazin",
+      "local_window": 1,
+      "iterations": 4,
+      "relative_solution_error": 7.163326462634868e-15,
+      "pseudoinverse_relative_difference": 1.7203672239304548,
+      "transformed_relative_residual": 7.680487134005379e-15
+    },
+    {
+      "test": "fixed_budget_dense_sketch_DGMRES_oracle",
+      "relative_solution_error": 3.0895027699808686e-15,
+      "wrong_power_Krylov_relative_difference": 0.11964354403856935,
+      "projected_relative_residual": 0.11956161962418228
+    },
+    {
+      "test": "unrounded_objective_image_sketch",
+      "verified_sketch_calls": 3
+    }
+  ]
+}

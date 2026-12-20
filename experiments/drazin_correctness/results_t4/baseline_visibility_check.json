@@ -1,0 +1,26 @@
+{
+  "conclusion": "DGMRES is present; its values overlap TT-DGMRES in the original overlay figure.",
+  "raw_results_sha256": "f981c3af9b4b5bd11867f527dd52a40e5a6763b414a5a0f6374bc627e54be9b8",
+  "counts": {
+    "dgmres": 32,
+    "tt_dgmres": 32,
+    "tt_sdgmres": 96
+  },
+  "paired_configurations": 32,
+  "pairs_with_identical_Arnoldi_step_count": 32,
+  "metrics": {
+    "true_relative_residual": {
+      "max_absolute_difference": 4.784277007867795e-15,
+      "max_relative_difference": 9.260435581874246e-07,
+      "max_DGMRES": 9.28073813659007e-09,
+      "max_TT_DGMRES": 9.28073551824127e-09
+    },
+    "relative_solution_error": {
+      "max_absolute_difference": 2.0436574359716843e-11,
+      "max_relative_difference": 1.6574944488174256e-05,
+      "max_DGMRES": 1.2329809350624116e-06,
+      "max_TT_DGMRES": 1.2330003946247622e-06
+    }
+  },
+  "display_fix": "Separate method columns; common y-axis limits within each metric row; no data offsets."
+}

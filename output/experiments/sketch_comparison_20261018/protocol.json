@@ -1,0 +1,129 @@
+{
+  "started_local": "2026-10-18 15:25:56",
+  "python": "3.9.13 (main, Aug 25 2022, 23:51:50) [MSC v.1916 64 bit (AMD64)]",
+  "executable": "python",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "torch": "2.7.0+cpu",
+  "numpy": "1.21.5",
+  "scipy": "1.9.1",
+  "torch_threads": 1,
+  "blas": [
+    {
+      "filepath": ".\\Library\\bin\\mkl_rt.1.dll",
+      "prefix": "mkl_rt",
+      "user_api": "blas",
+      "internal_api": "mkl",
+      "version": "2021.4-Product",
+      "num_threads": 1,
+      "threading_layer": "sequential"
+    },
+    {
+      "filepath": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\lib\\libiomp5md.dll",
+      "prefix": "libiomp",
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "version": null,
+      "num_threads": 1
+    },
+    {
+      "filepath": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\lib\\libiompstubs5md.dll",
+      "prefix": "libiomp",
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "version": null,
+      "num_threads": 1
+    }
+  ],
+  "dtype": "float64",
+  "device": "CPU",
+  "methods": [
+    "kr",
+    "ttstack_r2",
+    "ttstack_r4",
+    "ttstack_r8",
+    "ttstack_r16",
+    "sequential"
+  ],
+  "solver_methods": [
+    "kr",
+    "ttstack_r4",
+    "ttstack_r8",
+    "sequential"
+  ],
+  "seeds": [
+    17,
+    29,
+    43,
+    59,
+    71
+  ],
+  "cases": [
+    {
+      "name": "N8x3",
+      "n": 8,
+      "d": 3,
+      "family": "neumann",
+      "seed": 101
+    },
+    {
+      "name": "N10x4",
+      "n": 10,
+      "d": 4,
+      "family": "neumann",
+      "seed": 102
+    },
+    {
+      "name": "J10x5",
+      "n": 10,
+      "d": 5,
+      "family": "jordan_neumann",
+      "seed": 103
+    }
+  ],
+  "solver_settings": {
+    "maxit": 64,
+    "tol": 1e-06,
+    "round_eps": 1e-08,
+    "window": 2,
+    "seed": 20261018,
+    "rounding": "randomized",
+    "max_seconds": 120.0
+  },
+  "main_rows": 128,
+  "main_parameter_selection": "Fixed before held-out seeds; pilot seed=11 only.",
+  "micro_shapes": [
+    {
+      "n": 8,
+      "d": 4,
+      "rank": 4
+    },
+    {
+      "n": 10,
+      "d": 5,
+      "rank": 8
+    },
+    {
+      "n": 12,
+      "d": 6,
+      "rank": 16
+    }
+  ],
+  "rows_grid": [
+    64,
+    128,
+    256
+  ],
+  "timing_batch_seconds": 0.2,
+  "geometry_rank_relative_cutoff": 1e-08,
+  "geometry_quality_target": "empirical max |sigma(SQ)^2-1| <= 0.5 on all five seeds",
+  "solve_accuracy_evaluation": "post-run only: transformed_rel_residual <= 1e-5 and Drazin forward error <= 1e-3",
+  "solver_stop": "sketched relative least-squares residual <=1e-6 only; no physical residual checks",
+  "timing": "setup + solver is end-to-end; problem construction and post-run diagnostics excluded",
+  "basis": "same problem and randomized adaptive Round RNG for all outer sketches; x0=0; unrestarted",
+  "distinction": "sequential = Gaussian TT endpoint P=1,R=s; TTStack P=s/R; KR P=s,R=1",
+  "sources": [
+    "https://arxiv.org/html/2603.11009v3",
+    "https://papers.neurips.cc/paper_files/paper/2022/hash/fe91414cdc6348bcb5710e81bcb72c08-Abstract-Conference.html"
+  ]
+}

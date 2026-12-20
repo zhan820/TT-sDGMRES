@@ -1,0 +1,27 @@
+{
+  "status": "interrupted_not_complete",
+  "actual_gpu": "NVIDIA L4",
+  "planned_cases": 30,
+  "confirmed_saved_records": 17,
+  "confirmed_converged": 16,
+  "last_started_case": {
+    "event": "case_start",
+    "progress": "18/30",
+    "n": 12,
+    "order": 6,
+    "N": 2985984,
+    "method": "tt_sdgmres",
+    "seed": 0,
+    "problem_seed": 1729,
+    "index": 1,
+    "cp_rank": 4
+  },
+  "notebook_errors": [
+    {
+      "type": "KeyboardInterrupt",
+      "message": ""
+    }
+  ],
+  "source": "Saved Colab scaling-run stream output; histories and solutions not retrieved",
+  "live_runtime_status": "unverified after browser automation connection closed"
+}

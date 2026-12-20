@@ -1,0 +1,31 @@
+{
+  "n": 12,
+  "d": 7,
+  "N": 35831808,
+  "maxit": 20,
+  "rows": 480,
+  "round_eps": 1e-08,
+  "tol": 1e-08,
+  "rank_cap": 160,
+  "basis_bytes": 268435456,
+  "seconds": 180.0,
+  "function_dim": 24,
+  "function_round_eps": 1e-11,
+  "function_seconds": 90.0,
+  "seeds": [
+    20261114
+  ],
+  "repeats": 1,
+  "period": 10,
+  "restart": null,
+  "initial_guess": "zero",
+  "problem_seed": 102,
+  "python": "3.9.13",
+  "timing": "Online includes sketch setup, reconstruction, M7 and true-residual acceptance. Offline oracle/Arnoldi audits excluded from online, included in wall.",
+  "policy": "Common KRP rounder and cap; failed validation raises, no fallback. M7 uses A-only Arnoldi sign action, never nullspace oracle. At correction anchor changes and sketch RHS is refreshed; basis images remain valid.",
+  "stopping": "Both sketched and actual transformed relative residual <= tol. No Drazin or nullspace oracle in stopping. M7 only at multiples of 10, no extra final call.",
+  "source_sha256": {
+    "experiments\\tt_m7_comparison_20261114\\engine.py": "0ae9e3ef490f5c72e37698857f332adf5963b49567a4b31819de0b384e80557c",
+    "experiments\\tt_m7_comparison_20261114\\run.py": "cfb78ecefd4e2b81203d5f806f522f2c4bba90ab5bb149e661ca4b4e05446601"
+  }
+}

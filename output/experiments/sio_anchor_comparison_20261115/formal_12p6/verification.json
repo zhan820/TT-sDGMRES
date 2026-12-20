@@ -1,0 +1,55 @@
+{
+  "verified_runs": 12,
+  "passed": true,
+  "groups": [
+    {
+      "case": "neumann",
+      "arm": "plain_sio",
+      "count": 3,
+      "residual_converged": 3,
+      "median_termination_seconds": 22.088727299999988,
+      "median_last_drazin_error": 7.439088757991635e-07,
+      "median_last_null_error": 9.466916557120666e-12,
+      "median_last_transformed_residual": 6.978503234102229e-09,
+      "max_stored_tt_rank": 128,
+      "max_intermediate_rank": 334
+    },
+    {
+      "case": "neumann",
+      "arm": "anchored_sio",
+      "count": 3,
+      "residual_converged": 0,
+      "median_termination_seconds": 31.560869700000012,
+      "median_last_drazin_error": 2.6018442967793516e-06,
+      "median_last_null_error": 2.1243877314354857e-12,
+      "median_last_transformed_residual": 1.3035600543687713e-06,
+      "max_stored_tt_rank": 128,
+      "max_intermediate_rank": 302
+    },
+    {
+      "case": "nonsymmetric_mixed",
+      "arm": "plain_sio",
+      "count": 3,
+      "residual_converged": 3,
+      "median_termination_seconds": 14.915553600000067,
+      "median_last_drazin_error": 7.134225605186163e-07,
+      "median_last_null_error": 2.1849700896116117e-12,
+      "median_last_transformed_residual": 9.623116239407659e-09,
+      "max_stored_tt_rank": 80,
+      "max_intermediate_rank": 206
+    },
+    {
+      "case": "nonsymmetric_mixed",
+      "arm": "anchored_sio",
+      "count": 3,
+      "residual_converged": 3,
+      "median_termination_seconds": 38.41546199999999,
+      "median_last_drazin_error": 1.4095404049256175e-07,
+      "median_last_null_error": 3.07803156250087e-12,
+      "median_last_transformed_residual": 6.502162622427751e-09,
+      "max_stored_tt_rank": 88,
+      "max_intermediate_rank": 206
+    }
+  ],
+  "note": "Termination medians include failures; only converged states are successful solve times. Source hashes verified except independently versioned figure analysis."
+}

@@ -1,0 +1,44 @@
+{
+  "n": 12,
+  "d": 7,
+  "N": 35831808,
+  "maxit": 160,
+  "rows": 480,
+  "round_eps": 1e-08,
+  "tol": 1e-08,
+  "rank_cap": 160,
+  "basis_bytes": 268435456,
+  "seconds": 300.0,
+  "function_dim": 24,
+  "function_round_eps": 1e-11,
+  "function_seconds": 90.0,
+  "seeds": [
+    20261114,
+    20261151,
+    20261188
+  ],
+  "repeats": 3,
+  "period": 10,
+  "restart": null,
+  "initial_guess": "zero",
+  "problem_seed": 102,
+  "python": "3.9.13",
+  "timing": "Online includes sketch setup, reconstruction, M7 and true-residual acceptance. Offline oracle/Arnoldi audits excluded from online, included in wall.",
+  "policy": "Common KRP rounder and cap; failed validation raises, no fallback. M7 uses A-only Arnoldi sign action, never nullspace oracle. At correction anchor changes and sketch RHS is refreshed; basis images remain valid.",
+  "stopping": "Both sketched and actual transformed relative residual <= tol. No Drazin or nullspace oracle in stopping. M7 only at multiples of 10, no extra final call.",
+  "source_sha256": {
+    "experiments\\tt_m7_comparison_20261114\\engine.py": "542cd14753a3c327ae9b920d339c807d683743490bf0d241f13fe09158f73883",
+    "experiments\\tt_m7_comparison_20261114\\run.py": "48891523f0a75b4301159cd4f65ecf0cc9e76b5c9447b35369e02ca594caf6ea",
+    "experiments\\tt_m7_comparison_20261114\\test_engine.py": "5a14342bf7d23aace452993a576693c628bcaceea8e48a46f86eb7262bb8fd61"
+  },
+  "dependency_sha256": {
+    ".\\experiments\\sketch_comparison_20261018\\problem_solver.py": "8ff32a6f017199db5770db9a5966a15514b2d2aec1fe150d47afaa1067709e33",
+    ".\\experiments\\sketch_comparison_20261018\\sketches.py": "a7c3cb4aaca9cf5735ecee8ed6b58ab19d1e64df83ac664418f2891a07e9d041",
+    ".\\experiments\\sketch_scaling_20261018\\bounded_sketches.py": "86c45ef62dbefb4a860fab4205eb2e8a96de86dae3984e966c7f12c1f9d34e16",
+    ".\\experiments\\ttstack_paper_sync_20261018\\fused_sketch.py": "61d74569d57f3adca92d3a48317975b47225fc5c5dbb70aad703eee42b11c670",
+    ".\\experiments\\sketch_select_orth_20261019\\orthogonalization.py": "616e55575e1022e77b7b1772f5fa78908ab0e9854cfc025e9b834af51f4fe4f1",
+    ".\\experiments\\rounding_comparison_20261016\\random_round.py": "378d5270d3763a4303307bebddfd3c36e6a862ab2f2b29c718f80f9c819093ba",
+    "pytorch_version\\tt_core.py": "a6fec3beb53c7210e649e6d7b477bc2d88b4babf9751de5d8df4f4aca5d901f0",
+    "pytorch_version\\runtime_setup.py": "c8b843929b71a5291eef21691535b70bbaaac3d13faa77d8f7a026183ad29167"
+  }
+}

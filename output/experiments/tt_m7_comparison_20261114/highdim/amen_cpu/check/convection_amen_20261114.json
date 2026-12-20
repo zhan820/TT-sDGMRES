@@ -1,0 +1,137 @@
+{
+ "method": "amen",
+ "trace": [
+  {
+   "step": 0,
+   "seconds": 0.006196799999999669,
+   "rank": 2,
+   "ranks": [
+    2,
+    2
+   ],
+   "eta": 5.43395398981257
+  },
+  {
+   "step": 1,
+   "seconds": 0.018288899999999497,
+   "rank": 6,
+   "ranks": [
+    4,
+    6
+   ],
+   "eta": 0.06461235023425653,
+   "local_residual": 1.9504411433980573,
+   "max_change": 1.4178944551429793,
+   "native_last": false
+  },
+  {
+   "step": 2,
+   "seconds": 0.030713699999999733,
+   "rank": 8,
+   "ranks": [
+    4,
+    8
+   ],
+   "eta": 1.2572024267966125e-15,
+   "local_residual": 0.019142156075615438,
+   "max_change": 0.016539705850669925,
+   "native_last": false
+  },
+  {
+   "step": 2,
+   "seconds": 0.03229049999999978,
+   "rank": 9,
+   "kind": "projected",
+   "eta": 1.3473918269912288e-15,
+   "centered_rel": 7.604143588508872e-16,
+   "null_rel": 3.17621812524996e-17
+  }
+ ],
+ "seconds": 0.03229049999999978,
+ "peak_rank": 9,
+ "status": "converged",
+ "converged": true,
+ "steps": 2,
+ "residual": 1.2572024267966125e-15,
+ "solution_rank": 8,
+ "gamma": 1.8058874503045717,
+ "seed": 20261114,
+ "setup_s": 0.002818500000000057,
+ "local_tol": 1e-07,
+ "initial_guess": "normalized_centered",
+ "iteration_unit": "sweep",
+ "gauge": "A + gamma e e^T, e = ones / sqrt(N)",
+ "online": 0.030758099999999455,
+ "rhs_setup_s": 0.0028639999999997556,
+ "eta": 1.3473918269912288e-15,
+ "centered_rel": 7.604143588508872e-16,
+ "null_rel": 3.17621812524996e-17,
+ "success": true,
+ "rank": 9,
+ "ranks": [
+  5,
+  9
+ ],
+ "projection_s": 0.00025550000000018613,
+ "output_check_s": 0.0012769000000001363,
+ "solution_rel": 1.490427695484411e-14,
+ "projection_count": 1,
+ "entry_count": 236,
+ "initial_eta": 5.43395398981257,
+ "pre_projection_eta": 1.2572024267966125e-15,
+ "pre_projection_rank": 8,
+ "audit_eta": 1.282384410327134e-15,
+ "dense_solution_rel": 1.1964056877380416e-15,
+ "dense_eta": 2.272734971369662e-15,
+ "audit_s": 0.001716300000000004,
+ "pre_projection_null": 1.028311526594699,
+ "case": "convection",
+ "config": {
+  "device": "cpu",
+  "smoke": true,
+  "d": 3,
+  "n": 4,
+  "cases": [
+   "markov",
+   "convection"
+  ],
+  "strategy": "hist",
+  "sample_seed": 20261214,
+  "variants": [
+   "select_history",
+   "recent_history",
+   "select_fixed",
+   "recent_fixed"
+  ],
+  "seeds": [
+   20261114
+  ],
+  "maxit": 80,
+  "period": 10,
+  "seconds": 1000.0,
+  "tol": 1e-06,
+  "round_eps": 1e-10,
+  "solution_eps": 1e-10,
+  "rank_cap": 600,
+  "restart": null,
+  "full_span_qr": true,
+  "history": true,
+  "nswp": 40,
+  "case": "convection",
+  "methods": [
+   "amen",
+   "tt_sdgmres"
+  ],
+  "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "retry_failed": false,
+  "source_sha256": "65f56c04d73a42f28eb3ac26a3b0e7e8a512844894e955ec077bd1a7c64a58aa",
+  "seed": 20261114,
+  "replay": true
+ },
+ "torch_version": "2.7.0+cpu",
+ "cpu_threads": 1,
+ "size": "64",
+ "reference": "separable_heat_gauss",
+ "refinement_rel": 9.081509050030055e-15,
+ "ref_check": 6.510766795201508e-14
+}

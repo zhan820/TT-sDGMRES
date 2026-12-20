@@ -1,0 +1,31 @@
+{
+  "method": "separable_heat_gauss",
+  "coarse": {
+    "order": 10,
+    "ratio": 2.0,
+    "panels": 18,
+    "nodes": 180,
+    "t_max": 3.2489527759518255,
+    "tt_tolerance": 5e-14,
+    "max_rank": 19,
+    "centered_rel": 1.323480831270192e-13,
+    "null_rel": 2.262101877941099e-17
+  },
+  "fine": {
+    "order": 14,
+    "ratio": 1.8,
+    "panels": 22,
+    "nodes": 308,
+    "t_max": 4.061190969939782,
+    "tt_tolerance": 8e-15,
+    "max_rank": 21,
+    "centered_rel": 1.715368284554802e-13,
+    "null_rel": 3.6562530614533284e-16
+  },
+  "refinement_rel": 1.0944425363628875e-13,
+  "centered_rel": 1.715368284554802e-13,
+  "null_rel": 3.6562530614533284e-16,
+  "pi_check_rel": 3.825184084574223e-15,
+  "seconds": 1.2477095999999994,
+  "source_sha256": "dbdebb78089f85188022c7a864f656a77c95a88e1dbc4ecde2e7191b1f0c7976"
+}

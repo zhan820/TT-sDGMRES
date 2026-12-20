@@ -1,0 +1,46 @@
+{
+  "verified_success": false,
+  "status": "failed",
+  "error": "CUDA out of memory. Tried to allocate 884.00 MiB. GPU 0 has a total capacity of 39.49 GiB of which 419.44 MiB is free. Including non-PyTorch memory, this process has 39.07 GiB memory in use. Of the allocated memory 38.03 GiB is allocated by PyTorch, and 550.59 MiB is reserved by PyTorch but unallocated.",
+  "case": "repair",
+  "variant": "recent_fixed",
+  "config": {
+    "device": "cuda",
+    "smoke": false,
+    "d": 20,
+    "n": 20,
+    "cases": [
+      "neumann",
+      "repair"
+    ],
+    "strategy": "hist",
+    "sample_seed": 20261214,
+    "variants": [
+      "select_history",
+      "recent_history",
+      "select_fixed",
+      "recent_fixed"
+    ],
+    "seeds": [
+      20261114
+    ],
+    "maxit": 300,
+    "period": 10,
+    "seconds": 1000.0,
+    "tol": 1e-06,
+    "round_eps": 1e-10,
+    "solution_eps": 1e-10,
+    "rank_cap": 600,
+    "restart": null,
+    "card": "A100",
+    "seed": 20261114,
+    "history": false
+  },
+  "hardware": "NVIDIA A100-SXM4-40GB",
+  "seed": 20261114,
+  "torch_version": "2.14.1+cu130",
+  "exact_size": "104857600000000000000000000",
+  "sketch": "BTTS",
+  "block_rank": 16,
+  "source_sha256": "8353ccb92ba3079228dec9d2b257c8ff811ee6635f6f6b06f4bd12747783ba62"
+}

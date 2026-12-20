@@ -1,0 +1,214 @@
+{
+  "summary": {
+    "status": "sweep_limit",
+    "algorithm_seconds": 0.21502549999999943,
+    "preparation_seconds": 0.0010998999999998205,
+    "iterations": 3,
+    "iteration_kind": "AMEn sweep",
+    "constraint": {
+      "reformulation": "G=A+q*q^T; f=b-q*(q^T*b)",
+      "target": "unique zero-mean Drazin solution of the original inconsistent problem",
+      "null_coefficient": 0.09999999999999996,
+      "reference_used": false,
+      "explicit_global_matrix": false,
+      "operator_ranks": [
+        3,
+        3
+      ]
+    },
+    "failure": null,
+    "native_local_residual": 1.0892276952977128e-05,
+    "initial_guess": "source default Gaussian rank-two right-orthogonal TT",
+    "local_preconditioner": null,
+    "transformed_relative_residual": 1.095990601987746e-09,
+    "constrained_relative_residual": 2.45738706075772e-09,
+    "actual_relative_drazin_error": 1.485985550039858e-07,
+    "relative_nullspace_component": 7.545946222150302e-12,
+    "original_relative_residual": 0.30503944066895755,
+    "original_residual_floor": 0.3050394406689574,
+    "spectral_backward_error": 1.473446012477624e-10,
+    "solution_norm": 0.9999999945833898,
+    "nullspace_component": 7.545946181276852e-12,
+    "transformed_residual_norm": 1.6697508919140487e-10,
+    "original_residual_norm": 0.10000000000000002,
+    "constrained_residual_norm": 7.672015450913893e-10,
+    "n": 16,
+    "d": 3,
+    "method": "amen",
+    "returned_solution": true,
+    "final_rank": 12,
+    "diagnostic_seconds": 0.005950099999999736,
+    "assembly_seconds": 0.0072801000000000116,
+    "measured_call_wall_seconds": 0.21504210000000024,
+    "input_problem_unchanged": true,
+    "target_met": true,
+    "solution_target_met": false
+  },
+  "history": [
+    {
+      "sweep": 1,
+      "native_local_residual": 12.471539066156549,
+      "native_max_change": 10.163283615618576,
+      "final_native_sweep": false,
+      "max_rank": 6,
+      "ranks": [
+        1,
+        6,
+        6,
+        1
+      ],
+      "algorithm_seconds": 0.06278369999999978,
+      "microsteps": [
+        {
+          "core": 1,
+          "residual_before": 12.471539066156549,
+          "residual_after": 3.536542459759362e-16,
+          "relative_change": 10.163283615618576,
+          "truncated_rank": 2,
+          "rank": 6,
+          "truncation_threshold": 5.773502691896258e-09,
+          "branch": "direct",
+          "iterations": 0,
+          "info": 0,
+          "skipped": false
+        },
+        {
+          "core": 2,
+          "residual_before": 0.9556734495231971,
+          "residual_after": 1.4008020656630756e-09,
+          "relative_change": 0.9301769754552662,
+          "truncated_rank": 2,
+          "rank": 6,
+          "truncation_threshold": 5.773502691896258e-09,
+          "branch": "gmres",
+          "iterations": 25,
+          "info": 0,
+          "skipped": false
+        },
+        {
+          "core": 3,
+          "residual_before": 0.9334722234864264,
+          "residual_after": 1.5256302386237469e-09,
+          "relative_change": 0.9719381634996052,
+          "truncated_rank": 1,
+          "rank": 1,
+          "truncation_threshold": null,
+          "branch": "gmres",
+          "iterations": 39,
+          "info": 0,
+          "skipped": false
+        }
+      ]
+    },
+    {
+      "sweep": 2,
+      "native_local_residual": 0.03902361862153098,
+      "native_max_change": 0.03719732759734217,
+      "final_native_sweep": false,
+      "max_rank": 10,
+      "ranks": [
+        1,
+        10,
+        10,
+        1
+      ],
+      "algorithm_seconds": 0.16885619999999957,
+      "microsteps": [
+        {
+          "core": 1,
+          "residual_before": 0.03817158690582776,
+          "residual_after": 2.3580139172443105e-09,
+          "relative_change": 0.03719732759734217,
+          "truncated_rank": 6,
+          "rank": 10,
+          "truncation_threshold": 5.773502691896258e-09,
+          "branch": "gmres",
+          "iterations": 21,
+          "info": 0,
+          "skipped": false
+        },
+        {
+          "core": 2,
+          "residual_before": 0.03902361862153098,
+          "residual_after": 4.296528028322037e-09,
+          "relative_change": 0.03309599915084162,
+          "truncated_rank": 6,
+          "rank": 10,
+          "truncation_threshold": 5.773502691896258e-09,
+          "branch": "gmres",
+          "iterations": 80,
+          "info": 2,
+          "skipped": false
+        },
+        {
+          "core": 3,
+          "residual_before": 0.0007787347131687222,
+          "residual_after": 2.7960128355867883e-09,
+          "relative_change": 0.0008869352233642674,
+          "truncated_rank": 1,
+          "rank": 1,
+          "truncation_threshold": null,
+          "branch": "gmres",
+          "iterations": 55,
+          "info": 0,
+          "skipped": false
+        }
+      ]
+    },
+    {
+      "sweep": 3,
+      "native_local_residual": 1.0892276952977128e-05,
+      "native_max_change": 9.026095627494951e-06,
+      "final_native_sweep": false,
+      "max_rank": 12,
+      "ranks": [
+        1,
+        12,
+        9,
+        1
+      ],
+      "algorithm_seconds": 0.21309540000000027,
+      "microsteps": [
+        {
+          "core": 1,
+          "residual_before": 1.0892276952977128e-05,
+          "residual_after": 1.994111621985579e-09,
+          "relative_change": 9.026095627494951e-06,
+          "truncated_rank": 8,
+          "rank": 12,
+          "truncation_threshold": 5.773502691896258e-09,
+          "branch": "gmres",
+          "iterations": 16,
+          "info": 0,
+          "skipped": false
+        },
+        {
+          "core": 2,
+          "residual_before": 1.7393936497478072e-06,
+          "residual_after": 2.5950313922399407e-09,
+          "relative_change": 2.194834149830904e-06,
+          "truncated_rank": 5,
+          "rank": 9,
+          "truncation_threshold": 5.773502691896258e-09,
+          "branch": "gmres",
+          "iterations": 27,
+          "info": 0,
+          "skipped": false
+        },
+        {
+          "core": 3,
+          "residual_before": 7.611170113800136e-09,
+          "residual_after": 2.457164893612893e-09,
+          "relative_change": 7.104376945615402e-09,
+          "truncated_rank": 1,
+          "rank": 1,
+          "truncation_threshold": null,
+          "branch": "gmres",
+          "iterations": 2,
+          "info": 0,
+          "skipped": false
+        }
+      ]
+    }
+  ]
+}

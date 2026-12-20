@@ -1,0 +1,22 @@
+{
+  "label": "main_d7",
+  "iteration": 5,
+  "status": "iteration_limit",
+  "pid": 9288,
+  "elapsed_seconds": 66.1364324,
+  "seeds": [
+    {
+      "seed": 3,
+      "first_crossing": null,
+      "status": "iteration_limit",
+      "diagnostics": 49.70391310000001,
+      "recovery_seconds": 0.16064049999999952,
+      "label": "main_d7",
+      "d": 7,
+      "n": 34,
+      "rows": 400,
+      "round_eps": 1e-05,
+      "target": 1e-05
+    }
+  ]
+}

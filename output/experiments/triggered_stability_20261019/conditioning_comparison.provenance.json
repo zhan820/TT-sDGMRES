@@ -1,0 +1,95 @@
+{
+  "question": "Do conditional interventions reduce stored TT basis ill-conditioning while retaining convergence?",
+  "backend": "python/matplotlib",
+  "archetype": "quantitative grid",
+  "dimensions_mm": [
+    183,
+    142
+  ],
+  "source_files": [
+    {
+      "path": ".\\output\\experiments\\triggered_stability_20261019\\heldout.jsonl",
+      "sha256": "dc983dd9eb612f905d673219de75ae9d481644c9ea12c27ea7b204f1fe031b0d"
+    }
+  ],
+  "input_runs": 27,
+  "plotted_runs": 27,
+  "excluded_runs": [],
+  "cases": [
+    "N8x4",
+    "J2_10x4",
+    "J3_8x4"
+  ],
+  "methods": [
+    "ell1",
+    "whiten_restart",
+    "rescue"
+  ],
+  "seeds": [
+    187,
+    211,
+    241
+  ],
+  "summary": "Raw individual-seed curves; no aggregate or uncertainty interval",
+  "missing_value_policy": "Nonpositive, absent and nonfinite log coordinates are gaps, never zero",
+  "missing_log_coordinates": 0,
+  "cycle_policy": "Each restart cycle is a separate line segment; no interpolation across cycles",
+  "condition_definition": "Post-run QR/SVD of physical TT columns individually normalized to Euclidean norm one",
+  "condition_limit": "Values near or above inverse machine precision are estimates, not certified digits",
+  "residual_definition": "Direct small-matrix sketched transformed residual, divided by fixed initial denominator",
+  "endpoint_symbols": "Markers identify recorded endpoints, not certified actual-residual convergence. Cross: sketched tolerance or TT return was not obtained; open circle: both were obtained.",
+  "audits": {
+    "source_exit": 0,
+    "text_exit": 0,
+    "collision_exit": 0
+  },
+  "visual_qa": "Passed: inspected all six panels and complete figure; no clipping or label overlap; cycle discontinuities, raw seed lines, and failure endpoints visible.",
+  "source_validator_warning_review": {
+    "preview_raster": "300 dpi PNG is an intentional report preview; PDF and SVG are primary editable outputs, no submission TIFF claimed.",
+    "width_parser": "Static validator mis-parsed 183/25.4 as 183 inches; rendered alignment report confirms width 518.740157480315 pt = 183 mm."
+  },
+  "outcome_counts": {
+    "N8x4": {
+      "ell1": {
+        "runs": 3,
+        "sketch_tolerance_and_TT_return": 0
+      },
+      "whiten_restart": {
+        "runs": 3,
+        "sketch_tolerance_and_TT_return": 0
+      },
+      "rescue": {
+        "runs": 3,
+        "sketch_tolerance_and_TT_return": 2
+      }
+    },
+    "J2_10x4": {
+      "ell1": {
+        "runs": 3,
+        "sketch_tolerance_and_TT_return": 0
+      },
+      "whiten_restart": {
+        "runs": 3,
+        "sketch_tolerance_and_TT_return": 0
+      },
+      "rescue": {
+        "runs": 3,
+        "sketch_tolerance_and_TT_return": 3
+      }
+    },
+    "J3_8x4": {
+      "ell1": {
+        "runs": 3,
+        "sketch_tolerance_and_TT_return": 0
+      },
+      "whiten_restart": {
+        "runs": 3,
+        "sketch_tolerance_and_TT_return": 0
+      },
+      "rescue": {
+        "runs": 3,
+        "sketch_tolerance_and_TT_return": 3
+      }
+    }
+  }
+}

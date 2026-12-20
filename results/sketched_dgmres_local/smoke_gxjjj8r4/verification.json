@@ -1,0 +1,135 @@
+{
+  "passed": true,
+  "count": 2,
+  "checks": [
+    {
+      "source": ".\\results\\sketched_dgmres_local\\smoke_gxjjj8r4\\original\\original__seed17.json",
+      "solution": ".\\results\\sketched_dgmres_local\\smoke_gxjjj8r4\\original\\original__seed17_solution.pt",
+      "unknowns": 9,
+      "shape": [
+        3,
+        3
+      ],
+      "method": "original_TT_DGMRES",
+      "target_eta": 1e-07,
+      "passed": true,
+      "independent": {
+        "eta": 6.620492921128765e-16,
+        "transformed_relative_residual": 6.534166303578476e-15,
+        "ordinary_relative_residual": 0.09950371902099873,
+        "forward_error": 4.198002138650647e-15,
+        "relative_target_space_leakage": 4.625929269271503e-18,
+        "transformed_residual_norm": 7.366917531420631e-16,
+        "solution_norm": 0.9999999999999963,
+        "transformed_rhs_norm": 0.11274456738859086,
+        "target_met": true
+      },
+      "comparisons": {
+        "eta": {
+          "independent": 6.620492921128765e-16,
+          "reported": 6.618073949920699e-16,
+          "absolute_difference": 2.4189712080662603e-19,
+          "allowed_difference": 1.0000000006620492e-12,
+          "consistent": true
+        },
+        "transformed_relative_residual": {
+          "independent": 6.534166303578476e-15,
+          "reported": 6.531778874070527e-15,
+          "absolute_difference": 2.3874295079488925e-18,
+          "allowed_difference": 1.0000000065341662e-12,
+          "consistent": true
+        },
+        "ordinary_relative_residual": {
+          "independent": 0.09950371902099873,
+          "reported": 0.09950371902099862,
+          "absolute_difference": 1.1102230246251565e-16,
+          "allowed_difference": 9.950471902099873e-08,
+          "consistent": true
+        },
+        "forward_error": {
+          "independent": 4.198002138650647e-15,
+          "reported": 4.440408942764635e-15,
+          "absolute_difference": 2.424068041139882e-16,
+          "allowed_difference": 1.000000004440409e-12,
+          "consistent": true
+        },
+        "relative_target_space_leakage": {
+          "independent": 4.625929269271503e-18,
+          "reported": 3.944304526105074e-31,
+          "absolute_difference": 4.625929269271109e-18,
+          "allowed_difference": 1e-11,
+          "consistent": true
+        }
+      },
+      "source_sha256": "2aa844d83ad6faf56931750d6734de6127a9def1f8cae8f72ed6c310a450c6be",
+      "solution_sha256": "3016463f8d09798020572532ae4e1ae16de8eb115a73c806f7f5f4e5a9ee5a39"
+    },
+    {
+      "source": ".\\results\\sketched_dgmres_local\\smoke_gxjjj8r4\\sketched\\sketched__seed17.json",
+      "solution": ".\\results\\sketched_dgmres_local\\smoke_gxjjj8r4\\sketched\\sketched__seed17_solution.pt",
+      "unknowns": 9,
+      "shape": [
+        3,
+        3
+      ],
+      "method": "sketched_TT_DGMRES",
+      "target_eta": 1e-07,
+      "passed": true,
+      "independent": {
+        "eta": 3.5789311445980143e-16,
+        "transformed_relative_residual": 3.5322643746400715e-15,
+        "ordinary_relative_residual": 0.09950371902099868,
+        "forward_error": 3.365985840261547e-15,
+        "relative_target_space_leakage": 6.476300976980097e-17,
+        "transformed_residual_norm": 3.9824361882092626e-16,
+        "solution_norm": 0.9999999999999973,
+        "transformed_rhs_norm": 0.11274456738859086,
+        "target_met": true
+      },
+      "comparisons": {
+        "eta": {
+          "independent": 3.5789311445980143e-16,
+          "reported": 3.179311999394477e-16,
+          "absolute_difference": 3.996191452035375e-17,
+          "allowed_difference": 1.0000000003578931e-12,
+          "consistent": true
+        },
+        "transformed_relative_residual": {
+          "independent": 3.5322643746400715e-15,
+          "reported": 3.1378559848175515e-15,
+          "absolute_difference": 3.9440838982252003e-16,
+          "allowed_difference": 1.0000000035322644e-12,
+          "consistent": true
+        },
+        "ordinary_relative_residual": {
+          "independent": 0.09950371902099868,
+          "reported": 0.09950371902099854,
+          "absolute_difference": 1.3877787807814457e-16,
+          "allowed_difference": 9.950471902099868e-08,
+          "consistent": true
+        },
+        "forward_error": {
+          "independent": 3.365985840261547e-15,
+          "reported": 3.1931248844514285e-15,
+          "absolute_difference": 1.7286095581011838e-16,
+          "allowed_difference": 1.000000003365986e-12,
+          "consistent": true
+        },
+        "relative_target_space_leakage": {
+          "independent": 6.476300976980097e-17,
+          "reported": 3.3907640956919816e-16,
+          "absolute_difference": 2.743133997993972e-16,
+          "allowed_difference": 1e-11,
+          "consistent": true
+        }
+      },
+      "source_sha256": "6f2c47d726b055623c2377aad179ed0a878aaa6d1c53709b1239511018af7aff",
+      "solution_sha256": "ec34171b8cb2e62a420b84407da0e93ade7780b3629dd5f104e5caa10a45e06c"
+    }
+  ],
+  "method": "Dense tensor vectors with independently constructed 1D scipy.sparse Neumann actions on each mode; no full operator and no TT operator/norm calls.",
+  "scope": "Post-solve verification only; none of this time or dense memory belongs to the TT solve.",
+  "verifier_sha256": "c66b10747ee0df01d436e8014172615045ffa6a9b79c035aaf4e7ca64473d4da",
+  "python": "3.9.13 (main, Aug 25 2022, 23:51:50) [MSC v.1916 64 bit (AMD64)]",
+  "threads": 1
+}

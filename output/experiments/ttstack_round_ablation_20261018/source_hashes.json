@@ -1,0 +1,10 @@
+{
+  "experiments\\ttstack_round_ablation_20261018\\run_ablation.py": "1e1650421e80108eb730b71eec1628471a4794f2baeec0d55faf7af0b004bb32",
+  "experiments\\ttstack_round_ablation_20261018\\make_report.py": "fbeaaf66fb50ae92214e516adfee0451ee4d43d11f328c2b41c785cbaf3e5523",
+  "experiments\\ttstack_round_ablation_20261018\\test_ttstack_round.py": "cf2f754dfb93bc1533aa5b6dec74238805df97b8547565db5f92679e1d3b8ee9",
+  "experiments\\ttstack_round_ablation_20261018\\verify_results.py": "93e7e00e7a748acd533efe8254d0b6804c5d4ebceb71334a5545f1257606e575",
+  "experiments\\sketch_comparison_20261018\\ttstack_round.py": "bfa69390a6e9b9e2e286ed93ebf96e3a6276c321f8d14f051d7643d0388d3039",
+  "experiments\\sketch_comparison_20261018\\problem_solver.py": "e9d62a4eeb92a647f14c4fd81c848c87b0f1947d4365edf46226bd20605d8d4c",
+  "experiments\\sketch_comparison_20261018\\sketches.py": "ea80abbf78aaa8df3d5c16a634f1f74f76f8e387fd9f85aa23f9b1eb262be456",
+  "experiments\\rounding_comparison_20261016\\random_round.py": "378d5270d3763a4303307bebddfd3c36e6a862ab2f2b29c718f80f9c819093ba"
+}

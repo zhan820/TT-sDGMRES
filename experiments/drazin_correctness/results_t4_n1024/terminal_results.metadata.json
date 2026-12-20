@@ -1,0 +1,36 @@
+{
+  "source": "results.csv",
+  "source_sha256": "6db189cddece1bfef36a8796f07f887a6f902dae84bc599455bd7ff6c1e29a56",
+  "source_rows": 80,
+  "complete_csv_rows": 80,
+  "main_table_rows": 20,
+  "main_selection": {
+    "N": 1024,
+    "zero_amplitude": 1.0,
+    "indices": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "sketch_seeds": [
+    0,
+    1,
+    2
+  ],
+  "aggregation": "none",
+  "iteration_definition": "Cumulative Arnoldi steps over all restart cycles",
+  "numeric_csv_precision": "Original strings retained without rounding",
+  "display_precision": "Four significant digits",
+  "source_unchanged": true,
+  "csv_round_trip_verified": true,
+  "pdf_qa": {
+    "pages": 1,
+    "minimum_text_pt": 7.6,
+    "collision_verdict": "PASS",
+    "collision_fail": 0,
+    "collision_warn": 0,
+    "visual_inspection": "passed"
+  }
+}

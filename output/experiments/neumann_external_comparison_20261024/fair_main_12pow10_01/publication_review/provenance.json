@@ -1,0 +1,44 @@
+{
+  "input_sha256": {
+    "results.json": "2dbae93408aae2ce82336c8b67e3d71c8cb6f11b98dd80910f20952b3e71c349",
+    "settings.json": "cbf11c3d1cc51c807d775b9bbb89aa4925d51df741ed3863563f3258f4d31394",
+    "streaming_terminal_diagnostics.json": "2cdeec51ba9bb24e939e6661d6bec2c1943889806940a6a8fc168825d4820726",
+    "amen_solution.pt": "e08ade111f0ab5afb1bb8e0ffe82c102854e0a792d9aafae1fa4c3f92c7d62e8",
+    "mals_solution.pt": "7a30e2a314bdf12f95e4f03b87b37190ba1eb61935220046421951bd1d4aa7d9",
+    "ours_solution.pt": "1f0267c5a32032a5ce6b28cf9f6d173255037d03cee83bb8c8183666979f4dba",
+    "paper_sgmres_solution.pt": "61cbb4694be1bd60f97169b447a0f49640cad1e5b92c12f51e8b0a1dcaf44915",
+    "tt_dgmres_solution.pt": "a3f7f62d11d8dc3c4e961cea3d5390dde7fa286da0a97e914b7adab7db0af370"
+  },
+  "plotting_source_sha256": "2bd37b86a18cec3474e583d5a1877373bff2b8d919a381572d82660299eb3402",
+  "original_inputs_unchanged": true,
+  "solver_rerun": false,
+  "terminal_overlay_checks": {
+    "available": true,
+    "global_checks": {
+      "source_results": true,
+      "source_settings": true,
+      "problem_parameters": true,
+      "no_solver_rerun": true
+    },
+    "solution_checks": {
+      "amen": true,
+      "mals": true,
+      "ours": true,
+      "paper_sgmres": true,
+      "tt_dgmres": true
+    }
+  },
+  "backend": "python/matplotlib",
+  "interpolation": false,
+  "smoothing": false,
+  "sorting": false,
+  "displayed_reference": 1e-08,
+  "reference_is_common_stopping_rule": false,
+  "figure_contract": "Single-run residual and cost diagnostics; no equal-accuracy speedup claim",
+  "outputs": [
+    "neumann_residual_candidate_time",
+    "neumann_residual_algorithm_time",
+    "neumann_residual_work_counts",
+    "neumann_returned_solution_accuracy"
+  ]
+}

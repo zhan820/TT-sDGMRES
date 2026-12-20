@@ -1,0 +1,2986 @@
+{
+  "problem_parameters": {
+    "n": 12,
+    "d": 10,
+    "seed": 2026,
+    "reference_terms": 3,
+    "null_component": 0.1,
+    "diffusion": 1.0
+  },
+  "diagnostic_definition": {
+    "metric": "transformed_normwise_backward_error_frobenius",
+    "definition": "norm(A^a b - A^(a+1) x)/(norm(A^(a+1),'fro')*norm(x)+norm(A^a b))",
+    "norm_evaluation": "exact formal TT difference followed by nontruncating QR",
+    "diagnostic_backend_requested": "tt",
+    "diagnostic_backend": "tt",
+    "diagnostic_backend_selection_reason": "explicit_tt",
+    "diagnostic_dense_max_entries": 4000000,
+    "diagnostic_dense_budget_bytes": 536870912,
+    "diagnostic_dense_predicted_bytes": 6934744797696,
+    "diagnostic_dense_memory_scope": "explicit dense vectors, contractions, GEMM outputs and permutation copies; excludes stored TT/MPO cores, allocator overhead and BLAS-internal packing",
+    "diagnostic_dense_operator_policy": "repeated original A actions; no global matrix or powered dense operator",
+    "diagnostic_power_budget_bytes": 268435456,
+    "operator_frobenius_norm": 117346.34129106882,
+    "transformed_operator_frobenius_norm": 61048.39605480232,
+    "b_norm": 0.2742496281295744,
+    "transformed_rhs_norm": 0.07937480082261797,
+    "setup_seconds": 0.006619900000000012
+  },
+  "numerical_solver_rerun": false,
+  "source_sha256": "5ac9f93536f02c810fa1e795f610499c72cabd3d84bee34a51dab4a252bb708d",
+  "methods": {
+    "amen": {
+      "norm_details": {
+        "solution_norm": {
+          "resident_input_bytes": 16320,
+          "stages": [
+            {
+              "core": 0,
+              "rows": 12,
+              "cols": 6,
+              "carry_bytes": 0,
+              "source_core_bytes": [
+                576
+              ],
+              "matrix_bytes": 576,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 18408
+            },
+            {
+              "core": 1,
+              "rows": 72,
+              "cols": 3,
+              "carry_bytes": 288,
+              "source_core_bytes": [
+                1728
+              ],
+              "matrix_bytes": 1728,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 20496
+            },
+            {
+              "core": 2,
+              "rows": 36,
+              "cols": 7,
+              "carry_bytes": 72,
+              "source_core_bytes": [
+                2016
+              ],
+              "matrix_bytes": 2016,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 21852
+            },
+            {
+              "core": 3,
+              "rows": 84,
+              "cols": 3,
+              "carry_bytes": 392,
+              "source_core_bytes": [
+                2016
+              ],
+              "matrix_bytes": 2016,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 21212
+            },
+            {
+              "core": 4,
+              "rows": 36,
+              "cols": 7,
+              "carry_bytes": 72,
+              "source_core_bytes": [
+                2016
+              ],
+              "matrix_bytes": 2016,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 21852
+            },
+            {
+              "core": 5,
+              "rows": 84,
+              "cols": 3,
+              "carry_bytes": 392,
+              "source_core_bytes": [
+                2016
+              ],
+              "matrix_bytes": 2016,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 21212
+            },
+            {
+              "core": 6,
+              "rows": 36,
+              "cols": 7,
+              "carry_bytes": 72,
+              "source_core_bytes": [
+                2016
+              ],
+              "matrix_bytes": 2016,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 21852
+            },
+            {
+              "core": 7,
+              "rows": 84,
+              "cols": 3,
+              "carry_bytes": 392,
+              "source_core_bytes": [
+                2016
+              ],
+              "matrix_bytes": 2016,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 21212
+            },
+            {
+              "core": 8,
+              "rows": 36,
+              "cols": 5,
+              "carry_bytes": 72,
+              "source_core_bytes": [
+                1440
+              ],
+              "matrix_bytes": 1440,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 20052
+            },
+            {
+              "core": 9,
+              "rows": 60,
+              "cols": 1,
+              "carry_bytes": 200,
+              "source_core_bytes": [
+                480
+              ],
+              "matrix_bytes": 480,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 17960
+            }
+          ],
+          "estimated_explicit_peak_bytes": 21852,
+          "budget_bytes": 536870912,
+          "seconds": 0.0014283999999999963,
+          "algorithm": "left QR of streamed formal TT sum; optional physical row blocks; no truncation; R only",
+          "full_physical_tensor": false,
+          "full_product_tt": false,
+          "full_residual_tt": false,
+          "squared_norm_subtraction": false
+        },
+        "transformed_residual_norm": {
+          "resident_input_bytes": 320448,
+          "stages": [
+            {
+              "core": 0,
+              "rows": 12,
+              "cols": 36,
+              "carry_bytes": 0,
+              "source_core_bytes": [
+                1152,
+                2304
+              ],
+              "matrix_bytes": 3456,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 338160
+            },
+            {
+              "core": 1,
+              "rows": 144,
+              "cols": 26,
+              "carry_bytes": 3456,
+              "source_core_bytes": [
+                16128,
+                27648
+              ],
+              "matrix_bytes": 29952,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 409152
+            },
+            {
+              "core": 2,
+              "rows": 312,
+              "cols": 42,
+              "carry_bytes": 5408,
+              "source_core_bytes": [
+                18816,
+                32256
+              ],
+              "matrix_bytes": 104832,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 590960
+            },
+            {
+              "core": 3,
+              "rows": 504,
+              "cols": 26,
+              "carry_bytes": 14112,
+              "source_core_bytes": [
+                18816,
+                32256
+              ],
+              "matrix_bytes": 104832,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 573552
+            },
+            {
+              "core": 4,
+              "rows": 312,
+              "cols": 42,
+              "carry_bytes": 5408,
+              "source_core_bytes": [
+                18816,
+                32256
+              ],
+              "matrix_bytes": 104832,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 590960
+            },
+            {
+              "core": 5,
+              "rows": 504,
+              "cols": 26,
+              "carry_bytes": 14112,
+              "source_core_bytes": [
+                18816,
+                32256
+              ],
+              "matrix_bytes": 104832,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 573552
+            },
+            {
+              "core": 6,
+              "rows": 312,
+              "cols": 42,
+              "carry_bytes": 5408,
+              "source_core_bytes": [
+                18816,
+                32256
+              ],
+              "matrix_bytes": 104832,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 590960
+            },
+            {
+              "core": 7,
+              "rows": 504,
+              "cols": 26,
+              "carry_bytes": 14112,
+              "source_core_bytes": [
+                18816,
+                32256
+              ],
+              "matrix_bytes": 104832,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 573552
+            },
+            {
+              "core": 8,
+              "rows": 312,
+              "cols": 32,
+              "carry_bytes": 5408,
+              "source_core_bytes": [
+                16128,
+                23040
+              ],
+              "matrix_bytes": 79872,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 520160
+            },
+            {
+              "core": 9,
+              "rows": 384,
+              "cols": 1,
+              "carry_bytes": 8192,
+              "source_core_bytes": [
+                1152,
+                1920
+              ],
+              "matrix_bytes": 3072,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 337856
+            }
+          ],
+          "estimated_explicit_peak_bytes": 590960,
+          "budget_bytes": 536870912,
+          "seconds": 0.004263100000000186,
+          "algorithm": "left QR of streamed formal TT sum; optional physical row blocks; no truncation; R only",
+          "full_physical_tensor": false,
+          "full_product_tt": false,
+          "full_residual_tt": false,
+          "squared_norm_subtraction": false
+        },
+        "original_residual_norm": {
+          "resident_input_bytes": 99072,
+          "stages": [
+            {
+              "core": 0,
+              "rows": 12,
+              "cols": 19,
+              "carry_bytes": 0,
+              "source_core_bytes": [
+                672,
+                1152
+              ],
+              "matrix_bytes": 1824,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 108420
+            },
+            {
+              "core": 1,
+              "rows": 144,
+              "cols": 13,
+              "carry_bytes": 1824,
+              "source_core_bytes": [
+                4704,
+                6912
+              ],
+              "matrix_bytes": 14976,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 136776
+            },
+            {
+              "core": 2,
+              "rows": 156,
+              "cols": 21,
+              "carry_bytes": 1352,
+              "source_core_bytes": [
+                4704,
+                8064
+              ],
+              "matrix_bytes": 26208,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 166700
+            },
+            {
+              "core": 3,
+              "rows": 252,
+              "cols": 13,
+              "carry_bytes": 3528,
+              "source_core_bytes": [
+                4704,
+                8064
+              ],
+              "matrix_bytes": 26208,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 162348
+            },
+            {
+              "core": 4,
+              "rows": 156,
+              "cols": 21,
+              "carry_bytes": 1352,
+              "source_core_bytes": [
+                4704,
+                8064
+              ],
+              "matrix_bytes": 26208,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 166700
+            },
+            {
+              "core": 5,
+              "rows": 252,
+              "cols": 13,
+              "carry_bytes": 3528,
+              "source_core_bytes": [
+                4704,
+                8064
+              ],
+              "matrix_bytes": 26208,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 162348
+            },
+            {
+              "core": 6,
+              "rows": 156,
+              "cols": 21,
+              "carry_bytes": 1352,
+              "source_core_bytes": [
+                4704,
+                8064
+              ],
+              "matrix_bytes": 26208,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 166700
+            },
+            {
+              "core": 7,
+              "rows": 252,
+              "cols": 13,
+              "carry_bytes": 3528,
+              "source_core_bytes": [
+                4704,
+                8064
+              ],
+              "matrix_bytes": 26208,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 162348
+            },
+            {
+              "core": 8,
+              "rows": 156,
+              "cols": 17,
+              "carry_bytes": 1352,
+              "source_core_bytes": [
+                4704,
+                5760
+              ],
+              "matrix_bytes": 21216,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 152444
+            },
+            {
+              "core": 9,
+              "rows": 204,
+              "cols": 1,
+              "carry_bytes": 2312,
+              "source_core_bytes": [
+                672,
+                960
+              ],
+              "matrix_bytes": 1632,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 106280
+            }
+          ],
+          "estimated_explicit_peak_bytes": 166700,
+          "budget_bytes": 536870912,
+          "seconds": 0.0033328000000003577,
+          "algorithm": "left QR of streamed formal TT sum; optional physical row blocks; no truncation; R only",
+          "full_physical_tensor": false,
+          "full_product_tt": false,
+          "full_residual_tt": false,
+          "squared_norm_subtraction": false
+        },
+        "solution_error_norm": {
+          "resident_input_bytes": 23808,
+          "stages": [
+            {
+              "core": 0,
+              "rows": 12,
+              "cols": 9,
+              "carry_bytes": 0,
+              "source_core_bytes": [
+                576,
+                288
+              ],
+              "matrix_bytes": 864,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 27588
+            },
+            {
+              "core": 1,
+              "rows": 108,
+              "cols": 6,
+              "carry_bytes": 648,
+              "source_core_bytes": [
+                1728,
+                864
+              ],
+              "matrix_bytes": 5184,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 36336
+            },
+            {
+              "core": 2,
+              "rows": 72,
+              "cols": 10,
+              "carry_bytes": 288,
+              "source_core_bytes": [
+                2016,
+                864
+              ],
+              "matrix_bytes": 5760,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 38736
+            },
+            {
+              "core": 3,
+              "rows": 120,
+              "cols": 6,
+              "carry_bytes": 800,
+              "source_core_bytes": [
+                2016,
+                864
+              ],
+              "matrix_bytes": 5760,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 37712
+            },
+            {
+              "core": 4,
+              "rows": 72,
+              "cols": 10,
+              "carry_bytes": 288,
+              "source_core_bytes": [
+                2016,
+                864
+              ],
+              "matrix_bytes": 5760,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 38736
+            },
+            {
+              "core": 5,
+              "rows": 120,
+              "cols": 6,
+              "carry_bytes": 800,
+              "source_core_bytes": [
+                2016,
+                864
+              ],
+              "matrix_bytes": 5760,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 37712
+            },
+            {
+              "core": 6,
+              "rows": 72,
+              "cols": 10,
+              "carry_bytes": 288,
+              "source_core_bytes": [
+                2016,
+                864
+              ],
+              "matrix_bytes": 5760,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 38736
+            },
+            {
+              "core": 7,
+              "rows": 120,
+              "cols": 6,
+              "carry_bytes": 800,
+              "source_core_bytes": [
+                2016,
+                864
+              ],
+              "matrix_bytes": 5760,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 37712
+            },
+            {
+              "core": 8,
+              "rows": 72,
+              "cols": 8,
+              "carry_bytes": 288,
+              "source_core_bytes": [
+                1440,
+                864
+              ],
+              "matrix_bytes": 4608,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 35424
+            },
+            {
+              "core": 9,
+              "rows": 96,
+              "cols": 1,
+              "carry_bytes": 512,
+              "source_core_bytes": [
+                480,
+                288
+              ],
+              "matrix_bytes": 768,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 26624
+            }
+          ],
+          "estimated_explicit_peak_bytes": 38736,
+          "budget_bytes": 536870912,
+          "seconds": 0.001873400000000025,
+          "algorithm": "left QR of streamed formal TT sum; optional physical row blocks; no truncation; R only",
+          "full_physical_tensor": false,
+          "full_product_tt": false,
+          "full_residual_tt": false,
+          "squared_norm_subtraction": false
+        }
+      },
+      "diagnostic_method": "streamed exact formal TT QR",
+      "budget_bytes": 536870912,
+      "solution_norm": 1.0000000000000935,
+      "transformed_residual_norm": 2.5316085252996193e-13,
+      "original_residual_norm": 0.09999999999999998,
+      "solution_error_norm": 3.965902833657281e-12,
+      "backward_error": 4.146882469192302e-18,
+      "original_backward_error": 8.521762603823001e-07,
+      "transformed_relative_residual": 3.1894360666896108e-12,
+      "relative_solution_error": 3.965902833657282e-12,
+      "relative_nullspace_component": 5.043157125693242e-17,
+      "candidate_ranks": [
+        6,
+        3,
+        7,
+        3,
+        7,
+        3,
+        7,
+        3,
+        5
+      ],
+      "diagnostic_seconds": 0.011542900000000245,
+      "solution_file_sha256": "e08ade111f0ab5afb1bb8e0ffe82c102854e0a792d9aafae1fa4c3f92c7d62e8"
+    },
+    "mals": {
+      "norm_details": {
+        "solution_norm": {
+          "resident_input_bytes": 7488,
+          "stages": [
+            {
+              "core": 0,
+              "rows": 12,
+              "cols": 3,
+              "carry_bytes": 0,
+              "source_core_bytes": [
+                288
+              ],
+              "matrix_bytes": 288,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 8316
+            },
+            {
+              "core": 1,
+              "rows": 36,
+              "cols": 3,
+              "carry_bytes": 72,
+              "source_core_bytes": [
+                864
+              ],
+              "matrix_bytes": 864,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 9612
+            },
+            {
+              "core": 2,
+              "rows": 36,
+              "cols": 3,
+              "carry_bytes": 72,
+              "source_core_bytes": [
+                864
+              ],
+              "matrix_bytes": 864,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 9612
+            },
+            {
+              "core": 3,
+              "rows": 36,
+              "cols": 3,
+              "carry_bytes": 72,
+              "source_core_bytes": [
+                864
+              ],
+              "matrix_bytes": 864,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 9612
+            },
+            {
+              "core": 4,
+              "rows": 36,
+              "cols": 3,
+              "carry_bytes": 72,
+              "source_core_bytes": [
+                864
+              ],
+              "matrix_bytes": 864,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 9612
+            },
+            {
+              "core": 5,
+              "rows": 36,
+              "cols": 3,
+              "carry_bytes": 72,
+              "source_core_bytes": [
+                864
+              ],
+              "matrix_bytes": 864,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 9612
+            },
+            {
+              "core": 6,
+              "rows": 36,
+              "cols": 3,
+              "carry_bytes": 72,
+              "source_core_bytes": [
+                864
+              ],
+              "matrix_bytes": 864,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 9612
+            },
+            {
+              "core": 7,
+              "rows": 36,
+              "cols": 3,
+              "carry_bytes": 72,
+              "source_core_bytes": [
+                864
+              ],
+              "matrix_bytes": 864,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 9612
+            },
+            {
+              "core": 8,
+              "rows": 36,
+              "cols": 3,
+              "carry_bytes": 72,
+              "source_core_bytes": [
+                864
+              ],
+              "matrix_bytes": 864,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 9612
+            },
+            {
+              "core": 9,
+              "rows": 36,
+              "cols": 1,
+              "carry_bytes": 72,
+              "source_core_bytes": [
+                288
+              ],
+              "matrix_bytes": 288,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 8424
+            }
+          ],
+          "estimated_explicit_peak_bytes": 9612,
+          "budget_bytes": 536870912,
+          "seconds": 0.0012341000000000157,
+          "algorithm": "left QR of streamed formal TT sum; optional physical row blocks; no truncation; R only",
+          "full_physical_tensor": false,
+          "full_product_tt": false,
+          "full_residual_tt": false,
+          "squared_norm_subtraction": false
+        },
+        "transformed_residual_norm": {
+          "resident_input_bytes": 311616,
+          "stages": [
+            {
+              "core": 0,
+              "rows": 12,
+              "cols": 24,
+              "carry_bytes": 0,
+              "source_core_bytes": [
+                1152,
+                1152
+              ],
+              "matrix_bytes": 2304,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 323424
+            },
+            {
+              "core": 1,
+              "rows": 144,
+              "cols": 26,
+              "carry_bytes": 2304,
+              "source_core_bytes": [
+                16128,
+                13824
+              ],
+              "matrix_bytes": 29952,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 393792
+            },
+            {
+              "core": 2,
+              "rows": 312,
+              "cols": 26,
+              "carry_bytes": 5408,
+              "source_core_bytes": [
+                18816,
+                13824
+              ],
+              "matrix_bytes": 64896,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 471152
+            },
+            {
+              "core": 3,
+              "rows": 312,
+              "cols": 26,
+              "carry_bytes": 5408,
+              "source_core_bytes": [
+                18816,
+                13824
+              ],
+              "matrix_bytes": 64896,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 471152
+            },
+            {
+              "core": 4,
+              "rows": 312,
+              "cols": 26,
+              "carry_bytes": 5408,
+              "source_core_bytes": [
+                18816,
+                13824
+              ],
+              "matrix_bytes": 64896,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 471152
+            },
+            {
+              "core": 5,
+              "rows": 312,
+              "cols": 26,
+              "carry_bytes": 5408,
+              "source_core_bytes": [
+                18816,
+                13824
+              ],
+              "matrix_bytes": 64896,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 471152
+            },
+            {
+              "core": 6,
+              "rows": 312,
+              "cols": 26,
+              "carry_bytes": 5408,
+              "source_core_bytes": [
+                18816,
+                13824
+              ],
+              "matrix_bytes": 64896,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 471152
+            },
+            {
+              "core": 7,
+              "rows": 312,
+              "cols": 26,
+              "carry_bytes": 5408,
+              "source_core_bytes": [
+                18816,
+                13824
+              ],
+              "matrix_bytes": 64896,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 471152
+            },
+            {
+              "core": 8,
+              "rows": 312,
+              "cols": 24,
+              "carry_bytes": 5408,
+              "source_core_bytes": [
+                16128,
+                13824
+              ],
+              "matrix_bytes": 59904,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 458144
+            },
+            {
+              "core": 9,
+              "rows": 288,
+              "cols": 1,
+              "carry_bytes": 4608,
+              "source_core_bytes": [
+                1152,
+                1152
+              ],
+              "matrix_bytes": 2304,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 323136
+            }
+          ],
+          "estimated_explicit_peak_bytes": 471152,
+          "budget_bytes": 536870912,
+          "seconds": 0.0035794999999998467,
+          "algorithm": "left QR of streamed formal TT sum; optional physical row blocks; no truncation; R only",
+          "full_physical_tensor": false,
+          "full_product_tt": false,
+          "full_residual_tt": false,
+          "squared_norm_subtraction": false
+        },
+        "original_residual_norm": {
+          "resident_input_bytes": 90240,
+          "stages": [
+            {
+              "core": 0,
+              "rows": 12,
+              "cols": 13,
+              "carry_bytes": 0,
+              "source_core_bytes": [
+                672,
+                576
+              ],
+              "matrix_bytes": 1248,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 96636
+            },
+            {
+              "core": 1,
+              "rows": 144,
+              "cols": 13,
+              "carry_bytes": 1248,
+              "source_core_bytes": [
+                4704,
+                3456
+              ],
+              "matrix_bytes": 14976,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 127368
+            },
+            {
+              "core": 2,
+              "rows": 156,
+              "cols": 13,
+              "carry_bytes": 1352,
+              "source_core_bytes": [
+                4704,
+                3456
+              ],
+              "matrix_bytes": 16224,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 130124
+            },
+            {
+              "core": 3,
+              "rows": 156,
+              "cols": 13,
+              "carry_bytes": 1352,
+              "source_core_bytes": [
+                4704,
+                3456
+              ],
+              "matrix_bytes": 16224,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 130124
+            },
+            {
+              "core": 4,
+              "rows": 156,
+              "cols": 13,
+              "carry_bytes": 1352,
+              "source_core_bytes": [
+                4704,
+                3456
+              ],
+              "matrix_bytes": 16224,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 130124
+            },
+            {
+              "core": 5,
+              "rows": 156,
+              "cols": 13,
+              "carry_bytes": 1352,
+              "source_core_bytes": [
+                4704,
+                3456
+              ],
+              "matrix_bytes": 16224,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 130124
+            },
+            {
+              "core": 6,
+              "rows": 156,
+              "cols": 13,
+              "carry_bytes": 1352,
+              "source_core_bytes": [
+                4704,
+                3456
+              ],
+              "matrix_bytes": 16224,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 130124
+            },
+            {
+              "core": 7,
+              "rows": 156,
+              "cols": 13,
+              "carry_bytes": 1352,
+              "source_core_bytes": [
+                4704,
+                3456
+              ],
+              "matrix_bytes": 16224,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 130124
+            },
+            {
+              "core": 8,
+              "rows": 156,
+              "cols": 13,
+              "carry_bytes": 1352,
+              "source_core_bytes": [
+                4704,
+                3456
+              ],
+              "matrix_bytes": 16224,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 130124
+            },
+            {
+              "core": 9,
+              "rows": 156,
+              "cols": 1,
+              "carry_bytes": 1352,
+              "source_core_bytes": [
+                672,
+                576
+              ],
+              "matrix_bytes": 1248,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 95336
+            }
+          ],
+          "estimated_explicit_peak_bytes": 130124,
+          "budget_bytes": 536870912,
+          "seconds": 0.002682699999999816,
+          "algorithm": "left QR of streamed formal TT sum; optional physical row blocks; no truncation; R only",
+          "full_physical_tensor": false,
+          "full_product_tt": false,
+          "full_residual_tt": false,
+          "squared_norm_subtraction": false
+        },
+        "solution_error_norm": {
+          "resident_input_bytes": 14976,
+          "stages": [
+            {
+              "core": 0,
+              "rows": 12,
+              "cols": 6,
+              "carry_bytes": 0,
+              "source_core_bytes": [
+                288,
+                288
+              ],
+              "matrix_bytes": 576,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 17064
+            },
+            {
+              "core": 1,
+              "rows": 72,
+              "cols": 6,
+              "carry_bytes": 288,
+              "source_core_bytes": [
+                864,
+                864
+              ],
+              "matrix_bytes": 3456,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 23472
+            },
+            {
+              "core": 2,
+              "rows": 72,
+              "cols": 6,
+              "carry_bytes": 288,
+              "source_core_bytes": [
+                864,
+                864
+              ],
+              "matrix_bytes": 3456,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 23472
+            },
+            {
+              "core": 3,
+              "rows": 72,
+              "cols": 6,
+              "carry_bytes": 288,
+              "source_core_bytes": [
+                864,
+                864
+              ],
+              "matrix_bytes": 3456,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 23472
+            },
+            {
+              "core": 4,
+              "rows": 72,
+              "cols": 6,
+              "carry_bytes": 288,
+              "source_core_bytes": [
+                864,
+                864
+              ],
+              "matrix_bytes": 3456,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 23472
+            },
+            {
+              "core": 5,
+              "rows": 72,
+              "cols": 6,
+              "carry_bytes": 288,
+              "source_core_bytes": [
+                864,
+                864
+              ],
+              "matrix_bytes": 3456,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 23472
+            },
+            {
+              "core": 6,
+              "rows": 72,
+              "cols": 6,
+              "carry_bytes": 288,
+              "source_core_bytes": [
+                864,
+                864
+              ],
+              "matrix_bytes": 3456,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 23472
+            },
+            {
+              "core": 7,
+              "rows": 72,
+              "cols": 6,
+              "carry_bytes": 288,
+              "source_core_bytes": [
+                864,
+                864
+              ],
+              "matrix_bytes": 3456,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 23472
+            },
+            {
+              "core": 8,
+              "rows": 72,
+              "cols": 6,
+              "carry_bytes": 288,
+              "source_core_bytes": [
+                864,
+                864
+              ],
+              "matrix_bytes": 3456,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 23472
+            },
+            {
+              "core": 9,
+              "rows": 72,
+              "cols": 1,
+              "carry_bytes": 288,
+              "source_core_bytes": [
+                288,
+                288
+              ],
+              "matrix_bytes": 576,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 16992
+            }
+          ],
+          "estimated_explicit_peak_bytes": 23472,
+          "budget_bytes": 536870912,
+          "seconds": 0.0018015000000000114,
+          "algorithm": "left QR of streamed formal TT sum; optional physical row blocks; no truncation; R only",
+          "full_physical_tensor": false,
+          "full_product_tt": false,
+          "full_residual_tt": false,
+          "squared_norm_subtraction": false
+        }
+      },
+      "diagnostic_method": "streamed exact formal TT QR",
+      "budget_bytes": 536870912,
+      "solution_norm": 0.999999999999902,
+      "transformed_residual_norm": 3.8153573888175015e-13,
+      "original_residual_norm": 0.09999999999999995,
+      "solution_error_norm": 5.43064993121355e-12,
+      "backward_error": 6.249717723446642e-18,
+      "original_backward_error": 8.521762603824632e-07,
+      "transformed_relative_residual": 4.806761527936093e-12,
+      "relative_solution_error": 5.430649931213552e-12,
+      "relative_nullspace_component": 2.7931293119814934e-17,
+      "candidate_ranks": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "diagnostic_seconds": 0.009877000000000358,
+      "solution_file_sha256": "7a30e2a314bdf12f95e4f03b87b37190ba1eb61935220046421951bd1d4aa7d9"
+    },
+    "ours": {
+      "norm_details": {
+        "solution_norm": {
+          "resident_input_bytes": 12560640,
+          "stages": [
+            {
+              "core": 0,
+              "rows": 12,
+              "cols": 12,
+              "carry_bytes": 0,
+              "source_core_bytes": [
+                1152
+              ],
+              "matrix_bytes": 1152,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 12566544
+            },
+            {
+              "core": 1,
+              "rows": 144,
+              "cols": 96,
+              "carry_bytes": 1152,
+              "source_core_bytes": [
+                110592
+              ],
+              "matrix_bytes": 110592,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 13017984
+            },
+            {
+              "core": 2,
+              "rows": 1152,
+              "cols": 144,
+              "carry_bytes": 73728,
+              "source_core_bytes": [
+                1327104
+              ],
+              "matrix_bytes": 1327104,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 15952128
+            },
+            {
+              "core": 3,
+              "rows": 1728,
+              "cols": 176,
+              "carry_bytes": 165888,
+              "source_core_bytes": [
+                2433024
+              ],
+              "matrix_bytes": 2433024,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 18640128
+            },
+            {
+              "core": 4,
+              "rows": 2112,
+              "cols": 168,
+              "carry_bytes": 247808,
+              "source_core_bytes": [
+                2838528
+              ],
+              "matrix_bytes": 2838528,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 19517696
+            },
+            {
+              "core": 5,
+              "rows": 2016,
+              "cols": 168,
+              "carry_bytes": 225792,
+              "source_core_bytes": [
+                2709504
+              ],
+              "matrix_bytes": 2709504,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 19221504
+            },
+            {
+              "core": 6,
+              "rows": 2016,
+              "cols": 128,
+              "carry_bytes": 225792,
+              "source_core_bytes": [
+                2064384
+              ],
+              "matrix_bytes": 2064384,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 17566464
+            },
+            {
+              "core": 7,
+              "rows": 1536,
+              "cols": 80,
+              "carry_bytes": 131072,
+              "source_core_bytes": [
+                983040
+              ],
+              "matrix_bytes": 983040,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 14934272
+            },
+            {
+              "core": 8,
+              "rows": 960,
+              "cols": 12,
+              "carry_bytes": 51200,
+              "source_core_bytes": [
+                92160
+              ],
+              "matrix_bytes": 92160,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 12811136
+            },
+            {
+              "core": 9,
+              "rows": 144,
+              "cols": 1,
+              "carry_bytes": 1152,
+              "source_core_bytes": [
+                1152
+              ],
+              "matrix_bytes": 1152,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 12565248
+            }
+          ],
+          "estimated_explicit_peak_bytes": 19517696,
+          "budget_bytes": 536870912,
+          "seconds": 0.04324419999999973,
+          "algorithm": "left QR of streamed formal TT sum; optional physical row blocks; no truncation; R only",
+          "full_physical_tensor": false,
+          "full_product_tt": false,
+          "full_residual_tt": false,
+          "squared_norm_subtraction": false
+        },
+        "transformed_residual_norm": {
+          "resident_input_bytes": 12864768,
+          "stages": [
+            {
+              "core": 0,
+              "rows": 12,
+              "cols": 60,
+              "carry_bytes": 0,
+              "source_core_bytes": [
+                1152,
+                4608
+              ],
+              "matrix_bytes": 5760,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 12894288
+            },
+            {
+              "core": 1,
+              "rows": 144,
+              "cols": 398,
+              "carry_bytes": 5760,
+              "source_core_bytes": [
+                16128,
+                1769472
+              ],
+              "matrix_bytes": 458496,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 16867968
+            },
+            {
+              "core": 2,
+              "rows": 1728,
+              "cols": 590,
+              "carry_bytes": 458496,
+              "source_core_bytes": [
+                18816,
+                21233664
+              ],
+              "matrix_bytes": 8156160,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 63946752
+            },
+            {
+              "core": 3,
+              "rows": 7080,
+              "cols": 718,
+              "carry_bytes": 2784800,
+              "source_core_bytes": [
+                18816,
+                38928384
+              ],
+              "matrix_bytes": 40667520,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 135120032
+            },
+            {
+              "core": 4,
+              "rows": 8616,
+              "cols": 686,
+              "carry_bytes": 4124192,
+              "source_core_bytes": [
+                18816,
+                45416448
+              ],
+              "matrix_bytes": 47284608,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 156009632
+            },
+            {
+              "core": 5,
+              "rows": 8232,
+              "cols": 686,
+              "carry_bytes": 3764768,
+              "source_core_bytes": [
+                18816,
+                43352064
+              ],
+              "matrix_bytes": 45177216,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 149414048
+            },
+            {
+              "core": 6,
+              "rows": 8232,
+              "cols": 526,
+              "carry_bytes": 3764768,
+              "source_core_bytes": [
+                18816,
+                33030144
+              ],
+              "matrix_bytes": 34640256,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 118018208
+            },
+            {
+              "core": 7,
+              "rows": 6312,
+              "cols": 334,
+              "carry_bytes": 2213408,
+              "source_core_bytes": [
+                18816,
+                15728640
+              ],
+              "matrix_bytes": 16865664,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 63831200
+            },
+            {
+              "core": 8,
+              "rows": 4008,
+              "cols": 60,
+              "carry_bytes": 892448,
+              "source_core_bytes": [
+                16128,
+                1474560
+              ],
+              "matrix_bytes": 1923840,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 18694688
+            },
+            {
+              "core": 9,
+              "rows": 720,
+              "cols": 1,
+              "carry_bytes": 28800,
+              "source_core_bytes": [
+                1152,
+                4608
+              ],
+              "matrix_bytes": 5760,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 12910848
+            }
+          ],
+          "estimated_explicit_peak_bytes": 156009632,
+          "budget_bytes": 536870912,
+          "seconds": 1.8790181000000001,
+          "algorithm": "left QR of streamed formal TT sum; optional physical row blocks; no truncation; R only",
+          "full_physical_tensor": false,
+          "full_product_tt": false,
+          "full_residual_tt": false,
+          "squared_norm_subtraction": false
+        },
+        "original_residual_norm": {
+          "resident_input_bytes": 12643392,
+          "stages": [
+            {
+              "core": 0,
+              "rows": 12,
+              "cols": 31,
+              "carry_bytes": 0,
+              "source_core_bytes": [
+                672,
+                2304
+              ],
+              "matrix_bytes": 2976,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 12658644
+            },
+            {
+              "core": 1,
+              "rows": 144,
+              "cols": 199,
+              "carry_bytes": 2976,
+              "source_core_bytes": [
+                4704,
+                442368
+              ],
+              "matrix_bytes": 229248,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 13821264
+            },
+            {
+              "core": 2,
+              "rows": 1728,
+              "cols": 295,
+              "carry_bytes": 229248,
+              "source_core_bytes": [
+                4704,
+                5308416
+              ],
+              "matrix_bytes": 4078080,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 27567552
+            },
+            {
+              "core": 3,
+              "rows": 3540,
+              "cols": 359,
+              "carry_bytes": 696200,
+              "source_core_bytes": [
+                4704,
+                9732096
+              ],
+              "matrix_bytes": 10166880,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 43207208
+            },
+            {
+              "core": 4,
+              "rows": 4308,
+              "cols": 343,
+              "carry_bytes": 1031048,
+              "source_core_bytes": [
+                4704,
+                11354112
+              ],
+              "matrix_bytes": 11821152,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 48429608
+            },
+            {
+              "core": 5,
+              "rows": 4116,
+              "cols": 343,
+              "carry_bytes": 941192,
+              "source_core_bytes": [
+                4704,
+                10838016
+              ],
+              "matrix_bytes": 11294304,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 46780712
+            },
+            {
+              "core": 6,
+              "rows": 4116,
+              "cols": 263,
+              "carry_bytes": 941192,
+              "source_core_bytes": [
+                4704,
+                8257536
+              ],
+              "matrix_bytes": 8660064,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 38931752
+            },
+            {
+              "core": 7,
+              "rows": 3156,
+              "cols": 167,
+              "carry_bytes": 553352,
+              "source_core_bytes": [
+                4704,
+                3932160
+              ],
+              "matrix_bytes": 4216416,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 25385000
+            },
+            {
+              "core": 8,
+              "rows": 2004,
+              "cols": 31,
+              "carry_bytes": 223112,
+              "source_core_bytes": [
+                4704,
+                368640
+              ],
+              "matrix_bytes": 496992,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 14116904
+            },
+            {
+              "core": 9,
+              "rows": 372,
+              "cols": 1,
+              "carry_bytes": 7688,
+              "source_core_bytes": [
+                672,
+                2304
+              ],
+              "matrix_bytes": 2976,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 12660008
+            }
+          ],
+          "estimated_explicit_peak_bytes": 48429608,
+          "budget_bytes": 536870912,
+          "seconds": 0.28934389999999954,
+          "algorithm": "left QR of streamed formal TT sum; optional physical row blocks; no truncation; R only",
+          "full_physical_tensor": false,
+          "full_product_tt": false,
+          "full_residual_tt": false,
+          "squared_norm_subtraction": false
+        },
+        "solution_error_norm": {
+          "resident_input_bytes": 12568128,
+          "stages": [
+            {
+              "core": 0,
+              "rows": 12,
+              "cols": 15,
+              "carry_bytes": 0,
+              "source_core_bytes": [
+                1152,
+                288
+              ],
+              "matrix_bytes": 1440,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 12575508
+            },
+            {
+              "core": 1,
+              "rows": 144,
+              "cols": 99,
+              "carry_bytes": 1440,
+              "source_core_bytes": [
+                110592,
+                864
+              ],
+              "matrix_bytes": 114048,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 13047144
+            },
+            {
+              "core": 2,
+              "rows": 1188,
+              "cols": 147,
+              "carry_bytes": 78408,
+              "source_core_bytes": [
+                1327104,
+                864
+              ],
+              "matrix_bytes": 1397088,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 16133964
+            },
+            {
+              "core": 3,
+              "rows": 1764,
+              "cols": 179,
+              "carry_bytes": 172872,
+              "source_core_bytes": [
+                2433024,
+                864
+              ],
+              "matrix_bytes": 2526048,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 18877836
+            },
+            {
+              "core": 4,
+              "rows": 2148,
+              "cols": 171,
+              "carry_bytes": 256328,
+              "source_core_bytes": [
+                2838528,
+                864
+              ],
+              "matrix_bytes": 2938464,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 19770476
+            },
+            {
+              "core": 5,
+              "rows": 2052,
+              "cols": 171,
+              "carry_bytes": 233928,
+              "source_core_bytes": [
+                2709504,
+                864
+              ],
+              "matrix_bytes": 2807136,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 19469004
+            },
+            {
+              "core": 6,
+              "rows": 2052,
+              "cols": 131,
+              "carry_bytes": 233928,
+              "source_core_bytes": [
+                2064384,
+                864
+              ],
+              "matrix_bytes": 2150496,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 17783724
+            },
+            {
+              "core": 7,
+              "rows": 1572,
+              "cols": 83,
+              "carry_bytes": 137288,
+              "source_core_bytes": [
+                983040,
+                864
+              ],
+              "matrix_bytes": 1043808,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 15088844
+            },
+            {
+              "core": 8,
+              "rows": 996,
+              "cols": 15,
+              "carry_bytes": 55112,
+              "source_core_bytes": [
+                92160,
+                864
+              ],
+              "matrix_bytes": 119520,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 12882620
+            },
+            {
+              "core": 9,
+              "rows": 180,
+              "cols": 1,
+              "carry_bytes": 1800,
+              "source_core_bytes": [
+                1152,
+                288
+              ],
+              "matrix_bytes": 1440,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 12574248
+            }
+          ],
+          "estimated_explicit_peak_bytes": 19770476,
+          "budget_bytes": 536870912,
+          "seconds": 0.046646899999999825,
+          "algorithm": "left QR of streamed formal TT sum; optional physical row blocks; no truncation; R only",
+          "full_physical_tensor": false,
+          "full_product_tt": false,
+          "full_residual_tt": false,
+          "squared_norm_subtraction": false
+        }
+      },
+      "diagnostic_method": "streamed exact formal TT QR",
+      "budget_bytes": 536870912,
+      "solution_norm": 0.9999985719557064,
+      "transformed_residual_norm": 1.1839689703535748e-07,
+      "original_residual_norm": 0.10000000010099043,
+      "solution_error_norm": 0.0005394516708424731,
+      "backward_error": 1.939394313751857e-12,
+      "original_backward_error": 8.521774781873372e-07,
+      "transformed_relative_residual": 1.4916181937885268e-06,
+      "relative_solution_error": 0.0005394516708424733,
+      "relative_nullspace_component": 1.8725213894381696e-10,
+      "candidate_ranks": [
+        12,
+        96,
+        144,
+        176,
+        168,
+        168,
+        128,
+        80,
+        12
+      ],
+      "diagnostic_seconds": 2.2600034,
+      "solution_file_sha256": "1f0267c5a32032a5ce6b28cf9f6d173255037d03cee83bb8c8183666979f4dba"
+    },
+    "paper_sgmres": {
+      "norm_details": {
+        "solution_norm": {
+          "resident_input_bytes": 1557504,
+          "stages": [
+            {
+              "core": 0,
+              "rows": 12,
+              "cols": 12,
+              "carry_bytes": 0,
+              "source_core_bytes": [
+                1152
+              ],
+              "matrix_bytes": 1152,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 1563408
+            },
+            {
+              "core": 1,
+              "rows": 144,
+              "cols": 50,
+              "carry_bytes": 1152,
+              "source_core_bytes": [
+                57600
+              ],
+              "matrix_bytes": 57600,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 1741056
+            },
+            {
+              "core": 2,
+              "rows": 600,
+              "cols": 50,
+              "carry_bytes": 20000,
+              "source_core_bytes": [
+                240000
+              ],
+              "matrix_bytes": 240000,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 2147504
+            },
+            {
+              "core": 3,
+              "rows": 600,
+              "cols": 50,
+              "carry_bytes": 20000,
+              "source_core_bytes": [
+                240000
+              ],
+              "matrix_bytes": 240000,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 2147504
+            },
+            {
+              "core": 4,
+              "rows": 600,
+              "cols": 50,
+              "carry_bytes": 20000,
+              "source_core_bytes": [
+                240000
+              ],
+              "matrix_bytes": 240000,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 2147504
+            },
+            {
+              "core": 5,
+              "rows": 600,
+              "cols": 50,
+              "carry_bytes": 20000,
+              "source_core_bytes": [
+                240000
+              ],
+              "matrix_bytes": 240000,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 2147504
+            },
+            {
+              "core": 6,
+              "rows": 600,
+              "cols": 50,
+              "carry_bytes": 20000,
+              "source_core_bytes": [
+                240000
+              ],
+              "matrix_bytes": 240000,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 2147504
+            },
+            {
+              "core": 7,
+              "rows": 600,
+              "cols": 50,
+              "carry_bytes": 20000,
+              "source_core_bytes": [
+                240000
+              ],
+              "matrix_bytes": 240000,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 2147504
+            },
+            {
+              "core": 8,
+              "rows": 600,
+              "cols": 12,
+              "carry_bytes": 20000,
+              "source_core_bytes": [
+                57600
+              ],
+              "matrix_bytes": 57600,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 1703360
+            },
+            {
+              "core": 9,
+              "rows": 144,
+              "cols": 1,
+              "carry_bytes": 1152,
+              "source_core_bytes": [
+                1152
+              ],
+              "matrix_bytes": 1152,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 1562112
+            }
+          ],
+          "estimated_explicit_peak_bytes": 2147504,
+          "budget_bytes": 536870912,
+          "seconds": 0.004401399999999889,
+          "algorithm": "left QR of streamed formal TT sum; optional physical row blocks; no truncation; R only",
+          "full_physical_tensor": false,
+          "full_product_tt": false,
+          "full_residual_tt": false,
+          "squared_norm_subtraction": false
+        },
+        "transformed_residual_norm": {
+          "resident_input_bytes": 1861632,
+          "stages": [
+            {
+              "core": 0,
+              "rows": 12,
+              "cols": 60,
+              "carry_bytes": 0,
+              "source_core_bytes": [
+                1152,
+                4608
+              ],
+              "matrix_bytes": 5760,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 1891152
+            },
+            {
+              "core": 1,
+              "rows": 144,
+              "cols": 214,
+              "carry_bytes": 5760,
+              "source_core_bytes": [
+                16128,
+                921600
+              ],
+              "matrix_bytes": 246528,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 3957120
+            },
+            {
+              "core": 2,
+              "rows": 1728,
+              "cols": 214,
+              "carry_bytes": 246528,
+              "source_core_bytes": [
+                18816,
+                3840000
+              ],
+              "matrix_bytes": 2958336,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 12746496
+            },
+            {
+              "core": 3,
+              "rows": 2568,
+              "cols": 214,
+              "carry_bytes": 366368,
+              "source_core_bytes": [
+                18816,
+                3840000
+              ],
+              "matrix_bytes": 4396416,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 14573216
+            },
+            {
+              "core": 4,
+              "rows": 2568,
+              "cols": 214,
+              "carry_bytes": 366368,
+              "source_core_bytes": [
+                18816,
+                3840000
+              ],
+              "matrix_bytes": 4396416,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 14573216
+            },
+            {
+              "core": 5,
+              "rows": 2568,
+              "cols": 214,
+              "carry_bytes": 366368,
+              "source_core_bytes": [
+                18816,
+                3840000
+              ],
+              "matrix_bytes": 4396416,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 14573216
+            },
+            {
+              "core": 6,
+              "rows": 2568,
+              "cols": 214,
+              "carry_bytes": 366368,
+              "source_core_bytes": [
+                18816,
+                3840000
+              ],
+              "matrix_bytes": 4396416,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 14573216
+            },
+            {
+              "core": 7,
+              "rows": 2568,
+              "cols": 214,
+              "carry_bytes": 366368,
+              "source_core_bytes": [
+                18816,
+                3840000
+              ],
+              "matrix_bytes": 4396416,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 14573216
+            },
+            {
+              "core": 8,
+              "rows": 2568,
+              "cols": 60,
+              "carry_bytes": 366368,
+              "source_core_bytes": [
+                16128,
+                921600
+              ],
+              "matrix_bytes": 1232640,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 5368352
+            },
+            {
+              "core": 9,
+              "rows": 720,
+              "cols": 1,
+              "carry_bytes": 28800,
+              "source_core_bytes": [
+                1152,
+                4608
+              ],
+              "matrix_bytes": 5760,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 1907712
+            }
+          ],
+          "estimated_explicit_peak_bytes": 14573216,
+          "budget_bytes": 536870912,
+          "seconds": 0.11089359999999981,
+          "algorithm": "left QR of streamed formal TT sum; optional physical row blocks; no truncation; R only",
+          "full_physical_tensor": false,
+          "full_product_tt": false,
+          "full_residual_tt": false,
+          "squared_norm_subtraction": false
+        },
+        "original_residual_norm": {
+          "resident_input_bytes": 1640256,
+          "stages": [
+            {
+              "core": 0,
+              "rows": 12,
+              "cols": 31,
+              "carry_bytes": 0,
+              "source_core_bytes": [
+                672,
+                2304
+              ],
+              "matrix_bytes": 2976,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 1655508
+            },
+            {
+              "core": 1,
+              "rows": 144,
+              "cols": 107,
+              "carry_bytes": 2976,
+              "source_core_bytes": [
+                4704,
+                230400
+              ],
+              "matrix_bytes": 123264,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 2227296
+            },
+            {
+              "core": 2,
+              "rows": 1284,
+              "cols": 107,
+              "carry_bytes": 91592,
+              "source_core_bytes": [
+                4704,
+                960000
+              ],
+              "matrix_bytes": 1099104,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 4818152
+            },
+            {
+              "core": 3,
+              "rows": 1284,
+              "cols": 107,
+              "carry_bytes": 91592,
+              "source_core_bytes": [
+                4704,
+                960000
+              ],
+              "matrix_bytes": 1099104,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 4818152
+            },
+            {
+              "core": 4,
+              "rows": 1284,
+              "cols": 107,
+              "carry_bytes": 91592,
+              "source_core_bytes": [
+                4704,
+                960000
+              ],
+              "matrix_bytes": 1099104,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 4818152
+            },
+            {
+              "core": 5,
+              "rows": 1284,
+              "cols": 107,
+              "carry_bytes": 91592,
+              "source_core_bytes": [
+                4704,
+                960000
+              ],
+              "matrix_bytes": 1099104,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 4818152
+            },
+            {
+              "core": 6,
+              "rows": 1284,
+              "cols": 107,
+              "carry_bytes": 91592,
+              "source_core_bytes": [
+                4704,
+                960000
+              ],
+              "matrix_bytes": 1099104,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 4818152
+            },
+            {
+              "core": 7,
+              "rows": 1284,
+              "cols": 107,
+              "carry_bytes": 91592,
+              "source_core_bytes": [
+                4704,
+                960000
+              ],
+              "matrix_bytes": 1099104,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 4818152
+            },
+            {
+              "core": 8,
+              "rows": 1284,
+              "cols": 31,
+              "carry_bytes": 91592,
+              "source_core_bytes": [
+                4704,
+                230400
+              ],
+              "matrix_bytes": 318432,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 2527208
+            },
+            {
+              "core": 9,
+              "rows": 372,
+              "cols": 1,
+              "carry_bytes": 7688,
+              "source_core_bytes": [
+                672,
+                2304
+              ],
+              "matrix_bytes": 2976,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 1656872
+            }
+          ],
+          "estimated_explicit_peak_bytes": 4818152,
+          "budget_bytes": 536870912,
+          "seconds": 0.02273289999999939,
+          "algorithm": "left QR of streamed formal TT sum; optional physical row blocks; no truncation; R only",
+          "full_physical_tensor": false,
+          "full_product_tt": false,
+          "full_residual_tt": false,
+          "squared_norm_subtraction": false
+        },
+        "solution_error_norm": {
+          "resident_input_bytes": 1564992,
+          "stages": [
+            {
+              "core": 0,
+              "rows": 12,
+              "cols": 15,
+              "carry_bytes": 0,
+              "source_core_bytes": [
+                1152,
+                288
+              ],
+              "matrix_bytes": 1440,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 1572372
+            },
+            {
+              "core": 1,
+              "rows": 144,
+              "cols": 53,
+              "carry_bytes": 1440,
+              "source_core_bytes": [
+                57600,
+                864
+              ],
+              "matrix_bytes": 61056,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 1763592
+            },
+            {
+              "core": 2,
+              "rows": 636,
+              "cols": 53,
+              "carry_bytes": 22472,
+              "source_core_bytes": [
+                240000,
+                864
+              ],
+              "matrix_bytes": 269664,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 2227916
+            },
+            {
+              "core": 3,
+              "rows": 636,
+              "cols": 53,
+              "carry_bytes": 22472,
+              "source_core_bytes": [
+                240000,
+                864
+              ],
+              "matrix_bytes": 269664,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 2227916
+            },
+            {
+              "core": 4,
+              "rows": 636,
+              "cols": 53,
+              "carry_bytes": 22472,
+              "source_core_bytes": [
+                240000,
+                864
+              ],
+              "matrix_bytes": 269664,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 2227916
+            },
+            {
+              "core": 5,
+              "rows": 636,
+              "cols": 53,
+              "carry_bytes": 22472,
+              "source_core_bytes": [
+                240000,
+                864
+              ],
+              "matrix_bytes": 269664,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 2227916
+            },
+            {
+              "core": 6,
+              "rows": 636,
+              "cols": 53,
+              "carry_bytes": 22472,
+              "source_core_bytes": [
+                240000,
+                864
+              ],
+              "matrix_bytes": 269664,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 2227916
+            },
+            {
+              "core": 7,
+              "rows": 636,
+              "cols": 53,
+              "carry_bytes": 22472,
+              "source_core_bytes": [
+                240000,
+                864
+              ],
+              "matrix_bytes": 269664,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 2227916
+            },
+            {
+              "core": 8,
+              "rows": 636,
+              "cols": 15,
+              "carry_bytes": 22472,
+              "source_core_bytes": [
+                57600,
+                864
+              ],
+              "matrix_bytes": 76320,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 1755044
+            },
+            {
+              "core": 9,
+              "rows": 180,
+              "cols": 1,
+              "carry_bytes": 1800,
+              "source_core_bytes": [
+                1152,
+                288
+              ],
+              "matrix_bytes": 1440,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 1571112
+            }
+          ],
+          "estimated_explicit_peak_bytes": 2227916,
+          "budget_bytes": 536870912,
+          "seconds": 0.005101500000000314,
+          "algorithm": "left QR of streamed formal TT sum; optional physical row blocks; no truncation; R only",
+          "full_physical_tensor": false,
+          "full_product_tt": false,
+          "full_residual_tt": false,
+          "squared_norm_subtraction": false
+        }
+      },
+      "diagnostic_method": "streamed exact formal TT QR",
+      "budget_bytes": 536870912,
+      "solution_norm": 0.9999993750989292,
+      "transformed_residual_norm": 5.379745710035531e-07,
+      "original_residual_norm": 0.1000000000056018,
+      "solution_error_norm": 6.057206381470968e-05,
+      "backward_error": 8.812257855719377e-12,
+      "original_backward_error": 8.521767929550631e-07,
+      "transformed_relative_residual": 6.7776493978962715e-06,
+      "relative_solution_error": 6.0572063814709704e-05,
+      "relative_nullspace_component": 6.348056479694454e-10,
+      "candidate_ranks": [
+        12,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        12
+      ],
+      "diagnostic_seconds": 0.14403319999999997,
+      "solution_file_sha256": "61cbb4694be1bd60f97169b447a0f49640cad1e5b92c12f51e8b0a1dcaf44915"
+    },
+    "tt_dgmres": {
+      "norm_details": {
+        "solution_norm": {
+          "resident_input_bytes": 4816416,
+          "stages": [
+            {
+              "core": 0,
+              "rows": 12,
+              "cols": 12,
+              "carry_bytes": 0,
+              "source_core_bytes": [
+                1152
+              ],
+              "matrix_bytes": 1152,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 4822320
+            },
+            {
+              "core": 1,
+              "rows": 144,
+              "cols": 64,
+              "carry_bytes": 1152,
+              "source_core_bytes": [
+                73728
+              ],
+              "matrix_bytes": 73728,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 5072544
+            },
+            {
+              "core": 2,
+              "rows": 768,
+              "cols": 83,
+              "carry_bytes": 32768,
+              "source_core_bytes": [
+                509952
+              ],
+              "matrix_bytes": 509952,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 6098168
+            },
+            {
+              "core": 3,
+              "rows": 996,
+              "cols": 98,
+              "carry_bytes": 55112,
+              "source_core_bytes": [
+                780864
+              ],
+              "matrix_bytes": 780864,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 6761360
+            },
+            {
+              "core": 4,
+              "rows": 1176,
+              "cols": 109,
+              "carry_bytes": 76832,
+              "source_core_bytes": [
+                1025472
+              ],
+              "matrix_bytes": 1025472,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 7357520
+            },
+            {
+              "core": 5,
+              "rows": 1308,
+              "cols": 99,
+              "carry_bytes": 95048,
+              "source_core_bytes": [
+                1035936
+              ],
+              "matrix_bytes": 1035936,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 7348052
+            },
+            {
+              "core": 6,
+              "rows": 1188,
+              "cols": 84,
+              "carry_bytes": 78408,
+              "source_core_bytes": [
+                798336
+              ],
+              "matrix_bytes": 798336,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 6760632
+            },
+            {
+              "core": 7,
+              "rows": 1008,
+              "cols": 64,
+              "carry_bytes": 56448,
+              "source_core_bytes": [
+                516096
+              ],
+              "matrix_bytes": 516096,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 6067872
+            },
+            {
+              "core": 8,
+              "rows": 768,
+              "cols": 12,
+              "carry_bytes": 32768,
+              "source_core_bytes": [
+                73728
+              ],
+              "matrix_bytes": 73728,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 5009312
+            },
+            {
+              "core": 9,
+              "rows": 144,
+              "cols": 1,
+              "carry_bytes": 1152,
+              "source_core_bytes": [
+                1152
+              ],
+              "matrix_bytes": 1152,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 4821024
+            }
+          ],
+          "estimated_explicit_peak_bytes": 7357520,
+          "budget_bytes": 536870912,
+          "seconds": 0.013202399999999948,
+          "algorithm": "left QR of streamed formal TT sum; optional physical row blocks; no truncation; R only",
+          "full_physical_tensor": false,
+          "full_product_tt": false,
+          "full_residual_tt": false,
+          "squared_norm_subtraction": false
+        },
+        "transformed_residual_norm": {
+          "resident_input_bytes": 5120544,
+          "stages": [
+            {
+              "core": 0,
+              "rows": 12,
+              "cols": 60,
+              "carry_bytes": 0,
+              "source_core_bytes": [
+                1152,
+                4608
+              ],
+              "matrix_bytes": 5760,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 5150064
+            },
+            {
+              "core": 1,
+              "rows": 144,
+              "cols": 270,
+              "carry_bytes": 5760,
+              "source_core_bytes": [
+                16128,
+                1179648
+              ],
+              "matrix_bytes": 311040,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 7796640
+            },
+            {
+              "core": 2,
+              "rows": 1728,
+              "cols": 346,
+              "carry_bytes": 311040,
+              "source_core_bytes": [
+                18816,
+                8159232
+              ],
+              "matrix_bytes": 4783104,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 26533152
+            },
+            {
+              "core": 3,
+              "rows": 4152,
+              "cols": 406,
+              "carry_bytes": 957728,
+              "source_core_bytes": [
+                18816,
+                12493824
+              ],
+              "matrix_bytes": 13485696,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 45078464
+            },
+            {
+              "core": 4,
+              "rows": 4872,
+              "cols": 450,
+              "carry_bytes": 1318688,
+              "source_core_bytes": [
+                18816,
+                16407552
+              ],
+              "matrix_bytes": 17539200,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 57379520
+            },
+            {
+              "core": 5,
+              "rows": 5400,
+              "cols": 410,
+              "carry_bytes": 1620000,
+              "source_core_bytes": [
+                18816,
+                16574976
+              ],
+              "matrix_bytes": 17712000,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 58134720
+            },
+            {
+              "core": 6,
+              "rows": 4920,
+              "cols": 350,
+              "carry_bytes": 1344800,
+              "source_core_bytes": [
+                18816,
+                12773376
+              ],
+              "matrix_bytes": 13776000,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 46239680
+            },
+            {
+              "core": 7,
+              "rows": 4200,
+              "cols": 270,
+              "carry_bytes": 980000,
+              "source_core_bytes": [
+                18816,
+                8257536
+              ],
+              "matrix_bytes": 9072000,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 32031680
+            },
+            {
+              "core": 8,
+              "rows": 3240,
+              "cols": 60,
+              "carry_bytes": 583200,
+              "source_core_bytes": [
+                16128,
+                1179648
+              ],
+              "matrix_bytes": 1555200,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 9682752
+            },
+            {
+              "core": 9,
+              "rows": 720,
+              "cols": 1,
+              "carry_bytes": 28800,
+              "source_core_bytes": [
+                1152,
+                4608
+              ],
+              "matrix_bytes": 5760,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 5166624
+            }
+          ],
+          "estimated_explicit_peak_bytes": 58134720,
+          "budget_bytes": 536870912,
+          "seconds": 0.48688540000000025,
+          "algorithm": "left QR of streamed formal TT sum; optional physical row blocks; no truncation; R only",
+          "full_physical_tensor": false,
+          "full_product_tt": false,
+          "full_residual_tt": false,
+          "squared_norm_subtraction": false
+        },
+        "original_residual_norm": {
+          "resident_input_bytes": 4899168,
+          "stages": [
+            {
+              "core": 0,
+              "rows": 12,
+              "cols": 31,
+              "carry_bytes": 0,
+              "source_core_bytes": [
+                672,
+                2304
+              ],
+              "matrix_bytes": 2976,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 4914420
+            },
+            {
+              "core": 1,
+              "rows": 144,
+              "cols": 135,
+              "carry_bytes": 2976,
+              "source_core_bytes": [
+                4704,
+                294912
+              ],
+              "matrix_bytes": 155520,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 5670024
+            },
+            {
+              "core": 2,
+              "rows": 1620,
+              "cols": 173,
+              "carry_bytes": 145800,
+              "source_core_bytes": [
+                4704,
+                2039808
+              ],
+              "matrix_bytes": 2242080,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 11478216
+            },
+            {
+              "core": 3,
+              "rows": 2076,
+              "cols": 203,
+              "carry_bytes": 239432,
+              "source_core_bytes": [
+                4704,
+                3123456
+              ],
+              "matrix_bytes": 3371424,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 14888648
+            },
+            {
+              "core": 4,
+              "rows": 2436,
+              "cols": 225,
+              "carry_bytes": 329672,
+              "source_core_bytes": [
+                4704,
+                4101888
+              ],
+              "matrix_bytes": 4384800,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 17963912
+            },
+            {
+              "core": 5,
+              "rows": 2700,
+              "cols": 205,
+              "carry_bytes": 405000,
+              "source_core_bytes": [
+                4704,
+                4143744
+              ],
+              "matrix_bytes": 4428000,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 18152712
+            },
+            {
+              "core": 6,
+              "rows": 2460,
+              "cols": 175,
+              "carry_bytes": 336200,
+              "source_core_bytes": [
+                4704,
+                3193344
+              ],
+              "matrix_bytes": 3444000,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 15178952
+            },
+            {
+              "core": 7,
+              "rows": 2100,
+              "cols": 135,
+              "carry_bytes": 245000,
+              "source_core_bytes": [
+                4704,
+                2064384
+              ],
+              "matrix_bytes": 2268000,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 11626952
+            },
+            {
+              "core": 8,
+              "rows": 1620,
+              "cols": 31,
+              "carry_bytes": 145800,
+              "source_core_bytes": [
+                4704,
+                294912
+              ],
+              "matrix_bytes": 401760,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 6052680
+            },
+            {
+              "core": 9,
+              "rows": 372,
+              "cols": 1,
+              "carry_bytes": 7688,
+              "source_core_bytes": [
+                672,
+                2304
+              ],
+              "matrix_bytes": 2976,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 4915784
+            }
+          ],
+          "estimated_explicit_peak_bytes": 18152712,
+          "budget_bytes": 536870912,
+          "seconds": 0.08558809999999983,
+          "algorithm": "left QR of streamed formal TT sum; optional physical row blocks; no truncation; R only",
+          "full_physical_tensor": false,
+          "full_product_tt": false,
+          "full_residual_tt": false,
+          "squared_norm_subtraction": false
+        },
+        "solution_error_norm": {
+          "resident_input_bytes": 4823904,
+          "stages": [
+            {
+              "core": 0,
+              "rows": 12,
+              "cols": 15,
+              "carry_bytes": 0,
+              "source_core_bytes": [
+                1152,
+                288
+              ],
+              "matrix_bytes": 1440,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 4831284
+            },
+            {
+              "core": 1,
+              "rows": 144,
+              "cols": 67,
+              "carry_bytes": 1440,
+              "source_core_bytes": [
+                73728,
+                864
+              ],
+              "matrix_bytes": 77184,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 5097096
+            },
+            {
+              "core": 2,
+              "rows": 804,
+              "cols": 86,
+              "carry_bytes": 35912,
+              "source_core_bytes": [
+                509952,
+                864
+              ],
+              "matrix_bytes": 553152,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 6212768
+            },
+            {
+              "core": 3,
+              "rows": 1032,
+              "cols": 101,
+              "carry_bytes": 59168,
+              "source_core_bytes": [
+                780864,
+                864
+              ],
+              "matrix_bytes": 833856,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 6899840
+            },
+            {
+              "core": 4,
+              "rows": 1212,
+              "cols": 112,
+              "carry_bytes": 81608,
+              "source_core_bytes": [
+                1025472,
+                864
+              ],
+              "matrix_bytes": 1085952,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 7514216
+            },
+            {
+              "core": 5,
+              "rows": 1344,
+              "cols": 102,
+              "carry_bytes": 100352,
+              "source_core_bytes": [
+                1035936,
+                864
+              ],
+              "matrix_bytes": 1096704,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 7504448
+            },
+            {
+              "core": 6,
+              "rows": 1224,
+              "cols": 87,
+              "carry_bytes": 83232,
+              "source_core_bytes": [
+                798336,
+                864
+              ],
+              "matrix_bytes": 851904,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 6899088
+            },
+            {
+              "core": 7,
+              "rows": 1044,
+              "cols": 67,
+              "carry_bytes": 60552,
+              "source_core_bytes": [
+                516096,
+                864
+              ],
+              "matrix_bytes": 559584,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 6181308
+            },
+            {
+              "core": 8,
+              "rows": 804,
+              "cols": 15,
+              "carry_bytes": 35912,
+              "source_core_bytes": [
+                73728,
+                864
+              ],
+              "matrix_bytes": 96480,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 5070236
+            },
+            {
+              "core": 9,
+              "rows": 180,
+              "cols": 1,
+              "carry_bytes": 1800,
+              "source_core_bytes": [
+                1152,
+                288
+              ],
+              "matrix_bytes": 1440,
+              "physical_mode_block": 12,
+              "estimated_explicit_peak_bytes": 4830024
+            }
+          ],
+          "estimated_explicit_peak_bytes": 7514216,
+          "budget_bytes": 536870912,
+          "seconds": 0.015748700000000504,
+          "algorithm": "left QR of streamed formal TT sum; optional physical row blocks; no truncation; R only",
+          "full_physical_tensor": false,
+          "full_product_tt": false,
+          "full_residual_tt": false,
+          "squared_norm_subtraction": false
+        }
+      },
+      "diagnostic_method": "streamed exact formal TT QR",
+      "budget_bytes": 536870912,
+      "solution_norm": 0.9999980260381148,
+      "transformed_residual_norm": 5.5274537324756646e-08,
+      "original_residual_norm": 0.1000000001186246,
+      "solution_error_norm": 0.0005900858436133235,
+      "backward_error": 9.054222246450518e-13,
+      "original_backward_error": 8.521779435561193e-07,
+      "transformed_relative_residual": 6.963738712022832e-07,
+      "relative_solution_error": 0.0005900858436133237,
+      "relative_nullspace_component": 4.299196831474236e-13,
+      "candidate_ranks": [
+        12,
+        64,
+        83,
+        98,
+        109,
+        99,
+        84,
+        64,
+        12
+      ],
+      "diagnostic_seconds": 0.6032162000000003,
+      "solution_file_sha256": "a3f7f62d11d8dc3c4e961cea3d5390dde7fa286da0a97e914b7adab7db0af370"
+    }
+  },
+  "source_settings_sha256": "cbf11c3d1cc51c807d775b9bbb89aa4925d51df741ed3863563f3258f4d31394",
+  "source_results_sha256": "2dbae93408aae2ce82336c8b67e3d71c8cb6f11b98dd80910f20952b3e71c349",
+  "evaluation_scope": "actual saved terminal solutions only; no iteration histories reconstructed"
+}

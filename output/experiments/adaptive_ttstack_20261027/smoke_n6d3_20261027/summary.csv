@@ -1,0 +1,5 @@
+﻿seed,method,status,target_met,returned_correction_dimension,algorithm_seconds,representation_setup_seconds,total_seconds,first_target_seconds,last_verified_seconds,spectral_backward_error,error
+0,kr_fixed,not_started,False,,,,,,,,Worker did not write a complete summary
+0,otts_fixed,not_started,False,,,,,,,,Worker did not write a complete summary
+0,kr_adaptive,not_started,False,,,,,,,,Worker did not write a complete summary
+0,otts_adaptive,not_started,False,,,,,,,,Worker did not write a complete summary

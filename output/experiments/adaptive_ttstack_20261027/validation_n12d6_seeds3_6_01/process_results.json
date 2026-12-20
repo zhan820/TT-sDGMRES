@@ -1,0 +1,146 @@
+[
+  {
+    "returncode": 0,
+    "seconds": 31.7779528,
+    "status": "process_completed",
+    "seed": 3,
+    "method": "kr_fixed",
+    "position": 0,
+    "directory": "seed_0003/kr_fixed"
+  },
+  {
+    "returncode": 0,
+    "seconds": 28.846199399999996,
+    "status": "process_completed",
+    "seed": 3,
+    "method": "otts_fixed",
+    "position": 1,
+    "directory": "seed_0003/otts_fixed"
+  },
+  {
+    "returncode": 0,
+    "seconds": 41.122904000000005,
+    "status": "process_completed",
+    "seed": 3,
+    "method": "kr_adaptive",
+    "position": 2,
+    "directory": "seed_0003/kr_adaptive"
+  },
+  {
+    "returncode": 0,
+    "seconds": 18.541526900000008,
+    "status": "process_completed",
+    "seed": 3,
+    "method": "otts_adaptive",
+    "position": 3,
+    "directory": "seed_0003/otts_adaptive"
+  },
+  {
+    "returncode": 0,
+    "seconds": 25.914223899999996,
+    "status": "process_completed",
+    "seed": 4,
+    "method": "otts_fixed",
+    "position": 0,
+    "directory": "seed_0004/otts_fixed"
+  },
+  {
+    "returncode": 0,
+    "seconds": 9.0735138,
+    "status": "process_completed",
+    "seed": 4,
+    "method": "kr_adaptive",
+    "position": 1,
+    "directory": "seed_0004/kr_adaptive"
+  },
+  {
+    "returncode": 0,
+    "seconds": 7.389925799999986,
+    "status": "process_completed",
+    "seed": 4,
+    "method": "otts_adaptive",
+    "position": 2,
+    "directory": "seed_0004/otts_adaptive"
+  },
+  {
+    "returncode": 0,
+    "seconds": 41.357040299999994,
+    "status": "process_completed",
+    "seed": 4,
+    "method": "kr_fixed",
+    "position": 3,
+    "directory": "seed_0004/kr_fixed"
+  },
+  {
+    "returncode": 0,
+    "seconds": 37.7354545,
+    "status": "process_completed",
+    "seed": 5,
+    "method": "kr_adaptive",
+    "position": 0,
+    "directory": "seed_0005/kr_adaptive"
+  },
+  {
+    "returncode": 0,
+    "seconds": 38.34762029999996,
+    "status": "process_completed",
+    "seed": 5,
+    "method": "otts_adaptive",
+    "position": 1,
+    "directory": "seed_0005/otts_adaptive"
+  },
+  {
+    "returncode": 0,
+    "seconds": 41.1220419,
+    "status": "process_completed",
+    "seed": 5,
+    "method": "kr_fixed",
+    "position": 2,
+    "directory": "seed_0005/kr_fixed"
+  },
+  {
+    "returncode": 0,
+    "seconds": 38.96113969999999,
+    "status": "process_completed",
+    "seed": 5,
+    "method": "otts_fixed",
+    "position": 3,
+    "directory": "seed_0005/otts_fixed"
+  },
+  {
+    "returncode": 0,
+    "seconds": 36.001883899999996,
+    "status": "process_completed",
+    "seed": 6,
+    "method": "otts_adaptive",
+    "position": 0,
+    "directory": "seed_0006/otts_adaptive"
+  },
+  {
+    "returncode": 0,
+    "seconds": 38.9932718,
+    "status": "process_completed",
+    "seed": 6,
+    "method": "kr_fixed",
+    "position": 1,
+    "directory": "seed_0006/kr_fixed"
+  },
+  {
+    "returncode": 0,
+    "seconds": 39.08644709999999,
+    "status": "process_completed",
+    "seed": 6,
+    "method": "otts_fixed",
+    "position": 2,
+    "directory": "seed_0006/otts_fixed"
+  },
+  {
+    "returncode": 0,
+    "seconds": 36.96230890000004,
+    "status": "process_completed",
+    "seed": 6,
+    "method": "kr_adaptive",
+    "position": 3,
+    "directory": "seed_0006/kr_adaptive"
+  }
+]

@@ -1,0 +1,369 @@
+{
+  "record": {
+    "method": "dgmres",
+    "status": "converged",
+    "steps": 105,
+    "online": 11.08650614700008,
+    "extra": 0.9950966449999044,
+    "wall": 12.081602791999984,
+    "peak_rank": 0,
+    "residual": 8.982026974434522e-09,
+    "rel_error": 1.0533593001790896e-05,
+    "trace": [
+      {
+        "step": 0,
+        "seconds": 0.02097289499999988,
+        "residual": 1.0,
+        "kind": "initial",
+        "cycle": 0,
+        "correction_dim": 0,
+        "extra_residual_seconds": 0.0,
+        "logging_seconds": 0.0
+      },
+      {
+        "step": 11,
+        "seconds": 0.3593417870000337,
+        "residual": 0.009493803999717854,
+        "kind": "diagnostic",
+        "cycle": 1,
+        "correction_dim": 10,
+        "extra_residual_seconds": 0.05214607399997817,
+        "logging_seconds": 0.00013416999999549262
+      },
+      {
+        "step": 21,
+        "seconds": 0.8251691770000491,
+        "residual": 0.0007803467910575792,
+        "kind": "diagnostic",
+        "cycle": 1,
+        "correction_dim": 20,
+        "extra_residual_seconds": 0.11482836599995494,
+        "logging_seconds": 0.0002738059999956022
+      },
+      {
+        "step": 31,
+        "seconds": 1.4392823790000477,
+        "residual": 0.00017692464133751878,
+        "kind": "diagnostic",
+        "cycle": 1,
+        "correction_dim": 30,
+        "extra_residual_seconds": 0.18799405099994715,
+        "logging_seconds": 0.00041302700000755976
+      },
+      {
+        "step": 41,
+        "seconds": 2.2547143850000566,
+        "residual": 3.2067481646183863e-05,
+        "kind": "diagnostic",
+        "cycle": 1,
+        "correction_dim": 40,
+        "extra_residual_seconds": 0.2716273419999595,
+        "logging_seconds": 0.0005533519999971759
+      },
+      {
+        "step": 51,
+        "seconds": 3.1962578940000412,
+        "residual": 6.87843766313391e-06,
+        "kind": "diagnostic",
+        "cycle": 1,
+        "correction_dim": 50,
+        "extra_residual_seconds": 0.36571960699996,
+        "logging_seconds": 0.000690300000002253
+      },
+      {
+        "step": 61,
+        "seconds": 4.278778153000047,
+        "residual": 1.0842816744730837e-06,
+        "kind": "diagnostic",
+        "cycle": 1,
+        "correction_dim": 60,
+        "extra_residual_seconds": 0.4703316379999478,
+        "logging_seconds": 0.0008318589999873893
+      },
+      {
+        "step": 71,
+        "seconds": 5.519987818000061,
+        "residual": 2.289326776397287e-07,
+        "kind": "diagnostic",
+        "cycle": 1,
+        "correction_dim": 70,
+        "extra_residual_seconds": 0.5854570069999454,
+        "logging_seconds": 0.0009888759999796548
+      },
+      {
+        "step": 81,
+        "seconds": 6.916615607000068,
+        "residual": 1.3713067238407453e-07,
+        "kind": "diagnostic",
+        "cycle": 1,
+        "correction_dim": 80,
+        "extra_residual_seconds": 0.7110260439999365,
+        "logging_seconds": 0.001127676999999494
+      },
+      {
+        "step": 91,
+        "seconds": 8.46265340100004,
+        "residual": 5.975380184169054e-08,
+        "kind": "diagnostic",
+        "cycle": 1,
+        "correction_dim": 90,
+        "extra_residual_seconds": 0.8470754449999447,
+        "logging_seconds": 0.001264519000017117
+      },
+      {
+        "step": 101,
+        "seconds": 10.16652224200007,
+        "residual": 2.3515406780002376e-08,
+        "kind": "diagnostic",
+        "cycle": 1,
+        "correction_dim": 100,
+        "extra_residual_seconds": 0.9935763309999288,
+        "logging_seconds": 0.0014146559999801411
+      },
+      {
+        "step": 105,
+        "seconds": 11.0446596190001,
+        "residual": 8.982026974434522e-09,
+        "kind": "solver_check",
+        "cycle": 1,
+        "correction_dim": 104,
+        "extra_residual_seconds": 0.9935763309999288,
+        "logging_seconds": 0.0015203139999755422
+      }
+    ],
+    "dense_check": 8.982026974434522e-09,
+    "cycles": 1,
+    "extra_residual_seconds": 0.9935763309999288,
+    "logging_seconds": 0.0015203139999755422,
+    "verification_seconds": 0.06415984500000604,
+    "peak_allocated_bytes": 33599507456,
+    "peak_basis_bytes": 30385373184,
+    "projection_count": 5565,
+    "arnoldi_round_calls": 0,
+    "correction_directions": 104,
+    "settings": {
+      "m": 120,
+      "max_cycles": 1,
+      "tol": 1e-08,
+      "eps_initial": 1e-14,
+      "eps_basis": 1e-12,
+      "eps_solution": 1e-12,
+      "time_limit_seconds": 1200.0,
+      "record_checks": true,
+      "record_true_each_step": true
+    },
+    "probe_interval": 10,
+    "device": "cuda:0",
+    "problem": {
+      "family": "neumann",
+      "n": 12,
+      "d": 7,
+      "N": 35831808,
+      "problem_seed": 102,
+      "index": 1,
+      "reference_max_rank": 3,
+      "operator": "Neumann path-graph Kronecker sum / (4*d)",
+      "rhs": "A*x_star + 0.1*unit_constant",
+      "reference_terms": 3,
+      "local_frequencies": [
+        [
+          [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            0,
+            1,
+            2,
+            4,
+            5,
+            10
+          ],
+          [
+            0,
+            2,
+            3,
+            5,
+            7,
+            10
+          ],
+          [
+            0,
+            1,
+            3,
+            5,
+            6,
+            10
+          ],
+          [
+            0,
+            2,
+            4,
+            7,
+            8,
+            9
+          ],
+          [
+            0,
+            3,
+            4,
+            6,
+            8,
+            10
+          ],
+          [
+            0,
+            1,
+            3,
+            4,
+            5,
+            9
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            3,
+            4,
+            6,
+            10
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            11
+          ],
+          [
+            0,
+            3,
+            4,
+            6,
+            7,
+            9
+          ],
+          [
+            0,
+            2,
+            3,
+            5,
+            6,
+            10
+          ],
+          [
+            0,
+            2,
+            5,
+            7,
+            8,
+            10
+          ],
+          [
+            0,
+            1,
+            2,
+            6,
+            8,
+            9
+          ],
+          [
+            0,
+            3,
+            5,
+            7,
+            9,
+            11
+          ]
+        ],
+        [
+          [
+            0,
+            3,
+            4,
+            5,
+            6,
+            9
+          ],
+          [
+            0,
+            5,
+            7,
+            8,
+            9,
+            11
+          ],
+          [
+            1,
+            3,
+            9,
+            10,
+            11
+          ],
+          [
+            0,
+            1,
+            3,
+            4,
+            6,
+            11
+          ],
+          [
+            0,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          [
+            0,
+            2,
+            3,
+            7,
+            8,
+            10
+          ],
+          [
+            0,
+            4,
+            5,
+            8,
+            9,
+            10
+          ]
+        ]
+      ],
+      "dense_global_objects": false,
+      "gap": 0.002433869550780835,
+      "spectral_max": 0.9829629131445341,
+      "sigma": 0.0012169347753904175,
+      "zero_multiplicity": 1,
+      "null_action_norm": 0.0,
+      "reference_null_coefficient": 1.9987407530643885e-17,
+      "index_argument": "Each local connected path Laplacian is symmetric PSD with one zero. Its Kronecker sum has exactly one semisimple zero; index=1.",
+      "spectral_split": "0 < sigma=gap/2 < every nonzero eigenvalue",
+      "global_dense_allocations": false
+    },
+    "rhs_sha256": "1db430afa45aa7a21e70e1e223cd6f6b8f0e59e3e5333187404976bca72fc491",
+    "env": {
+      "gpu": "NVIDIA A100-SXM4-40GB",
+      "cuda": "13.0",
+      "torch": "2.14.1+cu130",
+      "python": "3.13.18",
+      "dtype": "torch.float64",
+      "threads": 1,
+      "free_before_warmup_bytes": 41957130240,
+      "total_memory_bytes": 42405855232
+    },
+    "restart": false
+  },
+  "cell": "nt-dgmres-full",
+  "sha256": "247c3bfc2614cb0d965b63fe7eadb8816adbdda19f5066d12a2d3498ab255a80",
+  "notebook_sha256": "35e4841f4a1ada8aebbf2dd84796af5795561e07eec68c8c93c9cec230a4b248",
+  "description": "One unrestarted run. All times in seconds, verification after wall. Timings exclude warmup and problem generation."
+}

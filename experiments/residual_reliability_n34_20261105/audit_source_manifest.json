@@ -1,0 +1,18 @@
+{
+  "AUDIT_20261105.md": "16edba1efe383171fb6da3a29fcfc7c2420ccff870a72d3e8a56cc53eb548a8e",
+  "audit_embedding_scaling.py": "8131c924f0e2cd0bdce39f73233f86efb2401f1a42978fa0fe81e7ad282fd65c",
+  "audit_residuals.py": "7c140b7d921c11a66939d0ce30d7e8c1f2c337598f77c35d2512418f39832bfd",
+  "diagnostic_memory.py": "6b1c5704af587dda9ad1efd53b8684ba44be355ae0ade44102a0a03eedd3789e",
+  "fused_sketch.py": "61d74569d57f3adca92d3a48317975b47225fc5c5dbb70aad703eee42b11c670",
+  "plot_results.py": "84f93a50efe2f17f8f177bafc7a0c2b2da6d1e42bc51aaaf1a9dfcdd88aaa87d",
+  "postprocess.py": "26ddf6b4adadd663899c38d9fefe165b9d31bd5e44c6d41b50099f558178ca33",
+  "README.md": "9d8df02331efc045c348a7f069ae0572b4f48b71b1d99eea1133baf0296b4f82",
+  "refresh_notebook.py": "116f83425077eb6bafad32d5bb3169498ce1ad090473a03b484e6e465b30b51e",
+  "Residual_reliability.ipynb": "8c084d7147b872b74de82af8fcaef5f1c0d07b2a423a64858f0432286bb59da3",
+  "run_d9_recheck.py": "c2b99bf77ef01e098e9fba2d30b66cf67518af16bc315bbc15ce9e8cc3de7e38",
+  "run_experiment.py": "5035f877ba747bec98c0e98357094d1ff1a7b1481f2b539ec3db4900d6cb6c96",
+  "source_algorithms.py": "c308553d8c0d765de63f69c260f765cf58e8046e89e1286ac362f54cfb7d7196",
+  "source_tt.py": "a36593308ddae68515e30f6e2bd45b33773b72b125fb66cffe182917597edc61",
+  "validate_n34.py": "5df3320f3364f2c0867fe2db0e1159276a348b6b3a9b59075ec6078df198e3f6",
+  "validate_small.py": "a6982fb4b363a4afea79e64aa84b56ab1c4ff0c9ac9e766adb61d594624656b2"
+}

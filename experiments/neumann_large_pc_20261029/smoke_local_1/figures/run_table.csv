@@ -1,0 +1,5 @@
+﻿method,seed,status,target_met,iterations,returned_iteration,algorithm_seconds,worker_wall_seconds,backward_error,transformed_relative_residual,completed_restarts,cache_used,power_setup_seconds,power_cache_probe_seconds,acceptance_seconds,peak_basis_rank,generalized_nullspace_component
+plain,0,actual_target_met,True,3,,0.1769368,0.18213269999999993,2.3499750392234346e-09,1.010489568417127e-08,0,False,0.0,0.0,,5,1.1870207226258458e-16
+reuse_only,0,actual_target_met,True,3,,0.18497300000000028,0.1907882999999999,2.34997503533624e-09,1.0104895667456334e-08,0,True,2.030000000008414e-05,0.007050900000000304,,5,1.5276376184840745e-16
+restart_only,0,actual_target_met,True,3,,0.23885220000000018,0.24554199999999993,2.3499750392234346e-09,1.010489568417127e-08,0,False,0.0,0.0,,5,1.1870207226258458e-16
+restart_reuse,0,actual_target_met,True,3,,0.19193419999999994,0.1973726,2.34997503533624e-09,1.0104895667456334e-08,0,True,1.64999999996418e-05,0.00697039999999971,,5,1.5276376184840745e-16

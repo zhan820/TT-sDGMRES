@@ -1,0 +1,136 @@
+{
+ "method": "amen",
+ "trace": [
+  {
+   "step": 0,
+   "seconds": 0.012233700000000347,
+   "rank": 2,
+   "ranks": [
+    2,
+    2
+   ],
+   "eta": 126.15698001196438
+  },
+  {
+   "step": 1,
+   "seconds": 0.0245441000000004,
+   "rank": 6,
+   "ranks": [
+    4,
+    6
+   ],
+   "eta": 0.05397502735804065,
+   "local_residual": 100.62549935372219,
+   "max_change": 72.14091510702757,
+   "native_last": false
+  },
+  {
+   "step": 2,
+   "seconds": 0.03624250000000018,
+   "rank": 8,
+   "ranks": [
+    4,
+    8
+   ],
+   "eta": 4.934290700909416e-16,
+   "local_residual": 0.05951919164026499,
+   "max_change": 0.1527450798389226,
+   "native_last": false
+  },
+  {
+   "step": 2,
+   "seconds": 0.037741100000000305,
+   "rank": 9,
+   "kind": "projected",
+   "eta": 5.80006122388593e-16,
+   "centered_rel": 5.660140963692638e-16,
+   "null_rel": 0.0
+  }
+ ],
+ "seconds": 0.037741100000000305,
+ "peak_rank": 9,
+ "status": "converged",
+ "converged": true,
+ "steps": 2,
+ "residual": 4.934290700909416e-16,
+ "solution_rank": 8,
+ "gamma": 9.372583002030478,
+ "seed": 20261114,
+ "setup_s": 0.002390699999999857,
+ "local_tol": 1e-07,
+ "initial_guess": "normalized_centered",
+ "iteration_unit": "sweep",
+ "gauge": "A + gamma e e^T, e = ones / sqrt(N)",
+ "online": 0.03627930000000035,
+ "rhs_setup_s": 0.00941570000000036,
+ "eta": 5.80006122388593e-16,
+ "centered_rel": 5.660140963692638e-16,
+ "null_rel": 0.0,
+ "success": true,
+ "rank": 9,
+ "ranks": [
+  5,
+  9
+ ],
+ "projection_s": 0.00024839999999981544,
+ "output_check_s": 0.0012134000000001421,
+ "solution_rel": 2.5112185130579673e-15,
+ "projection_count": 1,
+ "entry_count": 236,
+ "initial_eta": 126.15698001196438,
+ "pre_projection_eta": 4.934290700909416e-16,
+ "pre_projection_rank": 8,
+ "audit_eta": 5.243543520589486e-16,
+ "dense_solution_rel": 1.0286394898933456e-15,
+ "dense_eta": 5.207759792363852e-16,
+ "audit_s": 0.004085299999999847,
+ "pre_projection_null": 8.086294069039354e-16,
+ "case": "neumann",
+ "config": {
+  "device": "cpu",
+  "smoke": true,
+  "d": 3,
+  "n": 4,
+  "cases": [
+   "neumann",
+   "repair"
+  ],
+  "strategy": "hist",
+  "sample_seed": 20261214,
+  "variants": [
+   "select_history",
+   "recent_history",
+   "select_fixed",
+   "recent_fixed"
+  ],
+  "seeds": [
+   20261114
+  ],
+  "maxit": 80,
+  "period": 10,
+  "seconds": 1000.0,
+  "tol": 1e-06,
+  "round_eps": 1e-10,
+  "solution_eps": 1e-10,
+  "rank_cap": 600,
+  "restart": null,
+  "history": true,
+  "nswp": 40,
+  "case": "neumann",
+  "methods": [
+   "amen",
+   "tt_sdgmres"
+  ],
+  "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "retry_failed": false,
+  "source_sha256": "be46e1aba20a856eece4a45d713ecaefa95597d028d9feed70e1c8ce2c7f03d7",
+  "seed": 20261114,
+  "replay": true
+ },
+ "torch_version": "2.7.0+cpu",
+ "cpu_threads": 1,
+ "size": "64",
+ "reference": "separable_heat_gauss",
+ "refinement_rel": 1.2377704563242308e-14,
+ "ref_check": 2.340289546975214e-15
+}

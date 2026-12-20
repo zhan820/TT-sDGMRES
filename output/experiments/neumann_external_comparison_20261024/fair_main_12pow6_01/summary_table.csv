@@ -1,0 +1,6 @@
+﻿method,label,status,error,algorithm_seconds,measured_call_wall_seconds,iterations,final_rank,backward_error,transformed_relative_residual,relative_solution_error,relative_nullspace_component,common_residual_target_met,ineligible_saved_candidates
+ours,"Our TT-sDGMRES (ell=1, adaptive)",iteration_limit,,9.117954499999996,120.5588952,60,120,1.8105658090596692e-09,8.027092502478047e-06,0.0028451620269643266,1.6700958940920187e-10,False,0
+paper_sgmres,Enhanced TT-sGMRES (zero-mean system),iteration_limit,,8.193975400000001,35.6132262,60,50,5.0905199538144085e-09,2.256938666634598e-05,0.00034614772033983145,8.75868950572029e-09,False,26
+amen,AMEn (zero-mean Neumann formulation),converged_local_residual,,0.42015580000006025,2.8614761000000044,5,7,6.381605248562353e-15,2.8293528719162183e-11,3.948481027460716e-11,8.870626397095687e-13,True,2
+mals,MALS / two-site DMRG (zero-mean),iterate_change_tolerance_met,,0.8527508000000239,2.0936863999999957,2,3,8.937733410227812e-16,3.962639603616716e-12,4.129154221477906e-12,3.3220043142023836e-14,True,1
+tt_dgmres,TT-DGMRES,iteration_limit,,258.9347389000002,395.8289974,61,122,7.923704898708397e-11,3.513041906091922e-07,0.0011481472520364295,1.594111376239132e-13,False,0

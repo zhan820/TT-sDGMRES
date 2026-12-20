@@ -1,0 +1,748 @@
+{
+  "groups": [
+    {
+      "case": "N8x4",
+      "regime": "standard",
+      "N": 4096,
+      "index": 1,
+      "attempted": 3,
+      "sketch_met": 3,
+      "reconstructed": 1,
+      "sketch_and_reconstructed": 1,
+      "median_iterations": 59,
+      "all_attempt_iterations": [
+        55,
+        59,
+        59
+      ],
+      "true_residual_range": [
+        1.1875099237740619e-06,
+        1.1875099237740619e-06
+      ],
+      "forward_error_range": [
+        0.0002812340131580595,
+        0.0002812340131580595
+      ],
+      "max_nullleak": 3.9385544089935665e-10,
+      "diagnostic_true_residual_within10tol": 1,
+      "diagnostic_forward_within1e3": 1,
+      "median_total_seconds_of_sketch_and_reconstructed": 0.9087962000000118,
+      "statuses": [
+        {
+          "seed": 163,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        },
+        {
+          "seed": 107,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "ok"
+        },
+        {
+          "seed": 131,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        }
+      ]
+    },
+    {
+      "case": "N8x4",
+      "regime": "strict",
+      "N": 4096,
+      "index": 1,
+      "attempted": 3,
+      "sketch_met": 3,
+      "reconstructed": 0,
+      "sketch_and_reconstructed": 0,
+      "median_iterations": 88,
+      "all_attempt_iterations": [
+        88,
+        87,
+        89
+      ],
+      "true_residual_range": null,
+      "forward_error_range": null,
+      "max_nullleak": null,
+      "diagnostic_true_residual_within10tol": 0,
+      "diagnostic_forward_within1e3": 0,
+      "median_total_seconds_of_sketch_and_reconstructed": null,
+      "statuses": [
+        {
+          "seed": 107,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        },
+        {
+          "seed": 163,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        },
+        {
+          "seed": 131,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        }
+      ]
+    },
+    {
+      "case": "N10x5",
+      "regime": "standard",
+      "N": 100000,
+      "index": 1,
+      "attempted": 3,
+      "sketch_met": 3,
+      "reconstructed": 3,
+      "sketch_and_reconstructed": 3,
+      "median_iterations": 75,
+      "all_attempt_iterations": [
+        75,
+        75,
+        76
+      ],
+      "true_residual_range": [
+        1.0624442267051142e-06,
+        1.2452639277843937e-06
+      ],
+      "forward_error_range": [
+        0.003864710532437472,
+        0.004906261257174417
+      ],
+      "max_nullleak": 1.421175659049094e-11,
+      "diagnostic_true_residual_within10tol": 3,
+      "diagnostic_forward_within1e3": 0,
+      "median_total_seconds_of_sketch_and_reconstructed": 2.848938299999986,
+      "statuses": [
+        {
+          "seed": 131,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "ok"
+        },
+        {
+          "seed": 163,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "ok"
+        },
+        {
+          "seed": 107,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "ok"
+        }
+      ]
+    },
+    {
+      "case": "N10x5",
+      "regime": "strict",
+      "N": 100000,
+      "index": 1,
+      "attempted": 3,
+      "sketch_met": 3,
+      "reconstructed": 0,
+      "sketch_and_reconstructed": 0,
+      "median_iterations": 133,
+      "all_attempt_iterations": [
+        132,
+        133,
+        140
+      ],
+      "true_residual_range": null,
+      "forward_error_range": null,
+      "max_nullleak": null,
+      "diagnostic_true_residual_within10tol": 0,
+      "diagnostic_forward_within1e3": 0,
+      "median_total_seconds_of_sketch_and_reconstructed": null,
+      "statuses": [
+        {
+          "seed": 131,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        },
+        {
+          "seed": 163,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        },
+        {
+          "seed": 107,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        }
+      ]
+    },
+    {
+      "case": "N12x5",
+      "regime": "standard",
+      "N": 248832,
+      "index": 1,
+      "attempted": 3,
+      "sketch_met": 3,
+      "reconstructed": 3,
+      "sketch_and_reconstructed": 3,
+      "median_iterations": 58,
+      "all_attempt_iterations": [
+        58,
+        58,
+        58
+      ],
+      "true_residual_range": [
+        1.0837202417609642e-06,
+        1.1289322525950927e-06
+      ],
+      "forward_error_range": [
+        0.00046792359430507236,
+        0.0005185553993080424
+      ],
+      "max_nullleak": 4.925060431171442e-12,
+      "diagnostic_true_residual_within10tol": 3,
+      "diagnostic_forward_within1e3": 3,
+      "median_total_seconds_of_sketch_and_reconstructed": 2.615853400000006,
+      "statuses": [
+        {
+          "seed": 107,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "ok"
+        },
+        {
+          "seed": 131,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "ok"
+        },
+        {
+          "seed": 163,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "ok"
+        }
+      ]
+    },
+    {
+      "case": "N12x5",
+      "regime": "strict",
+      "N": 248832,
+      "index": 1,
+      "attempted": 3,
+      "sketch_met": 3,
+      "reconstructed": 0,
+      "sketch_and_reconstructed": 0,
+      "median_iterations": 118,
+      "all_attempt_iterations": [
+        118,
+        116,
+        120
+      ],
+      "true_residual_range": null,
+      "forward_error_range": null,
+      "max_nullleak": null,
+      "diagnostic_true_residual_within10tol": 0,
+      "diagnostic_forward_within1e3": 0,
+      "median_total_seconds_of_sketch_and_reconstructed": null,
+      "statuses": [
+        {
+          "seed": 131,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        },
+        {
+          "seed": 107,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        },
+        {
+          "seed": 163,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        }
+      ]
+    },
+    {
+      "case": "J2_6x4",
+      "regime": "standard",
+      "N": 432,
+      "index": 2,
+      "attempted": 3,
+      "sketch_met": 3,
+      "reconstructed": 0,
+      "sketch_and_reconstructed": 0,
+      "median_iterations": 48,
+      "all_attempt_iterations": [
+        50,
+        48,
+        48
+      ],
+      "true_residual_range": null,
+      "forward_error_range": null,
+      "max_nullleak": null,
+      "diagnostic_true_residual_within10tol": 0,
+      "diagnostic_forward_within1e3": 0,
+      "median_total_seconds_of_sketch_and_reconstructed": null,
+      "statuses": [
+        {
+          "seed": 107,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        },
+        {
+          "seed": 163,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        },
+        {
+          "seed": 131,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        }
+      ]
+    },
+    {
+      "case": "J2_6x4",
+      "regime": "strict",
+      "N": 432,
+      "index": 2,
+      "attempted": 3,
+      "sketch_met": 3,
+      "reconstructed": 0,
+      "sketch_and_reconstructed": 0,
+      "median_iterations": 83,
+      "all_attempt_iterations": [
+        88,
+        83,
+        81
+      ],
+      "true_residual_range": null,
+      "forward_error_range": null,
+      "max_nullleak": null,
+      "diagnostic_true_residual_within10tol": 0,
+      "diagnostic_forward_within1e3": 0,
+      "median_total_seconds_of_sketch_and_reconstructed": null,
+      "statuses": [
+        {
+          "seed": 131,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        },
+        {
+          "seed": 163,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        },
+        {
+          "seed": 107,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        }
+      ]
+    },
+    {
+      "case": "J2_10x4",
+      "regime": "standard",
+      "N": 2000,
+      "index": 2,
+      "attempted": 3,
+      "sketch_met": 3,
+      "reconstructed": 1,
+      "sketch_and_reconstructed": 1,
+      "median_iterations": 63,
+      "all_attempt_iterations": [
+        63,
+        68,
+        63
+      ],
+      "true_residual_range": [
+        1.0817606485022416e-06,
+        1.0817606485022416e-06
+      ],
+      "forward_error_range": [
+        0.1655925700820141,
+        0.1655925700820141
+      ],
+      "max_nullleak": 2.650682500818827e-09,
+      "diagnostic_true_residual_within10tol": 1,
+      "diagnostic_forward_within1e3": 0,
+      "median_total_seconds_of_sketch_and_reconstructed": 2.0362164999999948,
+      "statuses": [
+        {
+          "seed": 131,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        },
+        {
+          "seed": 107,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        },
+        {
+          "seed": 163,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "ok"
+        }
+      ]
+    },
+    {
+      "case": "J2_10x4",
+      "regime": "strict",
+      "N": 2000,
+      "index": 2,
+      "attempted": 3,
+      "sketch_met": 3,
+      "reconstructed": 0,
+      "sketch_and_reconstructed": 0,
+      "median_iterations": 187,
+      "all_attempt_iterations": [
+        187,
+        185,
+        190
+      ],
+      "true_residual_range": null,
+      "forward_error_range": null,
+      "max_nullleak": null,
+      "diagnostic_true_residual_within10tol": 0,
+      "diagnostic_forward_within1e3": 0,
+      "median_total_seconds_of_sketch_and_reconstructed": null,
+      "statuses": [
+        {
+          "seed": 131,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        },
+        {
+          "seed": 107,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        },
+        {
+          "seed": 163,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        }
+      ]
+    },
+    {
+      "case": "J2_8x5",
+      "regime": "standard",
+      "N": 8192,
+      "index": 2,
+      "attempted": 3,
+      "sketch_met": 3,
+      "reconstructed": 1,
+      "sketch_and_reconstructed": 1,
+      "median_iterations": 74,
+      "all_attempt_iterations": [
+        74,
+        74,
+        76
+      ],
+      "true_residual_range": [
+        1.2842874939177676e-06,
+        1.2842874939177676e-06
+      ],
+      "forward_error_range": [
+        0.14936936165590542,
+        0.14936936165590542
+      ],
+      "max_nullleak": 1.4482963850263278e-06,
+      "diagnostic_true_residual_within10tol": 1,
+      "diagnostic_forward_within1e3": 0,
+      "median_total_seconds_of_sketch_and_reconstructed": 3.939357099999995,
+      "statuses": [
+        {
+          "seed": 107,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "ok"
+        },
+        {
+          "seed": 131,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        },
+        {
+          "seed": 163,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        }
+      ]
+    },
+    {
+      "case": "J2_8x5",
+      "regime": "strict",
+      "N": 8192,
+      "index": 2,
+      "attempted": 3,
+      "sketch_met": 3,
+      "reconstructed": 0,
+      "sketch_and_reconstructed": 0,
+      "median_iterations": 176,
+      "all_attempt_iterations": [
+        182,
+        175,
+        176
+      ],
+      "true_residual_range": null,
+      "forward_error_range": null,
+      "max_nullleak": null,
+      "diagnostic_true_residual_within10tol": 0,
+      "diagnostic_forward_within1e3": 0,
+      "median_total_seconds_of_sketch_and_reconstructed": null,
+      "statuses": [
+        {
+          "seed": 131,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        },
+        {
+          "seed": 107,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        },
+        {
+          "seed": 163,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        }
+      ]
+    },
+    {
+      "case": "J3_8x4",
+      "regime": "standard",
+      "N": 1536,
+      "index": 3,
+      "attempted": 3,
+      "sketch_met": 3,
+      "reconstructed": 1,
+      "sketch_and_reconstructed": 1,
+      "median_iterations": 57,
+      "all_attempt_iterations": [
+        56,
+        57,
+        57
+      ],
+      "true_residual_range": [
+        1.0267028198522293e-06,
+        1.0267028198522293e-06
+      ],
+      "forward_error_range": [
+        0.8956120378144473,
+        0.8956120378144473
+      ],
+      "max_nullleak": 4.3363672442229867e-10,
+      "diagnostic_true_residual_within10tol": 1,
+      "diagnostic_forward_within1e3": 0,
+      "median_total_seconds_of_sketch_and_reconstructed": 4.036230599999982,
+      "statuses": [
+        {
+          "seed": 131,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        },
+        {
+          "seed": 107,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "ok"
+        },
+        {
+          "seed": 163,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        }
+      ]
+    },
+    {
+      "case": "J3_8x4",
+      "regime": "strict",
+      "N": 1536,
+      "index": 3,
+      "attempted": 3,
+      "sketch_met": 3,
+      "reconstructed": 0,
+      "sketch_and_reconstructed": 0,
+      "median_iterations": 164,
+      "all_attempt_iterations": [
+        166,
+        163,
+        164
+      ],
+      "true_residual_range": null,
+      "forward_error_range": null,
+      "max_nullleak": null,
+      "diagnostic_true_residual_within10tol": 0,
+      "diagnostic_forward_within1e3": 0,
+      "median_total_seconds_of_sketch_and_reconstructed": null,
+      "statuses": [
+        {
+          "seed": 163,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        },
+        {
+          "seed": 131,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        },
+        {
+          "seed": 107,
+          "iteration": "sketch_tolerance_met",
+          "reconstruction": "error"
+        }
+      ]
+    }
+  ],
+  "ablation": [
+    {
+      "seed": 107,
+      "basis_style": "two_round",
+      "iteration_status": "iteration_limit",
+      "iterations": 160,
+      "sketch_residual": 4.7812240621430265e-09,
+      "reconstructions": [
+        {
+          "mode": "whole",
+          "status": "error",
+          "error": "RandomRoundFailure('KRP rank cap at core 2: rank=10, estimated error=1.1221e-10, threshold=2.8561e-12.')",
+          "diagnostics": null,
+          "reconstruction_seconds": 0.07101040000000047
+        },
+        {
+          "mode": "sequential",
+          "status": "error",
+          "error": "RandomRoundFailure('KRP rank cap at core 2: rank=10, estimated error=8.0732e-12, threshold=2.7134e-12.')",
+          "diagnostics": null,
+          "reconstruction_seconds": 0.4132214000000012
+        }
+      ]
+    },
+    {
+      "seed": 163,
+      "basis_style": "pure_rr",
+      "iteration_status": "iteration_limit",
+      "iterations": 160,
+      "sketch_residual": 7.876101121998547e-09,
+      "reconstructions": [
+        {
+          "mode": "whole",
+          "status": "error",
+          "error": "RandomRoundFailure('KRP rank cap at core 2: rank=10, estimated error=6.7577e-11, threshold=2.8370e-12.')",
+          "diagnostics": null,
+          "reconstruction_seconds": 0.07911529999999978
+        },
+        {
+          "mode": "sequential",
+          "status": "error",
+          "error": "RandomRoundFailure('KRP rank cap at core 2: rank=10, estimated error=1.8575e-11, threshold=1.4053e-12.')",
+          "diagnostics": null,
+          "reconstruction_seconds": 0.4368671000000006
+        }
+      ]
+    },
+    {
+      "seed": 107,
+      "basis_style": "pure_rr",
+      "iteration_status": "iteration_limit",
+      "iterations": 160,
+      "sketch_residual": 1.8003737334772192e-08,
+      "reconstructions": [
+        {
+          "mode": "whole",
+          "status": "error",
+          "error": "RandomRoundFailure('KRP rank cap at core 2: rank=10, estimated error=1.0229e-10, threshold=2.8485e-12.')",
+          "diagnostics": null,
+          "reconstruction_seconds": 0.08048690000000036
+        },
+        {
+          "mode": "sequential",
+          "status": "error",
+          "error": "RandomRoundFailure('KRP rank cap at core 2: rank=10, estimated error=1.2764e-11, threshold=2.7231e-12.')",
+          "diagnostics": null,
+          "reconstruction_seconds": 0.44585380000000185
+        }
+      ]
+    },
+    {
+      "seed": 131,
+      "basis_style": "pure_rr",
+      "iteration_status": "iteration_limit",
+      "iterations": 160,
+      "sketch_residual": 3.6534727456991537e-09,
+      "reconstructions": [
+        {
+          "mode": "whole",
+          "status": "error",
+          "error": "RandomRoundFailure('KRP rank cap at core 2: rank=10, estimated error=9.9810e-11, threshold=2.2813e-12.')",
+          "diagnostics": null,
+          "reconstruction_seconds": 0.07226670000000013
+        },
+        {
+          "mode": "sequential",
+          "status": "error",
+          "error": "RandomRoundFailure('KRP rank cap at core 2: rank=10, estimated error=9.7187e-12, threshold=1.9662e-12.')",
+          "diagnostics": null,
+          "reconstruction_seconds": 0.44700890000000015
+        }
+      ]
+    },
+    {
+      "seed": 163,
+      "basis_style": "two_round",
+      "iteration_status": "iteration_limit",
+      "iterations": 160,
+      "sketch_residual": 5.065303592610518e-09,
+      "reconstructions": [
+        {
+          "mode": "whole",
+          "status": "error",
+          "error": "RandomRoundFailure('KRP rank cap at core 2: rank=10, estimated error=8.0869e-11, threshold=2.8385e-12.')",
+          "diagnostics": null,
+          "reconstruction_seconds": 0.0697732000000002
+        },
+        {
+          "mode": "sequential",
+          "status": "ok",
+          "error": null,
+          "diagnostics": {
+            "transformed_rel_residual": 1.2433319732479535e-07,
+            "drazin_forward_error": 0.0033550608849127026,
+            "nullleak": 1.2143793076653836e-08,
+            "ordinary_rel_residual": 0.2369797659514498,
+            "solution_norm": 0.9999484083617081,
+            "diagnostics_seconds": 0.010546200000000283
+          },
+          "reconstruction_seconds": 0.4434831999999993
+        }
+      ]
+    },
+    {
+      "seed": 131,
+      "basis_style": "two_round",
+      "iteration_status": "iteration_limit",
+      "iterations": 160,
+      "sketch_residual": 4.000859395705433e-09,
+      "reconstructions": [
+        {
+          "mode": "whole",
+          "status": "error",
+          "error": "RandomRoundFailure('KRP rank cap at core 2: rank=10, estimated error=5.9647e-11, threshold=2.2834e-12.')",
+          "diagnostics": null,
+          "reconstruction_seconds": 0.0781123000000008
+        },
+        {
+          "mode": "sequential",
+          "status": "error",
+          "error": "RandomRoundFailure('KRP rank cap at core 2: rank=10, estimated error=6.0851e-12, threshold=2.9484e-12.')",
+          "diagnostics": null,
+          "reconstruction_seconds": 0.42357450000000085
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "broad_runs": 42,
+    "ablation_basis_runs": 6,
+    "ablation_final_attempts": 12,
+    "broad_sketch_met": 42,
+    "broad_reconstructed": 10,
+    "broad_both": 10
+  },
+  "verification": {
+    "source_hashes_match": true,
+    "all_expected_records_present": true,
+    "no_in_solver_physical_checks": true,
+    "no_deterministic_rounding_fallback": true
+  },
+  "interpretation": "Sketch stop, successful reconstruction, true transformed residual and Drazin forward error are distinct outcomes"
+}

@@ -1,0 +1,404 @@
+{
+  "jobs": [
+    {
+      "n": 8,
+      "d": 12,
+      "seed": 103,
+      "beta": 0,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 12,
+      "seed": 103,
+      "beta": 0.01,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 12,
+      "seed": 103,
+      "beta": 0.1,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 12,
+      "seed": 103,
+      "beta": 1,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 12,
+      "seed": 211,
+      "beta": 0,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 12,
+      "seed": 211,
+      "beta": 0.01,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 12,
+      "seed": 211,
+      "beta": 0.1,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 12,
+      "seed": 211,
+      "beta": 1,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 12,
+      "seed": 347,
+      "beta": 0,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 12,
+      "seed": 347,
+      "beta": 0.01,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 12,
+      "seed": 347,
+      "beta": 0.1,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 12,
+      "seed": 347,
+      "beta": 1,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 24,
+      "seed": 103,
+      "beta": 0,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 24,
+      "seed": 103,
+      "beta": 0.01,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 24,
+      "seed": 103,
+      "beta": 0.1,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 24,
+      "seed": 103,
+      "beta": 1,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 24,
+      "seed": 211,
+      "beta": 0,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 24,
+      "seed": 211,
+      "beta": 0.01,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 24,
+      "seed": 211,
+      "beta": 0.1,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 24,
+      "seed": 211,
+      "beta": 1,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 24,
+      "seed": 347,
+      "beta": 0,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 24,
+      "seed": 347,
+      "beta": 0.01,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 24,
+      "seed": 347,
+      "beta": 0.1,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 24,
+      "seed": 347,
+      "beta": 1,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 24,
+      "d": 24,
+      "seed": 103,
+      "beta": 0,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 24,
+      "d": 24,
+      "seed": 103,
+      "beta": 0.01,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 24,
+      "d": 24,
+      "seed": 103,
+      "beta": 0.1,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 24,
+      "d": 24,
+      "seed": 103,
+      "beta": 1,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 24,
+      "d": 24,
+      "seed": 211,
+      "beta": 0,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 24,
+      "d": 24,
+      "seed": 211,
+      "beta": 0.01,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 24,
+      "d": 24,
+      "seed": 211,
+      "beta": 0.1,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 24,
+      "d": 24,
+      "seed": 211,
+      "beta": 1,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 24,
+      "d": 24,
+      "seed": 347,
+      "beta": 0,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 24,
+      "d": 24,
+      "seed": 347,
+      "beta": 0.01,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 24,
+      "d": 24,
+      "seed": 347,
+      "beta": 0.1,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 24,
+      "d": 24,
+      "seed": 347,
+      "beta": 1,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 48,
+      "seed": 103,
+      "beta": 0.1,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 48,
+      "seed": 211,
+      "beta": 0.1,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 48,
+      "seed": 347,
+      "beta": 0.1,
+      "family": "coupled",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 24,
+      "seed": 103,
+      "beta": 1,
+      "family": "pure_coupling",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 24,
+      "seed": 211,
+      "beta": 1,
+      "family": "pure_coupling",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 24,
+      "seed": 347,
+      "beta": 1,
+      "family": "pure_coupling",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 24,
+      "seed": 103,
+      "beta": 1,
+      "family": "random_mpo",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 24,
+      "seed": 211,
+      "beta": 1,
+      "family": "random_mpo",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 24,
+      "seed": 347,
+      "beta": 1,
+      "family": "random_mpo",
+      "gauge_condition": 1.0
+    },
+    {
+      "n": 8,
+      "d": 24,
+      "seed": 103,
+      "beta": 1e-12,
+      "family": "coupled",
+      "gauge_condition": 10.0
+    },
+    {
+      "n": 8,
+      "d": 24,
+      "seed": 211,
+      "beta": 1e-12,
+      "family": "coupled",
+      "gauge_condition": 10.0
+    },
+    {
+      "n": 8,
+      "d": 24,
+      "seed": 347,
+      "beta": 1e-12,
+      "family": "coupled",
+      "gauge_condition": 10.0
+    }
+  ],
+  "repeats_per_job": 3,
+  "threads": 1,
+  "torch_version": "2.7.0+cpu",
+  "norm_scaling": "Frobenius/sqrt(N)",
+  "analytic_design": "K0 normalized norm1; pair+global traceless couplings E normalized norm1, orthogonal to all Kronecker sums",
+  "gauge": "independent random orthogonal bonds; condition10 stress explicitly recorded",
+  "dense_policy": "no global dense operators in this experiment",
+  "memory_policy": "exact core tensor storage; excludes backend and QR workspaces",
+  "stopping_policy": "operator approximation test only, not a TT-DGMRES solve",
+  "source_hashes": {
+    ".\\experiments\\kronsum_projection_20261022\\run_experiments.py": "56ac52e5cf87d1095bd512017b261de23f2cacfcabea995112b79580530b317f",
+    ".\\experiments\\kronsum_projection_20261022\\projection.py": "90d421fdb83cb20cec9871a627b2ad4c8ecf573fca3752b3429fabc57a9a1a1a",
+    ".\\experiments\\kronsum_projection_20261022\\test_projection.py": "86d4ba6673b6d6f0f3fcc2518c9a23f0a304c5d5f91f0b96168ea6957f16ada2",
+    ".\\experiments\\sketch_comparison_20261018\\problem_solver.py": "8ff32a6f017199db5770db9a5966a15514b2d2aec1fe150d47afaa1067709e33",
+    "pytorch_version\\tt_core.py": "a6fec3beb53c7210e649e6d7b477bc2d88b4babf9751de5d8df4f4aca5d901f0"
+  }
+}

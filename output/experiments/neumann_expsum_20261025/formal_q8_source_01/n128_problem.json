@@ -1,0 +1,45 @@
+{
+  "family": "neumann",
+  "shape": [
+    128,
+    128,
+    128,
+    128,
+    128
+  ],
+  "N": 34359738368,
+  "n": 128,
+  "d": 5,
+  "index": 1,
+  "symmetric": true,
+  "boundary": "homogeneous Neumann",
+  "problem_seed": 2026,
+  "parameters": {
+    "n": 128,
+    "d": 5,
+    "seed": 2026,
+    "reference_terms": 3,
+    "null_component": 0.1,
+    "diffusion": 1.0
+  },
+  "operator": "diffusion/(4*d) times the unscaled path-Laplacian Kronecker sum",
+  "operator_ranks": [
+    2,
+    2,
+    2,
+    2
+  ],
+  "operator_spectral_norm": 0.9998494093481021,
+  "smallest_positive_eigenvalue": 3.0118130379577986e-05,
+  "rhs": "b=A*x_star+null_component*q, with ||q||=1 and A*q=0",
+  "reference": "normalized three-or-configured-term broad-frequency zero-mean product sum; x_star=A^D*b",
+  "reference_max_rank": 3,
+  "reference_use": "test RHS construction and offline diagnostics only",
+  "dense_global_objects": false,
+  "primary_metric": "norm((A+q*q^T)*x-(b-q*(q^T*b)))/norm(b-q*(q^T*b))",
+  "backward_error": "norm(A*(b-A*x))/(norm(A,2)^2*norm(x)+norm(A*b))",
+  "original_residual_floor": "abs(q^T*b)/norm(b)",
+  "scaling_note": "No h^(-2) factor; preserves the existing Neumann case definition.",
+  "input_sha256": "f28985ab9efe7b21390915bac4669d212a9404231b38498769e66a4600ebaf01",
+  "assembly_seconds": 0.009529800000000144
+}

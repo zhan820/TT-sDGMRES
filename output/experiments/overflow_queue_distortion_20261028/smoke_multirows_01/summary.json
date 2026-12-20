@@ -1,0 +1,90 @@
+[
+  {
+    "method": "kr",
+    "k": 1,
+    "rows": 16,
+    "sketch_seeds": 2,
+    "median_epsilon": 1.0660122847792932,
+    "q25_epsilon": 0.890865497197763,
+    "q75_epsilon": 1.2411590723608232,
+    "maximum_epsilon": 1.4163058599423533,
+    "fraction_epsilon_lt_one": 0.5
+  },
+  {
+    "method": "kr",
+    "k": 2,
+    "rows": 16,
+    "sketch_seeds": 2,
+    "median_epsilon": 2.0048112740326527,
+    "q25_epsilon": 1.4813454982890468,
+    "q75_epsilon": 2.528277049776259,
+    "maximum_epsilon": 3.051742825519865,
+    "fraction_epsilon_lt_one": 0.5
+  },
+  {
+    "method": "otts_R4",
+    "k": 1,
+    "rows": 16,
+    "sketch_seeds": 2,
+    "median_epsilon": 0.17699191365816846,
+    "q25_epsilon": 0.1613855447320745,
+    "q75_epsilon": 0.19259828258426243,
+    "maximum_epsilon": 0.2082046515103564,
+    "fraction_epsilon_lt_one": 1.0
+  },
+  {
+    "method": "otts_R4",
+    "k": 2,
+    "rows": 16,
+    "sketch_seeds": 2,
+    "median_epsilon": 0.37389183523774366,
+    "q25_epsilon": 0.37112389283587044,
+    "q75_epsilon": 0.3766597776396169,
+    "maximum_epsilon": 0.37942772004149017,
+    "fraction_epsilon_lt_one": 1.0
+  },
+  {
+    "method": "kr",
+    "k": 1,
+    "rows": 32,
+    "sketch_seeds": 2,
+    "median_epsilon": 1.9420938633114044,
+    "q25_epsilon": 1.260888515991617,
+    "q75_epsilon": 2.623299210631192,
+    "maximum_epsilon": 3.3045045579509793,
+    "fraction_epsilon_lt_one": 0.5
+  },
+  {
+    "method": "kr",
+    "k": 2,
+    "rows": 32,
+    "sketch_seeds": 2,
+    "median_epsilon": 2.0051964479944324,
+    "q25_epsilon": 1.292472700187377,
+    "q75_epsilon": 2.7179201958014882,
+    "maximum_epsilon": 3.430643943608544,
+    "fraction_epsilon_lt_one": 0.5
+  },
+  {
+    "method": "otts_R4",
+    "k": 1,
+    "rows": 32,
+    "sketch_seeds": 2,
+    "median_epsilon": 0.5013293060205717,
+    "q25_epsilon": 0.35925385652996566,
+    "q75_epsilon": 0.6434047555111777,
+    "maximum_epsilon": 0.7854802050017837,
+    "fraction_epsilon_lt_one": 1.0
+  },
+  {
+    "method": "otts_R4",
+    "k": 2,
+    "rows": 32,
+    "sketch_seeds": 2,
+    "median_epsilon": 0.6550923724717396,
+    "q25_epsilon": 0.545356673928526,
+    "q75_epsilon": 0.7648280710149531,
+    "maximum_epsilon": 0.8745637695581667,
+    "fraction_epsilon_lt_one": 1.0
+  }
+]

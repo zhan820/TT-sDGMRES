@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "n": 34,
+      "d": 3,
+      "global_dimension": 39304,
+      "right_null_norm": 2.6608805063880923e-20,
+      "left_null_norm": 5.977496941793053e-18,
+      "reference_null_component": 1.734723475976807e-17,
+      "rhs_null_component": 0.09999999999999984,
+      "fused_relative_error": 5.200211307700327e-16,
+      "reference_true_residual": 5.81643979870817e-15,
+      "diagnostic_rounding_bound": 3.059120520442829e-11,
+      "dense_global_objects": false
+    },
+    {
+      "n": 34,
+      "d": 9,
+      "global_dimension": 60716992766464,
+      "right_null_norm": 1.26537918856143e-20,
+      "left_null_norm": 3.2905172103015194e-18,
+      "reference_null_component": 3.586812829288449e-20,
+      "rhs_null_component": 0.09999999999999994,
+      "fused_relative_error": 9.226657277934092e-16,
+      "reference_true_residual": 7.208731442121668e-15,
+      "diagnostic_rounding_bound": 4.1097486116184227e-11,
+      "dense_global_objects": false
+    }
+  ]
+}

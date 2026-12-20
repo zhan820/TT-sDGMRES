@@ -1,0 +1,7 @@
+{
+  "records": 12,
+  "candidate": "Before final randomized TT rounding",
+  "evaluation": "Full physical vectors only post-run, Kahan sum; no global dense operator matrix",
+  "checks": "Exact original histories; independent dense/TT operator agreement; left/right TT contraction and naive/Kahan sensitivity",
+  "source_sha256": "16a9df3cfd536e62189fbe28ed4a8cca77ba7c804126fc9dc9838ceea1a47515"
+}

@@ -1,0 +1,89 @@
+[
+  {
+    "index": 1,
+    "source_files_verified": 43,
+    "input_identity_count": 1,
+    "measured_rows": 56,
+    "methods": [
+      {
+        "method": "dgmres",
+        "status": "actual_accuracy_target",
+        "k": 80,
+        "eta": 6.019327638071219e-09,
+        "seconds": 109.0020155
+      },
+      {
+        "method": "tt_dgmres",
+        "status": "time_limit",
+        "k": 148,
+        "eta": 5.761852471179267e-06,
+        "seconds": 609.5483564
+      },
+      {
+        "method": "sdgmres",
+        "status": "actual_accuracy_target",
+        "k": 128,
+        "eta": 9.493882193502784e-09,
+        "seconds": 22.016263900000002
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "source_files_verified": 42,
+    "input_identity_count": 1,
+    "measured_rows": 64,
+    "methods": [
+      {
+        "method": "dgmres",
+        "status": "actual_accuracy_target",
+        "k": 96,
+        "eta": 6.897995530102628e-09,
+        "seconds": 159.8886648
+      },
+      {
+        "method": "tt_dgmres",
+        "status": "time_limit",
+        "k": 142,
+        "eta": 0.0030187819034176093,
+        "seconds": 614.7116915
+      },
+      {
+        "method": "sdgmres",
+        "status": "actual_accuracy_target",
+        "k": 184,
+        "eta": 9.430111360488386e-09,
+        "seconds": 70.53099060000001
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "source_files_verified": 43,
+    "input_identity_count": 1,
+    "measured_rows": 37,
+    "methods": [
+      {
+        "method": "dgmres",
+        "status": "actual_accuracy_target",
+        "k": 72,
+        "eta": 7.2824810757383e-09,
+        "seconds": 94.93905120000001
+      },
+      {
+        "method": "tt_dgmres",
+        "status": "resource_limit",
+        "k": 120,
+        "eta": 0.007365546783615668,
+        "seconds": 521.0044447
+      },
+      {
+        "method": "sdgmres",
+        "status": "resource_limit",
+        "k": 24,
+        "eta": 2.698878476464663e-06,
+        "seconds": 29.647805400000003
+      }
+    ]
+  }
+]

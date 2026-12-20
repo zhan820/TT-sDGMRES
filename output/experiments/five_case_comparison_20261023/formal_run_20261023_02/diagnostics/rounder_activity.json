@@ -1,0 +1,62 @@
+[
+  {
+    "case": "neumann",
+    "algorithm_seconds": 69.90429440000082,
+    "adaptive_basis_seconds": 49.66142359999981,
+    "adaptive_basis_percent": 71.04202113225139,
+    "basis_expansions": 2157,
+    "validation_tests": 2452,
+    "failed_validation_tests": 2157,
+    "calls": 59,
+    "oversampled_cap_initializations": 0,
+    "reused_extra_initial_columns": 0
+  },
+  {
+    "case": "coupled_diffusion",
+    "algorithm_seconds": 152.89028089999988,
+    "adaptive_basis_seconds": 107.78439559999993,
+    "adaptive_basis_percent": 70.49787270029144,
+    "basis_expansions": 832,
+    "validation_tests": 872,
+    "failed_validation_tests": 832,
+    "calls": 8,
+    "oversampled_cap_initializations": 0,
+    "reused_extra_initial_columns": 0
+  },
+  {
+    "case": "convection_diffusion",
+    "algorithm_seconds": 131.06654850000007,
+    "adaptive_basis_seconds": 92.90520670000001,
+    "adaptive_basis_percent": 70.88399577410095,
+    "basis_expansions": 738,
+    "validation_tests": 773,
+    "failed_validation_tests": 738,
+    "calls": 7,
+    "oversampled_cap_initializations": 0,
+    "reused_extra_initial_columns": 0
+  },
+  {
+    "case": "markov",
+    "algorithm_seconds": 330.0891474,
+    "adaptive_basis_seconds": 228.3119010999999,
+    "adaptive_basis_percent": 69.16673962120085,
+    "basis_expansions": 2593,
+    "validation_tests": 2728,
+    "failed_validation_tests": 2593,
+    "calls": 27,
+    "oversampled_cap_initializations": 0,
+    "reused_extra_initial_columns": 0
+  },
+  {
+    "case": "jordan",
+    "algorithm_seconds": 30.065716400001747,
+    "adaptive_basis_seconds": 8.969297200000256,
+    "adaptive_basis_percent": 29.832308269892863,
+    "basis_expansions": 1111,
+    "validation_tests": 1331,
+    "failed_validation_tests": 1111,
+    "calls": 44,
+    "oversampled_cap_initializations": 0,
+    "reused_extra_initial_columns": 0
+  }
+]

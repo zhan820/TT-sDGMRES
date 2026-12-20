@@ -1,0 +1,133 @@
+{
+  "methods": {
+    "coordinate": {
+      "final_residual": 0.00036160441923081664,
+      "best_checked_residual": 0.00036160441923081664,
+      "final_backward_error": 3.531053695978918e-05,
+      "final_seconds_median": 2.0850579000000007,
+      "final_seconds_range": [
+        2.0663755000000013,
+        2.1736867
+      ],
+      "median_phase_seconds": {
+        "initialization": 0.0038009999999997213,
+        "matvec": 0.0296037000000009,
+        "orthogonalization": 0.05385940000000211,
+        "rounding": 0.5043422000000022,
+        "normalization": 0.04020880000000204,
+        "sketch": 0.0,
+        "least_squares": 0.017390499999995868,
+        "recovery": 1.3452099999999962,
+        "validation": 0.0742788999999977
+      },
+      "first_checked_targets": {
+        "0.01": {
+          "iteration": 15,
+          "median_seconds": 0.3952568000000003
+        },
+        "0.001": {
+          "iteration": 40,
+          "median_seconds": 1.5012430000000005
+        },
+        "0.0001": null,
+        "1e-05": null,
+        "1e-08": null
+      },
+      "final_ls_condition": 161.3411211019819,
+      "final_coefficient_norm": 0.7206524659881296,
+      "peak_measured_rss_mib": 254.48828125
+    },
+    "kr": {
+      "final_residual": 0.0002745977633726758,
+      "best_checked_residual": 5.017280663347483e-05,
+      "final_backward_error": 2.673313557738558e-05,
+      "final_seconds_median": 3.016823200000001,
+      "final_seconds_range": [
+        2.9768252000000004,
+        3.0208112000000007
+      ],
+      "median_phase_seconds": {
+        "initialization": 0.003601999999998995,
+        "matvec": 0.028802000000004213,
+        "orthogonalization": 0.05523329999999227,
+        "rounding": 0.4809272999999994,
+        "normalization": 0.03858770000000611,
+        "sketch": 0.4465143000000005,
+        "least_squares": 0.01767020000000663,
+        "recovery": 1.760592899999998,
+        "validation": 0.1689201000000029
+      },
+      "first_checked_targets": {
+        "0.01": {
+          "iteration": 10,
+          "median_seconds": 0.2960433
+        },
+        "0.001": {
+          "iteration": 15,
+          "median_seconds": 0.5441413000000006
+        },
+        "0.0001": {
+          "iteration": 30,
+          "median_seconds": 1.4860670999999996
+        },
+        "1e-05": null,
+        "1e-08": null
+      },
+      "final_ls_condition": 387581987.1066429,
+      "final_coefficient_norm": 16.153109100271994,
+      "peak_measured_rss_mib": 254.3984375
+    }
+  },
+  "timing_repetitions": 3,
+  "random_seeds": [
+    3
+  ],
+  "common_basis_bitwise_identical": true,
+  "validation": {
+    "passed": true,
+    "n": 3,
+    "d": 3,
+    "errors": {
+      "action": 9.34469066063317e-17,
+      "sketch": 1.6629657480858271e-16,
+      "fused": 7.301901773275907e-17,
+      "actual_residual": 1.1102230246251565e-16,
+      "short_arnoldi": 4.937873786599171e-16,
+      "dgmres_h_product": 4.258423671419637e-16
+    }
+  },
+  "reconstruction_audit": {
+    "same_basis_verified": true,
+    "same_least_squares_coefficients": true,
+    "changes": "Only the offline recovery rounding tolerance changes.",
+    "checks": [
+      {
+        "iteration": 30,
+        "ordinary_update_eps": 1e-05,
+        "audit_update_eps": 1e-12,
+        "original_true_residual": 6.746018775952378e-05,
+        "audited_true_residual": 8.467368279033255e-05,
+        "audited_solution_rank": 246,
+        "seconds": 1.6643586000000004
+      },
+      {
+        "iteration": 45,
+        "ordinary_update_eps": 1e-05,
+        "audit_update_eps": 1e-12,
+        "original_true_residual": 5.017280663347483e-05,
+        "audited_true_residual": 1.9407227653027894e-05,
+        "audited_solution_rank": 263,
+        "seconds": 2.6467207999999998
+      },
+      {
+        "iteration": 50,
+        "ordinary_update_eps": 1e-05,
+        "audit_update_eps": 1e-12,
+        "original_true_residual": 0.0002745977633726758,
+        "audited_true_residual": 9.766179963471364e-06,
+        "audited_solution_rank": 261,
+        "seconds": 3.0997917999999993
+      }
+    ]
+  }
+}

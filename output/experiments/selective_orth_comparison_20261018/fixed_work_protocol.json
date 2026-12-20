@@ -1,0 +1,53 @@
+{
+  "purpose": "separate per-step overhead from time-to-convergence",
+  "settings": {
+    "maxit": 21,
+    "tol": 1e-30,
+    "round_eps": 1e-11,
+    "window": 1,
+    "rounding": "randomized",
+    "max_seconds": 240.0,
+    "max_basis_bytes": 536870912,
+    "image_contraction": "fused"
+  },
+  "cases": [
+    {
+      "name": "N10x4",
+      "n": 10,
+      "d": 4,
+      "seed": 102,
+      "family": "neumann"
+    },
+    {
+      "name": "N12x5",
+      "n": 12,
+      "d": 5,
+      "seed": 105,
+      "family": "neumann"
+    },
+    {
+      "name": "J10x4",
+      "n": 10,
+      "d": 4,
+      "seed": 109,
+      "family": "jordan_neumann"
+    }
+  ],
+  "seed_pairs": [
+    [
+      107,
+      20261018
+    ],
+    [
+      131,
+      20261019
+    ],
+    [
+      163,
+      20261020
+    ]
+  ],
+  "prefix_seconds": "history[20].elapsed_seconds: 21 LS solves plus20 basis extensions, no final reconstruction",
+  "formal_protocol_sha256": "042460a08c7d623e8e0be513a3c7a20b467b29c805bcd727913cb6b2f7f75db0",
+  "script_sha256": "f7f8b7fae4941361366b86c06ed0772d474feadbd8184b5b67de71ad31b0eded"
+}

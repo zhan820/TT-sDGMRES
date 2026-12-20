@@ -1,0 +1,18 @@
+{
+  "experiment": 7,
+  "planned_runs": 56,
+  "recorded_cases": 56,
+  "status_counts": {
+    "cycle_limit": 14,
+    "converged": 42
+  },
+  "environment": {
+    "device": "cuda",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "python": "3.13.18",
+    "threads": 2,
+    "actual_gpu": "NVIDIA L4",
+    "gpu_total_bytes": 23659151360
+  }
+}

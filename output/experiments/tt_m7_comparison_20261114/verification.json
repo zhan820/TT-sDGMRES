@@ -1,0 +1,53 @@
+[
+  {
+    "test": "MPO_action_and_index",
+    "passed": true
+  },
+  {
+    "test": "sign_action_removes_known_null_component",
+    "passed": true,
+    "error": 6.568167990716597e-16,
+    "function_log": [
+      {
+        "call": 1,
+        "status": "numerical_breakdown_uncertified",
+        "function_dimension": 2,
+        "A_actions": 2,
+        "tt_rounds": 5,
+        "peak_rank": 4,
+        "action_error_certified": false,
+        "sigma": 0.03661165235168155,
+        "ritz_min_real": -0.03661165235168155,
+        "ritz_max_real": 0.03661165235168157,
+        "negative_ritz_count": 1,
+        "hessenberg_last_subdiagonal": 6.632865231773772e-16,
+        "small_filter_identity": false,
+        "seconds": 0.007768200000000114,
+        "round_stats": {
+          "calls": 5,
+          "single_calls": 0,
+          "sum_calls": 5,
+          "summands": 12,
+          "gaussian_columns": 160,
+          "validation_tests": 5,
+          "failed_validation_tests": 0,
+          "basis_expansions": 0,
+          "failures": 0,
+          "zero_returns": 0,
+          "max_output_rank": 4,
+          "max_summands": 3,
+          "max_sample_entries": 64,
+          "seconds": 0.002979799999999866,
+          "norm_policy": "shared_KRP_estimate",
+          "validation_policy": "fresh_independent_KRP_empirical",
+          "safety_factor": 0.5,
+          "deterministic_rounding_fallbacks": 0
+        }
+      }
+    ]
+  },
+  {
+    "test": "corrected_anchor_fresh_rhs_identity",
+    "passed": true
+  }
+]

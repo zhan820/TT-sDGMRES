@@ -1,0 +1,39 @@
+{
+  "label": "s48_d9",
+  "iteration": 40,
+  "status": "iteration_limit",
+  "pid": 10544,
+  "elapsed_seconds": 937.295646,
+  "seeds": [
+    {
+      "seed": 3,
+      "first_crossing": {
+        "iteration": 37,
+        "rho_alg": 4.878566352921419e-06,
+        "basis_rank": 84,
+        "next_basis_rank": 84,
+        "ls_rank": 37,
+        "condition": 21029180.76184685,
+        "elapsed_seconds": 775.4643531,
+        "rho_true": 8.161389792951361e-05,
+        "rho_sketch_recovered": 0.00020882321051844392,
+        "diagnostic_rounding_bound": 4.109620408916052e-11,
+        "solution_rank": 50,
+        "diagnostic_seconds": 81.29183390000003,
+        "diagnostic_implementation": "owned_temporaries_same_qr_svd",
+        "embedding_ratio": 2.5586721847153466,
+        "recovery_ratio": 42.80421652836491,
+        "false_stop": true
+      },
+      "status": "iteration_limit",
+      "diagnostics": 665.2502257,
+      "recovery_seconds": 4.829237099999917,
+      "label": "s48_d9",
+      "d": 9,
+      "n": 34,
+      "rows": 48,
+      "round_eps": 1e-05,
+      "target": 1e-05
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+"""Paper-path, ell=1 sketched TT-DGMRES for index-one Neumann systems.
+
+Bucci--Palitta--Robol, SISC 2025, Algorithm 3.3 and Remark 3.2:
+  * one fixed row-wise Gaussian Khatri--Rao map for the small least squares;
+  * sketch the untruncated operator image before the true TT inner product;
+  * for ell=1, directly subtract and TT-round once;
+  * fixed two-sided STTA samples of the actual normalized basis, final recovery.
+
+The original paper solves ordinary linear systems. Here its implementation
+path is adapted to DGMRES: start with A b, grow the basis with A, and minimize
+||S A b - S A^2 V y||. Neither A nor any global vector is assembled.
+"""
+import math
+import time
+from contextlib import contextmanager
+
+from experiments.five_case_comparison_20261023.backend import np, la
+from experiments.neumann_three_pc_20261029.solver import (
+    TTArithmetic, make_kr_sketch, validate_actual_check_config,
+)
+from experiments.neumann_three_pc_20261029.streamed_solution import StreamingSolution
+from experiments.neumann_large_pc_20261029.tt_problem import (
+    channels, fused_image, guard, memory_snapshot, MemoryBudgetExceeded,
+)
+
+
+METHOD = 'paper_kr_sdgmres'
+
+
+def paper_least_squares(matrix, rhs):
+    """Author's reduced-QR solve, with an explicit rank-revealing QR fallback."""
+    q, r = la.qr(matrix, mode='economic', check_finite=False)
+    relative_cutoff = np.finfo(float).eps * max(matrix.shape)
+    threshold = relative_cutoff * float(la.norm(r, 2))
+    if np.any(np.abs(np.diag(r)) <= threshold):
+        y, _, rank, _ = la.lstsq(matrix, rhs, cond=relative_cutoff,
+                                lapack_driver='gelsy', check_finite=False)
+        path = 'rank_revealing_QR_fallback'
+    else:
+        y = la.solve_triangular(r, q.T @ rhs, check_finite=False)
+        rank = matrix.shape[1]
+        path = 'reduced_QR_triangular_solve'
+    if not np.isfinite(y).all():
+        raise FloatingPointError('Nonfinite paper-path least-squares coefficients')
+    return y, int(rank), path
+
+
+def solve_paper_kr(problem, cfg, hook=None):
+    """Run the un-restarted paper path; hook receives measured progress rows."""
+    c = {key: value for key, value in cfg.items() if key != '_memory_stats'}
+    c.setdefault('stta_cache_mib', 64)
+    validate_actual_check_config(c)
+    if c.get('preconditioner', 'none') != 'none' or problem.get('index', 1) != 1:
+        raise ValueError('The paper-path comparator currently requires unpreconditioned index-one Neumann.')
+    if int(c['maxit']) < 1 or int(c['rows']) < 2 * int(c['maxit']):
+        raise ValueError('Require maxit >= 1 and rows >= 2*maxit.')
+    if not 1 <= int(c['rank_cap']) <= 300:
+        raise ValueError('Require a TT rank cap between 1 and 300.')
+    begun = time.perf_counter()
+    phase_seconds = {key: 0. for key in (
+        'sketch_setup', 'sketch_rhs', 'sketch_columns', 'arnoldi_matvec',
+        'orthogonalization', 'least_squares', 'stta_setup', 'stta_capture',
+        'solution_recovery', 'actual_error_evaluation', 'sample_cache_cleanup')}
+    history = []
+    engine = stream = sketch = None
+    x = final = pending = v = None
+    steps = checked_step = checks = recoveries = peak_rank = 0
+    last_attempt = -1
+    failure = memory_failure = None
+    status = 'iteration_limit'
+    ls_fallbacks = 0
+    initial_rounding = False
+
+    @contextmanager
+    def phase(name):
+        start = time.perf_counter()
+        try:
+            yield
+        finally:
+            phase_seconds[name] += time.perf_counter() - start
+
+    def elapsed():
+        return time.perf_counter() - begun
+
+    def emit(row):
+        row['memory'] = memory_snapshot()
+        history.append(row)
+        if hook:
+            hook(row)
+
+    def accepted(metrics):
+        return (metrics['backward_error'] <= c['target']
+                and metrics['relative_generalized_nullspace_component'] <= c['target'])
+
+    def evaluate(value):
+        nonlocal checks
+        checks += 1
+        with phase('actual_error_evaluation'):
+            return engine.evaluate(value)
+
+    def close_stream():
+        if stream is not None and not stream._closed:
+            with phase('sample_cache_cleanup'):
+                stream.close()
+
+    def recover(j, weights, terminal=False):
+        nonlocal x, final, checked_step, last_attempt, recoveries, peak_rank
+        last_attempt = j
+        recoveries += 1
+        with phase('solution_recovery'):
+            candidate = stream.recover(weights, c['update_eps'])
+        # At a definite stop no later Krylov direction can need these samples.
+        # Release them BEFORE the independent exact-TT residual evaluation.
+        # A merely suspected convergence check keeps the fixed maps/samples.
+        if terminal:
+            close_stream()
+        with phase('solution_recovery'):
+            candidate = engine._remove_solution_nullspace(candidate, 'Paper KR STTA')
+        metrics = evaluate(candidate)
+        # A failed validation never overwrites the last independently checked x.
+        x, final, checked_step = candidate, metrics, j
+        peak_rank = max(peak_rank, engine.rank(candidate))
+        return dict(rank=engine.rank(candidate), actual_error_evaluated=True,
+                    candidate_available=True, solution_recovered=True,
+                    actual_target_met=accepted(metrics), solution_iteration=j, **metrics)
+
+    def checkpoint(j, rank, model, ls_rank, ls_path, h, hn,
+                   verification=None, event='iteration'):
+        fields = {key: None for key in final}
+        fields.update(rank=None, actual_error_evaluated=False,
+                      candidate_available=False, solution_recovered=False,
+                      actual_target_met=None, solution_iteration=None)
+        if verification is not None:
+            fields.update(verification)
+        emit(dict(iteration=j, arnoldi_steps=j, correction_dimension=j,
+                  algorithm_seconds=elapsed(), basis_rank=rank,
+                  preconditioned_direction_rank=rank, event=event,
+                  model_relative_residual=model, residual_model='direct_S_A_squared_V',
+                  ls_rank=ls_rank, least_squares_path=ls_path,
+                  orthogonalization='ell_1_true_TT_inner_product',
+                  arnoldi_h=h, arnoldi_remainder_norm=hn,
+                  retained_tt_basis_count=1, stta_captures=stream.stats['captures'],
+                  sketch_rows=int(c['rows']), sketch_distribution='row_wise_Gaussian_Khatri_Rao',
+                  solution_recovery='paper_STTA', actual_error_evaluations=checks,
+                  solution_recoveries=recoveries, phase_seconds=dict(phase_seconds), **fields))
+
+    try:
+        # Deterministic TT arithmetic only; do not instantiate the old OTTS path.
+        engine = TTArithmetic(problem, c, method='tt_dgmres')
+        x = engine.zero
+        final = evaluate(x)
+        emit(dict(iteration=0, arnoldi_steps=0, correction_dimension=0,
+                  algorithm_seconds=0., basis_rank=None, rank=engine.rank(x),
+                  model_relative_residual=1., actual_error_evaluated=True,
+                  candidate_available=True, solution_recovered=False,
+                  solution_iteration=0, event='initial', **final))
+        if accepted(final):
+            status = 'actual_target_met'
+        else:
+            with phase('stta_setup'):
+                stream = StreamingSolution(problem, c, seed=200000 + int(c['seed']))
+            with phase('sketch_setup'):
+                guard(c, 'paper row-KR map allocation', 8 * int(c['rows']) * sum(problem['shape']))
+                sketch = make_kr_sketch(problem['shape'], int(c['rows']), 1000 + int(c['seed']),
+                                        int(c['sketch_workspace_mib']) * 1024**2)
+            # The DGMRES right-hand side is S A b, with no preliminary truncation.
+            with phase('sketch_rhs'):
+                g = engine.a(problem['b'])
+                rhs = sketch.apply(g).numpy()
+                rhs_norm = float(la.norm(rhs))
+                if not math.isfinite(rhs_norm) or rhs_norm <= np.finfo(float).tiny:
+                    raise FloatingPointError('Zero or nonfinite sketched transformed right-hand side.')
+                # The initial residual is ordinarily left unrounded. Only a user
+                # cap smaller than its existing rank requires this initial round.
+                if engine.rank(g) > c['rank_cap']:
+                    g = engine.rounded(g)
+                    initial_rounding = True
+                beta = engine.norm(g)
+                if not math.isfinite(beta) or beta <= np.finfo(float).tiny:
+                    raise FloatingPointError('Zero or nonfinite initial A b direction.')
+                v = engine.scaled(g, 1. / beta)
+                del g
+            peak_rank = engine.rank(v)
+            columns = []
+            every = int(c.get('actual_check_every', 0))
+            retry = int(c.get('actual_check_retry_steps', 10))
+            threshold = float(c.get('sketch_check_tolerance', c['target']))
+            for j in range(1, int(c['maxit']) + 1):
+                if elapsed() >= c['max_seconds']:
+                    status = 'time_limit'
+                    break
+                active_bytes = engine.bytes(v) + stream.storage_bytes
+                if active_bytes > c['basis_mib'] * 1024**2:
+                    raise MemoryBudgetExceeded(dict(
+                        phase='paper KR basis and STTA samples', estimated_additional_bytes=active_bytes,
+                        limit_bytes=c['basis_mib'] * 1024**2, reason='stored_basis_budget',
+                        **memory_snapshot()))
+                with phase('stta_capture'):
+                    stream.capture(v)
+                basis_rank = engine.rank(v)
+                peak_rank = max(peak_rank, basis_rank)
+                # Algorithm 3.3: preserve raw A*v until both the outer sketch and
+                # the true inner product have consumed it. No RTO or TT-round here.
+                with phase('arnoldi_matvec'):
+                    raw = engine.a(v)
+                steps = j
+                with phase('sketch_columns'):
+                    image = fused_image(sketch, raw, problem['scale'],
+                                        channels(len(problem['shape']), 1), c)
+                    columns.append(image.numpy())
+                    matrix = np.column_stack(columns)
+                    del image
+                with phase('orthogonalization'):
+                    h = engine.inner(v, raw)
+                    if not math.isfinite(h):
+                        raise FloatingPointError('Nonfinite Arnoldi coefficient.')
+                    # Remark 3.2's direct ell=1 path: one subtraction-and-round.
+                    w = engine.sub(raw, v, h)
+                    del raw
+                    hn = engine.norm(w)
+                if not math.isfinite(hn):
+                    raise FloatingPointError('Nonfinite rounded Arnoldi remainder norm.')
+                breakdown = hn <= 64 * np.finfo(float).eps * max(abs(h), np.finfo(float).tiny)
+                with phase('least_squares'):
+                    y, ls_rank, ls_path = paper_least_squares(matrix, rhs)
+                    ls_fallbacks += int(ls_path == 'rank_revealing_QR_fallback')
+                    model = float(la.norm(matrix @ y - rhs)) / rhs_norm
+                if not math.isfinite(model):
+                    raise FloatingPointError('Nonfinite sketched residual.')
+                pending = (j, y.copy(), basis_rank, model, ls_rank, ls_path, h, hn)
+                terminal = breakdown or j == c['maxit'] or elapsed() >= c['max_seconds']
+                suspected = model <= threshold and (last_attempt < 0 or j - last_attempt >= retry)
+                due = terminal or bool(every and j % every == 0) or suspected
+                verification = recover(j, y, terminal=terminal) if due else None
+                checkpoint(j, basis_rank, model, ls_rank, ls_path, h, hn, verification)
+                if verification is not None and accepted(final):
+                    status = 'actual_target_met'
+                    del w
+                    break
+                if terminal:
+                    status = 'breakdown' if breakdown else ('iteration_limit' if j == c['maxit'] else 'time_limit')
+                    del w
+                    break
+                with phase('orthogonalization'):
+                    v = engine.scaled(w, 1. / hn)
+                del w
+            if pending is not None and checked_step != pending[0]:
+                j, y, basis_rank, model, ls_rank, ls_path, h, hn = pending
+                verification = recover(j, y, terminal=True)
+                checkpoint(j, basis_rank, model, ls_rank, ls_path, h, hn, verification,
+                           event='final_validation')
+                if accepted(final):
+                    status = 'actual_target_met'
+    except (MemoryError, RuntimeError, ValueError, FloatingPointError, OSError, la.LinAlgError) as exc:
+        failure = f'{type(exc).__name__}: {exc}'
+        status = 'resource_limit' if isinstance(exc, MemoryError) else 'error'
+        if isinstance(exc, MemoryError):
+            memory_failure = getattr(exc, 'evidence', dict(reason='allocator_failure', **memory_snapshot()))
+    finally:
+        try:
+            close_stream()
+        except (MemoryError, RuntimeError, OSError) as exc:
+            failure = (failure + '; ' if failure else '') + f'STTA cleanup: {type(exc).__name__}: {exc}'
+            status = 'resource_limit' if isinstance(exc, MemoryError) else 'error'
+    stream_stats = stream.statistics() if stream is not None else None
+    if stream_stats is not None:
+        stream_stats['resident_bytes_after_close'] = stream.storage_bytes
+        stream_stats['closed'] = stream._closed
+    numerical_rounding = engine.stats() if engine is not None else None
+    if numerical_rounding is not None:
+        numerical_rounding['solution_recovery'] = stream_stats
+    summary = dict(
+        method=METHOD, seed=int(c['seed']), status=status, failure=failure, iterations=steps,
+        algorithm_seconds=elapsed(), returned_solution_iteration=checked_step,
+        returned_correction_dimension=checked_step,
+        final_iteration_verified=bool(final is not None and checked_step == steps),
+        actual_accuracy_target_met=bool(final is not None and accepted(final)),
+        final_metrics=final, peak_basis_rank=peak_rank, rank_cap=int(c['rank_cap']),
+        actual_error_evaluations=checks, solution_recoveries=recoveries,
+        actual_check_every=int(c.get('actual_check_every', 0)),
+        actual_check_retry_steps=int(c.get('actual_check_retry_steps', 10)),
+        maxit_semantics='arnoldi_steps', phase_seconds=phase_seconds,
+        outer_sketch=dict(sketch.metadata) if sketch is not None else None,
+        statistics=numerical_rounding, incomplete_orthogonalization_window=1,
+        stta_enabled=True, kr_adaptive_enabled=False, restarting=False,
+        whitening=False, operator_reuse=False, preconditioner='none',
+        paper_path=dict(untruncated_Av_before_sketch=True,
+                        untruncated_Av_before_inner_product=True,
+                        true_TT_inner_products=True, local_orthogonalization='direct_ell1_subtract_then_round',
+                        local_rounds_per_Arnoldi_step=1, initial_rank_cap_round=initial_rounding,
+                        final_solution_recovery='fixed_two_sided_Gaussian_TT_STTA',
+                        small_least_squares='reduced_QR_then_triangular_solve',
+                        rank_revealing_QR_fallbacks=ls_fallbacks,
+                        rounding_tolerance=float(c['round_eps']),
+                        source_algorithm='Bucci-Palitta-Robol Algorithm 3.3, Remark 3.2; Drazin adaptation'),
+        system='Index-one DGMRES: V from K(A, A b), min ||S A b-S A^2 V y||, x=V y.',
+        global_matrix_formed=False,
+        memory_diagnostics=dict(failure=memory_failure,
+                                guard_statistics=c.get('_memory_stats', {}), final=memory_snapshot()),
+        timing='Includes KR/STTA setup, operator applications, TT orthogonalization, disk sample I/O, LS, recovery, cache cleanup and actual error checks; common problem assembly excluded.')
+    return dict(summary=summary, history=history, solution=x)

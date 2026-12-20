@@ -1,0 +1,74 @@
+{
+  "experiment": "Neumann storage and order scaling",
+  "phase": "smoke",
+  "cases": [
+    {
+      "n": 6,
+      "order": 3,
+      "N": 216,
+      "method": "dgmres",
+      "seed": 0,
+      "problem_seed": 1729,
+      "index": 1,
+      "cp_rank": 4
+    },
+    {
+      "n": 6,
+      "order": 3,
+      "N": 216,
+      "method": "tt_dgmres",
+      "seed": 0,
+      "problem_seed": 1729,
+      "index": 1,
+      "cp_rank": 4
+    },
+    {
+      "n": 6,
+      "order": 3,
+      "N": 216,
+      "method": "tt_sdgmres",
+      "seed": 0,
+      "problem_seed": 1729,
+      "index": 1,
+      "cp_rank": 4
+    }
+  ],
+  "settings": {
+    "m": 40,
+    "max_cycles": 20,
+    "window": 2,
+    "tol": 1e-08,
+    "eps_basis": 1e-12,
+    "eps_solution": 1e-12,
+    "eps_initial": 1e-14,
+    "sketch_rows": 256,
+    "sketch_rank": 16,
+    "record_true_each_step": false,
+    "time_limit_seconds": 1200
+  },
+  "planned_runs": 3,
+  "sources": {
+    "problem.py": "3426dc817246e497c7bbec7698c9cf399571cc629ac88ebe67633274c93144e3",
+    "solver.py": "39e854e9b3195bd4a52f008bbb9732a02f66eba6908872eae547b9e62d298661",
+    "tt_ops.py": "93201ded63ec91b22b2f5345c2d4ce45c44776f2902b08e3cbead0ad721a3061",
+    "run_experiment.py": "d6b6e41ec9b84b2f6f67599ba40b3808ed89cb482e3f6732703b5615151772f6",
+    "plot_results.py": "66179a881ce0c74fbb76c4aaa52a97f41788338f7748f04e6e4bc0ee956815e1"
+  },
+  "residual": "norm(A(b-Ax))/norm(Ab)",
+  "solution_error": "norm(x-x_D)/norm(x_D)",
+  "memory_budget_fraction": 0.6,
+  "full_vector_budget_estimate": "8*N*(m+a+1+12); checked against 60% of GPU capacity",
+  "timing_scope": "synchronized complete solver call, including initialization, restart and true residual certification; excludes construction, warmup and final solution-error evaluation",
+  "memory_scope": "PyTorch peak allocated bytes during the solver call, including method-specific inputs; not total driver memory or CPU RAM",
+  "residual_recording": "true residual at solver checks; no per-step diagnostic reconstruction",
+  "seeds_scope": "three sketch seeds, not repeated timing confidence intervals",
+  "environment": {
+    "device": "cpu",
+    "torch": "2.7.0+cpu",
+    "python": "3.9.13 (main, Aug 25 2022, 23:51:50) [MSC v.1916 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "dtype": "float64",
+    "cpu_threads": 2
+  },
+  "formal_execution_started": false
+}

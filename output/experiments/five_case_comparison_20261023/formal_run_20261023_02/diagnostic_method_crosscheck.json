@@ -1,0 +1,343 @@
+{
+  "run_directory": ".\\output\\experiments\\five_case_comparison_20261023\\formal_run_20261023_02",
+  "compared_saved_solutions": 4,
+  "old_reference": "recorded terminal from original untruncated TT diagnostic; not recomputed",
+  "solver_executed": false,
+  "diagnostic_overrides": {
+    "diagnostic_backend": "dense_matrix_free"
+  },
+  "relative_tolerance": 1e-06,
+  "absolute_tolerance": 1e-18,
+  "elapsed_seconds": 3.3573232999999996,
+  "all_pass": true,
+  "records": [
+    {
+      "case": "neumann",
+      "method": "tt_dgmres",
+      "returned_iteration": 46,
+      "old_record_sha256": "49485d056806fd40a5a448c943a482ac3bd79b7baa058b850cd79ea1ba4756c7",
+      "solution_sha256": "cb94087c81865d3a278d1ec725ebeefa6b52006db2428808f38e19300b680cef",
+      "new_diagnostic_metadata": {
+        "metric": "transformed_normwise_backward_error_frobenius",
+        "definition": "norm(A^a b - A^(a+1) x)/(norm(A^(a+1),'fro')*norm(x)+norm(A^a b))",
+        "norm_evaluation": "dense vectors; matrix-free original MPO actions without truncation",
+        "diagnostic_backend_requested": "dense_matrix_free",
+        "diagnostic_backend": "dense_matrix_free",
+        "diagnostic_backend_selection_reason": "within_entry_and_memory_limits",
+        "diagnostic_dense_max_entries": 4000000,
+        "diagnostic_dense_budget_bytes": 536870912,
+        "diagnostic_dense_predicted_bytes": 334434816,
+        "diagnostic_dense_memory_scope": "explicit dense vectors, contractions, GEMM outputs and permutation copies; excludes stored TT/MPO cores, allocator overhead and BLAS-internal packing",
+        "diagnostic_dense_operator_policy": "repeated original A actions; no global matrix or powered dense operator",
+        "diagnostic_power_budget_bytes": 268435456,
+        "operator_frobenius_norm": 829.8240777417822,
+        "transformed_operator_frobenius_norm": 461.8728179921394,
+        "b_norm": 0.30227979325075754,
+        "transformed_rhs_norm": 0.10419891364805808,
+        "setup_seconds": 0.03675150000000027
+      },
+      "new_diagnostic_seconds": 0.5103583999999994,
+      "actual_diagnostic_backend": "dense_matrix_free",
+      "actual_diagnostic_backend_selection_reason": "within_entry_and_memory_limits",
+      "actual_diagnostic_dense_predicted_bytes": 334434816,
+      "comparisons": {
+        "backward_error": {
+          "old_recorded_terminal": 4.732882552750711e-10,
+          "new_dense_matrix_free": 4.732882552704226e-10,
+          "absolute_difference": 4.648444849818308e-21,
+          "relative_difference": 9.821593496159485e-12,
+          "within_tolerance": true
+        },
+        "original_backward_error": {
+          "old_recorded_terminal": 0.00012046766936547349,
+          "new_dense_matrix_free": 0.00012046766936547126,
+          "absolute_difference": 2.222614453595284e-18,
+          "relative_difference": 1.844988340276046e-14,
+          "within_tolerance": true
+        },
+        "transformed_residual_norm": {
+          "old_recorded_terminal": 2.1864089465543475e-07,
+          "new_dense_matrix_free": 2.1864089465328958e-07,
+          "absolute_difference": 2.145163878480719e-18,
+          "relative_difference": 9.811357028434099e-12,
+          "within_tolerance": true
+        },
+        "original_residual_norm": {
+          "old_recorded_terminal": 0.10000000273896574,
+          "new_dense_matrix_free": 0.10000000273896491,
+          "absolute_difference": 8.326672684688674e-16,
+          "relative_difference": 8.326672456623968e-15,
+          "within_tolerance": true
+        },
+        "transformed_relative_residual": {
+          "old_recorded_terminal": 2.098303014884738e-06,
+          "new_dense_matrix_free": 2.0983030148641507e-06,
+          "absolute_difference": 2.058713578301577e-17,
+          "relative_difference": 9.811326408520003e-12,
+          "within_tolerance": true
+        },
+        "solution_norm": {
+          "old_recorded_terminal": 0.9999661404958016,
+          "new_dense_matrix_free": 0.9999661404958117,
+          "absolute_difference": 1.0103029524088925e-14,
+          "relative_difference": 1.0103371619242685e-14,
+          "within_tolerance": true
+        },
+        "relative_solution_error": {
+          "old_recorded_terminal": 0.0034246753997751248,
+          "new_dense_matrix_free": 0.0034246753997751195,
+          "absolute_difference": 5.204170427930421e-18,
+          "relative_difference": 1.5196098375548656e-15,
+          "within_tolerance": true
+        }
+      },
+      "all_metrics_within_tolerance": true
+    },
+    {
+      "case": "neumann",
+      "method": "sketched_standard",
+      "returned_iteration": 60,
+      "old_record_sha256": "00d9c03bf0ef2e08f9ff4063859573521ad4f964a02d64ea4aefc5681d761d3e",
+      "solution_sha256": "efbd52cea784c7bbbfdcee0794578aa068d4dd9ebd7f36fdac7f440eeb965edb",
+      "new_diagnostic_metadata": {
+        "metric": "transformed_normwise_backward_error_frobenius",
+        "definition": "norm(A^a b - A^(a+1) x)/(norm(A^(a+1),'fro')*norm(x)+norm(A^a b))",
+        "norm_evaluation": "dense vectors; matrix-free original MPO actions without truncation",
+        "diagnostic_backend_requested": "dense_matrix_free",
+        "diagnostic_backend": "dense_matrix_free",
+        "diagnostic_backend_selection_reason": "within_entry_and_memory_limits",
+        "diagnostic_dense_max_entries": 4000000,
+        "diagnostic_dense_budget_bytes": 536870912,
+        "diagnostic_dense_predicted_bytes": 334434816,
+        "diagnostic_dense_memory_scope": "explicit dense vectors, contractions, GEMM outputs and permutation copies; excludes stored TT/MPO cores, allocator overhead and BLAS-internal packing",
+        "diagnostic_dense_operator_policy": "repeated original A actions; no global matrix or powered dense operator",
+        "diagnostic_power_budget_bytes": 268435456,
+        "operator_frobenius_norm": 829.8240777417822,
+        "transformed_operator_frobenius_norm": 461.8728179921394,
+        "b_norm": 0.30227979325075754,
+        "transformed_rhs_norm": 0.10419891364805808,
+        "setup_seconds": 0.03675150000000027
+      },
+      "new_diagnostic_seconds": 0.489217,
+      "actual_diagnostic_backend": "dense_matrix_free",
+      "actual_diagnostic_backend_selection_reason": "within_entry_and_memory_limits",
+      "actual_diagnostic_dense_predicted_bytes": 334434816,
+      "comparisons": {
+        "backward_error": {
+          "old_recorded_terminal": 1.0261155786937385e-10,
+          "new_dense_matrix_free": 1.0261155788112097e-10,
+          "absolute_difference": 1.1747114996292325e-20,
+          "relative_difference": 1.1448140190256725e-10,
+          "within_tolerance": true
+        },
+        "original_backward_error": {
+          "old_recorded_terminal": 0.00012046417059573214,
+          "new_dense_matrix_free": 0.00012046417059573069,
+          "absolute_difference": 1.4501204056993622e-18,
+          "relative_difference": 1.2037773543187768e-14,
+          "within_tolerance": true
+        },
+        "transformed_residual_norm": {
+          "old_recorded_terminal": 4.7403952405206014e-08,
+          "new_dense_matrix_free": 4.7403952410633126e-08,
+          "absolute_difference": 5.427112146625713e-18,
+          "relative_difference": 1.1448649049841032e-10,
+          "within_tolerance": true
+        },
+        "original_residual_norm": {
+          "old_recorded_terminal": 0.10000000013638209,
+          "new_dense_matrix_free": 0.1000000001363814,
+          "absolute_difference": 6.938893903907228e-16,
+          "relative_difference": 6.9388938944438195e-15,
+          "within_tolerance": true
+        },
+        "transformed_relative_residual": {
+          "old_recorded_terminal": 4.5493710774487967e-07,
+          "new_dense_matrix_free": 4.5493710779696383e-07,
+          "absolute_difference": 5.2084161805785335e-17,
+          "relative_difference": 1.1448651015514252e-10,
+          "within_tolerance": true
+        },
+        "solution_norm": {
+          "old_recorded_terminal": 0.9999951681265541,
+          "new_dense_matrix_free": 0.9999951681265591,
+          "absolute_difference": 4.9960036108132044e-15,
+          "relative_difference": 4.9960277509870295e-15,
+          "within_tolerance": true
+        },
+        "relative_solution_error": {
+          "old_recorded_terminal": 0.0011223699751308084,
+          "new_dense_matrix_free": 0.0011223699751308116,
+          "absolute_difference": 3.2526065174565133e-18,
+          "relative_difference": 2.8979806922199904e-15,
+          "within_tolerance": true
+        }
+      },
+      "all_metrics_within_tolerance": true
+    },
+    {
+      "case": "neumann",
+      "method": "accelerated",
+      "returned_iteration": 60,
+      "old_record_sha256": "c26a243a064ae16f01ce8aba3232b49a1354dcd539e6b37111e33dfdaa7db142",
+      "solution_sha256": "5a3ec4a74f60e8a96b5bb41e75d27ef620734c7e6de5fde6dfd7529c9441b10a",
+      "new_diagnostic_metadata": {
+        "metric": "transformed_normwise_backward_error_frobenius",
+        "definition": "norm(A^a b - A^(a+1) x)/(norm(A^(a+1),'fro')*norm(x)+norm(A^a b))",
+        "norm_evaluation": "dense vectors; matrix-free original MPO actions without truncation",
+        "diagnostic_backend_requested": "dense_matrix_free",
+        "diagnostic_backend": "dense_matrix_free",
+        "diagnostic_backend_selection_reason": "within_entry_and_memory_limits",
+        "diagnostic_dense_max_entries": 4000000,
+        "diagnostic_dense_budget_bytes": 536870912,
+        "diagnostic_dense_predicted_bytes": 334434816,
+        "diagnostic_dense_memory_scope": "explicit dense vectors, contractions, GEMM outputs and permutation copies; excludes stored TT/MPO cores, allocator overhead and BLAS-internal packing",
+        "diagnostic_dense_operator_policy": "repeated original A actions; no global matrix or powered dense operator",
+        "diagnostic_power_budget_bytes": 268435456,
+        "operator_frobenius_norm": 829.8240777417822,
+        "transformed_operator_frobenius_norm": 461.8728179921394,
+        "b_norm": 0.30227979325075754,
+        "transformed_rhs_norm": 0.10419891364805808,
+        "setup_seconds": 0.03675150000000027
+      },
+      "new_diagnostic_seconds": 0.45508730000000064,
+      "actual_diagnostic_backend": "dense_matrix_free",
+      "actual_diagnostic_backend_selection_reason": "within_entry_and_memory_limits",
+      "actual_diagnostic_dense_predicted_bytes": 334434816,
+      "comparisons": {
+        "backward_error": {
+          "old_recorded_terminal": 5.808150017915845e-10,
+          "new_dense_matrix_free": 5.808150017930845e-10,
+          "absolute_difference": 1.4999886432883466e-21,
+          "relative_difference": 2.582558368260935e-12,
+          "within_tolerance": true
+        },
+        "original_backward_error": {
+          "old_recorded_terminal": 0.00012046834566121119,
+          "new_dense_matrix_free": 0.00012046834566121185,
+          "absolute_difference": 6.640738306473715e-19,
+          "relative_difference": 5.512434216660719e-15,
+          "within_tolerance": true
+        },
+        "transformed_residual_norm": {
+          "old_recorded_terminal": 2.683125962814527e-07,
+          "new_dense_matrix_free": 2.683125962821457e-07,
+          "absolute_difference": 6.930317695316279e-19,
+          "relative_difference": 2.582926702422335e-12,
+          "within_tolerance": true
+        },
+        "original_residual_norm": {
+          "old_recorded_terminal": 0.10000000427217302,
+          "new_dense_matrix_free": 0.10000000427217362,
+          "absolute_difference": 5.967448757360216e-16,
+          "relative_difference": 5.967448502420491e-15,
+          "within_tolerance": true
+        },
+        "transformed_relative_residual": {
+          "old_recorded_terminal": 2.575003777752467e-06,
+          "new_dense_matrix_free": 2.575003777759118e-06,
+          "absolute_difference": 6.650902701840766e-18,
+          "relative_difference": 2.5828710463663293e-12,
+          "within_tolerance": true
+        },
+        "solution_norm": {
+          "old_recorded_terminal": 0.9999605400904858,
+          "new_dense_matrix_free": 0.9999605400904863,
+          "absolute_difference": 4.440892098500626e-16,
+          "relative_difference": 4.441067342616112e-16,
+          "within_tolerance": true
+        },
+        "relative_solution_error": {
+          "old_recorded_terminal": 0.004183930202023313,
+          "new_dense_matrix_free": 0.00418393020202333,
+          "absolute_difference": 1.734723475976807e-17,
+          "relative_difference": 4.146157780399658e-15,
+          "within_tolerance": true
+        }
+      },
+      "all_metrics_within_tolerance": true
+    },
+    {
+      "case": "coupled_diffusion",
+      "method": "tt_dgmres",
+      "returned_iteration": 8,
+      "old_record_sha256": "64fa54fe20abba6ab8a66c8fb0e8306f6be2d43f32fbece66a6343df8fe8186a",
+      "solution_sha256": "a20687d23f20d98206482c241feb40e4d259fc3061a9d9ff589acadac74d3282",
+      "new_diagnostic_metadata": {
+        "metric": "transformed_normwise_backward_error_frobenius",
+        "definition": "norm(A^a b - A^(a+1) x)/(norm(A^(a+1),'fro')*norm(x)+norm(A^a b))",
+        "norm_evaluation": "dense vectors; matrix-free original MPO actions without truncation",
+        "diagnostic_backend_requested": "dense_matrix_free",
+        "diagnostic_backend": "dense_matrix_free",
+        "diagnostic_backend_selection_reason": "within_entry_and_memory_limits",
+        "diagnostic_dense_max_entries": 4000000,
+        "diagnostic_dense_budget_bytes": 536870912,
+        "diagnostic_dense_predicted_bytes": 525551616,
+        "diagnostic_dense_memory_scope": "explicit dense vectors, contractions, GEMM outputs and permutation copies; excludes stored TT/MPO cores, allocator overhead and BLAS-internal packing",
+        "diagnostic_dense_operator_policy": "repeated original A actions; no global matrix or powered dense operator",
+        "diagnostic_power_budget_bytes": 268435456,
+        "operator_frobenius_norm": 492.50911848399585,
+        "transformed_operator_frobenius_norm": 166.7545332046034,
+        "b_norm": 0.2092289601591512,
+        "transformed_rhs_norm": 0.04417263173991139,
+        "setup_seconds": 0.05783130000000014
+      },
+      "new_diagnostic_seconds": 1.2543719000000007,
+      "actual_diagnostic_backend": "dense_matrix_free",
+      "actual_diagnostic_backend_selection_reason": "within_entry_and_memory_limits",
+      "actual_diagnostic_dense_predicted_bytes": 525551616,
+      "comparisons": {
+        "backward_error": {
+          "old_recorded_terminal": 2.5048251748033453e-06,
+          "new_dense_matrix_free": 2.5048251748032945e-06,
+          "absolute_difference": 5.082197683525802e-20,
+          "relative_difference": 2.0289630328890347e-14,
+          "within_tolerance": true
+        },
+        "original_backward_error": {
+          "old_recorded_terminal": 0.00021029452783114728,
+          "new_dense_matrix_free": 0.0002102945278311468,
+          "absolute_difference": 4.87890977618477e-19,
+          "relative_difference": 2.3200364871606237e-15,
+          "within_tolerance": true
+        },
+        "transformed_residual_norm": {
+          "old_recorded_terminal": 0.0004039555761276837,
+          "new_dense_matrix_free": 0.00040395557612768105,
+          "absolute_difference": 2.656295322589486e-18,
+          "relative_difference": 6.575711488012421e-15,
+          "within_tolerance": true
+        },
+        "original_residual_norm": {
+          "old_recorded_terminal": 0.10018266888418664,
+          "new_dense_matrix_free": 0.10018266888418778,
+          "absolute_difference": 1.1379786002407855e-15,
+          "relative_difference": 1.1359036577038226e-14,
+          "within_tolerance": true
+        },
+        "transformed_relative_residual": {
+          "old_recorded_terminal": 0.009144928889593347,
+          "new_dense_matrix_free": 0.009144928889593286,
+          "absolute_difference": 6.071532165918825e-17,
+          "relative_difference": 6.639233874008627e-15,
+          "within_tolerance": true
+        },
+        "solution_norm": {
+          "old_recorded_terminal": 0.9668510383489575,
+          "new_dense_matrix_free": 0.9668510383489707,
+          "absolute_difference": 1.3211653993039363e-14,
+          "relative_difference": 1.3664622024505694e-14,
+          "within_tolerance": true
+        },
+        "relative_solution_error": {
+          "old_recorded_terminal": 0.14261239596618802,
+          "new_dense_matrix_free": 0.14261239596618616,
+          "absolute_difference": 1.8596235662471372e-15,
+          "relative_difference": 1.3039704954455961e-14,
+          "within_tolerance": true
+        }
+      },
+      "all_metrics_within_tolerance": true
+    }
+  ]
+}

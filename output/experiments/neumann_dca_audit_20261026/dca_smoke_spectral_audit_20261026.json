@@ -1,0 +1,253 @@
+{
+  "passed": true,
+  "n": 16,
+  "d": 3,
+  "global_dense_matrix_formed": false,
+  "production_TT_solve_run": false,
+  "audit_script_sha256": "5e19df15a82b6413a53d57f164ea3b44457bd59c801d8b5bfddb55d526f5f314",
+  "source_hashes": {
+    "paper_pdf": "d0886536b93615daa0688b46b973b867ba3bbf883214ff0056f5a8fb381c2ff6",
+    "dca_solver_current": "0593d3554af0e9cd4ca5336bd98c833ed012fb384266a3d805a2412932c8f7a6",
+    "n16_inputs": "c0d063a1c907f072333d2e68bd5cb9662d4213ae56b66d392dbc603bb86d9c00"
+  },
+  "arithmetic": "float64; independent polynomial evaluation; no high-precision claim",
+  "float64_mantissa_bits": 52,
+  "platform_longdouble_mantissa_bits": 52,
+  "b_constant_coefficient": 0.1,
+  "source_run": ".\\output\\experiments\\neumann_three_method_comparison_20261026\\trajectory_smoke_01\\dca_cap_40",
+  "spectral_parameters": {
+    "lower": 0.0032024532661282584,
+    "upper": 0.9903926402016153
+  },
+  "matched_saved_TT_endpoints": [
+    {
+      "updates": 20,
+      "TT_rho_D": 312.8417046332654,
+      "oracle_rho_D": 312.84170463326603,
+      "TT_rho_G": 240.47048155266512,
+      "oracle_rho_G": 240.4704815526651,
+      "rho_D_relative_difference": 1.9987028526196033e-15,
+      "rho_G_relative_difference": 1.1819209262979503e-16
+    },
+    {
+      "updates": 40,
+      "TT_rho_D": 57.20762471371351,
+      "oracle_rho_D": 57.207624713713656,
+      "TT_rho_G": 44.000625193250286,
+      "oracle_rho_G": 44.0006251932505,
+      "rho_D_relative_difference": 2.6082882352892354e-15,
+      "rho_G_relative_difference": 4.844540726224233e-15
+    }
+  ],
+  "independent_DCT_of_saved_solutions": [
+    {
+      "updates": 20,
+      "source_run": ".\\output\\experiments\\neumann_three_method_comparison_20261026\\trajectory_smoke_01\\dca_cap_20",
+      "source_manifest_sha256": "04b79d84a1f467dcba9179d5821992e488a50efed68c6db9140f511cc4320307",
+      "execution_solver_sha256": "0593d3554af0e9cd4ca5336bd98c833ed012fb384266a3d805a2412932c8f7a6",
+      "execution_solver_snapshot_sha256": "0593d3554af0e9cd4ca5336bd98c833ed012fb384266a3d805a2412932c8f7a6",
+      "current_solver_sha256": "0593d3554af0e9cd4ca5336bd98c833ed012fb384266a3d805a2412932c8f7a6",
+      "saved_inputs_sha256": "c0d063a1c907f072333d2e68bd5cb9662d4213ae56b66d392dbc603bb86d9c00",
+      "saved_solution_sha256": "be21173c8feb1e6d0c1ccabef8bab2ee82675464c5bdd137ebe02050e9b4866c",
+      "direct_DCT_rho_D": 312.84170463326524,
+      "direct_DCT_rho_G": 240.47048155266518,
+      "direct_DCT_Drazin_relative_error": 137.81851763238666,
+      "constant_component": 8.817651514315415e-12,
+      "saved_rho_D": 312.8417046332654,
+      "saved_rho_G": 240.47048155266512,
+      "saved_Drazin_error": 137.81851763238674,
+      "returned_TT_vs_float64_spectral_polynomial_relative_error": 2.0238903355968613e-11
+    },
+    {
+      "updates": 40,
+      "source_run": ".\\output\\experiments\\neumann_three_method_comparison_20261026\\trajectory_smoke_01\\dca_cap_40",
+      "source_manifest_sha256": "2950924201a0f208ae111632dce617c01b1bf698d0489e3744c8e7f531734864",
+      "execution_solver_sha256": "0593d3554af0e9cd4ca5336bd98c833ed012fb384266a3d805a2412932c8f7a6",
+      "execution_solver_snapshot_sha256": "0593d3554af0e9cd4ca5336bd98c833ed012fb384266a3d805a2412932c8f7a6",
+      "current_solver_sha256": "0593d3554af0e9cd4ca5336bd98c833ed012fb384266a3d805a2412932c8f7a6",
+      "saved_inputs_sha256": "c0d063a1c907f072333d2e68bd5cb9662d4213ae56b66d392dbc603bb86d9c00",
+      "saved_solution_sha256": "d7432b32ab42c49fc7ac38172063df1741dec04d35494b971c3f2b0442adba71",
+      "direct_DCT_rho_D": 57.20762471371348,
+      "direct_DCT_rho_G": 44.000625193250286,
+      "direct_DCT_Drazin_relative_error": 25.263154042229505,
+      "constant_component": 3.344954781203935e-11,
+      "saved_rho_D": 57.20762471371351,
+      "saved_rho_G": 44.000625193250286,
+      "saved_Drazin_error": 25.263154042229527,
+      "returned_TT_vs_float64_spectral_polynomial_relative_error": 4.429771645067096e-11
+    },
+    {
+      "updates": 280,
+      "source_run": ".\\output\\experiments\\neumann_three_method_comparison_20261026\\pipeline_n16d3_02",
+      "source_manifest_sha256": "6fce879abbadd8626719a04addfd1ad9abc3f2eec33938f8eb906fc80cbc307b",
+      "execution_solver_sha256": "0593d3554af0e9cd4ca5336bd98c833ed012fb384266a3d805a2412932c8f7a6",
+      "execution_solver_snapshot_sha256": "0593d3554af0e9cd4ca5336bd98c833ed012fb384266a3d805a2412932c8f7a6",
+      "current_solver_sha256": "0593d3554af0e9cd4ca5336bd98c833ed012fb384266a3d805a2412932c8f7a6",
+      "saved_inputs_sha256": "c0d063a1c907f072333d2e68bd5cb9662d4213ae56b66d392dbc603bb86d9c00",
+      "saved_solution_sha256": "624b0fa9909ccaf2dbf11889d1ad52d5e405a9db6cf4e247544cb0168b05e66c",
+      "direct_DCT_rho_D": 5.733601518258364e-10,
+      "direct_DCT_rho_G": 4.3374875155466265e-09,
+      "direct_DCT_Drazin_relative_error": 1.3681603431537733e-09,
+      "constant_component": 1.3477184141485435e-09,
+      "saved_rho_D": 5.733601660073466e-10,
+      "saved_rho_G": 4.33748772288551e-09,
+      "saved_Drazin_error": 1.3681602233321766e-09,
+      "returned_TT_vs_float64_spectral_polynomial_relative_error": 1.3540919499993974e-09
+    }
+  ],
+  "scalar_partial_sum_history": [
+    {
+      "arithmetic": "float64",
+      "updates": 1,
+      "rho_D": 1096.6098403078815,
+      "rho_G": 800.8619389698677,
+      "Drazin_error": 423.0907048234128,
+      "exact_target_norm": 1.0000000000000004
+    },
+    {
+      "arithmetic": "float64",
+      "updates": 2,
+      "rho_D": 651.6072355053402,
+      "rho_G": 569.7237501986903,
+      "Drazin_error": 401.9737931717405,
+      "exact_target_norm": 1.0000000000000004
+    },
+    {
+      "arithmetic": "float64",
+      "updates": 5,
+      "rho_D": 925.916857729512,
+      "rho_G": 715.730173488005,
+      "Drazin_error": 403.27386744813293,
+      "exact_target_norm": 1.0000000000000004
+    },
+    {
+      "arithmetic": "float64",
+      "updates": 10,
+      "rho_D": 654.87017385669,
+      "rho_G": 502.77750289620104,
+      "Drazin_error": 285.4247342610959,
+      "exact_target_norm": 1.0000000000000004
+    },
+    {
+      "arithmetic": "float64",
+      "updates": 20,
+      "rho_D": 312.84170463326603,
+      "rho_G": 240.4704815526651,
+      "Drazin_error": 137.81851763238657,
+      "exact_target_norm": 1.0000000000000004
+    },
+    {
+      "arithmetic": "float64",
+      "updates": 40,
+      "rho_D": 57.207624713713656,
+      "rho_G": 44.0006251932505,
+      "Drazin_error": 25.263154042229772,
+      "exact_target_norm": 1.0000000000000004
+    },
+    {
+      "arithmetic": "float64",
+      "updates": 60,
+      "rho_D": 8.29496668020358,
+      "rho_G": 6.400608581687495,
+      "Drazin_error": 3.6858831932289235,
+      "exact_target_norm": 1.0000000000000004
+    },
+    {
+      "arithmetic": "float64",
+      "updates": 80,
+      "rho_D": 1.1055028403869818,
+      "rho_G": 0.8589434525586549,
+      "Drazin_error": 0.4942803315483317,
+      "exact_target_norm": 1.0000000000000004
+    },
+    {
+      "arithmetic": "float64",
+      "updates": 100,
+      "rho_D": 0.13231899862837856,
+      "rho_G": 0.09962145274335558,
+      "Drazin_error": 0.0561102900280992,
+      "exact_target_norm": 1.0000000000000004
+    },
+    {
+      "arithmetic": "float64",
+      "updates": 120,
+      "rho_D": 0.015770697100609975,
+      "rho_G": 0.012206451346887243,
+      "Drazin_error": 0.0070126832194976575,
+      "exact_target_norm": 1.0000000000000004
+    },
+    {
+      "arithmetic": "float64",
+      "updates": 160,
+      "rho_D": 0.0002330039059843176,
+      "rho_G": 0.00017992636585144876,
+      "Drazin_error": 0.00010342121944159724,
+      "exact_target_norm": 1.0000000000000004
+    },
+    {
+      "arithmetic": "float64",
+      "updates": 200,
+      "rho_D": 3.1823059785037647e-06,
+      "rho_G": 2.460038990300251e-06,
+      "Drazin_error": 1.3869676877002578e-06,
+      "exact_target_norm": 1.0000000000000004
+    },
+    {
+      "arithmetic": "float64",
+      "updates": 240,
+      "rho_D": 3.7249219986753274e-08,
+      "rho_G": 2.8889908335079236e-08,
+      "Drazin_error": 1.6726620355817378e-08,
+      "exact_target_norm": 1.0000000000000004
+    },
+    {
+      "arithmetic": "float64",
+      "updates": 260,
+      "rho_D": 4.233859042767678e-09,
+      "rho_G": 3.267874835334524e-09,
+      "Drazin_error": 1.8887107122577806e-09,
+      "exact_target_norm": 1.0000000000000004
+    },
+    {
+      "arithmetic": "float64",
+      "updates": 280,
+      "rho_D": 4.6050748324082694e-10,
+      "rho_G": 3.578895038700057e-10,
+      "Drazin_error": 2.0397636612030935e-10,
+      "exact_target_norm": 1.0000000000000004
+    },
+    {
+      "arithmetic": "float64",
+      "updates": 300,
+      "rho_D": 5.4884100165887767e-11,
+      "rho_G": 4.288211695466665e-11,
+      "Drazin_error": 2.420619714942481e-11,
+      "exact_target_norm": 1.0000000000000004
+    },
+    {
+      "arithmetic": "float64",
+      "updates": 400,
+      "rho_D": 5.512211461370533e-13,
+      "rho_G": 4.461620938601816e-13,
+      "Drazin_error": 2.8143479941943365e-13,
+      "exact_target_norm": 1.0000000000000004
+    },
+    {
+      "arithmetic": "float64",
+      "updates": 600,
+      "rho_D": 5.512929325327021e-13,
+      "rho_G": 4.462516673025485e-13,
+      "Drazin_error": 2.8148580956988454e-13,
+      "exact_target_norm": 1.0000000000000004
+    },
+    {
+      "arithmetic": "float64",
+      "updates": 900,
+      "rho_D": 5.512929325327021e-13,
+      "rho_G": 4.462516673025485e-13,
+      "Drazin_error": 2.8148580956988454e-13,
+      "exact_target_norm": 1.0000000000000004
+    }
+  ],
+  "interpretation": "The saved 20/40-update large residuals are independently reproduced by exact DCA polynomial partial sums. They are startup transients, not evidence of an index/coefficient implementation error."
+}

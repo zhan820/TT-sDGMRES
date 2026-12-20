@@ -1,0 +1,254 @@
+[
+  {
+    "d": 3,
+    "iteration": 1,
+    "quantity": "rho_alg",
+    "archived": 0.49665640809815054,
+    "rerun": 0.49665640809815015,
+    "absolute_difference": 3.885780586188048e-16,
+    "relative_difference": 7.823880902026194e-16
+  },
+  {
+    "d": 3,
+    "iteration": 2,
+    "quantity": "rho_alg",
+    "archived": 0.24118089193927697,
+    "rerun": 0.24118089193927697,
+    "absolute_difference": 0.0,
+    "relative_difference": 0.0
+  },
+  {
+    "d": 3,
+    "iteration": 3,
+    "quantity": "rho_alg",
+    "archived": 0.10871570102082682,
+    "rerun": 0.10871570102082653,
+    "absolute_difference": 2.914335439641036e-16,
+    "relative_difference": 2.680694152064321e-15
+  },
+  {
+    "d": 3,
+    "iteration": 4,
+    "quantity": "rho_alg",
+    "archived": 0.06017288514057491,
+    "rerun": 0.06017288514057412,
+    "absolute_difference": 7.91033905045424e-16,
+    "relative_difference": 1.3146019227720651e-14
+  },
+  {
+    "d": 3,
+    "iteration": 5,
+    "quantity": "rho_alg",
+    "archived": 0.03576828245746153,
+    "rerun": 0.03576828245746137,
+    "absolute_difference": 1.5959455978986625e-16,
+    "relative_difference": 4.461901685653168e-15
+  },
+  {
+    "d": 3,
+    "iteration": 5,
+    "quantity": "rho_sketch_recovered",
+    "archived": 0.03576828245746152,
+    "rerun": 0.03576828245746088,
+    "absolute_difference": 6.38378239159465e-16,
+    "relative_difference": 1.784760674261268e-14
+  },
+  {
+    "d": 3,
+    "iteration": 5,
+    "quantity": "rho_true",
+    "archived": 0.03623361213384611,
+    "rerun": 0.036233612133845704,
+    "absolute_difference": 4.0939474033052647e-16,
+    "relative_difference": 1.1298755940153908e-14
+  },
+  {
+    "d": 5,
+    "iteration": 1,
+    "quantity": "rho_alg",
+    "archived": 0.5792504088338885,
+    "rerun": 0.5792504088338889,
+    "absolute_difference": 4.440892098500626e-16,
+    "relative_difference": 7.666618841824832e-16
+  },
+  {
+    "d": 5,
+    "iteration": 2,
+    "quantity": "rho_alg",
+    "archived": 0.2471164498865955,
+    "rerun": 0.2471164498865951,
+    "absolute_difference": 4.163336342344337e-16,
+    "relative_difference": 1.6847669769677164e-15
+  },
+  {
+    "d": 5,
+    "iteration": 3,
+    "quantity": "rho_alg",
+    "archived": 0.1396087846626066,
+    "rerun": 0.1396087846626072,
+    "absolute_difference": 6.106226635438361e-16,
+    "relative_difference": 4.373812615155497e-15
+  },
+  {
+    "d": 5,
+    "iteration": 4,
+    "quantity": "rho_alg",
+    "archived": 0.09667825063206084,
+    "rerun": 0.09667825063206116,
+    "absolute_difference": 3.191891195797325e-16,
+    "relative_difference": 3.3015607698002934e-15
+  },
+  {
+    "d": 5,
+    "iteration": 5,
+    "quantity": "rho_alg",
+    "archived": 0.052613040237734464,
+    "rerun": 0.05261304023773413,
+    "absolute_difference": 3.3306690738754696e-16,
+    "relative_difference": 6.330501067464809e-15
+  },
+  {
+    "d": 5,
+    "iteration": 5,
+    "quantity": "rho_sketch_recovered",
+    "archived": 0.05255557810588292,
+    "rerun": 0.05255557810588039,
+    "absolute_difference": 2.525757381022231e-15,
+    "relative_difference": 4.80587878975211e-14
+  },
+  {
+    "d": 5,
+    "iteration": 5,
+    "quantity": "rho_true",
+    "archived": 0.04662375550357127,
+    "rerun": 0.04662375550357189,
+    "absolute_difference": 6.175615574477433e-16,
+    "relative_difference": 1.3245641642926845e-14
+  },
+  {
+    "d": 7,
+    "iteration": 1,
+    "quantity": "rho_alg",
+    "archived": 0.3895811369429712,
+    "rerun": 0.3895811369429705,
+    "absolute_difference": 7.216449660063518e-16,
+    "relative_difference": 1.852361158112205e-15
+  },
+  {
+    "d": 7,
+    "iteration": 2,
+    "quantity": "rho_alg",
+    "archived": 0.1812783311857708,
+    "rerun": 0.18127833118576928,
+    "absolute_difference": 1.5265566588595902e-15,
+    "relative_difference": 8.421065269489944e-15
+  },
+  {
+    "d": 7,
+    "iteration": 3,
+    "quantity": "rho_alg",
+    "archived": 0.10077599779439451,
+    "rerun": 0.10077599779439289,
+    "absolute_difference": 1.6237011735142914e-15,
+    "relative_difference": 1.6111983101640963e-14
+  },
+  {
+    "d": 7,
+    "iteration": 4,
+    "quantity": "rho_alg",
+    "archived": 0.055454591983163784,
+    "rerun": 0.05545459198316223,
+    "absolute_difference": 1.5543122344752192e-15,
+    "relative_difference": 2.802855776032243e-14
+  },
+  {
+    "d": 7,
+    "iteration": 5,
+    "quantity": "rho_alg",
+    "archived": 0.02710406570916966,
+    "rerun": 0.02710406570916768,
+    "absolute_difference": 1.9810542095655137e-15,
+    "relative_difference": 7.309066583672343e-14
+  },
+  {
+    "d": 7,
+    "iteration": 5,
+    "quantity": "rho_sketch_recovered",
+    "archived": 0.0270921833959566,
+    "rerun": 0.027092183395950833,
+    "absolute_difference": 5.766220834146907e-15,
+    "relative_difference": 2.1283706631808393e-13
+  },
+  {
+    "d": 7,
+    "iteration": 5,
+    "quantity": "rho_true",
+    "archived": 0.038388758039281316,
+    "rerun": 0.03838875803928374,
+    "absolute_difference": 2.4216739724636227e-15,
+    "relative_difference": 6.308289447618086e-14
+  },
+  {
+    "d": 9,
+    "iteration": 1,
+    "quantity": "rho_alg",
+    "archived": 0.6523116865366466,
+    "rerun": 0.6523116865366466,
+    "absolute_difference": 0.0,
+    "relative_difference": 0.0
+  },
+  {
+    "d": 9,
+    "iteration": 2,
+    "quantity": "rho_alg",
+    "archived": 0.27969641970534126,
+    "rerun": 0.2796964197053511,
+    "absolute_difference": 9.825473767932635e-15,
+    "relative_difference": 3.5129065213933456e-14
+  },
+  {
+    "d": 9,
+    "iteration": 3,
+    "quantity": "rho_alg",
+    "archived": 0.1629966560866953,
+    "rerun": 0.16299665608670402,
+    "absolute_difference": 8.715250743307479e-15,
+    "relative_difference": 5.3468892875151846e-14
+  },
+  {
+    "d": 9,
+    "iteration": 4,
+    "quantity": "rho_alg",
+    "archived": 0.08864302168646618,
+    "rerun": 0.0886430216864694,
+    "absolute_difference": 3.219646771412954e-15,
+    "relative_difference": 3.6321491643199733e-14
+  },
+  {
+    "d": 9,
+    "iteration": 5,
+    "quantity": "rho_alg",
+    "archived": 0.045887443988968955,
+    "rerun": 0.0458874439889727,
+    "absolute_difference": 3.747002708109903e-15,
+    "relative_difference": 8.165638314940049e-14
+  },
+  {
+    "d": 9,
+    "iteration": 5,
+    "quantity": "rho_sketch_recovered",
+    "archived": 0.045923236823772494,
+    "rerun": 0.04592323682378365,
+    "absolute_difference": 1.1157741397482823e-14,
+    "relative_difference": 2.429650470915181e-13
+  },
+  {
+    "d": 9,
+    "iteration": 5,
+    "quantity": "rho_true",
+    "archived": 0.039533149612019064,
+    "rerun": 0.039533149612030374,
+    "absolute_difference": 1.1310397063368782e-14,
+    "relative_difference": 2.8609906304885304e-13
+  }
+]

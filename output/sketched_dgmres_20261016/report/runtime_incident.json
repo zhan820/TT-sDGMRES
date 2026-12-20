@@ -1,0 +1,31 @@
+{
+  "type": "verified_windows_standby_hibernate_interruption",
+  "affected_batch": "formal_budget300",
+  "affected_run": "sketched__seed17",
+  "observed_iteration_20_seconds": 9.5,
+  "observed_iteration_21_seconds": 930.36,
+  "status": "time_limit",
+  "evidence": [
+    {
+      "local_time": "2026-10-16T13:55:52.5781412+08:00",
+      "provider": "Microsoft-Windows-Kernel-Power",
+      "id": 506,
+      "reason": "Lid: entering modern standby"
+    },
+    {
+      "local_time": "2026-10-16T14:11:28.9277954+08:00",
+      "provider": "Microsoft-Windows-Kernel-Power",
+      "id": 42,
+      "reason": "Hibernate from Sleep - Standby Battery Budget Exceeded"
+    },
+    {
+      "local_time": "2026-10-16T14:28:20.5424394+08:00",
+      "provider": "Microsoft-Windows-Power-Troubleshooter",
+      "id": 1,
+      "reason": "System resumed from low power",
+      "sleep_time_utc": "2026-10-16T06:11:19.872217400Z",
+      "wake_time_utc": "2026-10-16T06:28:19.997798300Z"
+    }
+  ],
+  "decision": "Retain the entire interrupted batch as supplementary provenance; rerun all three seeds with identical parameters in final_awake, not only the interrupted seed. Use final_awake as primary timing batch. Original baseline completed before the recorded standby interval."
+}

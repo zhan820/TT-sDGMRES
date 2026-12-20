@@ -4,6 +4,10 @@ Source code, experimental data and figures for *TT-DGMRES with Randomized Sketch
 
 Start with the [experiment index](EXPERIMENTS.md) to find the inputs and scripts for each of the paper’s 16 figures and 13 tables. The numbering follows the English manuscript. [Browse the figures](figures/) or [open the measurements](output/experiments/tt_m7_comparison_20261114/).
 
+## Exploratory experiments
+
+The [exploratory archive](exploratory/README.md) links the earlier comparisons, parameter sweeps, control experiments and incomplete runs to their code and measurements. The [file inventory](exploratory/inventory.csv) and [optional numerical arrays](https://github.com/zhan820/TT-sDGMRES/releases/tag/exploratory-data) include the larger solution tensors and checkpoints. Reproducing the paper figures requires only this repository.
+
 ## Formal verification
 
 The [Lean 4 project](formal/TTsDGMRES/) contains the proof of Theorem 3.1 for both BTTS embedding conditions (3.7a) and (3.7b). See the [verification instructions](formal/TTsDGMRES/README.md#reproduce-the-verification) and [axiom audit](formal/TTsDGMRES/Audit.lean).
@@ -27,7 +31,7 @@ The [solver sources](solver/sources/) include the fixed benchmark implementation
 For new measurements, use a separate checkout and an environment with a PyTorch build for the intended CPU or GPU. Install the remaining packages with `python -m pip install -r requirements.txt`. Some drivers check the device, reuse completed runs or write to the archived result directories. The timing records are specific to their hardware. Use the index to identify the matched runs.
 
 - **CPU**. The original local comparison uses Windows PowerShell to record the processor. The projection and restart checks use NumPy and SciPy. The AMEn comparison uses the bundled TorchTT backend. The index identifies the entry points.
-- **GPU**. The data folders contain eight input notebooks with embedded solver code. The saved measurements are in JSON and CSV files alongside them. The notebooks retain the original cell sources and have their execution outputs and account metadata removed.
+- **GPU**. The paper experiments include eight input notebooks with embedded solver code. The saved measurements are in JSON and CSV files alongside them. The notebooks retain the original cell sources and have their execution outputs and account metadata removed.
 - **Additional Colab cells**. Run `python prepare_notebooks.py` to export the seven-dimensional Neumann comparison, the paired TT baseline, the full-vector rank control and the seven-state overflow experiment at routing probability 0.05 to `generated/notebooks/`. This step only creates notebooks. Running their cells launches numerical experiments.
 
 ## Provenance

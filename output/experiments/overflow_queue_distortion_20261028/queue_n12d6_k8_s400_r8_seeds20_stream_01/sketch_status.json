@@ -1,0 +1,442 @@
+[
+  {
+    "rows": 400,
+    "seed": 0,
+    "method": "kr",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 0,
+    "method": "otts_R8",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 1,
+    "method": "kr",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 1,
+    "method": "otts_R8",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 2,
+    "method": "kr",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 2,
+    "method": "otts_R8",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 3,
+    "method": "kr",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 3,
+    "method": "otts_R8",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 4,
+    "method": "kr",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 4,
+    "method": "otts_R8",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 5,
+    "method": "kr",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 5,
+    "method": "otts_R8",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 6,
+    "method": "kr",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 6,
+    "method": "otts_R8",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 7,
+    "method": "kr",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 7,
+    "method": "otts_R8",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 8,
+    "method": "kr",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 8,
+    "method": "otts_R8",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 9,
+    "method": "kr",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 9,
+    "method": "otts_R8",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 10,
+    "method": "kr",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 10,
+    "method": "otts_R8",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 11,
+    "method": "kr",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 11,
+    "method": "otts_R8",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 12,
+    "method": "kr",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 12,
+    "method": "otts_R8",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 13,
+    "method": "kr",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 13,
+    "method": "otts_R8",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 14,
+    "method": "kr",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 14,
+    "method": "otts_R8",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 15,
+    "method": "kr",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 15,
+    "method": "otts_R8",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 16,
+    "method": "kr",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 16,
+    "method": "otts_R8",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 17,
+    "method": "kr",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 17,
+    "method": "otts_R8",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 18,
+    "method": "kr",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 18,
+    "method": "otts_R8",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 19,
+    "method": "kr",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "rows": 400,
+    "seed": 19,
+    "method": "otts_R8",
+    "status": "complete",
+    "completed_checkpoints": [
+      2,
+      4,
+      8
+    ]
+  }
+]

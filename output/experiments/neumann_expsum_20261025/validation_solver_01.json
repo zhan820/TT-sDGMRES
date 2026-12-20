@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checks": {
+    "identity_reduces_to_old_solver_relative_error": 0.0,
+    "one_inner_and_round_per_step": true,
+    "ideal_Drazin_inverse_one_step_error": 6.323535803095493e-16,
+    "wrong_Ab_initial_direction_relative_error": 0.8407862468375685,
+    "nonideal_fixed_B_dense_oracle_error": 2.7185598294227232e-15,
+    "inexact_B_stored_Z_dense_oracle_error": 1.0342425245643385e-15,
+    "post_recovery_sketched_residual_identity_absolute_error": 6.080850242376854e-15,
+    "no_final_reapplication_of_B": true,
+    "injected_failure_retains_last_completed_candidate_error": 2.636194441820993e-15,
+    "manufactured_reference_not_accessed": true
+  }
+}

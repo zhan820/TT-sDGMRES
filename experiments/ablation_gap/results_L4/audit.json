@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "formal": true,
+  "results": ".\\experiments\\ablation_gap\\results_L4",
+  "planned_runs": 72,
+  "recorded_cases": 72,
+  "missing_run_keys": [],
+  "recorded_phase_counts": {
+    "profile": 9,
+    "timing": 39,
+    "diagnostic": 24
+  },
+  "recorded_status_counts": {
+    "converged": 48,
+    "cycle_limit": 24
+  },
+  "source_and_record_checks_passed": 24445,
+  "gap_points_checked": 384,
+  "max_identity_error_over_reported_allowance": 0.023663190082265473,
+  "max_propagation_error_over_reported_allowance": 0.11899618321381912,
+  "execution_failure_run_keys": [],
+  "timing_to_tolerance_records": 39,
+  "errors": [],
+  "warnings": [],
+  "pending": [],
+  "scope": "Recorded numbers/configuration/source hashes only; no solver or solution reconstruction executed."
+}

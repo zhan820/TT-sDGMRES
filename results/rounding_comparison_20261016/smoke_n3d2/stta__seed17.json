@@ -1,0 +1,236 @@
+{
+  "summary": {
+    "method": "stta",
+    "config": {
+      "method": "stta",
+      "index": 1,
+      "maxit": 12,
+      "sketch_rows": 24,
+      "local_window": 1,
+      "round_eps": 3e-08,
+      "target_eta": 1e-07,
+      "projected_tol": 3e-06,
+      "check_every": 1,
+      "stta_rank": 6,
+      "oversampling": 8,
+      "rr_initial_block": 8,
+      "rr_increment": 8,
+      "rr_validation_samples": 16,
+      "seed": 17,
+      "max_seconds": 30.0
+    },
+    "status": "true_target_met",
+    "target_met": true,
+    "iterations": 5,
+    "solver_seconds": 0.06753269999999922,
+    "diagnostics_seconds": 0.0008791999999999689,
+    "total_seconds": 0.06841189999999919,
+    "eta": 3.291893283755089e-16,
+    "transformed_relative_residual": 3.2489692876254263e-15,
+    "ordinary_relative_residual": 0.09950371902099861,
+    "transformed_residual_norm": 3.663036367921469e-16,
+    "solution_norm": 1.0000000000000013,
+    "relative_target_space_leakage": 2.980895159696299e-17,
+    "forward_error": 2.1625561310561456e-15,
+    "solution_ranks": [
+      4
+    ],
+    "peak_basis_rank": 4,
+    "peak_unrounded_image_rank": 16,
+    "peak_basis_bytes": 192,
+    "peak_stta_bytes": 6720,
+    "peak_accounted_persistent_bytes": 9984,
+    "timings": {
+      "initial_A": 0.0005728999999998763,
+      "norm": 0.0027490000000014447,
+      "external_sketch_setup": 0.00021570000000004086,
+      "external_sketch": 0.0021700999999989534,
+      "stta_setup": 0.00020830000000060522,
+      "shared_initial_round": 0.0010587999999991382,
+      "range_projection": 0.004585200000001066,
+      "stta_capture": 0.0030698999999998478,
+      "arnoldi_A": 0.0015202999999992528,
+      "objective_A": 0.0010130999999979906,
+      "least_squares": 0.0078003000000013145,
+      "stta_reconstruction": 0.010715900000001,
+      "stta_final_postround": 0.0049258999999999276,
+      "true_verification": 0.013296399999997988,
+      "orthogonalization_inner": 0.0011307000000009282,
+      "stta_local_sum": 0.004347700000002064,
+      "stta_local_postround": 0.003687000000001106
+    },
+    "counts": {
+      "initial_A": 1,
+      "norm": 7,
+      "external_sketch_setup": 1,
+      "external_sketch": 6,
+      "stta_setup": 1,
+      "shared_initial_round": 1,
+      "range_projection": 10,
+      "stta_capture": 5,
+      "arnoldi_A": 5,
+      "objective_A": 5,
+      "least_squares": 5,
+      "stta_reconstruction": 5,
+      "stta_final_postround": 5,
+      "true_verification": 5,
+      "orthogonalization_inner": 4,
+      "stta_local_sum": 4,
+      "stta_local_postround": 4
+    },
+    "rr_stats": {},
+    "rr_final_stats": {},
+    "memory_note": "Accounted persistent components only; excludes temporary QR/SVD/RR workspace and process RSS",
+    "problem": {
+      "n_mode": 3,
+      "d": 2,
+      "shape": [
+        3,
+        3
+      ],
+      "unknowns": 9,
+      "index": 1,
+      "operator_norm_scaled": 1.0,
+      "lambda_min_positive_scaled": 0.16666666666666663,
+      "kappa_on_range": 6.000000000000002,
+      "cp_rank": 3,
+      "null_ratio": 0.1,
+      "seed": 20260906
+    },
+    "problem_seed": 20260906,
+    "measurement_wall_seconds": 0.06863620000000026
+  },
+  "history": [
+    {
+      "iteration": 1,
+      "projected_relative_residual": 0.5101499883767688,
+      "basis_ranks": [
+        4
+      ],
+      "basis_max_rank": 4,
+      "basis_bytes": 192,
+      "stta_bytes": 2112,
+      "accounted_persistent_bytes": 3840,
+      "coefficient_norm": 0.24812395160633058,
+      "true_eta": 0.15107545406352296,
+      "true_transformed_relative_residual": 0.4835565617674791,
+      "solution_max_rank": 4,
+      "elapsed_seconds": 0.03168140000000008
+    },
+    {
+      "iteration": 2,
+      "projected_relative_residual": 0.2226368473072303,
+      "basis_ranks": [
+        4
+      ],
+      "basis_max_rank": 4,
+      "basis_bytes": 192,
+      "stta_bytes": 3264,
+      "accounted_persistent_bytes": 5376,
+      "coefficient_norm": 0.4466678399081648,
+      "true_eta": 0.05618503496710173,
+      "true_transformed_relative_residual": 0.27877711887144446,
+      "solution_max_rank": 4,
+      "elapsed_seconds": 0.041184400000000565
+    },
+    {
+      "iteration": 3,
+      "projected_relative_residual": 0.14008303803566025,
+      "basis_ranks": [
+        4
+      ],
+      "basis_max_rank": 4,
+      "basis_bytes": 192,
+      "stta_bytes": 4416,
+      "accounted_persistent_bytes": 6912,
+      "coefficient_norm": 0.5231737240503795,
+      "true_eta": 0.028689990287149587,
+      "true_transformed_relative_residual": 0.16998078045502985,
+      "solution_max_rank": 4,
+      "elapsed_seconds": 0.05125340000000023
+    },
+    {
+      "iteration": 4,
+      "projected_relative_residual": 0.0765376519604675,
+      "basis_ranks": [
+        4
+      ],
+      "basis_max_rank": 4,
+      "basis_bytes": 192,
+      "stta_bytes": 5568,
+      "accounted_persistent_bytes": 8448,
+      "coefficient_norm": 0.6886062019309241,
+      "true_eta": 0.009872565084344309,
+      "true_transformed_relative_residual": 0.08541662802483393,
+      "solution_max_rank": 4,
+      "elapsed_seconds": 0.06078699999999948
+    },
+    {
+      "iteration": 5,
+      "projected_relative_residual": 1.7498446059706531e-15,
+      "basis_ranks": [
+        4
+      ],
+      "basis_max_rank": 4,
+      "basis_bytes": 192,
+      "stta_bytes": 6720,
+      "accounted_persistent_bytes": 9984,
+      "coefficient_norm": 0.9008685774249509,
+      "true_eta": 3.291893283755089e-16,
+      "true_transformed_relative_residual": 3.2489692876254263e-15,
+      "solution_max_rank": 4,
+      "elapsed_seconds": 0.06753169999999997
+    }
+  ],
+  "environment": {
+    "python": "3.9.13 (main, Aug 25 2022, 23:51:50) [MSC v.1916 64 bit (AMD64)]",
+    "executable": "python",
+    "torch": "2.7.0+cpu",
+    "numpy": "1.21.5",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "threads": 4,
+    "threadpools": [
+      {
+        "filepath": ".\\Library\\bin\\mkl_rt.1.dll",
+        "prefix": "mkl_rt",
+        "user_api": "blas",
+        "internal_api": "mkl",
+        "version": "2021.4-Product",
+        "num_threads": 1,
+        "threading_layer": "sequential"
+      },
+      {
+        "filepath": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\lib\\libiomp5md.dll",
+        "prefix": "libiomp",
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "version": null,
+        "num_threads": 4
+      },
+      {
+        "filepath": ".\\AppData\\Roaming\\Python\\Python39\\site-packages\\torch\\lib\\libiompstubs5md.dll",
+        "prefix": "libiomp",
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "version": null,
+        "num_threads": 1
+      }
+    ],
+    "pid": 43404,
+    "common_problem_setup_seconds_excluded": 5.589049299999999,
+    "source_sha256": {
+      ".\\experiments\\rounding_comparison_20261016\\random_round.py": "378d5270d3763a4303307bebddfd3c36e6a862ab2f2b29c718f80f9c819093ba",
+      ".\\experiments\\rounding_comparison_20261016\\run_experiment.py": "fa536a2c6e9ea4ecc50f94a49e1577942ac22880608b1c279cdfa3d6de090388",
+      ".\\experiments\\rounding_comparison_20261016\\solver.py": "35d9a52773d2b4e36139392f21bccc8f9eba317510d0c1885d71f779490c8cdd",
+      ".\\experiments\\rounding_comparison_20261016\\stta_ops.py": "605be27ca1831fead1a35256c5eee79697f454f35064c809bbcf9c9850763810",
+      ".\\experiments\\rounding_comparison_20261016\\test_random_round.py": "9269ecc1ec0ad84e6fc45f6d1edefcb5c2371cb87af0214e107eb461bae73564",
+      ".\\experiments\\rounding_comparison_20261016\\test_stta_ops.py": "77259e0d043b75cd174f9c38bd2c76668c8be9dc8f3cfb228b5db9ed453d381d",
+      ".\\experiments\\rounding_comparison_20261016\\verify_results.py": "365b8629c0779a361b9e7f13efb1da3792fece459199b5a184e2533cc550710a",
+      "pytorch_version\\tt_core.py": "a6fec3beb53c7210e649e6d7b477bc2d88b4babf9751de5d8df4f4aca5d901f0",
+      "pytorch_version\\backend_cells.json": "8df85f8bc82f8f123b7356b5d3e18187769f6b7eac4213bca850d5f84e397133",
+      ".\\reproduce_tt_sgmres\\tt_sgmres_pytorch.py": "3a18a183f05ee7fa21e2e7f7f59aa0612463f41ac0f957557f2a4f79ffe63924",
+      ".\\experiments\\sgmres_fourway_20261015\\source_stta.py": "3e294284c4c0c4f6d8a682f9e0a37b1bd84ea74e8f1c51f1a28e5d9858911379"
+    },
+    "engine_hash": "b3545e9689200e3e717a836853809127b05c61f138a2397f353767a76e9f76b2"
+  }
+}

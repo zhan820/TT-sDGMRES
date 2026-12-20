@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "dense_validation_dimension": 64,
+  "operator_rank": 63,
+  "rank_A_squared": 63,
+  "normalized_operator_norm": 0.8571428571428569,
+  "true_residual": 0.2700000000000006,
+  "recovered_sketch_residual": 0.2700000000000003,
+  "stta_relative_error": 1.4913196644219896e-15
+}

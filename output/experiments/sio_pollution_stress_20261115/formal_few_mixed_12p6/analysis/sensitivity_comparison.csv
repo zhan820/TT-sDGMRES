@@ -1,0 +1,7 @@
+﻿dataset,round_eps,case,arm,repeat,seed,status,last_iteration,peak_null,main_eps8_peak_null_same_seed,last_drazin_error,last_transformed_residual,failure_error
+sensitivity_eps10_12p6,1e-10,oblique_few_mixed_shear_16,plain_sio,1,20261201,failed,60,1.539399344352432e-05,2.0078259829858777e-05,0.0005244256551385141,1.9596955298500723e-08,"RandomRoundFailure('KRP rank cap at core 4: rank=12, estimated error=8.9875e-12, threshold=7.7721e-12.')"
+sensitivity_eps10_12p6,1e-10,oblique_few_mixed_shear_16,anchored_sio,1,20261201,iteration_limit,120,1.1448186398865799e-08,3.847926919320343e-07,0.00029834023557181305,1.224179822577832e-08,
+sensitivity_eps10_12p6,1e-10,oblique_few_mixed_shear_16,plain_sio,2,20261238,converged_transformed_residual,55,8.51925832279221e-06,1.2704610149683047e-05,2.1073194215724608e-05,9.782655245261811e-09,
+sensitivity_eps10_12p6,1e-10,oblique_few_mixed_shear_16,anchored_sio,2,20261238,iteration_limit,120,1.032517360499696e-08,4.1195240640945475e-07,0.0003458094870201346,1.3088730200773926e-08,
+sensitivity_eps10_12p6,1e-10,oblique_few_mixed_shear_16,plain_sio,3,20261275,failed,30,4.763600053081517e-06,2.4489365024749073e-05,0.00014585289399828217,2.3987433821417246e-08,"RandomRoundFailure('KRP rank cap at core 4: rank=12, estimated error=1.0302e-11, threshold=6.9313e-12.')"
+sensitivity_eps10_12p6,1e-10,oblique_few_mixed_shear_16,anchored_sio,3,20261275,iteration_limit,120,6.99512980872896e-09,5.911940306191353e-07,5.108717371387954e-05,1.3990454023922956e-08,

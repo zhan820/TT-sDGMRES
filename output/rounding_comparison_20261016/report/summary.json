@@ -1,0 +1,230 @@
+{
+  "problem": {
+    "n_mode": 10,
+    "d": 5,
+    "shape": [
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "unknowns": 100000,
+    "index": 1,
+    "operator_norm_scaled": 1.0,
+    "lambda_min_positive_scaled": 0.0050171261873833235,
+    "kappa_on_range": 199.31729094530687,
+    "cp_rank": 3,
+    "null_ratio": 0.1,
+    "seed": 20260906
+  },
+  "fastest_median_method": "hybrid",
+  "aggregates": {
+    "stta": {
+      "label": "仅 STTA（含原文确定性后处理）",
+      "runs": 3,
+      "successes": 3,
+      "all_converged": true,
+      "solver_seconds": [
+        12.134740399999998,
+        12.178673099999997,
+        12.785883100000001
+      ],
+      "iterations": [
+        130,
+        130,
+        130
+      ],
+      "eta": [
+        6.75592952395775e-08,
+        8.062408008386674e-08,
+        7.403176676109328e-08
+      ],
+      "forward_errors": [
+        0.00024694773081623,
+        0.00023698981703123006,
+        0.0003283426890810668
+      ],
+      "peak_basis_ranks": [
+        43,
+        43,
+        43
+      ],
+      "final_max_ranks": [
+        40,
+        43,
+        39
+      ],
+      "accounted_persistent_MiB": [
+        122.09579467773438,
+        122.09579467773438,
+        122.09579467773438
+      ],
+      "timing_group_medians": {
+        "局部压缩": 8.018851799999979,
+        "历史 STTA 采样": 1.751573700000007,
+        "解重构及后处理": 0.374760599999993,
+        "算子作用": 0.273051699999983,
+        "外层残差草图": 0.6092703000000155,
+        "最小二乘": 0.19335589999999847,
+        "真实残差验证": 0.42280400000000107
+      },
+      "median_solver_seconds": 12.178673099999997
+    },
+    "rr": {
+      "label": "仅随机化 TT-round",
+      "runs": 3,
+      "successes": 3,
+      "all_converged": true,
+      "solver_seconds": [
+        7.8269473000000005,
+        7.742518999999999,
+        8.4460839
+      ],
+      "iterations": [
+        130,
+        130,
+        130
+      ],
+      "eta": [
+        7.504747224757558e-08,
+        9.146128957430254e-08,
+        7.74346950869217e-08
+      ],
+      "forward_errors": [
+        0.0002886069109910117,
+        0.0001797279785237422,
+        0.00036981556173378916
+      ],
+      "peak_basis_ranks": [
+        49,
+        49,
+        49
+      ],
+      "final_max_ranks": [
+        65,
+        57,
+        65
+      ],
+      "accounted_persistent_MiB": [
+        14.592208862304688,
+        14.888229370117188,
+        14.765090942382812
+      ],
+      "timing_group_medians": {
+        "局部压缩": 1.6272949999999957,
+        "历史 STTA 采样": 0,
+        "解重构及后处理": 3.999267500000001,
+        "算子作用": 0.28006389999998227,
+        "外层残差草图": 0.7664050999999992,
+        "最小二乘": 0.13238830000000767,
+        "真实残差验证": 0.5740839000000024
+      },
+      "median_solver_seconds": 7.8269473000000005
+    },
+    "hybrid": {
+      "label": "随机化 TT-round + STTA",
+      "runs": 3,
+      "successes": 3,
+      "all_converged": true,
+      "solver_seconds": [
+        6.351619599999999,
+        6.441316099999999,
+        6.2786873000000005
+      ],
+      "iterations": [
+        130,
+        130,
+        130
+      ],
+      "eta": [
+        7.465174716931033e-08,
+        9.188491070929261e-08,
+        7.724487828440506e-08
+      ],
+      "forward_errors": [
+        0.00028860647107546884,
+        0.00017972624189929314,
+        0.00036981482439063187
+      ],
+      "peak_basis_ranks": [
+        49,
+        49,
+        49
+      ],
+      "final_max_ranks": [
+        42,
+        45,
+        43
+      ],
+      "accounted_persistent_MiB": [
+        122.11097717285156,
+        122.11097717285156,
+        122.11097717285156
+      ],
+      "timing_group_medians": {
+        "局部压缩": 1.6320201999999986,
+        "历史 STTA 采样": 2.2867927000000083,
+        "解重构及后处理": 0.34896010000000377,
+        "算子作用": 0.2740421000000062,
+        "外层残差草图": 0.7363760000000168,
+        "最小二乘": 0.13240550000000617,
+        "真实残差验证": 0.4050699999999976
+      },
+      "median_solver_seconds": 6.351619599999999
+    }
+  },
+  "paired": [
+    {
+      "seed": 17,
+      "methods": {
+        "hybrid": 6.351619599999999,
+        "rr": 7.8269473000000005,
+        "stta": 12.134740399999998
+      },
+      "rr_over_hybrid": 1.2322758277274668
+    },
+    {
+      "seed": 29,
+      "methods": {
+        "hybrid": 6.441316099999999,
+        "rr": 7.742518999999999,
+        "stta": 12.178673099999997
+      },
+      "rr_over_hybrid": 1.2020088565440843
+    },
+    {
+      "seed": 43,
+      "methods": {
+        "hybrid": 6.2786873000000005,
+        "rr": 8.4460839,
+        "stta": 12.785883100000001
+      },
+      "rr_over_hybrid": 1.3451990036197532
+    }
+  ],
+  "basis_pairing": [
+    {
+      "seed": 17,
+      "compared_steps": 130,
+      "all_ranks_identical": true,
+      "max_projected_residual_difference": 0.0
+    },
+    {
+      "seed": 29,
+      "compared_steps": 130,
+      "all_ranks_identical": true,
+      "max_projected_residual_difference": 0.0
+    },
+    {
+      "seed": 43,
+      "compared_steps": 130,
+      "all_ranks_identical": true,
+      "max_projected_residual_difference": 0.0
+    }
+  ],
+  "independent_verification_passed": true,
+  "all_targets_met": true,
+  "timing": "solver_seconds includes method setup and true verification; excludes common problem setup and final reference diagnostics",
+  "caveat": "One problem, three seeds, fixed parameters, descriptive comparison; no statistical or universal superiority claim"
+}

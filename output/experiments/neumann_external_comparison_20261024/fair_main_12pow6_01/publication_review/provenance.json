@@ -1,0 +1,25 @@
+{
+  "input_sha256": {
+    "results.json": "e44c25213d1f2355cf91237a1042383b3c9bf54ffeb5aa966aff260b6d186f64",
+    "settings.json": "039760822451abeeed7ea12e350361806f26af2e85b0827dee14a0f7abce47bd"
+  },
+  "plotting_source_sha256": "2bd37b86a18cec3474e583d5a1877373bff2b8d919a381572d82660299eb3402",
+  "original_inputs_unchanged": true,
+  "solver_rerun": false,
+  "terminal_overlay_checks": {
+    "available": false
+  },
+  "backend": "python/matplotlib",
+  "interpolation": false,
+  "smoothing": false,
+  "sorting": false,
+  "displayed_reference": 1e-08,
+  "reference_is_common_stopping_rule": false,
+  "figure_contract": "Single-run residual and cost diagnostics; no equal-accuracy speedup claim",
+  "outputs": [
+    "neumann_residual_candidate_time",
+    "neumann_residual_algorithm_time",
+    "neumann_residual_work_counts",
+    "neumann_returned_solution_accuracy"
+  ]
+}

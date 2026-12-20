@@ -1,0 +1,29 @@
+[
+  {
+    "method": "tt_dgmres",
+    "N": 64,
+    "residual": 9.733396287113408e-08
+  },
+  {
+    "method": "tt_sdgmres_full",
+    "N": 64,
+    "residual": 6.582855605138731e-08
+  },
+  {
+    "method": "tt_sdgmres",
+    "N": 64,
+    "residual": 6.582855439587101e-08
+  },
+  {
+    "index": 2,
+    "N": 45,
+    "gap_points": 4,
+    "bounds_valid": true
+  },
+  {
+    "index": 3,
+    "N": 45,
+    "gap_points": 4,
+    "bounds_valid": true
+  }
+]

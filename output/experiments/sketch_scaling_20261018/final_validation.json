@@ -1,0 +1,18 @@
+{
+  "expected": 26,
+  "observed": 26,
+  "unique": true,
+  "source_hashes_match": true,
+  "parameters_match": true,
+  "inner_rounding": "original KRP",
+  "physical_residual_checks": 0,
+  "no_deterministic_fallback": true,
+  "common_basis_prefix": {
+    "N10x4": true,
+    "N12x5": true,
+    "N16x5": true
+  },
+  "completed": 26,
+  "accuracy_met": 26,
+  "errors": []
+}

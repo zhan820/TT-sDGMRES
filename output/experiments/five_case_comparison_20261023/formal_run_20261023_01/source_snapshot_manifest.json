@@ -1,0 +1,29 @@
+{
+  "copied": [
+    "experiments\\five_case_comparison_20261023\\backend.py",
+    "experiments\\five_case_comparison_20261023\\config.py",
+    "experiments\\five_case_comparison_20261023\\metrics.py",
+    "experiments\\five_case_comparison_20261023\\plotting.py",
+    "experiments\\five_case_comparison_20261023\\run.py",
+    "experiments\\five_case_comparison_20261023\\solvers.py",
+    "experiments\\five_case_comparison_20261023\\__init__.py",
+    "experiments\\five_case_comparison_20261023\\cases\\convection_diffusion.py",
+    "experiments\\five_case_comparison_20261023\\cases\\coupled_diffusion.py",
+    "experiments\\five_case_comparison_20261023\\cases\\jordan.py",
+    "experiments\\five_case_comparison_20261023\\cases\\markov.py",
+    "experiments\\five_case_comparison_20261023\\cases\\neumann.py",
+    "experiments\\five_case_comparison_20261023\\cases\\_common.py",
+    "experiments\\five_case_comparison_20261023\\cases\\__init__.py",
+    "experiments\\five_case_comparison_20261023\\tests\\test_cases.py",
+    "experiments\\five_case_comparison_20261023\\tests\\test_metrics.py",
+    "experiments\\five_case_comparison_20261023\\tests\\test_solvers.py",
+    "experiments\\five_case_comparison_20261023\\tests\\__init__.py",
+    "external\\tt_core.py",
+    "experiments\\preventive_stability_20261021\\oversampled_round.py",
+    "experiments\\rounding_comparison_20261016\\random_round.py",
+    "experiments\\ttstack_paper_sync_20261018\\fused_sketch.py",
+    "experiments\\sketch_scaling_20261018\\bounded_sketches.py",
+    "experiments\\sketch_comparison_20261018\\sketches.py"
+  ],
+  "sha256_verified": true
+}

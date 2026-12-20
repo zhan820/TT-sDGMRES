@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "total_runs": 28,
+  "checks": [
+    {
+      "tag": "screen_paired_12p6",
+      "runs": 4,
+      "snapshot_hashes_match": true,
+      "statuses": {
+        "failed": 4
+      }
+    },
+    {
+      "tag": "screen_rank2_12p6",
+      "runs": 3,
+      "snapshot_hashes_match": true,
+      "statuses": {
+        "converged_transformed_residual": 1,
+        "iteration_limit": 2
+      }
+    },
+    {
+      "tag": "screen_few_mixed_12p6",
+      "runs": 3,
+      "snapshot_hashes_match": true,
+      "statuses": {
+        "converged_transformed_residual": 2,
+        "iteration_limit": 1
+      }
+    },
+    {
+      "tag": "formal_few_mixed_12p6",
+      "runs": 12,
+      "snapshot_hashes_match": true,
+      "statuses": {
+        "converged_transformed_residual": 8,
+        "iteration_limit": 4
+      }
+    },
+    {
+      "tag": "sensitivity_eps10_12p6",
+      "runs": 6,
+      "snapshot_hashes_match": true,
+      "statuses": {
+        "converged_transformed_residual": 1,
+        "failed": 2,
+        "iteration_limit": 3
+      }
+    }
+  ]
+}

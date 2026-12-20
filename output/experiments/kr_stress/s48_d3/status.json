@@ -1,0 +1,22 @@
+{
+  "label": "s48_d3",
+  "iteration": 40,
+  "status": "iteration_limit",
+  "pid": 22328,
+  "elapsed_seconds": 3.6378282000000004,
+  "seeds": [
+    {
+      "seed": 3,
+      "first_crossing": null,
+      "status": "iteration_limit",
+      "diagnostics": 0.4665775999999995,
+      "recovery_seconds": 0.4414771999999969,
+      "label": "s48_d3",
+      "d": 3,
+      "n": 34,
+      "rows": 48,
+      "round_eps": 1e-05,
+      "target": 1e-05
+    }
+  ]
+}

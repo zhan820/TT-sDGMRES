@@ -1,0 +1,28 @@
+{
+  "selected_before_anchored_runs": true,
+  "selected_at_local": "2026-11-15T16:52:01.286687",
+  "formal_tag": "formal_few_mixed_12p6",
+  "spectrum": "few_mixed",
+  "shears": [
+    0,
+    16
+  ],
+  "reference_pairs": 1,
+  "round_eps": 1e-08,
+  "rank_cap": 256,
+  "maxit": 120,
+  "repeats": 3,
+  "formal_seeds": [
+    20261201,
+    20261238,
+    20261275
+  ],
+  "screen_seed": 20261120,
+  "screen_dirs": [
+    "screen_paired_12p6",
+    "screen_rank2_12p6",
+    "screen_few_mixed_12p6"
+  ],
+  "selection_reason": "Few mixed spectrum at shear16: pilot true residual 3.45e-8, total error 1.48e-4, spectral contamination 8.54e-5. It exposes contamination comparable to physical error, unlike spread-spectrum shear16 whose total error exceeded100. Original screening target1e-4 not reached at60steps in this narrow-spectrum pilot; select this near-target stable candidate and test120steps with independent seeds. No anchored outcome used in selection. All screens retained.",
+  "caveat": "Manufactured nonnormal stress problem, not a claim about generic application prevalence; same-shear paired methods share problem, cross-shear references differ."
+}

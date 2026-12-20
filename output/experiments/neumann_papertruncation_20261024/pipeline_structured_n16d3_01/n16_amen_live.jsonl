@@ -1,0 +1,3 @@
+{"sweep": 1, "iteration": 1, "iteration_kind": "AMEn sweep", "native_local_residual": 12.471539066156552, "max_rank": 6, "elapsed_seconds": 0.04845990000000011}
+{"sweep": 2, "iteration": 2, "iteration_kind": "AMEn sweep", "native_local_residual": 0.039023618621530726, "max_rank": 10, "elapsed_seconds": 0.16107169999999993}
+{"sweep": 3, "iteration": 3, "iteration_kind": "AMEn sweep", "native_local_residual": 1.0892276945730604e-05, "max_rank": 12, "elapsed_seconds": 0.21454470000000025}

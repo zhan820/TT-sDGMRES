@@ -1,0 +1,1 @@
+{"iteration": 20, "paper_iterate_index": 21, "actual_transformed_relative_residual": 312.84170463326546, "delta_norm": 218.38704981100432, "solution_rank": 16, "delta_rank": 16, "elapsed_seconds": 0.08876060000000008, "A_vector_applications": 22, "round_calls": 40, "native_check": true, "native_check_uses_reference": false}

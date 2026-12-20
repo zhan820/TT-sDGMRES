@@ -1,0 +1,16 @@
+﻿repeat,metric,target,both_reached,plain_seconds,m7_seconds,speedup_plain_over_m7
+1,drazin_relative_error,0.01,True,22.8742545,270.1489025000001,0.08467276486529496
+1,drazin_relative_error,0.001,False,60.516025899999995,,
+1,true_transformed_residual,0.0001,True,14.555719700000003,171.07059250000006,0.08508604247687981
+1,true_transformed_residual,1e-06,False,45.4698386,,
+1,true_transformed_residual,1e-08,False,102.79882529999998,,
+2,drazin_relative_error,0.01,True,23.125298599999837,257.6100497000001,0.08976861976825211
+2,drazin_relative_error,0.001,False,60.68811259999984,,
+2,true_transformed_residual,0.0001,True,14.698597999999947,156.19259590000001,0.09410560030265779
+2,true_transformed_residual,1e-06,False,45.46541349999984,,
+2,true_transformed_residual,1e-08,False,104.94027889999995,,
+3,drazin_relative_error,0.01,True,23.458244500000546,215.7348880999998,0.1087364436350551
+3,drazin_relative_error,0.001,False,61.19529150000062,,
+3,true_transformed_residual,0.0001,True,14.929170600000589,140.41192420000016,0.1063240938051369
+3,true_transformed_residual,1e-06,False,46.72816300000068,,
+3,true_transformed_residual,1e-08,False,105.6375102000004,,

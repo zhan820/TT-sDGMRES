@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "family": "bounded_similarity_regular_plus_nilpotent",
+    "construction": "A=S diag(B,J_a(0)) S^{-1}; S is a Kronecker product",
+    "dimension": 64,
+    "dims": [
+      4,
+      4,
+      4
+    ],
+    "index": 4,
+    "regular_block_size": 60,
+    "zero_amplitude": 0.0,
+    "zero_amplitude_definition": "||b_null|| / ||A x_reference||",
+    "zero_component_space": "ker(A^a)",
+    "similarity_condition_number_exact": 2.0,
+    "regular_spectrum_real_part_lower_bound": 0.8,
+    "reference_norm": 0.9999999999999999,
+    "regular_rhs_norm": 2.608669972527579,
+    "construction_seed": 1729,
+    "dtype": "float64",
+    "index_certificate": "B nonsingular; J_a^a=0; J_a^(a-1) != 0"
+  },
+  "oracle_checks": {
+    "drazin_reference_relative_error": 1.989017817239695e-15,
+    "reference_transformed_relative_residual": 1.5624040677152916e-16,
+    "reference_null_component_relative": 5.3867522299881756e-17,
+    "null_chain_terminal_norm": 8.668726281120265e-14,
+    "null_chain_penultimate_norm": 1.0467369745855204,
+    "projector_idempotence_relative": 4.416617926155472e-16,
+    "drazin_commutator_relative": 1.0129654643637354e-15,
+    "drazin_reflexivity_relative": 1.69557571028626e-15,
+    "drazin_power_identity_relative": 1.6596906447174754e-15,
+    "zero_amplitude_observed": 0.0
+  }
+}

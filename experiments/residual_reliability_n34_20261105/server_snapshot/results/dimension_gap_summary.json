@@ -1,0 +1,52 @@
+{
+  "milestone": "First algorithm-reported relative residual <= target",
+  "target": 1e-05,
+  "statistic": "All fixed seeds, with medians; descriptive, not a probability estimate",
+  "interpretation": "Total gap = recovery gap times embedding gap, per run; this identity is not an additive error attribution",
+  "dimensions": [
+    {
+      "d": 3,
+      "observed": 5,
+      "expected": 5,
+      "medians": {
+        "total_gap": 1.3382145873083906,
+        "recovery_gap": 1.1404714244180585,
+        "embedding_gap": 1.1564846367890178,
+        "common_denominator_gap": 1.3215672404988799
+      }
+    },
+    {
+      "d": 5,
+      "observed": 5,
+      "expected": 5,
+      "medians": {
+        "total_gap": 1.70421561644311,
+        "recovery_gap": 1.8508137514736156,
+        "embedding_gap": 0.8438140690064434,
+        "common_denominator_gap": 2.0812701838050525
+      }
+    },
+    {
+      "d": 7,
+      "observed": 5,
+      "expected": 5,
+      "medians": {
+        "total_gap": 1.8315806979276912,
+        "recovery_gap": 2.0612178466765343,
+        "embedding_gap": 0.8596506805205064,
+        "common_denominator_gap": 2.3855314057019554
+      }
+    },
+    {
+      "d": 9,
+      "observed": 5,
+      "expected": 5,
+      "medians": {
+        "total_gap": 1.4332933336848195,
+        "recovery_gap": 2.6472781452849805,
+        "embedding_gap": 0.5456492553359353,
+        "common_denominator_gap": 3.3120510625706525
+      }
+    }
+  ]
+}
