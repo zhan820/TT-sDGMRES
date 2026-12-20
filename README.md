@@ -1,48 +1,57 @@
 # TT-sDGMRES
 
-Source code, experimental data and figures for *TT-DGMRES with Randomized Sketching for Singular Linear Systems with Tensor Product Structure*.
+Code, measurements and Lean proofs for *TT-DGMRES with Randomized Sketching for Singular Linear Systems with Tensor Product Structure*.
 
-Start with the [experiment index](EXPERIMENTS.md) to find the inputs and scripts for each of the paper’s 16 figures and 13 tables. The numbering follows the English manuscript. [Browse the figures](figures/) or [open the measurements](output/experiments/tt_m7_comparison_20261114/).
+**Reproducing the paper?** [Download the paper files (ZIP, 8.8 MiB)](https://github.com/zhan820/TT-sDGMRES/archive/1f6e02b2ef40381dbafd22214f94b09234b55048.zip). This snapshot includes the 16 figures, data for the 13 tables, experiment drivers and proofs. You can redraw every figure on a CPU without the supplementary downloads.
 
-## Exploratory experiments
+## Choose a starting point
 
-The [exploratory archive](exploratory/README.md) links the earlier comparisons, parameter sweeps, control experiments and incomplete runs to their code and measurements. The [file inventory](exploratory/inventory.csv) and [optional numerical arrays](https://github.com/zhan820/TT-sDGMRES/releases/tag/exploratory-data) include the larger solution tensors and checkpoints. Reproducing the paper figures requires only this repository.
+| I want to… | Open this first | What I need |
+| --- | --- | --- |
+| Find a figure by appearance | [Figure gallery](figures/README.md) | Preview or open a PDF in the browser |
+| Check a number in the paper | [Figure and table index](EXPERIMENTS.md) | Choose the paper number to find its data and selection rule |
+| Redraw one or all figures | [Reproduction steps](#reproduce-the-figures) | The paper ZIP and Python 3.9 |
+| Read or run a solver | [Solver guide](solver/README.md) | Method, source function, settings and hardware |
+| Check the BTTS theorem | [Lean verification](formal/TTsDGMRES/README.md) | The proof files and pinned Lean environment |
+| Explore additional tests | [Experiments by question](exploratory/README.md) | Browse the summaries, including runs that stopped early |
+| Recover a saved tensor or iterate | [Array downloads by study](exploratory/ARRAYS.md) | Only the ZIPs listed for the files you need |
 
-## Formal verification
+### Worked example for Figure 5.4
 
-The [Lean 4 project](formal/TTsDGMRES/) contains the proof of Theorem 3.1 for both BTTS embedding conditions (3.7a) and (3.7b). See the [verification instructions](formal/TTsDGMRES/README.md#reproduce-the-verification) and [axiom audit](formal/TTsDGMRES/Audit.lean).
+The seven-dimensional Neumann–Poisson test compares four methods. [View the figure](figures/neumann_sketches_12pow7.pdf) or go directly to the [four-row summary](output/experiments/tt_m7_comparison_20261114/neumann_sketches_12pow7/summary.csv), [convergence curves](output/experiments/tt_m7_comparison_20261114/neumann_sketches_12pow7/trace.csv), [time breakdown](output/experiments/tt_m7_comparison_20261114/neumann_sketches_12pow7/timing_breakdown.csv) or [solver functions](solver/README.md). The archived identifier `two16` labels the BTTS run in this comparison.
 
 ## Reproduce the figures
 
-Run these commands from the repository root. The integrity check uses only the Python standard library. Figure generation reads the saved measurements and runs on a CPU.
+Extract the paper ZIP. In a Python 3.9 environment, open the folder containing `reproduce.py` and run
 
 ```sh
-python verify.py
 python -m pip install -r requirements-figures.txt
-python reproduce.py
+python reproduce.py --only 5.4
 ```
 
-The reference environment used Python 3.9.13, NumPy 1.21.5, pandas 1.4.4 and Matplotlib 3.5.2. Use a separate Python 3.9 environment for these pinned versions. Run `python reproduce.py --list` to list the figures or `python reproduce.py --only 5.1 5.11` to select individual panels of the study. Rebuilt PDFs go into `generated/figures/` and source and layout checks go into `generated/checks/`.
+The result is `generated/figures/neumann_sketches_12pow7.pdf`. The corresponding `.sources.json` in `generated/checks/` lists the input data and hashes. These commands read the recorded measurements. They launch no numerical solver.
 
-## Run the numerical experiments
+| Command | Purpose |
+| --- | --- |
+| `python reproduce.py --list` | List figure numbers and output names |
+| `python reproduce.py` | Rebuild all 16 figures |
+| `python verify.py` | Check file hashes, data counts and archive integrity using the Python standard library |
 
-The [solver sources](solver/sources/) include the fixed benchmark implementation and configuration. The [experiment drivers](experiments/tt_m7_comparison_20261114/) implement the individual studies. The [data directory](output/experiments/tt_m7_comparison_20261114/) preserves the original directory layout because the drivers use relative paths and some read a specific archived solver ZIP. The date in a directory name identifies the source tree.
+The [figure dependencies](requirements-figures.txt) match the reference environment of Python 3.9.13, NumPy 1.21.5, pandas 1.4.4 and Matplotlib 3.5.2.
 
-For new measurements, use a separate checkout and an environment with a PyTorch build for the intended CPU or GPU. Install the remaining packages with `python -m pip install -r requirements.txt`. Some drivers check the device, reuse completed runs or write to the archived result directories. The timing records are specific to their hardware. Use the index to identify the matched runs.
+## Run a new experiment
 
-- **CPU**. The original local comparison uses Windows PowerShell to record the processor. The projection and restart checks use NumPy and SciPy. The AMEn comparison uses the bundled TorchTT backend. The index identifies the entry points.
-- **GPU**. The paper experiments include eight input notebooks with embedded solver code. The saved measurements are in JSON and CSV files alongside them. The notebooks retain the original cell sources and have their execution outputs and account metadata removed.
-- **Additional Colab cells**. Run `python prepare_notebooks.py` to export the seven-dimensional Neumann comparison, the paired TT baseline, the full-vector rank control and the seven-state overflow experiment at routing probability 0.05 to `generated/notebooks/`. This step only creates notebooks. Running their cells launches numerical experiments.
+Use the [experiment guide](experiments/README.md) to select a driver. Work in a separate checkout because some drivers reuse or write results in the archived directories. Install a suitable PyTorch build for your CPU or GPU, then run `python -m pip install -r requirements.txt`. To create the four additional Colab notebooks in `generated/notebooks/` without starting a job, run `python prepare_notebooks.py`.
 
-## Provenance
+## How the files are organized
 
-Some drivers and raw fields use historical figure numbers and method names. See [Reading the archived names](EXPERIMENTS.md#reading-the-archived-names). The data include runs that reached a time or iteration limit. Use the status field and the paper’s stopping criterion when computing success rates.
-
-The release uses relative paths in place of local directories and a standalone script in place of a private Colab link. The three frozen benchmark ZIP files are preserved byte for byte. Historical run hashes identify the original execution inputs. [SHA256SUMS](SHA256SUMS) identifies the files distributed in this release.
+- **Paper snapshot.** The [compact download](https://github.com/zhan820/TT-sDGMRES/archive/1f6e02b2ef40381dbafd22214f94b09234b55048.zip) is pinned to [`1f6e02b`](https://github.com/zhan820/TT-sDGMRES/tree/1f6e02b2ef40381dbafd22214f94b09234b55048). It predates the addition of the exploratory runs. The main branch keeps those same paper inputs and adds navigation and further experiments.
+- **Measurements.** The [data guide](output/README.md) explains how summaries, traces and individual records fit together. Historical folder dates and run names are retained for the scripts that read them. Use the [paper index](EXPERIMENTS.md) for the current numbering and method names.
+- **Optional archives.** The [supplementary arrays](exploratory/ARRAYS.md) contain saved tensors and checkpoints. For a single study, start with its summary and download arrays only if you need the numerical vectors themselves.
 
 ## Attribution and reuse
 
-When citing the experiments, include the paper title, [repository URL](https://github.com/zhan820/TT-sDGMRES), Git commit ID and figure or table number.
+When citing a result, include the paper title, [repository URL](https://github.com/zhan820/TT-sDGMRES), the commit you used and the figure or table number. [SHA256SUMS](SHA256SUMS) covers the files in this checkout. The [archive checksums](exploratory/archives.csv) cover the optional ZIPs.
 
 - Original software and its documentation are distributed under the [MIT License](LICENSE).
 - Original data and figures are shared under [CC BY 4.0](DATA_LICENSE.md).
